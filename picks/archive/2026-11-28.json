@@ -11,7 +11,8 @@
    "side": "under",
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/week-13-top-picks-saturday-nov-28-2026",
-   "note": "Both offenses struggle on early downs; Michigan Under in 9 of 11"
+   "note": "Both offenses struggle on early downs; Michigan Under in 9 of 11",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -23,7 +24,8 @@
    "line": -10.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/week-13-top-picks-saturday-nov-28-2026",
-   "note": "Secondary lean: Michigan offense/QB weak, Ohio State to cover"
+   "note": "Secondary lean: Michigan offense/QB weak, Ohio State to cover",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -35,7 +37,8 @@
    "line": -24.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/week-13-top-picks-saturday-nov-28-2026",
-   "note": "Syracuse backup QB vs ND defense; Irish No. 1 in net adjusted EPA/play"
+   "note": "Syracuse backup QB vs ND defense; Irish No. 1 in net adjusted EPA/play",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -47,7 +50,8 @@
    "side": "over",
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Notre Dame has scored 40+ in five games; Syracuse 127th in EPA/rush"
+   "note": "Notre Dame has scored 40+ in five games; Syracuse 127th in EPA/rush",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -59,7 +63,8 @@
    "line": 6.5,
    "source": "Covers / Nick Galaida",
    "url": "https://www.covers.com/ncaaf/week-13-top-picks-saturday-nov-28-2026",
-   "note": "UNC defense poor in EPA/success rate and most UNC wins were close"
+   "note": "UNC defense poor in EPA/success rate and most UNC wins were close",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -71,7 +76,8 @@
    "side": "over",
    "source": "Covers / Nick Galaida",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Both defenses rank 90th or worse in EPA/play allowed"
+   "note": "Both defenses rank 90th or worse in EPA/play allowed",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -83,7 +89,8 @@
    "line": -6.5,
    "source": "Covers / JD Yonke",
    "url": "https://www.covers.com/ncaaf/week-13-top-picks-saturday-nov-28-2026",
-   "note": "UCLA on third-string QB; USC passing offense productive"
+   "note": "UCLA on third-string QB; USC passing offense productive",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -95,7 +102,8 @@
    "side": "under",
    "source": "Covers / JD Yonke",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "UCLA QB lowest EPA on roster and Bruins defense strong since Week 7"
+   "note": "UCLA QB lowest EPA on roster and Bruins defense strong since Week 7",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -107,7 +115,8 @@
    "line": -35.5,
    "source": "Covers / Nick Galaida",
    "url": "https://www.covers.com/ncaaf/week-13-top-picks-saturday-nov-28-2026",
-   "note": "Georgia won four straight vs ranked teams, outscoring them 151-42"
+   "note": "Georgia won four straight vs ranked teams, outscoring them 151-42",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -119,7 +128,8 @@
    "side": "under",
    "source": "Covers / Nick Galaida",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Georgia defense 15th in adjusted EPA/play; GT scored only 7 last week"
+   "note": "Georgia defense 15th in adjusted EPA/play; GT scored only 7 last week",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -131,7 +141,8 @@
    "line": -16.5,
    "source": "Covers / Nick Galaida",
    "url": "https://www.covers.com/ncaaf/week-13-top-picks-saturday-nov-28-2026",
-   "note": "BYU rated much higher in adjusted EPA, has covered most recent home games"
+   "note": "BYU rated much higher in adjusted EPA, has covered most recent home games",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -143,7 +154,8 @@
    "side": "under",
    "source": "Covers / Nick Galaida",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Cincinnati has struggled offensively against ranked teams"
+   "note": "Cincinnati has struggled offensively against ranked teams",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -155,7 +167,8 @@
    "line": -2.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/sport/football/ncaaf/matchup/379080/picks",
-   "note": "Missouri run defense contains OU's run-first offense; Mizzou QB edge"
+   "note": "Missouri run defense contains OU's run-first offense; Mizzou QB edge",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -167,7 +180,8 @@
    "side": "under",
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/sport/football/ncaaf/matchup/379080/picks",
-   "note": "Oklahoma 8-3 to the Under with top-10 defense and slow offense"
+   "note": "Oklahoma 8-3 to the Under with top-10 defense and slow offense",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -179,7 +193,8 @@
    "line": -13.5,
    "source": "Covers / Jason Ence",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Vanderbilt struggles on third downs and against the run"
+   "note": "Vanderbilt struggles on third downs and against the run",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -191,7 +206,8 @@
    "side": "under",
    "source": "Covers / Jason Ence",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Tennessee run-heavy approach limits scoring; Vandy struggles to sustain drives"
+   "note": "Tennessee run-heavy approach limits scoring; Vandy struggles to sustain drives",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -203,7 +219,8 @@
    "line": 23.5,
    "source": "Covers / Ed Scimia",
    "url": "https://www.covers.com/ncaaf/week-13-top-picks-saturday-nov-28-2026",
-   "note": "Indiana offense limited; expects low-scoring game where Purdue covers"
+   "note": "Indiana offense limited; expects low-scoring game where Purdue covers",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -215,7 +232,8 @@
    "side": "under",
    "source": "Covers / Ed Scimia",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Purdue run game at 3.5 ypc vs Indiana defense allowing 2.7 per rush"
+   "note": "Purdue run game at 3.5 ypc vs Indiana defense allowing 2.7 per rush",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -227,7 +245,8 @@
    "line": -14.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/week-13-top-picks-saturday-nov-28-2026",
-   "note": "Alabama QB/offense strong; Auburn defense among SEC's weakest"
+   "note": "Alabama QB/offense strong; Auburn defense among SEC's weakest",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -239,7 +258,8 @@
    "side": "under",
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/week-13-top-picks-saturday-nov-28-2026",
-   "note": "Secondary lean on the Under in the Iron Bowl"
+   "note": "Secondary lean on the Under in the Iron Bowl",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -251,7 +271,8 @@
    "line": 7.5,
    "source": "Covers / Geoff Clark",
    "url": "https://www.covers.com/ncaaf/week-13-top-picks-saturday-nov-28-2026",
-   "note": "ASU has covered recent games, edge in line play and defensive havoc"
+   "note": "ASU has covered recent games, edge in line play and defensive havoc",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -263,7 +284,8 @@
    "side": "under",
    "source": "Covers / Geoff Clark",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "ASU may lean on the run; Arizona red-zone defense limits scoring"
+   "note": "ASU may lean on the run; Arizona red-zone defense limits scoring",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -275,7 +297,8 @@
    "line": 13.5,
    "source": "Covers / JD Yonke",
    "url": "https://www.covers.com/ncaaf/week-13-top-picks-saturday-nov-28-2026",
-   "note": "Hawai'i offense poor in EPA/explosiveness; QB has many turnover-worthy throws"
+   "note": "Hawai'i offense poor in EPA/explosiveness; QB has many turnover-worthy throws",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -287,7 +310,8 @@
    "side": "under",
    "source": "Covers / JD Yonke",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Hawai'i 1-9 O/U last 10; Sac State weakest success rate since Week 7"
+   "note": "Hawai'i 1-9 O/U last 10; Sac State weakest success rate since Week 7",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -299,7 +323,8 @@
    "line": -2.5,
    "source": "Covers / Brad Powers",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Buy low on Northwestern after four losses; Illinois QB injured/turnover-prone"
+   "note": "Buy low on Northwestern after four losses; Illinois QB injured/turnover-prone",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -311,7 +336,8 @@
    "line": -3.5,
    "source": "Covers / Brad Powers",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "NIU much better than its record; UTEP lost by 49 to Air Force, interim coach"
+   "note": "NIU much better than its record; UTEP lost by 49 to Air Force, interim coach",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -325,7 +351,8 @@
    "stat": "receiving yards",
    "source": "Covers / JD Yonke",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Richardson leads Louisville in targets; Kentucky coverage weak since Week 7"
+   "note": "Richardson leads Louisville in targets; Kentucky coverage weak since Week 7",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -339,7 +366,8 @@
    "stat": "rushing yards",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Michigan allows 3 yards per rush; backup QB averages 5.4 rush yds/game"
+   "note": "Michigan allows 3 yards per rush; backup QB averages 5.4 rush yds/game",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -353,7 +381,8 @@
    "stat": "passing touchdowns",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "One of the best defenses Fahey has faced"
+   "note": "One of the best defenses Fahey has faced",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -367,7 +396,8 @@
    "stat": "anytime TD",
    "source": "Covers / Chris Hatfield",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Williams is Colorado's main target; UCF pass D 87th in EPA/dropback"
+   "note": "Williams is Colorado's main target; UCF pass D 87th in EPA/dropback",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -381,7 +411,8 @@
    "stat": "anytime TD",
    "source": "Covers / Chris Hatfield",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Dual-threat scoring option who gets goal-line work"
+   "note": "Dual-threat scoring option who gets goal-line work",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -395,7 +426,8 @@
    "stat": "passing yards",
    "source": "Covers / JD Yonke",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Duke 94th in EPA/pass allowed last five; Lopez FBS-best 9.8 YPA"
+   "note": "Duke 94th in EPA/pass allowed last five; Lopez FBS-best 9.8 YPA",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -409,7 +441,8 @@
    "stat": "passing yards",
    "source": "Covers / Chris Hatfield",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Alabama lead should favor the run game; Russell takes many sacks"
+   "note": "Alabama lead should favor the run game; Russell takes many sacks",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -423,7 +456,8 @@
    "stat": "receiving yards",
    "source": "Covers / Chris Hatfield",
    "url": "https://www.covers.com/picks/ncaaf",
-   "note": "Line at his season average against a much tougher defense"
+   "note": "Line at his season average against a much tougher defense",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -435,7 +469,8 @@
    "line": -13.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/top-25-predictions-week-13-2026",
-   "note": "Oregon strong recently; Washington OL and efficiency problems"
+   "note": "Oregon strong recently; Washington OL and efficiency problems",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -447,7 +482,8 @@
    "line": -2.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/top-25-predictions-week-13-2026",
-   "note": "Louisville on six-game win streak, Kentucky struggling offensively"
+   "note": "Louisville on six-game win streak, Kentucky struggling offensively",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -459,7 +495,8 @@
    "line": -14.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/top-25-predictions-week-13-2026",
-   "note": "Wake passing offense rated highly; Duke pass defense weak"
+   "note": "Wake passing offense rated highly; Duke pass defense weak",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -471,7 +508,8 @@
    "line": -5.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/top-25-predictions-week-13-2026",
-   "note": "Houston offense rated highly and Baylor's offense has slipped"
+   "note": "Houston offense rated highly and Baylor's offense has slipped",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -483,7 +521,8 @@
    "line": -23.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/top-25-predictions-week-13-2026",
-   "note": "Indiana defense rated highly; Purdue defense weak"
+   "note": "Indiana defense rated highly; Purdue defense weak",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -495,7 +534,8 @@
    "line": 10.5,
    "source": "SportsBettingDime / Chris Amberley",
    "url": "https://www.sportsbettingdime.com/news/college-football/final-michigan-ohio-state-prediction-spread-picks-the-game-2026/",
-   "note": "Michigan pass D and Hiter's run game can keep it within 10"
+   "note": "Michigan pass D and Hiter's run game can keep it within 10",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -507,7 +547,8 @@
    "side": "under",
    "source": "SportsBettingDime / Chris Amberley",
    "url": "https://www.sportsbettingdime.com/news/college-football/final-michigan-ohio-state-prediction-spread-picks-the-game-2026/",
-   "note": "Ohio State under 30 in five straight; Michigan offense scoring little"
+   "note": "Ohio State under 30 in five straight; Michigan offense scoring little",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -519,7 +560,8 @@
    "line": -35.5,
    "source": "SportsBettingDime / Blair Johnson",
    "url": "https://www.sportsbettingdime.com/news/college-football/picks-today-week-13-ats-predictions-best-bets-nov-28-2026/",
-   "note": "Georgia dominant last three; GT allowing big totals in recent losses"
+   "note": "Georgia dominant last three; GT allowing big totals in recent losses",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -531,7 +573,8 @@
    "line": -14.5,
    "source": "SportsBettingDime / Blair Johnson",
    "url": "https://www.sportsbettingdime.com/news/college-football/picks-today-week-13-ats-predictions-best-bets-nov-28-2026/",
-   "note": "Bama allowed 19 points in three games and cleared this number each time"
+   "note": "Bama allowed 19 points in three games and cleared this number each time",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -543,7 +586,8 @@
    "line": -13.5,
    "source": "SportsBettingDime / Blair Johnson",
    "url": "https://www.sportsbettingdime.com/news/college-football/picks-today-week-13-ats-predictions-best-bets-nov-28-2026/",
-   "note": "Oregon beat Michigan State far more easily; UW games all within 7"
+   "note": "Oregon beat Michigan State far more easily; UW games all within 7",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -557,7 +601,8 @@
    "stat": "rushing yards",
    "source": "SportsBettingDime / Chris Amberley",
    "url": "https://www.sportsbettingdime.com/news/college-football/saturday-player-props-best-week-13-prop-bets-nov-28-2026/",
-   "note": "Georgia averages 201.6 rush yds/game; Frazier 94 and 107 yds recently"
+   "note": "Georgia averages 201.6 rush yds/game; Frazier 94 and 107 yds recently",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -571,7 +616,8 @@
    "stat": "rushing yards",
    "source": "SportsBettingDime / Chris Amberley",
    "url": "https://www.sportsbettingdime.com/news/college-football/saturday-player-props-best-week-13-prop-bets-nov-28-2026/",
-   "note": "Three 100-yard games in last six; 851 yards on season"
+   "note": "Three 100-yard games in last six; 851 yards on season",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -585,7 +631,8 @@
    "stat": "receiving yards",
    "source": "SportsBettingDime / Chris Amberley",
    "url": "https://www.sportsbettingdime.com/news/college-football/saturday-player-props-best-week-13-prop-bets-nov-28-2026/",
-   "note": "Averages 56.6 yds/game at ~15 yds per catch with big-play upside"
+   "note": "Averages 56.6 yds/game at ~15 yds per catch with big-play upside",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -597,7 +644,8 @@
    "side": "over",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cfb/news/college-football-best-bets-11-28-2026-ac",
-   "note": "Top edge on slate: 62.6% probability, 10.6% edge"
+   "note": "Top edge on slate: 62.6% probability, 10.6% edge",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -609,7 +657,8 @@
    "line": -10.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cfb/news/college-football-best-bets-11-28-2026-ac",
-   "note": "Model gives Ohio State 55.6% to cover"
+   "note": "Model gives Ohio State 55.6% to cover",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -621,7 +670,8 @@
    "side": "over",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cfb/news/college-football-best-bets-11-28-2026-ac",
-   "note": "59.1% probability, 7.1% edge"
+   "note": "59.1% probability, 7.1% edge",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -633,7 +683,8 @@
    "side": "under",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cfb/news/college-football-best-bets-11-28-2026-ac",
-   "note": "55.4% probability, 6.4% edge"
+   "note": "55.4% probability, 6.4% edge",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -645,7 +696,8 @@
    "side": "over",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cfb/news/college-football-best-bets-11-28-2026-ac",
-   "note": "55.3% probability, 6.3% edge"
+   "note": "55.3% probability, 6.3% edge",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -657,7 +709,8 @@
    "side": "over",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cfb/news/college-football-best-bets-11-28-2026-ac",
-   "note": "57.2% probability, 6.2% edge"
+   "note": "57.2% probability, 6.2% edge",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -669,7 +722,8 @@
    "line": -14.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cfb/news/college-football-best-bets-11-28-2026-ac",
-   "note": "55.5% to cover, 6.0% edge"
+   "note": "55.5% to cover, 6.0% edge",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -681,7 +735,8 @@
    "side": "over",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cfb/news/college-football-best-bets-11-28-2026-ac",
-   "note": "55.9% probability, 5.9% edge"
+   "note": "55.9% probability, 5.9% edge",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -693,7 +748,8 @@
    "side": "over",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cfb/news/college-football-best-bets-11-28-2026-ac",
-   "note": "57.6% probability, 5.6% edge"
+   "note": "57.6% probability, 5.6% edge",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -705,7 +761,8 @@
    "side": "over",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cfb/news/penn-state-vs-maryland-prediction-11-28-2026-ac",
-   "note": "Best value bet: 52.9% probability, 2.9% edge; projects PSU 28-21"
+   "note": "Best value bet: 52.9% probability, 2.9% edge; projects PSU 28-21",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -717,7 +774,8 @@
    "line": -8.5,
    "source": "CBS Sports / SportsLine model (Ross Kelly)",
    "url": "https://www.cbssports.com/betting/news/college-football-odds-picks-predictions-lines-best-bets-rivalry-week-2026/",
-   "note": "Model covers in nearly 80% of sims; ASU weak on both sides"
+   "note": "Model covers in nearly 80% of sims; ASU weak on both sides",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -729,7 +787,8 @@
    "line": -5.5,
    "source": "CBS Sports / SportsLine model (Ross Kelly)",
    "url": "https://www.cbssports.com/betting/news/college-football-odds-picks-predictions-lines-best-bets-rivalry-week-2026/",
-   "note": "Model covers in 70%+ of sims; UNC 6-2 ATS run, NC State poor on road"
+   "note": "Model covers in 70%+ of sims; UNC 6-2 ATS run, NC State poor on road",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -741,7 +800,8 @@
    "side": "under",
    "source": "CBS Sports / SportsLine model (Ross Kelly)",
    "url": "https://www.cbssports.com/betting/news/college-football-odds-picks-predictions-lines-best-bets-rivalry-week-2026/",
-   "note": "Under hits in 58% of simulations"
+   "note": "Under hits in 58% of simulations",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -753,7 +813,8 @@
    "line": 10.5,
    "source": "CBS Sports / David Cobb",
    "url": "https://www.cbssports.com/college-football/news/college-football-picks-predictions-spread-odds-betting-lines-top-25-week-13/",
-   "note": "Michigan defense keeps a low-scoring game close vs OSU backup QB"
+   "note": "Michigan defense keeps a low-scoring game close vs OSU backup QB",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -765,7 +826,8 @@
    "line": -15,
    "source": "CBS Sports / Shehan Jeyarajah",
    "url": "https://www.cbssports.com/college-football/news/college-football-picks-predictions-spread-odds-betting-lines-top-25-week-13/",
-   "note": "Bama wins explosive-play battle and contains Auburn QB"
+   "note": "Bama wins explosive-play battle and contains Auburn QB",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -777,7 +839,8 @@
    "line": 7,
    "source": "CBS Sports / Austin Nivison",
    "url": "https://www.cbssports.com/college-football/news/college-football-picks-predictions-spread-odds-betting-lines-top-25-week-13/",
-   "note": "UCLA defense keeps it close despite banged-up QB situation"
+   "note": "UCLA defense keeps it close despite banged-up QB situation",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -789,7 +852,8 @@
    "line": -14.5,
    "source": "CBS Sports / SportsLine model (Daniel Lewis)",
    "url": "https://www.cbssports.com/betting/news/college-football-score-predictions-best-bets-rivalry-week-2026/",
-   "note": "Model picks Wake 64% of time, projects 38-18; last seven wins by 24+"
+   "note": "Model picks Wake 64% of time, projects 38-18; last seven wins by 24+",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -801,7 +865,8 @@
    "line": -3.5,
    "source": "RotoWire / Chris Bennett",
    "url": "https://www.rotowire.com/cfootball/article/week-13-college-football-picks-rivalry-week-best-bets-148364",
-   "note": "Iowa State strong at home; K-State winless on road, short on QBs"
+   "note": "Iowa State strong at home; K-State winless on road, short on QBs",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -813,7 +878,8 @@
    "line": -17.5,
    "source": "RotoWire / Chris Bennett",
    "url": "https://www.rotowire.com/cfootball/article/week-13-college-football-picks-rivalry-week-best-bets-148364",
-   "note": "Liberty strong run game vs Missouri State run D ranked 110th"
+   "note": "Liberty strong run game vs Missouri State run D ranked 110th",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -825,7 +891,8 @@
    "line": 7.5,
    "source": "RotoWire / Chris Bennett",
    "url": "https://www.rotowire.com/cfootball/article/week-13-college-football-picks-rivalry-week-best-bets-148364",
-   "note": "SMU dropped three of four and may lack road motivation"
+   "note": "SMU dropped three of four and may lack road motivation",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -837,7 +904,8 @@
    "line": 25.5,
    "source": "RotoWire / Greg Vara",
    "url": "https://www.rotowire.com/cfootball/article/week-13-college-football-picks-rivalry-week-best-bets-148364",
-   "note": "ND safely in playoff picture, no need for style points in noon dome game"
+   "note": "ND safely in playoff picture, no need for style points in noon dome game",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -849,7 +917,8 @@
    "line": -10.5,
    "source": "RotoWire / Greg Vara",
    "url": "https://www.rotowire.com/cfootball/article/week-13-college-football-picks-rivalry-week-best-bets-148364",
-   "note": "OSU scored 28 in each of last three; Michigan offense among nation's worst"
+   "note": "OSU scored 28 in each of last three; Michigan offense among nation's worst",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -861,7 +930,8 @@
    "line": 14.5,
    "source": "RotoWire / Greg Vara",
    "url": "https://www.rotowire.com/cfootball/article/week-13-college-football-picks-rivalry-week-best-bets-148364",
-   "note": "Wake may look ahead to Miami; Duke run game keeps it close"
+   "note": "Wake may look ahead to Miami; Duke run game keeps it close",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -873,7 +943,8 @@
    "line": -4.5,
    "source": "RotoWire / Jeff Edgerton",
    "url": "https://www.rotowire.com/cfootball/article/week-13-college-football-picks-rivalry-week-best-bets-148364",
-   "note": "Henderson's dual-threat; Lagway inconsistent; Houston by a TD+"
+   "note": "Henderson's dual-threat; Lagway inconsistent; Houston by a TD+",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -885,7 +956,8 @@
    "line": 13.5,
    "source": "RotoWire / Jeff Edgerton",
    "url": "https://www.rotowire.com/cfootball/article/week-13-college-football-picks-rivalry-week-best-bets-148364",
-   "note": "Demond Williams playing well; Oregon wins but spread too big"
+   "note": "Demond Williams playing well; Oregon wins but spread too big",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -897,7 +969,8 @@
    "side": "under",
    "source": "RotoWire / Jeff Edgerton",
    "url": "https://www.rotowire.com/cfootball/article/week-13-college-football-picks-rivalry-week-best-bets-148364",
-   "note": "UCLA defense contains USC; Wayne Knight controls the clock"
+   "note": "UCLA defense contains USC; Wayne Knight controls the clock",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -909,7 +982,8 @@
    "line": -2.5,
    "source": "RotoWire / Jeff Edgerton",
    "url": "https://www.rotowire.com/cfootball/article/week-13-college-football-picks-rivalry-week-best-bets-148364",
-   "note": "Kienholz playing well; Kentucky's Minchy has struggled"
+   "note": "Kienholz playing well; Kentucky's Minchy has struggled",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -921,7 +995,8 @@
    "line": -14.5,
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/college-football-week-13-best-bets-bet-lsu-to-cover-vs-arkansas-01m8ajy2vv3d",
-   "note": "LSU near top nationally in efficiency metrics, Arkansas much lower"
+   "note": "LSU near top nationally in efficiency metrics, Arkansas much lower",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -932,7 +1007,8 @@
    "team": "Baylor Bears",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/college-football-straight-up-picks-for-every-top-25-game-in-week-13-bet-baylor-to-beat-houston-in-big-12-showdown-01m87mwq4zw8",
-   "note": "Houston defense ranks poorly; Baylor can slow Houston's offense"
+   "note": "Houston defense ranks poorly; Baylor can slow Houston's offense",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -943,7 +1019,8 @@
    "team": "Louisville Cardinals",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/college-football-straight-up-picks-for-every-top-25-game-in-week-13-bet-baylor-to-beat-houston-in-big-12-showdown-01m87mwq4zw8",
-   "note": "Louisville strong in advanced metrics both sides; Kentucky D average"
+   "note": "Louisville strong in advanced metrics both sides; Kentucky D average",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -954,7 +1031,8 @@
    "team": "Ohio State Buckeyes",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/college-football-straight-up-picks-for-every-top-25-game-in-week-13-bet-baylor-to-beat-houston-in-big-12-showdown-01m87mwq4zw8",
-   "note": "Michigan offense ranks poorly in efficiency; Jeremiah Smith difference-maker"
+   "note": "Michigan offense ranks poorly in efficiency; Jeremiah Smith difference-maker",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -965,7 +1043,8 @@
    "team": "USC Trojans",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/college-football-straight-up-picks-for-every-top-25-game-in-week-13-bet-baylor-to-beat-houston-in-big-12-showdown-01m87mwq4zw8",
-   "note": "Straight-up pick: USC over UCLA (-265)"
+   "note": "Straight-up pick: USC over UCLA (-265)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -976,7 +1055,8 @@
    "team": "Arizona Wildcats",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/college-football-straight-up-picks-for-every-top-25-game-in-week-13-bet-baylor-to-beat-houston-in-big-12-showdown-01m87mwq4zw8",
-   "note": "Straight-up pick: Arizona over Arizona State (-325)"
+   "note": "Straight-up pick: Arizona over Arizona State (-325)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -988,7 +1068,8 @@
    "line": -10.5,
    "source": "Fox News (syndicated, staff)",
    "url": "https://www.jammin999fm.com/2026/11/28/college-football-rivalry-saturday-best-bets-six-plays-for-the-day-when-nobody-likes-anybody/",
-   "note": "Line drop from -14 after Michigan's triple-OT win is an overreaction"
+   "note": "Line drop from -14 after Michigan's triple-OT win is an overreaction",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1000,7 +1081,8 @@
    "side": "under",
    "source": "Fox News (syndicated, staff)",
    "url": "https://www.jammin999fm.com/2026/11/28/college-football-rivalry-saturday-best-bets-six-plays-for-the-day-when-nobody-likes-anybody/",
-   "note": "UCLA QB issues after Dieffenbach injury; USC vs strong defense"
+   "note": "UCLA QB issues after Dieffenbach injury; USC vs strong defense",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1012,7 +1094,8 @@
    "line": -13.5,
    "source": "Fox News (syndicated, staff)",
    "url": "https://www.jammin999fm.com/2026/11/28/college-football-rivalry-saturday-best-bets-six-plays-for-the-day-when-nobody-likes-anybody/",
-   "note": "Oregon needs win for Big Ten title game; UW off emotional OT upset, short week"
+   "note": "Oregon needs win for Big Ten title game; UW off emotional OT upset, short week",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1024,7 +1107,8 @@
    "line": 2.5,
    "source": "Fox News (syndicated, staff)",
    "url": "https://www.jammin999fm.com/2026/11/28/college-football-rivalry-saturday-best-bets-six-plays-for-the-day-when-nobody-likes-anybody/",
-   "note": "Oklahoma elite defense in a tight low-scoring game"
+   "note": "Oklahoma elite defense in a tight low-scoring game",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1036,7 +1120,8 @@
    "line": 6.5,
    "source": "Fox News (syndicated, staff)",
    "url": "https://www.jammin999fm.com/2026/11/28/college-football-rivalry-saturday-best-bets-six-plays-for-the-day-when-nobody-likes-anybody/",
-   "note": "South Carolina turnover-prone and overrated; Sellers ankle; Clemson at home"
+   "note": "South Carolina turnover-prone and overrated; Sellers ankle; Clemson at home",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1048,7 +1133,8 @@
    "line": -7.5,
    "source": "Fox News (syndicated, staff)",
    "url": "https://www.jammin999fm.com/2026/11/28/college-football-rivalry-saturday-best-bets-six-plays-for-the-day-when-nobody-likes-anybody/",
-   "note": "Line fell from -9.5; Arizona ranked and at home at night"
+   "note": "Line fell from -9.5; Arizona ranked and at home at night",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1059,7 +1145,8 @@
    "team": "Iowa State Cyclones",
    "source": "College Football News (Yahoo) / Pete Fiutak",
    "url": "https://sports.yahoo.com/college-football/articles/big-12-football-week-13-085109863.html",
-   "note": "Predicts Iowa State 30-24; K-State pass D poor in five-game skid"
+   "note": "Predicts Iowa State 30-24; K-State pass D poor in five-game skid",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1070,7 +1157,8 @@
    "team": "Oklahoma State Cowboys",
    "source": "College Football News (Yahoo) / Pete Fiutak",
    "url": "https://sports.yahoo.com/college-football/articles/big-12-football-week-13-085109863.html",
-   "note": "Predicts Oklahoma State 38-30; Mestemaker efficiency key"
+   "note": "Predicts Oklahoma State 38-30; Mestemaker efficiency key",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1081,7 +1169,8 @@
    "team": "Houston Cougars",
    "source": "College Football News (Yahoo) / Pete Fiutak",
    "url": "https://sports.yahoo.com/college-football/articles/big-12-football-week-13-085109863.html",
-   "note": "Predicts Houston 30-23; Houston 5-0 at home"
+   "note": "Predicts Houston 30-23; Houston 5-0 at home",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1092,7 +1181,8 @@
    "team": "Colorado Buffaloes",
    "source": "College Football News (Yahoo) / Pete Fiutak",
    "url": "https://sports.yahoo.com/college-football/articles/big-12-football-week-13-085109863.html",
-   "note": "Predicts Colorado 27-24; Colorado better at home"
+   "note": "Predicts Colorado 27-24; Colorado better at home",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1104,7 +1194,8 @@
    "line": 7,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/college-football-top-plays-based-on-betting-splits-power-ratings-and-trends-week-13-3/",
-   "note": "Angle: higher-ranked home team as single-digit underdog"
+   "note": "Angle: higher-ranked home team as single-digit underdog",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1116,7 +1207,8 @@
    "side": "under",
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/college-football-top-plays-based-on-betting-splits-power-ratings-and-trends-week-13-3/",
-   "note": "Low-total regular-season finale under trend"
+   "note": "Low-total regular-season finale under trend",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1128,7 +1220,8 @@
    "line": -3,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/college-football-top-plays-based-on-betting-splits-power-ratings-and-trends-week-13-3/",
-   "note": "Rivalry home-team trend"
+   "note": "Rivalry home-team trend",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1140,7 +1233,8 @@
    "line": -5.5,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/college-football-top-plays-based-on-betting-splits-power-ratings-and-trends-week-13-3/",
-   "note": "Sun Belt road favorite system"
+   "note": "Sun Belt road favorite system",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1152,7 +1246,8 @@
    "line": -5.5,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/college-football-top-plays-based-on-betting-splits-power-ratings-and-trends-week-13-3/",
-   "note": "Sun Belt road favorite system"
+   "note": "Sun Belt road favorite system",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1164,7 +1259,8 @@
    "line": 10.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "OSU has one win since its QB got hurt; margin shouldn't reach double digits"
+   "note": "OSU has one win since its QB got hurt; margin shouldn't reach double digits",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1176,7 +1272,8 @@
    "line": -5.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "Prefers North Carolina's defense"
+   "note": "Prefers North Carolina's defense",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1188,7 +1285,8 @@
    "line": -3.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "K-State QB out; Iowa State's replacement better"
+   "note": "K-State QB out; Iowa State's replacement better",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1200,7 +1298,8 @@
    "line": 6.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "Doesn't buy South Carolina by more than a touchdown"
+   "note": "Doesn't buy South Carolina by more than a touchdown",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1212,7 +1311,8 @@
    "line": 3.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "Virginia QB just played his best game; VT defense shaky"
+   "note": "Virginia QB just played his best game; VT defense shaky",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1224,7 +1324,8 @@
    "line": 14.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "Too many points for a rivalry game"
+   "note": "Too many points for a rivalry game",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1236,7 +1337,8 @@
    "line": 7.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "Penn State just lost to Rutgers"
+   "note": "Penn State just lost to Rutgers",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1248,7 +1350,8 @@
    "line": 2.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "Oklahoma dominates series and has long win streak at Missouri"
+   "note": "Oklahoma dominates series and has long win streak at Missouri",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1260,7 +1363,8 @@
    "line": -3.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "Rutgers' win last week was a fluke"
+   "note": "Rutgers' win last week was a fluke",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1272,7 +1376,8 @@
    "line": 6.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "Great QB matchup and strong Kansas defense"
+   "note": "Great QB matchup and strong Kansas defense",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1284,7 +1389,8 @@
    "line": 15.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "Doesn't expect a blowout"
+   "note": "Doesn't expect a blowout",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1296,7 +1402,8 @@
    "line": 14.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "Number feels high for a rivalry"
+   "note": "Number feels high for a rivalry",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1308,7 +1415,8 @@
    "line": -4.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "Baylor's QB back, but line feels low"
+   "note": "Baylor's QB back, but line feels low",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1320,7 +1428,8 @@
    "line": 9.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "Pitt wins but offense inconsistent"
+   "note": "Pitt wins but offense inconsistent",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1332,7 +1441,8 @@
    "line": -2.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "Northwestern's QB is out"
+   "note": "Northwestern's QB is out",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1344,7 +1454,8 @@
    "line": -2.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "UCF keeps disappointing on the road"
+   "note": "UCF keeps disappointing on the road",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1356,7 +1467,8 @@
    "line": 2.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "SDSU just beat Boise State; line out of whack"
+   "note": "SDSU just beat Boise State; line out of whack",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1368,7 +1480,8 @@
    "line": -23.5,
    "source": "RotoBaller / Mike Marteny",
    "url": "https://www.rotoballer.com/college-football-betting-picks-expert-predictions-ats-for-week-13-2026/2004897",
-   "note": "Expects Indiana to win big regardless of QB"
+   "note": "Expects Indiana to win big regardless of QB",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1380,7 +1493,8 @@
    "line": 14.5,
    "source": "Athlon Sports (AI desk, reviewed by Cory Bonini)",
    "url": "https://athlonsports.com/college-football/lsu-tigers-at-arkansas-razorbacks-ncaaf-prediction-picks-odds-week13-2026",
-   "note": "LSU 4-7 ATS and failed to cover three straight; projects 31-17"
+   "note": "LSU 4-7 ATS and failed to cover three straight; projects 31-17",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1392,7 +1506,8 @@
    "line": -2.5,
    "source": "Pickswise / Sam Avellone",
    "url": "https://www.pickswise.com/college-football/news/college-football-week-13-best-bets-saturday-november-28/",
-   "note": "Kentucky lost three straight with injuries; Louisville won six straight"
+   "note": "Kentucky lost three straight with injuries; Louisville won six straight",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1406,7 +1521,8 @@
    "stat": "rush attempts",
    "source": "Pickswise / Sam Avellone",
    "url": "https://www.pickswise.com/college-football/news/college-football-week-13-player-props-best-bets-picks/",
-   "note": "UCLA QB uncertainty pushes run game; USC poor against the run"
+   "note": "UCLA QB uncertainty pushes run game; USC poor against the run",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1420,7 +1536,8 @@
    "stat": "anytime TD",
    "source": "Pickswise / Sam Avellone",
    "url": "https://www.pickswise.com/college-football/news/college-football-week-13-player-props-best-bets-picks/",
-   "note": "Fifita a regular in the run game with five rushing TDs"
+   "note": "Fifita a regular in the run game with five rushing TDs",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1434,7 +1551,8 @@
    "stat": "longest reception",
    "source": "Pickswise / Sam Avellone",
    "url": "https://www.pickswise.com/college-football/news/college-football-week-13-player-props-best-bets-picks/",
-   "note": "30+ yard catch in each of last four; Duke secondary allowing big plays"
+   "note": "30+ yard catch in each of last four; Duke secondary allowing big plays",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1446,7 +1564,8 @@
    "line": -7,
    "source": "CBS Sports / Jordan Dajani",
    "url": "https://www.cbssports.com/nfl/news/nfl-week-12-picks-odds-best-bets-broncos-steelers-49ers-seahawks/",
-   "note": "Minnesota should bounce back at home vs an Atlanta team on a three-game skid."
+   "note": "Minnesota should bounce back at home vs an Atlanta team on a three-game skid.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1458,7 +1577,8 @@
    "line": -6.5,
    "source": "CBS Sports / Jordan Dajani",
    "url": "https://www.cbssports.com/nfl/news/nfl-week-12-picks-odds-best-bets-broncos-steelers-49ers-seahawks/",
-   "note": "Jayden Daniels playing well; Arizona lost last three by 14+ with a backup QB."
+   "note": "Jayden Daniels playing well; Arizona lost last three by 14+ with a backup QB.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1470,7 +1590,8 @@
    "line": -3,
    "source": "CBS Sports / Jordan Dajani",
    "url": "https://www.cbssports.com/nfl/news/nfl-week-12-picks-odds-best-bets-broncos-steelers-49ers-seahawks/",
-   "note": "SF just dominated Minnesota and Seattle's QB situation is unsettled."
+   "note": "SF just dominated Minnesota and Seattle's QB situation is unsettled.",
+   "result": "push"
   },
   {
    "league": "NFL",
@@ -1482,7 +1603,8 @@
    "line": -2.5,
    "source": "CBS Sports / Jordan Dajani",
    "url": "https://www.cbssports.com/nfl/news/nfl-week-12-picks-odds-best-bets-broncos-steelers-49ers-seahawks/",
-   "note": "Projects Patriots 13-10."
+   "note": "Projects Patriots 13-10.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1494,7 +1616,8 @@
    "line": -4.5,
    "source": "CBS Sports / Jordan Dajani",
    "url": "https://www.cbssports.com/nfl/news/nfl-week-12-picks-odds-best-bets-broncos-steelers-49ers-seahawks/",
-   "note": "Projects Browns 24-20."
+   "note": "Projects Browns 24-20.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1506,7 +1629,8 @@
    "line": -4.5,
    "source": "CBS Sports / Jordan Dajani",
    "url": "https://www.cbssports.com/nfl/news/nfl-week-12-picks-odds-best-bets-broncos-steelers-49ers-seahawks/",
-   "note": "Projects Jets 26-20."
+   "note": "Projects Jets 26-20.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1518,7 +1642,8 @@
    "side": "over",
    "source": "CBS Sports / Brandon Gustafson",
    "url": "https://www.cbssports.com/betting/news/week-12-nfl-overunder-picks-saints-bengals-ravens-texans-among-best-bets-predictions/",
-   "note": "Bengals offense was held down by weather; SportsLine model hits Over 68%."
+   "note": "Bengals offense was held down by weather; SportsLine model hits Over 68%.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1530,7 +1655,8 @@
    "side": "over",
    "source": "CBS Sports / Brandon Gustafson",
    "url": "https://www.cbssports.com/betting/news/week-12-nfl-overunder-picks-saints-bengals-ravens-texans-among-best-bets-predictions/",
-   "note": "Ravens offense improved under Brissett; Houston 9th in points per game."
+   "note": "Ravens offense improved under Brissett; Houston 9th in points per game.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1542,7 +1668,8 @@
    "side": "under",
    "source": "CBS Sports / Brandon Gustafson",
    "url": "https://www.cbssports.com/betting/news/week-12-nfl-overunder-picks-saints-bengals-ravens-texans-among-best-bets-predictions/",
-   "note": "Atlanta scored 30 total in three straight losses; Minnesota plays low-scoring games."
+   "note": "Atlanta scored 30 total in three straight losses; Minnesota plays low-scoring games.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1556,7 +1683,8 @@
    "stat": "passing touchdowns",
    "source": "Yahoo Sports / Jeremy Pond",
    "url": "https://sports.yahoo.com/nfl/betting/article/week-12-nfl-odds-picks-predictions-our-best-bets-for-sundays-games-144652265.html",
-   "note": "Lawrence has 3+ TDs in five straight; Titans allowed 134 points over last three."
+   "note": "Lawrence has 3+ TDs in five straight; Titans allowed 134 points over last three.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1568,7 +1696,8 @@
    "line": 6.5,
    "source": "Yahoo Sports / Matt Russell",
    "url": "https://sports.yahoo.com/nfl/betting/article/week-12-nfl-odds-picks-predictions-our-best-bets-for-sundays-games-144652265.html",
-   "note": "Giants as road favorite overreacts to one result; Richardson gives Colts a new look."
+   "note": "Giants as road favorite overreacts to one result; Richardson gives Colts a new look.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1582,7 +1711,8 @@
    "stat": "rushing yards",
    "source": "Yahoo Sports / Jeremy Pond",
    "url": "https://sports.yahoo.com/nfl/betting/article/week-12-nfl-odds-picks-predictions-our-best-bets-for-sundays-games-144652265.html",
-   "note": "Cleared this in four of last five; expected increase in carries."
+   "note": "Cleared this in four of last five; expected increase in carries.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1594,7 +1724,8 @@
    "stat": "anytime TD",
    "source": "Yahoo Sports / Jeremy Pond",
    "url": "https://sports.yahoo.com/nfl/betting/article/week-12-nfl-odds-picks-predictions-our-best-bets-for-sundays-games-144652265.html",
-   "note": "Rain and wind favor a ground-heavy game and red-zone work for Charbonnet."
+   "note": "Rain and wind favor a ground-heavy game and red-zone work for Charbonnet.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1606,7 +1737,8 @@
    "line": 5.5,
    "source": "SportsBettingDime / Zach Reger",
    "url": "https://www.sportsbettingdime.com/news/nfl/nfl-picks-against-the-spread-for-week-12-2026/",
-   "note": "Jets struggle on the road; Miami covered last three meetings vs New York."
+   "note": "Jets struggle on the road; Miami covered last three meetings vs New York.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1618,7 +1750,8 @@
    "line": 3,
    "source": "SportsBettingDime / Zach Reger",
    "url": "https://www.sportsbettingdime.com/news/nfl/nfl-picks-against-the-spread-for-week-12-2026/",
-   "note": "Seattle covers often as a road dog and should stay within a field goal."
+   "note": "Seattle covers often as a road dog and should stay within a field goal.",
+   "result": "push"
   },
   {
    "league": "NFL",
@@ -1630,7 +1763,8 @@
    "line": 6.5,
    "source": "SportsBettingDime / Zach Reger",
    "url": "https://www.sportsbettingdime.com/news/nfl/nfl-picks-against-the-spread-for-week-12-2026/",
-   "note": "Washington in letdown spot after MNF win and traveling west."
+   "note": "Washington in letdown spot after MNF win and traveling west.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1642,7 +1776,8 @@
    "line": -6.5,
    "source": "SportsBettingDime / Zach Reger",
    "url": "https://www.sportsbettingdime.com/news/nfl/nfl-picks-against-the-spread-for-week-12-2026/",
-   "note": "Table pick (no written reasoning)."
+   "note": "Table pick (no written reasoning).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1654,7 +1789,8 @@
    "line": 10,
    "source": "SportsBettingDime / Zach Reger",
    "url": "https://www.sportsbettingdime.com/news/nfl/nfl-picks-against-the-spread-for-week-12-2026/",
-   "note": "Table pick (no written reasoning)."
+   "note": "Table pick (no written reasoning).",
+   "result": "push"
   },
   {
    "league": "NFL",
@@ -1666,7 +1802,8 @@
    "line": 6,
    "source": "SportsBettingDime / Zach Reger",
    "url": "https://www.sportsbettingdime.com/news/nfl/nfl-picks-against-the-spread-for-week-12-2026/",
-   "note": "Table pick (no written reasoning)."
+   "note": "Table pick (no written reasoning).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1678,7 +1815,8 @@
    "line": -14,
    "source": "SportsBettingDime / Zach Reger",
    "url": "https://www.sportsbettingdime.com/news/nfl/nfl-picks-against-the-spread-for-week-12-2026/",
-   "note": "Table pick (no written reasoning)."
+   "note": "Table pick (no written reasoning).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1690,7 +1828,8 @@
    "line": -2,
    "source": "SportsBettingDime / Zach Reger",
    "url": "https://www.sportsbettingdime.com/news/nfl/nfl-picks-against-the-spread-for-week-12-2026/",
-   "note": "Table pick (no written reasoning)."
+   "note": "Table pick (no written reasoning).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1702,7 +1841,8 @@
    "line": 4.5,
    "source": "SportsBettingDime / Zach Reger",
    "url": "https://www.sportsbettingdime.com/news/nfl/nfl-picks-against-the-spread-for-week-12-2026/",
-   "note": "Table pick (no written reasoning)."
+   "note": "Table pick (no written reasoning).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1714,7 +1854,8 @@
    "stat": "anytime TD",
    "source": "SportsBettingDime / Daniel Destler",
    "url": "https://www.sportsbettingdime.com/news/nfl/week-12-anytime-touchdown-scorer-bets/",
-   "note": "Seven TDs this season, scored in three of last four."
+   "note": "Seven TDs this season, scored in three of last four.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1726,7 +1867,8 @@
    "stat": "anytime TD",
    "source": "SportsBettingDime / Daniel Destler",
    "url": "https://www.sportsbettingdime.com/news/nfl/week-12-anytime-touchdown-scorer-bets/",
-   "note": "League-high 10 receiving TDs, scored in four of last five incl. vs SF."
+   "note": "League-high 10 receiving TDs, scored in four of last five incl. vs SF.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1738,7 +1880,8 @@
    "line": -1,
    "source": "VSiN / Matt Youmans",
    "url": "https://vsin.com/nfl/matt-youmans-nfl-week-12-best-bets-and-predictions/",
-   "note": "Purdy out, Mac Jones starts; SF failed to cover nine straight NFC West home games."
+   "note": "Purdy out, Mac Jones starts; SF failed to cover nine straight NFC West home games.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1750,7 +1893,8 @@
    "line": -3,
    "source": "VSiN / Matt Youmans",
    "url": "https://vsin.com/nfl/matt-youmans-nfl-week-12-best-bets-and-predictions/",
-   "note": "Chargers 1-9 without Herbert; NE's better defense handles backup QBs."
+   "note": "Chargers 1-9 without Herbert; NE's better defense handles backup QBs.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1762,7 +1906,8 @@
    "line": 4.5,
    "source": "VSiN / Matt Youmans",
    "url": "https://vsin.com/nfl/matt-youmans-nfl-week-12-best-bets-and-predictions/",
-   "note": "Cleveland has won five games by exactly three; Raiders rookie QB improving."
+   "note": "Cleveland has won five games by exactly three; Raiders rookie QB improving.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1774,7 +1919,8 @@
    "line": 7,
    "source": "VSiN / Matt Youmans",
    "url": "https://vsin.com/nfl/matt-youmans-nfl-week-12-best-bets-and-predictions/",
-   "note": "Listed best bet (no reasoning given)."
+   "note": "Listed best bet (no reasoning given).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1786,7 +1932,8 @@
    "line": 7,
    "source": "VSiN / Matt Youmans",
    "url": "https://vsin.com/nfl/matt-youmans-nfl-week-12-best-bets-and-predictions/",
-   "note": "Listed best bet (no reasoning given)."
+   "note": "Listed best bet (no reasoning given).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1798,7 +1945,8 @@
    "side": "under",
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "Minnesota has gone Under nine straight; Atlanta struggling to score."
+   "note": "Minnesota has gone Under nine straight; Atlanta struggling to score.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1810,7 +1958,8 @@
    "line": 4.5,
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "All six Browns wins by four or fewer; Cleveland scores ~19 ppg."
+   "note": "All six Browns wins by four or fewer; Cleveland scores ~19 ppg.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1822,7 +1971,8 @@
    "side": "under",
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "Purdy out, both O-lines banged up, last four Seattle games at Levi's went Under."
+   "note": "Purdy out, both O-lines banged up, last four Seattle games at Levi's went Under.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1834,7 +1984,8 @@
    "line": 6,
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "Miami already beat NY this season; skeptical of Glenn in division games."
+   "note": "Miami already beat NY this season; skeptical of Glenn in division games.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1846,7 +1997,8 @@
    "line": 14,
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "14 points too many in a divisional game; JAX missing Parker Washington."
+   "note": "14 points too many in a divisional game; JAX missing Parker Washington.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1858,7 +2010,8 @@
    "line": -5.5,
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "Giants defense should handle a struggling Colts offense."
+   "note": "Giants defense should handle a struggling Colts offense.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1869,7 +2022,8 @@
    "team": "New England Patriots",
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "NE bounces back; LA may start a backup QB."
+   "note": "NE bounces back; LA may start a backup QB.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1881,7 +2035,8 @@
    "side": "over",
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "Houston has rest edge and Baltimore's defense has been weak."
+   "note": "Houston has rest edge and Baltimore's defense has been weak.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1893,7 +2048,8 @@
    "line": -6.5,
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "Arizona 0-8 ATS in last eight home games, starting Josh Johnson."
+   "note": "Arizona 0-8 ATS in last eight home games, starting Josh Johnson.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1907,7 +2063,8 @@
    "stat": "rushing + receiving yards",
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "120+ scrimmage yards in two of last three; Colts allow big RB games."
+   "note": "120+ scrimmage yards in two of last three; Colts allow big RB games.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1921,7 +2078,8 @@
    "stat": "rushing yards",
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "Las Vegas has allowed many big rushing games."
+   "note": "Las Vegas has allowed many big rushing games.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1933,7 +2091,8 @@
    "stat": "anytime TD",
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "5-star play; Raiders allow lots of rushing TDs."
+   "note": "5-star play; Raiders allow lots of rushing TDs.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1947,7 +2106,8 @@
    "stat": "receptions",
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "Receiving usage up, 11 catches in last four games."
+   "note": "Receiving usage up, 11 catches in last four games.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1961,7 +2121,8 @@
    "stat": "rushing yards",
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "20+ rushing yards in three straight and every road game."
+   "note": "20+ rushing yards in three straight and every road game.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1973,7 +2134,8 @@
    "stat": "anytime TD",
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "Cincinnati allows a lot to tight ends; revenge spot (+550)."
+   "note": "Cincinnati allows a lot to tight ends; revenge spot (+550).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1987,7 +2149,8 @@
    "stat": "receptions",
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "Has caught a pass in every game this season."
+   "note": "Has caught a pass in every game this season.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2001,7 +2164,8 @@
    "stat": "receptions",
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-betting-primer-picks-predictions-week-12-advice/",
-   "note": "Catch in three straight; two in first meeting with Tennessee."
+   "note": "Catch in three straight; two in first meeting with Tennessee.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2013,7 +2177,8 @@
    "line": -9.5,
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Bengals passing offense separates from a Saints team that scored 13 last week (2u)."
+   "note": "Bengals passing offense separates from a Saints team that scored 13 last week (2u).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2025,7 +2190,8 @@
    "side": "under",
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Small lean (0.5u)."
+   "note": "Small lean (0.5u).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2037,7 +2203,8 @@
    "line": -5.5,
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Richardson's first start in a long time vs a stingy Giants defense (2.5u)."
+   "note": "Richardson's first start in a long time vs a stingy Giants defense (2.5u).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2049,7 +2216,8 @@
    "side": "under",
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Colts offensive issues plus Giants defense point low (1.5u)."
+   "note": "Colts offensive issues plus Giants defense point low (1.5u).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2061,7 +2229,8 @@
    "line": 5.5,
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Jets red-zone struggles make a big margin hard (1u)."
+   "note": "Jets red-zone struggles make a big margin hard (1u).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2073,7 +2242,8 @@
    "side": "under",
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Both offenses have scoring trouble (1.5u)."
+   "note": "Both offenses have scoring trouble (1.5u).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2085,7 +2255,8 @@
    "side": "under",
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Vikings pass rush and Cousins' missing weapons keep scoring down (2.5u)."
+   "note": "Vikings pass rush and Cousins' missing weapons keep scoring down (2.5u).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2097,7 +2268,8 @@
    "line": -14,
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Lawrence faces the pass defense allowing the most yards in the league (2u)."
+   "note": "Lawrence faces the pass defense allowing the most yards in the league (2u).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2109,7 +2281,8 @@
    "side": "under",
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Jacksonville run defense and struggling Titans offense (1.5u)."
+   "note": "Jacksonville run defense and struggling Titans offense (1.5u).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2121,7 +2294,8 @@
    "line": 6.5,
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Brissett and Henry can keep it within one score (1.5u)."
+   "note": "Brissett and Henry can keep it within one score (1.5u).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2133,7 +2307,8 @@
    "side": "over",
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Both defenses missing key players (2u)."
+   "note": "Both defenses missing key players (2u).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2145,7 +2320,8 @@
    "line": -3,
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Healthier roster and more experienced QB (1.5u)."
+   "note": "Healthier roster and more experienced QB (1.5u).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2157,7 +2333,8 @@
    "side": "under",
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Chargers passing weak; DeVito short-throw plan keeps scoring low (1u)."
+   "note": "Chargers passing weak; DeVito short-throw plan keeps scoring low (1u).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2169,7 +2346,8 @@
    "line": -6.5,
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Daniels' rushing and Arizona's pass defense favor Washington (2u)."
+   "note": "Daniels' rushing and Arizona's pass defense favor Washington (2u).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2181,7 +2359,8 @@
    "side": "under",
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Washington third-down struggles and Arizona backup QB (1u)."
+   "note": "Washington third-down struggles and Arizona backup QB (1u).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2193,7 +2372,8 @@
    "line": 1.5,
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Mac Jones can lean on the run game; should stay close (1u)."
+   "note": "Mac Jones can lean on the run game; should stay close (1u).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2205,7 +2385,8 @@
    "side": "under",
    "source": "The Big Lead / Matt De Lima",
    "url": "https://www.thebiglead.com/week-12-nfl-best-bets-bengals-jaguars-top-picks-backup-quarterbacks-take-over/",
-   "note": "Seattle defense allows few passing TDs (0.5u)."
+   "note": "Seattle defense allows few passing TDs (0.5u).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2216,7 +2397,8 @@
    "team": "Cleveland Browns",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/raiders-vs-browns-prediction-picks-nov-29-2026",
-   "note": "Browns off a bye, strong at home, defense holds passers to 84.6 rating; Mendoza under pressure."
+   "note": "Browns off a bye, strong at home, defense holds passers to 84.6 rating; Mendoza under pressure.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2228,7 +2410,8 @@
    "stat": "anytime TD",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/raiders-vs-browns-prediction-picks-nov-29-2026",
-   "note": "Leads CLE in red-zone targets; Raiders allowed nine TDs to tight ends."
+   "note": "Leads CLE in red-zone targets; Raiders allowed nine TDs to tight ends.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2242,7 +2425,8 @@
    "stat": "rushing yards",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/raiders-vs-browns-prediction-picks-nov-29-2026",
-   "note": "Patchwork Raiders D-line has allowed third-most explosive runs."
+   "note": "Patchwork Raiders D-line has allowed third-most explosive runs.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2254,7 +2438,8 @@
    "side": "under",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/seahawks-vs-49ers-prediction-picks-nov-29-2026",
-   "note": "Darnold behind shuffled O-line, Mac Jones replaces Purdy, possible rain."
+   "note": "Darnold behind shuffled O-line, Mac Jones replaces Purdy, possible rain.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2266,7 +2451,8 @@
    "stat": "anytime TD",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/seahawks-vs-49ers-prediction-picks-nov-29-2026",
-   "note": "Seattle's top goal-line option after extra rest."
+   "note": "Seattle's top goal-line option after extra rest.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2292,7 +2478,8 @@
    "line": 5.5,
    "source": "Covers / Dustin Saracini",
    "url": "https://www.covers.com/nfl/jets-vs-dolphins-prediction-picks-nov-29-2026",
-   "note": "Miami's red-zone defense vs the league's worst red-zone offense (Jets)."
+   "note": "Miami's red-zone defense vs the league's worst red-zone offense (Jets).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2306,7 +2493,8 @@
    "stat": "passing yards",
    "source": "Covers / Dustin Saracini",
    "url": "https://www.covers.com/nfl/jets-vs-dolphins-prediction-picks-nov-29-2026",
-   "note": "If Miami stops the run, the Jets throw more."
+   "note": "If Miami stops the run, the Jets throw more.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2318,7 +2506,8 @@
    "stat": "anytime TD",
    "source": "Covers / Dustin Saracini",
    "url": "https://www.covers.com/nfl/jets-vs-dolphins-prediction-picks-nov-29-2026",
-   "note": "27 red-zone carries; Jets 28th in red-zone defense."
+   "note": "27 red-zone carries; Jets 28th in red-zone defense.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2330,7 +2519,8 @@
    "side": "over",
    "source": "Covers / Neil Parker",
    "url": "https://www.covers.com/nfl/falcons-vs-vikings-prediction-picks-nov-29-2026",
-   "note": "Atlanta can score on a slipping Minnesota defense; Falcons allowed 27.7 ppg before bye."
+   "note": "Atlanta can score on a slipping Minnesota defense; Falcons allowed 27.7 ppg before bye.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2342,7 +2532,8 @@
    "stat": "anytime TD",
    "source": "Covers / Neil Parker",
    "url": "https://www.covers.com/nfl/falcons-vs-vikings-prediction-picks-nov-29-2026",
-   "note": "76.2% of Atlanta red-zone carries; MIN allowed a rushing TD in six of past seven."
+   "note": "76.2% of Atlanta red-zone carries; MIN allowed a rushing TD in six of past seven.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2356,7 +2547,8 @@
    "stat": "receiving yards",
    "source": "Covers / Neil Parker",
    "url": "https://www.covers.com/nfl/falcons-vs-vikings-prediction-picks-nov-29-2026",
-   "note": "60+ receiving yards (combo leg); 27.7% target share."
+   "note": "60+ receiving yards (combo leg); 27.7% target share.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2367,7 +2559,8 @@
    "team": "Cincinnati Bengals",
    "source": "Covers / Trevor Knapp",
    "url": "https://www.covers.com/nfl/moneyline-picks-week-12-2026",
-   "note": "Cincinnati 2nd in EPA/play; New Orleans 23rd in offensive EPA."
+   "note": "Cincinnati 2nd in EPA/play; New Orleans 23rd in offensive EPA.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2378,7 +2571,8 @@
    "team": "New York Giants",
    "source": "Covers / Trevor Knapp",
    "url": "https://www.covers.com/nfl/moneyline-picks-week-12-2026",
-   "note": "Indianapolis 31st in offensive EPA."
+   "note": "Indianapolis 31st in offensive EPA.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2389,7 +2583,8 @@
    "team": "Houston Texans",
    "source": "Covers / Trevor Knapp",
    "url": "https://www.covers.com/nfl/moneyline-picks-week-12-2026",
-   "note": "Baltimore has 12 turnovers since Week 8; Houston home with extra rest."
+   "note": "Baltimore has 12 turnovers since Week 8; Houston home with extra rest.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2400,7 +2595,8 @@
    "team": "Jacksonville Jaguars",
    "source": "Covers / Trevor Knapp",
    "url": "https://www.covers.com/nfl/moneyline-picks-week-12-2026",
-   "note": "Tennessee defense last in total yards allowed."
+   "note": "Tennessee defense last in total yards allowed.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2412,7 +2608,8 @@
    "stat": "anytime TD",
    "source": "Sharp Football Analysis / Josh Shepardson",
    "url": "https://www.sharpfootballanalysis.com/betting/nfl-first-touchdown-scorer-bet-picks-prediction/",
-   "note": "Gets goal-line rushing/tush-push work; rushing TD in two of last four (+700)."
+   "note": "Gets goal-line rushing/tush-push work; rushing TD in two of last four (+700).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2424,7 +2621,8 @@
    "stat": "anytime TD",
    "source": "Sharp Football Analysis / Josh Shepardson",
    "url": "https://www.sharpfootballanalysis.com/betting/nfl-first-touchdown-scorer-bet-picks-prediction/",
-   "note": "Target volume up without Addison; ATL allows WR TDs (+425)."
+   "note": "Target volume up without Addison; ATL allows WR TDs (+425).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2436,7 +2634,8 @@
    "stat": "anytime TD",
    "source": "Sharp Football Analysis / Josh Shepardson",
    "url": "https://www.sharpfootballanalysis.com/betting/nfl-first-touchdown-scorer-bet-picks-prediction/",
-   "note": "Three TDs since bye; Baltimore secondary struggles vs top WRs."
+   "note": "Three TDs since bye; Baltimore secondary struggles vs top WRs.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2448,7 +2647,8 @@
    "stat": "anytime TD",
    "source": "Sharp Football Analysis / Josh Shepardson",
    "url": "https://www.sharpfootballanalysis.com/betting/nfl-first-touchdown-scorer-bet-picks-prediction/",
-   "note": "Leads NYJ in targets, red-zone and end-zone targets."
+   "note": "Leads NYJ in targets, red-zone and end-zone targets.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2460,7 +2660,8 @@
    "stat": "anytime TD",
    "source": "Sharp Football Analysis / Josh Shepardson",
    "url": "https://www.sharpfootballanalysis.com/betting/nfl-first-touchdown-scorer-bet-picks-prediction/",
-   "note": "Leads JAX in end-zone targets; Tennessee allows WR TDs."
+   "note": "Leads JAX in end-zone targets; Tennessee allows WR TDs.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2472,7 +2673,8 @@
    "stat": "anytime TD",
    "source": "Sharp Football Analysis / Josh Shepardson",
    "url": "https://www.sharpfootballanalysis.com/betting/nfl-first-touchdown-scorer-bet-picks-prediction/",
-   "note": "Leads WAS in red-zone and end-zone targets."
+   "note": "Leads WAS in red-zone and end-zone targets.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2486,7 +2688,8 @@
    "stat": "receiving yards",
    "source": "Sharp Football Analysis / Josh Shepardson",
    "url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-12-2026/",
-   "note": "Injuries to Washington and Tuten boost his role vs bottom-tier Titans pass D."
+   "note": "Injuries to Washington and Tuten boost his role vs bottom-tier Titans pass D.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2500,7 +2703,8 @@
    "stat": "receiving yards",
    "source": "Sharp Football Analysis / Josh Shepardson",
    "url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-12-2026/",
-   "note": "Wind/rain in Cincinnati and DJ Turner coverage limit him."
+   "note": "Wind/rain in Cincinnati and DJ Turner coverage limit him.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2514,7 +2718,8 @@
    "stat": "receiving yards",
    "source": "Sharp Football Analysis / Josh Shepardson",
    "url": "https://www.sharpfootballanalysis.com/betting/nfl-player-props-picks-week-12-2026/",
-   "note": "Post-bye usage increase vs Arizona defense that allows WR yardage."
+   "note": "Post-bye usage increase vs Arizona defense that allows WR yardage.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2528,7 +2733,8 @@
    "stat": "passing touchdowns",
    "source": "Sportsbook Review / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nfl/player-props-week-12-2026/",
-   "note": "22 TD passes in last six; Saints poor pass defense by DVOA."
+   "note": "22 TD passes in last six; Saints poor pass defense by DVOA.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2542,7 +2748,8 @@
    "stat": "rushing yards",
    "source": "Sportsbook Review / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nfl/player-props-week-12-2026/",
-   "note": "Cleared in four of last six; Titans weak run defense."
+   "note": "Cleared in four of last six; Titans weak run defense.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2556,7 +2763,8 @@
    "stat": "receiving yards",
    "source": "Sportsbook Review / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nfl/player-props-week-12-2026/",
-   "note": "55+ yards in seven of eight; Ravens allow lots to WRs."
+   "note": "55+ yards in seven of eight; Ravens allow lots to WRs.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2568,7 +2776,8 @@
    "stat": "anytime TD",
    "source": "Sportsbook Review / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nfl/player-props-week-12-2026/",
-   "note": "Bonus pick (no written analysis)."
+   "note": "Bonus pick (no written analysis).",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2580,7 +2789,8 @@
    "line": 3.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--28-november-2026_610066.html",
-   "note": "Washington beat Orlando in both meetings this season."
+   "note": "Washington beat Orlando in both meetings this season.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2592,7 +2802,8 @@
    "side": "over",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--28-november-2026_610066.html",
-   "note": "Brooklyn road games have averaged high combined scores and the Nets concede a lot."
+   "note": "Brooklyn road games have averaged high combined scores and the Nets concede a lot.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2604,7 +2815,8 @@
    "side": "over",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--28-november-2026_610066.html",
-   "note": "Chicago home games have regularly gone past this total."
+   "note": "Chicago home games have regularly gone past this total.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2616,7 +2828,8 @@
    "line": -11.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--28-november-2026_610066.html",
-   "note": "Milwaukee is 2-18 and has lost badly at home; SGA averaging 30+."
+   "note": "Milwaukee is 2-18 and has lost badly at home; SGA averaging 30+.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2628,7 +2841,8 @@
    "line": -12.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--28-november-2026_610066.html",
-   "note": "76ers on second night of back-to-back without key players; Houston strong at home."
+   "note": "76ers on second night of back-to-back without key players; Houston strong at home.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2640,7 +2854,8 @@
    "side": "under",
    "source": "BettingPros / Phil Wood",
    "url": "https://www.bettingpros.com/articles/nba-picks-predictions-saturday-11-28/",
-   "note": "Charlotte offense among league's weakest and Grayson Allen is out."
+   "note": "Charlotte offense among league's weakest and Grayson Allen is out.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2652,7 +2867,8 @@
    "line": 11.5,
    "source": "BettingPros / Phil Wood",
    "url": "https://www.bettingpros.com/articles/nba-picks-predictions-saturday-11-28/",
-   "note": "Philly should keep it close even without Jaylen Brown; Houston struggles vs top offenses."
+   "note": "Philly should keep it close even without Jaylen Brown; Houston struggles vs top offenses.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2664,7 +2880,8 @@
    "line": 12.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-11-28-2026-ac",
-   "note": "Model gives 76ers 55% to cover, the slate's biggest edge."
+   "note": "Model gives 76ers 55% to cover, the slate's biggest edge.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2676,7 +2893,8 @@
    "line": 11.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-11-28-2026-ac",
-   "note": "Model gives Bucks 54% to cover."
+   "note": "Model gives Bucks 54% to cover.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2688,7 +2906,8 @@
    "side": "over",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-11-28-2026-ac",
-   "note": "Simulations show 52.8% chance of the over."
+   "note": "Simulations show 52.8% chance of the over.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2699,7 +2918,8 @@
    "team": "Orlando Magic",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-11-28-2026-ac",
-   "note": "Model gives Magic 62.2% win probability."
+   "note": "Model gives Magic 62.2% win probability.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2711,7 +2931,8 @@
    "line": 5.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-11-28-2026-ac",
-   "note": "Model gives Nets 52.9% to cover."
+   "note": "Model gives Nets 52.9% to cover.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2725,7 +2946,8 @@
    "stat": "rebounds",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-11-28-2026-ac",
-   "note": "Model projects 6.9 rebounds."
+   "note": "Model projects 6.9 rebounds.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2767,7 +2989,8 @@
    "stat": "assists",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-11-28-2026-ac",
-   "note": "Model projects 9.0 assists."
+   "note": "Model projects 9.0 assists.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2781,7 +3004,8 @@
    "stat": "points",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-11-28-2026-ac",
-   "note": "Model projects 10.8 points."
+   "note": "Model projects 10.8 points.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2795,7 +3019,8 @@
    "stat": "assists",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-11-28-2026-ac",
-   "note": "Model shows a 12.2% edge at the price."
+   "note": "Model shows a 12.2% edge at the price.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2809,7 +3034,8 @@
    "stat": "points+rebounds+assists",
    "source": "Deadspin / Kevin Druley",
    "url": "https://deadspin.com/nba-best-bets-today-player-props-predictions-and-more-nov-28-picks/",
-   "note": "Sengun averaging 23.7 pts, 10 reb, 9.3 ast over last three (35+ PRA)."
+   "note": "Sengun averaging 23.7 pts, 10 reb, 9.3 ast over last three (35+ PRA).",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2821,7 +3047,8 @@
    "line": -12.5,
    "source": "Deadspin / Kevin Druley",
    "url": "https://deadspin.com/nba-best-bets-today-player-props-predictions-and-more-nov-28-picks/",
-   "note": "Philadelphia expected to rest LeBron James, Joel Embiid and Jaylen Brown."
+   "note": "Philadelphia expected to rest LeBron James, Joel Embiid and Jaylen Brown.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2832,7 +3059,8 @@
    "team": "Washington Wizards",
    "source": "Deadspin / Kevin Druley",
    "url": "https://deadspin.com/nba-best-bets-today-player-props-predictions-and-more-nov-28-picks/",
-   "note": "Anthony Davis playing at a high level; Orlando shorthanded."
+   "note": "Anthony Davis playing at a high level; Orlando shorthanded.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2846,7 +3074,8 @@
    "stat": "threes",
    "source": "FanDuel Research / FanDuel Staff",
    "url": "https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28",
-   "note": "Bane averaging 4.2 made threes with 7+ attempts in each of last five."
+   "note": "Bane averaging 4.2 made threes with 7+ attempts in each of last five.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2860,7 +3089,8 @@
    "stat": "points",
    "source": "FanDuel Research / FanDuel Staff",
    "url": "https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28",
-   "note": "Shooting 37.2% and topped 21.5 in only 3 of last 10."
+   "note": "Shooting 37.2% and topped 21.5 in only 3 of last 10.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2874,7 +3104,8 @@
    "stat": "points",
    "source": "FanDuel Research / FanDuel Staff",
    "url": "https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28",
-   "note": "Scored 20 or fewer in six of his past 10 games."
+   "note": "Scored 20 or fewer in six of his past 10 games.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2888,7 +3119,8 @@
    "stat": "rebounds",
    "source": "Lineups.com / Juan Carlos Blanco",
    "url": "https://www.lineups.com/articles/nba-player-props-today-wendell-carter-jr-lebron-james-and-amen-thompson-best-bets/",
-   "note": "More boards with Banchero out; Washington allows many rebounds to centers."
+   "note": "More boards with Banchero out; Washington allows many rebounds to centers.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2916,7 +3148,8 @@
    "stat": "points+rebounds",
    "source": "Lineups.com / Juan Carlos Blanco",
    "url": "https://www.lineups.com/articles/nba-player-props-today-wendell-carter-jr-lebron-james-and-amen-thompson-best-bets/",
-   "note": "Producing well over this line recently."
+   "note": "Producing well over this line recently.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2928,7 +3161,8 @@
    "side": "over",
    "source": "Lineups.com / Thom Cunningham",
    "url": "https://www.lineups.com/articles/76ers-rockets-nba-picks-predictions-odds-for-saturday-november-28-2026/",
-   "note": "Houston 11-7-1 to the over and H2H over in 4 of last 5."
+   "note": "Houston 11-7-1 to the over and H2H over in 4 of last 5.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2939,7 +3173,8 @@
    "team": "Washington Wizards",
    "source": "Covers / Geoff Clark",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-nov-28-2026",
-   "note": "Washington is 2-0 SU vs Orlando this season."
+   "note": "Washington is 2-0 SU vs Orlando this season.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2950,7 +3185,8 @@
    "team": "Brooklyn Nets",
    "source": "Covers / Geoff Clark",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-nov-28-2026",
-   "note": "Charlotte has lost 12 of 13 and looks overrated as a big favorite."
+   "note": "Charlotte has lost 12 of 13 and looks overrated as a big favorite.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2961,7 +3197,8 @@
    "team": "Chicago Bulls",
    "source": "Covers / Geoff Clark",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-nov-28-2026",
-   "note": "Indiana struggles on second night of back-to-backs."
+   "note": "Indiana struggles on second night of back-to-backs.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2972,7 +3209,8 @@
    "team": "Milwaukee Bucks",
    "source": "Covers / Geoff Clark",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-nov-28-2026",
-   "note": "OKC missing three starters while Milwaukee is fully healthy."
+   "note": "OKC missing three starters while Milwaukee is fully healthy.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2983,7 +3221,8 @@
    "team": "Houston Rockets",
    "source": "Covers / Geoff Clark",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-nov-28-2026",
-   "note": "Houston has won with rest advantages; Philly's record better than underlying numbers."
+   "note": "Houston has won with rest advantages; Philly's record better than underlying numbers.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2995,7 +3234,8 @@
    "line": 11.5,
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/nba/thunder-at-bucks-odds-injuries-expert-pick-11-28-26/",
-   "note": "OKC missing seven players incl. Holmgren and J. Williams; keep it small."
+   "note": "OKC missing seven players incl. Holmgren and J. Williams; keep it small.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -3007,7 +3247,8 @@
    "line": 3.5,
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/nba/magic-at-wizards-nba-prediction-saturday-best-bet-nov-28/",
-   "note": "Washington beat Orlando twice this month; Orlando missing Banchero."
+   "note": "Washington beat Orlando twice this month; Orlando missing Banchero.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -3018,7 +3259,8 @@
    "team": "San Antonio Spurs",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/boston-celtics/preview/boston-celtics-vs-san-antonio-spurs-player-props-injury-report-and-prediction--nba_610085.html",
-   "note": "Spurs have won four of five and hold the better net rating."
+   "note": "Spurs have won four of five and hold the better net rating.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -3030,7 +3272,8 @@
    "side": "under",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/boston-celtics/preview/boston-celtics-vs-san-antonio-spurs-player-props-injury-report-and-prediction--nba_610085.html",
-   "note": "Boston road games have gone over 220 only three times in 11."
+   "note": "Boston road games have gone over 220 only three times in 11.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -3044,7 +3287,8 @@
    "stat": "rebounds",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/boston-celtics/preview/boston-celtics-vs-san-antonio-spurs-player-props-injury-report-and-prediction--nba_610085.html",
-   "note": "Boston's heavy three-point volume should create long rebounds."
+   "note": "Boston's heavy three-point volume should create long rebounds.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -3058,7 +3302,8 @@
    "stat": "points",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/boston-celtics/preview/boston-celtics-vs-san-antonio-spurs-player-props-injury-report-and-prediction--nba_610085.html",
-   "note": "Shot poorly with six turnovers vs Atlanta."
+   "note": "Shot poorly with six turnovers vs Atlanta.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -3069,7 +3314,8 @@
    "team": "Los Angeles Lakers",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview/los-angeles-lakers-vs-memphis-grizzlies-player-props-injury-report-and-prediction--nba_610086.html",
-   "note": "Doncic's scoring and Memphis missing four frontcourt players."
+   "note": "Doncic's scoring and Memphis missing four frontcourt players.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -3081,7 +3327,8 @@
    "side": "over",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview/los-angeles-lakers-vs-memphis-grizzlies-player-props-injury-report-and-prediction--nba_610086.html",
-   "note": "Both teams' averages in these settings clear 225."
+   "note": "Both teams' averages in these settings clear 225.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -3095,7 +3342,8 @@
    "stat": "points",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview/los-angeles-lakers-vs-memphis-grizzlies-player-props-injury-report-and-prediction--nba_610086.html",
-   "note": "Scored 31 Friday despite poor three-point shooting."
+   "note": "Scored 31 Friday despite poor three-point shooting.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -3109,7 +3357,8 @@
    "stat": "rebounds",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview/los-angeles-lakers-vs-memphis-grizzlies-player-props-injury-report-and-prediction--nba_610086.html",
-   "note": "Averages close to 11 boards and Memphis frontcourt is thin."
+   "note": "Averages close to 11 boards and Memphis frontcourt is thin.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -3120,7 +3369,8 @@
    "team": "New York Knicks",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/atlanta-hawks/preview/atlanta-hawks-vs-new-york-knicks-player-props-injury-report-and-prediction--nba_610068.html",
-   "note": "Home court, better season ratings and rebounding edge."
+   "note": "Home court, better season ratings and rebounding edge.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -3132,7 +3382,8 @@
    "side": "under",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/atlanta-hawks/preview/atlanta-hawks-vs-new-york-knicks-player-props-injury-report-and-prediction--nba_610068.html",
-   "note": "Knicks slower pace; topped 220 in only 3 of 11 home games."
+   "note": "Knicks slower pace; topped 220 in only 3 of 11 home games.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -3146,7 +3397,8 @@
    "stat": "rebounds",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/atlanta-hawks/preview/atlanta-hawks-vs-new-york-knicks-player-props-injury-report-and-prediction--nba_610068.html",
-   "note": "Atlanta missing two big men."
+   "note": "Atlanta missing two big men.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -3160,7 +3412,8 @@
    "stat": "points",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/atlanta-hawks/preview/atlanta-hawks-vs-new-york-knicks-player-props-injury-report-and-prediction--nba_610068.html",
-   "note": "Heavier scoring load with CJ McCollum out."
+   "note": "Heavier scoring load with CJ McCollum out.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3171,7 +3424,8 @@
    "team": "Toronto Maple Leafs",
    "source": "Sports Betting Dime / Michael Harrison",
    "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-saturday-predictions-best-bets-nov-28-2026/",
-   "note": "Toronto better in goals-for, goals-against and power play; projected 4-2."
+   "note": "Toronto better in goals-for, goals-against and power play; projected 4-2.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3182,7 +3436,8 @@
    "team": "Anaheim Ducks",
    "source": "Sports Betting Dime / Michael Harrison",
    "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-saturday-predictions-best-bets-nov-28-2026/",
-   "note": "Anaheim has stronger offense and power play; projected 4-3."
+   "note": "Anaheim has stronger offense and power play; projected 4-3.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3194,7 +3449,8 @@
    "side": "over",
    "source": "Sports Betting Dime / Michael Harrison",
    "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-saturday-predictions-best-bets-nov-28-2026/",
-   "note": "Both teams score and allow goals at high rates; projected 4-3."
+   "note": "Both teams score and allow goals at high rates; projected 4-3.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3205,7 +3461,8 @@
    "team": "Nashville Predators",
    "source": "Sports Betting Dime / Michael Harrison",
    "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-saturday-predictions-best-bets-nov-28-2026/",
-   "note": "One of three road underdogs he likes to win outright."
+   "note": "One of three road underdogs he likes to win outright.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -3216,7 +3473,8 @@
    "team": "Anaheim Ducks",
    "source": "RotoWire / Daniel Dobish",
    "url": "https://www.rotowire.com/hockey/article/nhl-betting-picks-today-best-bets-for-saturday-nov-28-148757",
-   "note": "Kings have struggled at home and Forsberg is winless in seven starts."
+   "note": "Kings have struggled at home and Forsberg is winless in seven starts.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3228,7 +3486,8 @@
    "side": "over",
    "source": "RotoWire / Daniel Dobish",
    "url": "https://www.rotowire.com/hockey/article/nhl-betting-picks-today-best-bets-for-saturday-nov-28-148757",
-   "note": "Kings scoring well lately; over cashed in three of last four."
+   "note": "Kings scoring well lately; over cashed in three of last four.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -3239,7 +3498,8 @@
    "team": "Seattle Kraken",
    "source": "RotoWire / Daniel Dobish",
    "url": "https://www.rotowire.com/hockey/article/nhl-betting-picks-today-best-bets-for-saturday-nov-28-148757",
-   "note": "Oilers 0-4-1 in last five; Seattle beat them as dogs last meeting."
+   "note": "Oilers 0-4-1 in last five; Seattle beat them as dogs last meeting.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3251,7 +3511,8 @@
    "side": "under",
    "source": "RotoWire / Daniel Dobish",
    "url": "https://www.rotowire.com/hockey/article/nhl-betting-picks-today-best-bets-for-saturday-nov-28-148757",
-   "note": "Under cashed in both meetings this season."
+   "note": "Under cashed in both meetings this season.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -3265,7 +3526,8 @@
    "stat": "shots on goal",
    "source": "Covers / Luc LeBlanc",
    "url": "https://www.covers.com/picks/nhl",
-   "note": "Many recent shots while skating on the top line."
+   "note": "Many recent shots while skating on the top line.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3279,7 +3541,8 @@
    "stat": "goals",
    "source": "Covers / Luc LeBlanc",
    "url": "https://www.covers.com/picks/nhl",
-   "note": "Leads Montreal in recent goals, points and expected goals."
+   "note": "Leads Montreal in recent goals, points and expected goals.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3293,7 +3556,8 @@
    "stat": "points",
    "source": "Covers / Todd Cordell",
    "url": "https://www.covers.com/picks/nhl",
-   "note": "Productive with Guentzel at 5v5 and on PP1; Florida takes many penalties."
+   "note": "Productive with Guentzel at 5v5 and on PP1; Florida takes many penalties.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -3307,7 +3571,8 @@
    "stat": "goals",
    "source": "Covers / Todd Cordell",
    "url": "https://www.covers.com/picks/nhl",
-   "note": "Much of his scoring comes on the power play."
+   "note": "Much of his scoring comes on the power play.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3321,7 +3586,8 @@
    "stat": "goals",
    "source": "Covers / Chris Faria",
    "url": "https://www.covers.com/picks/nhl",
-   "note": "Scores well at home; Carolina PP faces Ottawa's 20th-ranked PK."
+   "note": "Scores well at home; Carolina PP faces Ottawa's 20th-ranked PK.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3335,7 +3601,8 @@
    "stat": "assists",
    "source": "Covers / Chris Faria",
    "url": "https://www.covers.com/picks/nhl",
-   "note": "On an assist streak and Ottawa expected to start its backup."
+   "note": "On an assist streak and Ottawa expected to start its backup.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3347,7 +3614,8 @@
    "line": -1.5,
    "source": "Covers / Luc LeBlanc",
    "url": "https://www.covers.com/picks/nhl",
-   "note": "Colorado has won nine of last 10 meetings and is strong at home."
+   "note": "Colorado has won nine of last 10 meetings and is strong at home.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -3361,7 +3629,8 @@
    "stat": "shots on goal",
    "source": "Sports Betting Dime / Eric Rosales",
    "url": "https://www.sportsbettingdime.com/news/nhl/saturday-player-props-shots-on-goal-anytime-goalscorer-picks-nov-28/",
-   "note": "Averages just over four shots; cleared 3.5 in 14 of 26."
+   "note": "Averages just over four shots; cleared 3.5 in 14 of 26.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3375,7 +3644,8 @@
    "stat": "shots on goal",
    "source": "Sports Betting Dime / Eric Rosales",
    "url": "https://www.sportsbettingdime.com/news/nhl/saturday-player-props-shots-on-goal-anytime-goalscorer-picks-nov-28/",
-   "note": "Averages two shots; cleared 1.5 in 16 of 28."
+   "note": "Averages two shots; cleared 1.5 in 16 of 28.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -3389,7 +3659,8 @@
    "stat": "shots on goal",
    "source": "Sports Betting Dime / Eric Rosales",
    "url": "https://www.sportsbettingdime.com/news/nhl/saturday-player-props-shots-on-goal-anytime-goalscorer-picks-nov-28/",
-   "note": "Averages about 3.25 shots; Vegas on a back-to-back."
+   "note": "Averages about 3.25 shots; Vegas on a back-to-back.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3401,7 +3672,8 @@
    "stat": "anytime goal",
    "source": "TheLines / Chris Kubala",
    "url": "https://www.thelines.com/nhl/player-props/nhl-anytime-goal-scorer-predictions-today-best-player-props-for-nov-28/",
-   "note": "Nine goals in 24 career games vs Pittsburgh; Pens allow 3.58 GPG."
+   "note": "Nine goals in 24 career games vs Pittsburgh; Pens allow 3.58 GPG.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3413,7 +3685,8 @@
    "stat": "anytime goal",
    "source": "TheLines / Chris Kubala",
    "url": "https://www.thelines.com/nhl/player-props/nhl-anytime-goal-scorer-predictions-today-best-player-props-for-nov-28/",
-   "note": "11 goals in his last 10 games."
+   "note": "11 goals in his last 10 games.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -3425,7 +3698,8 @@
    "stat": "anytime goal",
    "source": "TheLines / Chris Kubala",
    "url": "https://www.thelines.com/nhl/player-props/nhl-anytime-goal-scorer-predictions-today-best-player-props-for-nov-28/",
-   "note": "League-leading 24 goals; Daccord at .881."
+   "note": "League-leading 24 goals; Daccord at .881.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -3437,7 +3711,8 @@
    "stat": "anytime goal",
    "source": "TheLines / Chris Kubala",
    "url": "https://www.thelines.com/nhl/player-props/nhl-anytime-goal-scorer-predictions-today-best-player-props-for-nov-28/",
-   "note": "Five goals in last 10; Dobes at .868."
+   "note": "Five goals in last 10; Dobes at .868.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3449,7 +3724,8 @@
    "stat": "anytime goal",
    "source": "TheLines / Chris Kubala",
    "url": "https://www.thelines.com/nhl/player-props/nhl-anytime-goal-scorer-predictions-today-best-player-props-for-nov-28/",
-   "note": "Four goals in last 10; Utah 22nd in high-danger save pct."
+   "note": "Four goals in last 10; Utah 22nd in high-danger save pct.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -3461,7 +3737,8 @@
    "stat": "anytime goal",
    "source": "Lineups.com / Kody Malstrom",
    "url": "https://www.lineups.com/articles/nhl-goal-picks-today-tomas-hertl-timo-meier-nazem-kadri-best-bets/",
-   "note": "Leads Vegas in xG; Montreal defense and Dobes struggling."
+   "note": "Leads Vegas in xG; Montreal defense and Dobes struggling.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -3473,7 +3750,8 @@
    "stat": "anytime goal",
    "source": "Lineups.com / Kody Malstrom",
    "url": "https://www.lineups.com/articles/nhl-goal-picks-today-tomas-hertl-timo-meier-nazem-kadri-best-bets/",
-   "note": "Scored in five of last six games."
+   "note": "Scored in five of last six games.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3485,7 +3763,8 @@
    "stat": "anytime goal",
    "source": "Lineups.com / Kody Malstrom",
    "url": "https://www.lineups.com/articles/nhl-goal-picks-today-tomas-hertl-timo-meier-nazem-kadri-best-bets/",
-   "note": "Carrying the top line with MacKinnon out."
+   "note": "Carrying the top line with MacKinnon out.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3499,7 +3778,8 @@
    "stat": "shots on goal",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-11-28-2026-ac",
-   "note": "Model 65.4% vs 54.1% implied."
+   "note": "Model 65.4% vs 54.1% implied.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -3513,7 +3793,8 @@
    "stat": "shots on goal",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-11-28-2026-ac",
-   "note": "Model 75.7% vs 64.9% implied."
+   "note": "Model 75.7% vs 64.9% implied.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -3527,7 +3808,8 @@
    "stat": "shots on goal",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-11-28-2026-ac",
-   "note": "Model 71.4% vs 61.5% implied."
+   "note": "Model 71.4% vs 61.5% implied.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -3539,7 +3821,8 @@
    "stat": "anytime goal",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-11-28-2026-ac",
-   "note": "Model 31.9% vs 23.3% implied."
+   "note": "Model 31.9% vs 23.3% implied.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3551,7 +3834,8 @@
    "side": "over",
    "source": "Pickswise / Sam Avellone",
    "url": "https://www.pickswise.com/college-basketball/games/louisville-cardinals-creighton-college-basketball-2026-11-28-2230/picks/",
-   "note": "Louisville's tough path and shooting regression plus Creighton's weak perimeter D favor a high total; playable to 160"
+   "note": "Louisville's tough path and shooting regression plus Creighton's weak perimeter D favor a high total; playable to 160",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3563,7 +3847,8 @@
    "side": "over",
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/college-basketball/creighton-vs-louisville-picks-players-era-final-best-bet/",
-   "note": "Two elite offenses, Creighton's pace and steals; projects Louisville 84-80"
+   "note": "Two elite offenses, Creighton's pace and steals; projects Louisville 84-80",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3574,7 +3859,8 @@
    "team": "Louisville Cardinals",
    "source": "BetMGM (model)",
    "url": "https://sports.betmgm.com/en/blog/ncaab/creighton-louisville-prediction-odds-picks-nov-28-college-basketball-jaa/",
-   "note": "Win model gives Louisville 63.2% to win"
+   "note": "Win model gives Louisville 63.2% to win",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3586,7 +3872,8 @@
    "line": 5.5,
    "source": "BetMGM (model)",
    "url": "https://sports.betmgm.com/en/blog/ncaab/creighton-louisville-prediction-odds-picks-nov-28-college-basketball-jaa/",
-   "note": "Spread model gives Creighton 55.5% to cover"
+   "note": "Spread model gives Creighton 55.5% to cover",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3597,7 +3884,8 @@
    "team": "Seton Hall Pirates",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-28-2026",
-   "note": "Seton Hall's defense should overwhelm Siena in a methodical game"
+   "note": "Seton Hall's defense should overwhelm Siena in a methodical game",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3608,7 +3896,8 @@
    "team": "Manhattan Jaspers",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-28-2026",
-   "note": "Manhattan plays best on the road; Morgan State's offense too poor to trust"
+   "note": "Manhattan plays best on the road; Morgan State's offense too poor to trust",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3619,7 +3908,8 @@
    "team": "North Texas Mean Green",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-28-2026",
-   "note": "North Texas can slow pace and attack Boise State's weak eFG% defense"
+   "note": "North Texas can slow pace and attack Boise State's weak eFG% defense",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3630,7 +3920,8 @@
    "team": "Pennsylvania Quakers",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-28-2026",
-   "note": "Penn's top offense should overpower Bucknell's bottom-60 defense"
+   "note": "Penn's top offense should overpower Bucknell's bottom-60 defense",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3641,7 +3932,8 @@
    "team": "Minnesota Golden Gophers",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-28-2026",
-   "note": "Minnesota has matched up well vs top teams"
+   "note": "Minnesota has matched up well vs top teams",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3652,7 +3944,8 @@
    "team": "High Point Panthers",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-28-2026",
-   "note": "High Point's top-100 offense and defense dominate The Citadel"
+   "note": "High Point's top-100 offense and defense dominate The Citadel",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3663,7 +3956,8 @@
    "team": "NC State Wolfpack",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-28-2026",
-   "note": "NC State's 11th-ranked offense far outclasses Elon"
+   "note": "NC State's 11th-ranked offense far outclasses Elon",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3674,7 +3968,8 @@
    "team": "Georgia Tech Yellow Jackets",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-28-2026",
-   "note": "Alcorn rated among worst teams in the country"
+   "note": "Alcorn rated among worst teams in the country",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3686,7 +3981,8 @@
    "line": 4.5,
    "source": "RotoWire / Steve Peralta",
    "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-saturday-november-28-148758",
-   "note": "Boise State allows poor opponent shooting inside but North Texas attacks the rim well"
+   "note": "Boise State allows poor opponent shooting inside but North Texas attacks the rim well",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3698,7 +3994,8 @@
    "side": "under",
    "source": "RotoWire / Steve Peralta",
    "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-saturday-november-28-148758",
-   "note": "Both teams limit fouls and Minnesota plays slow"
+   "note": "Both teams limit fouls and Minnesota plays slow",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3710,7 +4007,8 @@
    "side": "over",
    "source": "RotoWire / Steve Peralta",
    "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-saturday-november-28-148758",
-   "note": "Both defenses weak, both offenses efficient"
+   "note": "Both defenses weak, both offenses efficient",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3722,7 +4020,8 @@
    "side": "under",
    "source": "Deadspin / Daniel Dobish",
    "url": "https://deadspin.com/college-basketball-sleeper-betting-picks-nov-28-saturday/",
-   "note": "South Dakota State trends toward unders"
+   "note": "South Dakota State trends toward unders",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3734,7 +4033,8 @@
    "line": -1.5,
    "source": "Deadspin / Daniel Dobish",
    "url": "https://deadspin.com/college-basketball-sleeper-betting-picks-nov-28-saturday/",
-   "note": "Likes SDSU to cover a small number at home"
+   "note": "Likes SDSU to cover a small number at home",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3745,7 +4045,8 @@
    "team": "Loyola Marymount Lions",
    "source": "Deadspin / Daniel Dobish",
    "url": "https://deadspin.com/college-basketball-sleeper-betting-picks-nov-28-saturday/",
-   "note": "LMU on four-game win streak and stronger defensively"
+   "note": "LMU on four-game win streak and stronger defensively",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3757,7 +4058,8 @@
    "side": "over",
    "source": "Deadspin / Daniel Dobish",
    "url": "https://deadspin.com/college-basketball-sleeper-betting-picks-nov-28-saturday/",
-   "note": "UCSD trends and weak defense point to high scoring"
+   "note": "UCSD trends and weak defense point to high scoring",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3769,7 +4071,8 @@
    "side": "under",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/utah-tech-vs-santa-clara-prediction-11-28-2026-ac",
-   "note": "Model 55.1% on under vs 52.4% implied"
+   "note": "Model 55.1% on under vs 52.4% implied",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3781,7 +4084,8 @@
    "side": "over",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/denver-vs-new-mexico-state-prediction-11-28-2026-ac",
-   "note": "Model 55.1% on over, 3.0% edge"
+   "note": "Model 55.1% on over, 3.0% edge",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3793,7 +4097,8 @@
    "line": 1.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/brown-vs-air-force-prediction-11-28-2026-ac",
-   "note": "Model 57.7% cover, 8.2% edge; projects AF 77-76"
+   "note": "Model 57.7% cover, 8.2% edge; projects AF 77-76",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3805,7 +4110,8 @@
    "line": 5.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/delaware-vs-stony-brook-prediction-11-28-2026-ac",
-   "note": "Model 55.2% cover vs 51.2% implied"
+   "note": "Model 55.2% cover vs 51.2% implied",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3817,7 +4123,8 @@
    "line": 1.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/princeton-vs-st-thomas-prediction-11-28-2026-ac",
-   "note": "Model 54.8% cover, 6.0% edge; projects 73-72 St. Thomas"
+   "note": "Model 54.8% cover, 6.0% edge; projects 73-72 St. Thomas",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3829,7 +4136,8 @@
    "line": 5.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/drexel-vs-mount-st-marys-prediction-11-28-2026-ac",
-   "note": "Model 58.2% cover; projects Drexel 71-68"
+   "note": "Model 58.2% cover; projects Drexel 71-68",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3841,7 +4149,8 @@
    "side": "under",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/north-florida-vs-columbia-prediction-11-28-2026-ac",
-   "note": "Model 54.7% on under, 2.3% edge"
+   "note": "Model 54.7% on under, 2.3% edge",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3853,7 +4162,8 @@
    "side": "over",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/citadel-vs-high-point-prediction-11-28-2026-ac",
-   "note": "Model 56.9% on over, 4.5% edge"
+   "note": "Model 56.9% on over, 4.5% edge",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3865,7 +4175,8 @@
    "line": 6.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/northern-arizona-vs-cal-state-bakersfield-prediction-11-28-2026-ac",
-   "note": "Model 55.0% cover; projects CSUB 77-72"
+   "note": "Model 55.0% cover; projects CSUB 77-72",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -3877,7 +4188,8 @@
    "line": 4.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/saint-josephs-pa-vs-monmouth-prediction-11-28-2026-ac",
-   "note": "Model 55.5% cover vs 51.9% implied"
+   "note": "Model 55.5% cover vs 51.9% implied",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3888,7 +4200,8 @@
    "team": "Minnesota Golden Gophers",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/california-vs-minnesota-prediction-11-28-2026-ac",
-   "note": "Model 76.6% win prob vs 75.6% implied at -310"
+   "note": "Model 76.6% win prob vs 75.6% implied at -310",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3900,7 +4213,8 @@
    "side": "under",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/virginia-military-vs-richmond-prediction-11-28-2026-ac",
-   "note": "Model 54.9% on under, 3.7% edge"
+   "note": "Model 54.9% on under, 3.7% edge",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3912,7 +4226,8 @@
    "side": "over",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/marist-vs-george-mason-prediction-11-28-2026-ac",
-   "note": "Model 52.6% on over, 1.7% edge"
+   "note": "Model 52.6% on over, 1.7% edge",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3924,7 +4239,8 @@
    "side": "over",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/central-connecticut-state-vs-navy-prediction-11-28-2026-ac",
-   "note": "Model 55.0% on over, 2.7% edge"
+   "note": "Model 55.0% on over, 2.7% edge",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -3935,7 +4251,8 @@
    "team": "Seattle U Redhawks",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/uc-irvine-vs-seattle-prediction-11-28-2026-ac",
-   "note": "Model 67.3% win prob vs 65.3% implied"
+   "note": "Model 67.3% win prob vs 65.3% implied",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -3946,7 +4263,8 @@
    "team": "Aston Villa",
    "source": "Stats Insider (model)",
    "url": "https://www.statsinsider.com.au/news/ipswich-town-vs-aston-villa-prediction-and-tips-29-november-2026",
-   "note": "Model makes Villa 51.7% favourite"
+   "note": "Model makes Villa 51.7% favourite",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -3958,7 +4276,8 @@
    "side": "under",
    "source": "Stats Insider (model)",
    "url": "https://www.statsinsider.com.au/news/ipswich-town-vs-aston-villa-prediction-and-tips-29-november-2026",
-   "note": "Under 2.5 rated best value on price"
+   "note": "Under 2.5 rated best value on price",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -3969,7 +4288,8 @@
    "team": "Everton",
    "source": "Stats Insider (model)",
    "url": "https://www.statsinsider.com.au/news/everton-vs-liverpool-prediction-and-tips-29-november-2026",
-   "note": "Tips Everton at $4.50 as value play (model 21.8%)"
+   "note": "Tips Everton at $4.50 as value play (model 21.8%)",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -3981,7 +4301,8 @@
    "side": "over",
    "source": "Stats Insider (model)",
    "url": "https://www.statsinsider.com.au/news/everton-vs-liverpool-prediction-and-tips-29-november-2026",
-   "note": "Tips over 2.5 at $1.67"
+   "note": "Tips over 2.5 at $1.67",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -3992,7 +4313,8 @@
    "team": "Manchester City",
    "source": "Stats Insider (model)",
    "url": "https://www.statsinsider.com.au/news/arsenal-vs-manchester-city-prediction-and-tips-30-november-2026",
-   "note": "Claims 1.9% edge on City at $3.60 (model: Arsenal 46.1%)"
+   "note": "Claims 1.9% edge on City at $3.60 (model: Arsenal 46.1%)",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -4004,7 +4326,8 @@
    "side": "over",
    "source": "Stats Insider (model)",
    "url": "https://www.statsinsider.com.au/news/arsenal-vs-manchester-city-prediction-and-tips-30-november-2026",
-   "note": "Tips over 2.5 at $1.73"
+   "note": "Tips over 2.5 at $1.73",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -4015,7 +4338,8 @@
    "team": "AFC Bournemouth",
    "source": "Stats Insider (model)",
    "url": "https://www.statsinsider.com.au/news/fulham-vs-bournemouth-prediction-and-tips-30-november-2026",
-   "note": "Model favours Bournemouth 40.1% to 34.7%"
+   "note": "Model favours Bournemouth 40.1% to 34.7%",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -4027,7 +4351,8 @@
    "side": "over",
    "source": "Stats Insider (model)",
    "url": "https://www.statsinsider.com.au/news/fulham-vs-bournemouth-prediction-and-tips-30-november-2026",
-   "note": "Tips over 2.5 at $1.80"
+   "note": "Tips over 2.5 at $1.80",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -4038,7 +4363,8 @@
    "team": "Crystal Palace",
    "source": "Stats Insider (model)",
    "url": "https://www.statsinsider.com.au/news/crystal-palace-vs-hull-prediction-and-tips-30-november-2026",
-   "note": "Model gives Palace 53.8%"
+   "note": "Model gives Palace 53.8%",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -4050,7 +4376,8 @@
    "side": "under",
    "source": "Stats Insider (model)",
    "url": "https://www.statsinsider.com.au/news/crystal-palace-vs-hull-prediction-and-tips-30-november-2026",
-   "note": "Under 2.5 at $2.10 rated best on price"
+   "note": "Under 2.5 at $2.10 rated best on price",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -4061,7 +4388,8 @@
    "team": "Newcastle United",
    "source": "Stats Insider (model)",
    "url": "https://www.statsinsider.com.au/news/brighton-vs-newcastle-prediction-and-tips-30-november-2026",
-   "note": "Value play on Newcastle at $5.25 (model: Brighton 58%)"
+   "note": "Value play on Newcastle at $5.25 (model: Brighton 58%)",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -4073,7 +4401,8 @@
    "side": "under",
    "source": "Stats Insider (model)",
    "url": "https://www.statsinsider.com.au/news/brighton-vs-newcastle-prediction-and-tips-30-november-2026",
-   "note": "Under 2.5 at $2.50 rated best on price"
+   "note": "Under 2.5 at $2.50 rated best on price",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -4084,7 +4413,8 @@
    "team": "Sunderland",
    "source": "Stats Insider (model)",
    "url": "https://www.statsinsider.com.au/news/sunderland-vs-tottenham-prediction-and-tips-30-november-2026",
-   "note": "Value play on Sunderland at $3.75 (model: Spurs 48.4%)"
+   "note": "Value play on Sunderland at $3.75 (model: Spurs 48.4%)",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -4096,7 +4426,8 @@
    "side": "over",
    "source": "Stats Insider (model)",
    "url": "https://www.statsinsider.com.au/news/sunderland-vs-tottenham-prediction-and-tips-30-november-2026",
-   "note": "Tips over 2.5 at $2.00"
+   "note": "Tips over 2.5 at $2.00",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -4121,7 +4452,8 @@
    "team": "Nashville SC",
    "source": "101 Great Goals / Ben Miller",
    "url": "https://www.101greatgoals.com/news/tip-of-the-day-mls-playoffs-french-ligue-football-betting-tips-today/",
-   "note": "Nashville dominated Game 1 loss (7 of 9 shots on target, 67% possession) and won both regular-season meetings"
+   "note": "Nashville dominated Game 1 loss (7 of 9 shots on target, 67% possession) and won both regular-season meetings",
+   "result": "loss"
   },
   {
    "league": "MLS",
@@ -4133,7 +4465,8 @@
    "side": "under",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/mls/news/fc-cincinnati-vs-nashville-sc-prediction-11-28-2026-ac",
-   "note": "Model 41.3% on under vs 37% implied, best edge on board"
+   "note": "Model 41.3% on under vs 37% implied, best edge on board",
+   "result": "win"
   },
   {
    "league": "MLS",
@@ -4145,7 +4478,8 @@
    "side": "under",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/mls/news/houston-dynamo-vs-san-jose-earthquakes-prediction-11-28-2026-ac",
-   "note": "Model 50.3% on under vs 46.9% implied"
+   "note": "Model 50.3% on under vs 46.9% implied",
+   "result": "loss"
   },
   {
    "league": "MLS",
@@ -4156,7 +4490,8 @@
    "team": "FC Dallas",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/mls/news/portland-timbers-vs-fc-dallas-prediction-11-28-2026-ac",
-   "note": "Small value edge on Dallas at +220 (model 31.9%)"
+   "note": "Small value edge on Dallas at +220 (model 31.9%)",
+   "result": "loss"
   },
   {
    "league": "MLS",
@@ -4167,7 +4502,8 @@
    "team": "Draw",
    "source": "Sports Mole / Joel Lefevre",
    "url": "https://www.sportsmole.co.uk/football/charlotte-fc/preview/charlotte-fc-vs-chicago-fire-prediction-team-news-lineups_609855.html",
-   "note": "Predicts 1-1 in regulation with Charlotte winning on penalties to take series 2-0"
+   "note": "Predicts 1-1 in regulation with Charlotte winning on penalties to take series 2-0",
+   "result": "loss"
   }
  ]
 }
