@@ -1,91 +1,60 @@
 {
- "at": "2026-11-27T12:51:56Z",
- "date": "2026-11-27",
+ "at": "2026-11-30T12:51:58Z",
+ "date": "2026-11-30",
  "picks": [
   {
-   "sym": "VRTX",
-   "gap": -7.3,
-   "price": 522.99,
-   "catalyst": "Gap down: FDA extended review of kidney drug povetacicept by up to 3 months (delay, not a rejection)",
-   "why": "The FDA pushed its decision on Vertex's IgA nephropathy drug from Nov 30 to no later than Feb 28, 2027 after calling Vertex's extra data a 'major amendment', so the stock is down about 7%; it's a delay on one drug at a big, profitable company, which hurts sentiment more than the business and can bounce once early sellers are done.",
-   "quality": "strong",
-   "sources": [
-    {
-     "name": "Investing.com (premarket movers, Nov 27)",
-     "url": "https://www.investing.com/news/stock-market-news/premarket-movers-ai-stocks-rebound-vertex-slides-on-fda-review-5053411"
-    },
-    {
-     "name": "Benzinga via KuCoin (20 stocks moving premarket, Nov 27)",
-     "url": "https://kucoin.com/news/flash/kinetik-holdings-rises-over-7-in-premarket-trading-amid-acquisition-rumors"
-    },
-    {
-     "name": "SquawkNews LiveCast (Nov 27)",
-     "url": "https://squawknews.com/brief/livecast/2026-11-27"
-    }
-   ]
-  },
-  {
-   "sym": "MRVL",
-   "gap": 7.3,
+   "sym": "SKHY",
+   "gap": 6.0,
    "price": null,
-   "catalyst": "Gap up: quarterly results beat plus chip-sector rebound",
-   "why": "Marvell is up about 7% after its fiscal third-quarter results beat expectations, and AI chip stocks are bouncing broadly today; the stock had fallen about 43% in the past month, so good news can spark a strong rebound, but the exact numbers weren't confirmed in free sources, so check the live quote and respect the stop.",
+   "catalyst": "Gap up: SK Hynix doubled its daily share buyback, plus memory-chip rebound",
+   "why": "SK Hynix's US shares are up about 6% pre-market after it doubled its daily buyback orders to 700,000 shares starting today (more steady buying of its own stock), and memory-chip stocks are bouncing as a group; a real company action plus a hot sector makes this a tradeable gap, but check the live price since sources gave no pre-market quote.",
    "quality": "ok",
    "sources": [
-    {
-     "name": "Investing.com (premarket movers, Nov 27)",
-     "url": "https://www.investing.com/news/stock-market-news/premarket-movers-ai-stocks-rebound-vertex-slides-on-fda-review-5053411"
-    }
+    { "name": "TradingKey (US pre-market, Nov 30)", "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262327605-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-spcx-gtc-tradingkey" },
+    { "name": "TipRanks (memory stocks rising pre-market, Nov 30)", "url": "https://www.tipranks.com/news/micron-sandisk-and-sk-hynix-are-rising-in-pre-market-today-whats-driving-memory-stocks" }
    ]
   },
   {
-   "sym": "KNTK",
-   "gap": 7.3,
-   "price": 58.68,
-   "catalyst": "Gap up: report that Targa Resources is discussing buying Kinetik",
-   "why": "Kinetik, a natural-gas pipeline company, is up about 7% on a report that Targa Resources is in talks to buy it; possible takeover targets often keep moving, but this is a report of talks, not a signed deal, so it can fade if nothing is confirmed.",
+   "sym": "MU",
+   "gap": 4.1,
+   "price": 673.35,
+   "catalyst": "Gap up: memory-chip recovery continues; $35.2B buyback starts Dec 9, earnings Dec 17",
+   "why": "Micron is up about 4% pre-market, extending a sharp rebound in memory chips after a 7.6% jump on Friday, with a huge $35.2 billion buyback set to start Dec 9; this is mostly sector momentum rather than brand-new company news, so it can fade if the AI-chip bounce stalls.",
    "quality": "ok",
    "sources": [
-    {
-     "name": "Benzinga via KuCoin (20 stocks moving premarket, Nov 27)",
-     "url": "https://kucoin.com/news/flash/kinetik-holdings-rises-over-7-in-premarket-trading-amid-acquisition-rumors"
-    }
+    { "name": "Forbes (stock futures, Nov 30)", "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/" },
+    { "name": "TipRanks (memory stocks rising pre-market, Nov 30)", "url": "https://www.tipranks.com/news/micron-sandisk-and-sk-hynix-are-rising-in-pre-market-today-whats-driving-memory-stocks" }
+   ]
+  },
+  {
+   "sym": "SNDK",
+   "gap": 6.1,
+   "price": 90.55,
+   "catalyst": "Gap up: Kioxia/Nvidia test of SSD-backed GPU memory, memory-sector rebound",
+   "why": "SanDisk is up about 6% pre-market after a 16% jump on Friday, helped by news that Kioxia and Nvidia are testing SSDs as extra GPU memory; it's an exciting story but there are no orders yet, and after two big up days it can swing hard both ways, so keep size small and respect the stop.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Forbes (stock futures, Nov 30)", "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/" },
+    { "name": "TipRanks (memory stocks rising pre-market, Nov 30)", "url": "https://www.tipranks.com/news/micron-sandisk-and-sk-hynix-are-rising-in-pre-market-today-whats-driving-memory-stocks" }
+   ]
+  },
+  {
+   "sym": "ANT",
+   "gap": 3.5,
+   "price": 95.09,
+   "catalyst": "Gap up: joins MSCI global indexes at today's close",
+   "why": "Anthropic is up about 3% pre-market (after an 11% jump Friday) because it joins MSCI's big global stock indexes at today's close, which forces index funds to buy shares; that buying often shows up near the close, so the morning move may be choppy and is a smaller gap than the others.",
+   "quality": "ok",
+   "sources": [
+    { "name": "TradingKey (US pre-market, Nov 30)", "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262327605-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-spcx-gtc-tradingkey" },
+    { "name": "Forbes (stock futures, Nov 30)", "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/" }
    ]
   }
  ],
  "avoid": [
-  {
-   "sym": "ALVO",
-   "why": "Under $10 (about $3.84), down about 9-10% after a court blocked its US biosimilar launch, plus a sales miss and shrinking cash"
-  },
-  {
-   "sym": "CRMT",
-   "why": "America's Car-Mart is being delisted by Nasdaq because of bankruptcy filings (trading around $0.30)"
-  },
-  {
-   "sym": "VIVK",
-   "why": "Vivakor is down about 17% around a 1-for-15 reverse split and trades far under $10"
-  },
-  {
-   "sym": "TRVG",
-   "why": "Trivago down about 16% to about $3.50 with no reason given; under $10"
-  },
-  {
-   "sym": "VERA",
-   "why": "Up about 18% (about $34.88) but no news found for today; a move without a clear reason is hard to trust"
-  },
-  {
-   "sym": "XP",
-   "why": "Up about 18% (about $17.00) but no news found for today; wait for a reason before trading it"
-  },
-  {
-   "sym": "POM",
-   "why": "Penny-stock spike (+74-90%, about $3) with no clear news; under $10"
-  },
-  {
-   "sym": "NCPL",
-   "why": "Penny-stock spike (+24%, about $2.33); under $10"
-  }
+  { "sym": "LIND", "why": "Lindblad Expeditions agreed to be bought for $41.00 a share in cash; the price is fixed, so there's little movement left to trade" },
+  { "sym": "SR", "why": "Spire announced a $450 million convertible notes offering (possible dilution); no pre-market move confirmed" },
+  { "sym": "SPCX", "why": "SpaceX is slightly down (about 1%) on Tesla merger-talk uncertainty; too small a move and the outcome is a coin flip on headlines" }
  ],
- "note": "Half-day session: the market closes early at 1:00 PM ET today (day after Thanksgiving), so volume is usually thin and moves can fade early. Broad AI/chip rebound today (NVDA, AMD, MU, NBIS, CRWV up 5-10% pre-market) is sector-wide, not company news."
+ "note": "Watch list under 3% (not picks): Microchip MCHP +2.3% ($61.70 at 5:32 AM) on a plan to spin off its data-center unit and a raised quarterly sales outlook; Tesla TSLA +1.6-2% (~$406) on a WSJ report of all-stock merger talks with SpaceX plus a CLSA upgrade to Buy ($520 target); Rio Tinto RIO +~2% on a UBS upgrade to Buy; Logitech LOGI -2.9% on a JPMorgan downgrade to Underweight ($79 target); Globus Medical GMED upgraded to Buy by BTIG ($85 target), move not confirmed. Today's theme is an AI/memory-chip rebound (Nasdaq futures ~+1%) while Nvidia dips ~1% ahead of CEO testimony to Congress this week. CNBC's and Investing.com's mover lists could not be read this morning, so the list may miss names."
 }
