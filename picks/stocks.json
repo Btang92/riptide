@@ -1,60 +1,93 @@
 {
- "at": "2026-11-30T12:51:58Z",
- "date": "2026-11-30",
+ "at": "2026-12-01T12:55:23Z",
+ "date": "2026-12-01",
  "picks": [
   {
-   "sym": "SKHY",
-   "gap": 6.0,
-   "price": null,
-   "catalyst": "Gap up: SK Hynix doubled its daily share buyback, plus memory-chip rebound",
-   "why": "SK Hynix's US shares are up about 6% pre-market after it doubled its daily buyback orders to 700,000 shares starting today (more steady buying of its own stock), and memory-chip stocks are bouncing as a group; a real company action plus a hot sector makes this a tradeable gap, but check the live price since sources gave no pre-market quote.",
-   "quality": "ok",
+   "sym": "CBRS",
+   "gap": 21.65,
+   "price": 121.11,
+   "catalyst": "Gap up: multi-year AI inference partnership with Nvidia",
+   "why": "Cerebras is up about 20% pre-market after announcing a multi-year deal to pair its chips with Nvidia's systems for AI inference; a partnership with the biggest name in AI chips is real news, but no dollar amount was given and a 20% gap can swing hard, so wait for the first pullback and keep size small.",
+   "quality": "strong",
    "sources": [
-    { "name": "TradingKey (US pre-market, Nov 30)", "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262327605-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-spcx-gtc-tradingkey" },
-    { "name": "TipRanks (memory stocks rising pre-market, Nov 30)", "url": "https://www.tipranks.com/news/micron-sandisk-and-sk-hynix-are-rising-in-pre-market-today-whats-driving-memory-stocks" }
+    {
+     "name": "Cerebras press release (Dec 1)",
+     "url": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-accelerate-agentic-inference"
+    },
+    {
+     "name": "Stocktwits (CBRS jumps on Nvidia deal, Dec 1)",
+     "url": "https://stocktwits.com/news-articles/markets/equity/cbrs-stock-jumps-on-nvidia-deal-chipmaker-also-unveils-space-x-space-computer-at-gtc-washington/cNP6a3DR9oS"
+    },
+    {
+     "name": "TradingKey (US pre-market, Dec 1)",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262329466-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-mrvl-spcx-gtc-tradingkey"
+    }
    ]
   },
   {
-   "sym": "MU",
-   "gap": 4.1,
-   "price": 673.35,
-   "catalyst": "Gap up: memory-chip recovery continues; $35.2B buyback starts Dec 9, earnings Dec 17",
-   "why": "Micron is up about 4% pre-market, extending a sharp rebound in memory chips after a 7.6% jump on Friday, with a huge $35.2 billion buyback set to start Dec 9; this is mostly sector momentum rather than brand-new company news, so it can fade if the AI-chip bounce stalls.",
+   "sym": "NVDA",
+   "gap": 4.68,
+   "price": 159.69,
+   "catalyst": "Gap up: rebound plus Cerebras partnership; CEO testifies to House committee today",
+   "why": "Nvidia is up about 4-5% pre-market as AI chip stocks keep bouncing and it announced a partnership with Cerebras; it is very easy to trade (huge volume), but CEO Jensen Huang's closed-door House hearing today can bring surprise headlines, so use a stop.",
    "quality": "ok",
    "sources": [
-    { "name": "Forbes (stock futures, Nov 30)", "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/" },
-    { "name": "TipRanks (memory stocks rising pre-market, Nov 30)", "url": "https://www.tipranks.com/news/micron-sandisk-and-sk-hynix-are-rising-in-pre-market-today-whats-driving-memory-stocks" }
+    {
+     "name": "TradingKey (US pre-market, Dec 1)",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262329466-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-mrvl-spcx-gtc-tradingkey"
+    },
+    {
+     "name": "Yahoo Finance live (Dec 1)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
+    }
+   ]
+  },
+  {
+   "sym": "BE",
+   "gap": 9.0,
+   "price": 210.73,
+   "catalyst": "Gap up (day 2): SpaceX permit filing lists ~4.3 GW of Bloom fuel cells",
+   "why": "Bloom Energy is up again pre-market after an 18% jump Monday, because a SpaceX permit filing in Texas lists about 4.3 gigawatts of Bloom fuel cells for an AI data center; note it is a permit filing, not a signed contract, so after two big days the move can fade fast if no deal is confirmed.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "TradingKey (US pre-market, Dec 1)",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262329466-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-mrvl-spcx-gtc-tradingkey"
+    },
+    {
+     "name": "Financial News (Bloom/SpaceX claim explained, Dec 1)",
+     "url": "https://www.financial-news.co.uk/bloom-energy-soars-18-as-spacex-bloom-energy-deal-claim-unravels/"
+    }
    ]
   },
   {
    "sym": "SNDK",
-   "gap": 6.1,
-   "price": 90.55,
-   "catalyst": "Gap up: Kioxia/Nvidia test of SSD-backed GPU memory, memory-sector rebound",
-   "why": "SanDisk is up about 6% pre-market after a 16% jump on Friday, helped by news that Kioxia and Nvidia are testing SSDs as extra GPU memory; it's an exciting story but there are no orders yet, and after two big up days it can swing hard both ways, so keep size small and respect the stop.",
+   "gap": 6.0,
+   "price": null,
+   "catalyst": "Gap up: memory-chip rally continues on HBM demand forecast",
+   "why": "SanDisk is up about 6% pre-market for a third strong day as memory stocks rally on a KB Securities forecast that memory makers will shift much more capacity to AI memory (HBM) in 2027; this is sector momentum, not company news, so check the live price and expect big swings.",
    "quality": "ok",
    "sources": [
-    { "name": "Forbes (stock futures, Nov 30)", "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/" },
-    { "name": "TipRanks (memory stocks rising pre-market, Nov 30)", "url": "https://www.tipranks.com/news/micron-sandisk-and-sk-hynix-are-rising-in-pre-market-today-whats-driving-memory-stocks" }
-   ]
-  },
-  {
-   "sym": "ANT",
-   "gap": 3.5,
-   "price": 95.09,
-   "catalyst": "Gap up: joins MSCI global indexes at today's close",
-   "why": "Anthropic is up about 3% pre-market (after an 11% jump Friday) because it joins MSCI's big global stock indexes at today's close, which forces index funds to buy shares; that buying often shows up near the close, so the morning move may be choppy and is a smaller gap than the others.",
-   "quality": "ok",
-   "sources": [
-    { "name": "TradingKey (US pre-market, Nov 30)", "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262327605-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-spcx-gtc-tradingkey" },
-    { "name": "Forbes (stock futures, Nov 30)", "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/" }
+    {
+     "name": "TradingKey (US pre-market, Dec 1)",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262329466-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-mrvl-spcx-gtc-tradingkey"
+    }
    ]
   }
  ],
  "avoid": [
-  { "sym": "LIND", "why": "Lindblad Expeditions agreed to be bought for $41.00 a share in cash; the price is fixed, so there's little movement left to trade" },
-  { "sym": "SR", "why": "Spire announced a $450 million convertible notes offering (possible dilution); no pre-market move confirmed" },
-  { "sym": "SPCX", "why": "SpaceX is slightly down (about 1%) on Tesla merger-talk uncertainty; too small a move and the outcome is a coin flip on headlines" }
+  {
+   "sym": "MRVL",
+   "why": "Up ~4% ($151.21) only ahead of earnings after today's close; the report is a coin flip \u2014 if you trade it, be out before 4 PM"
+  },
+  {
+   "sym": "CM",
+   "why": "Shows +20% on a pre-market list but no news found to explain it; could be a data glitch \u2014 don't trade unexplained gaps"
+  },
+  {
+   "sym": "PCVX",
+   "why": "Vaxcyte shows +20% on a pre-market list but no Dec 1 news found to confirm why; skip until the reason is clear"
+  }
  ],
- "note": "Watch list under 3% (not picks): Microchip MCHP +2.3% ($61.70 at 5:32 AM) on a plan to spin off its data-center unit and a raised quarterly sales outlook; Tesla TSLA +1.6-2% (~$406) on a WSJ report of all-stock merger talks with SpaceX plus a CLSA upgrade to Buy ($520 target); Rio Tinto RIO +~2% on a UBS upgrade to Buy; Logitech LOGI -2.9% on a JPMorgan downgrade to Underweight ($79 target); Globus Medical GMED upgraded to Buy by BTIG ($85 target), move not confirmed. Today's theme is an AI/memory-chip rebound (Nasdaq futures ~+1%) while Nvidia dips ~1% ahead of CEO testimony to Congress this week. CNBC's and Investing.com's mover lists could not be read this morning, so the list may miss names."
+ "note": "Also moving (not picks, reason not confirmed in an article read today): crypto stocks Strategy MSTR +8.6% ($86.36), Robinhood HOOD +7.0% ($74.18), Coinbase COIN +6.8% ($110.94) per TipRanks' Dec 1 pre-market list; Reuters also reports HOOD/MSTR/COIN up. GSK was cut to Underperform by Bank of America (headline only; move not confirmed). Futures up (Nasdaq ~+0.8-1%) as the AI/chip rebound continues; Broadcom and AMD up ~1-2%. Data today: ISM manufacturing and JOLTS job openings. CNBC, Benzinga and Investing.com mover pages could not be read, so the list may miss names."
 }
