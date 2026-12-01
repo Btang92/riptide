@@ -1,196 +1,175 @@
 {
- "at": "2026-11-30T15:58:23Z",
- "date": "2026-11-30",
- "method": "Shortlisted Kalshi legs at 30-85c with edge >= about -2.5, no flags and one leg per game, then kept only legs where at least two of: Polymarket top-trader money on the side, a published expert pick/model, and concrete news agreed with none disagreeing. Coin-flip NBA legs (Spurs -13.5, Nuggets +2.5, Thunder-Nets over) lead, then NHL legs and a Tuesday Knicks leg so the ladder refills after tonight's games start. Only 7 legs cleared the bar. Dropped as conflicts: Panthers @ Buccaneers (about a dozen experts on Tampa Bay, but top traders hold $99k on Carolina's moneyline and $28k on Panthers +2.5; experts also split on the total), Wizards @ Hornets (three experts on Washington +3.5, but Dimers' model and $2.3k of top-trader money on Charlotte), Celtics @ Mavericks (four experts on Dallas +3.5, numberFire and $4k of top-trader money on Boston; FanDuel under vs $10.7k on the over), Lakers @ Rockets and Pelicans @ Kings (experts split on the side), Nuggets @ Pistons total (CBS model over vs Sports Mole/WagerTalk under), Canadiens @ Mammoth (experts split), Flyers @ Maple Leafs under (edge -3.3, top-trader money against), Blue Jackets @ Penguins under (model picks only, Columbus allowing 31 goals in its last 10), and Tuesday's NHL and other NBA games (no published picks yet).",
+ "at": "2026-12-01T15:54:33Z",
+ "date": "2026-12-01",
+ "method": "Shortlisted Kalshi legs at 30-85c with edge >= about -2.5, no flags and one leg per game. Kept only legs where at least two of these agreed and none disagreed: Polymarket top-trader money on the side, a published expert pick or model, and concrete news or matchup reasoning. Coin-flip NHL moneylines (Red Wings, Oilers), Grizzlies +4.5, Stars-Kraken Under 5.5 and Virginia Tech lead. Short favourites follow (Devils, Knicks, Capitals), then Wednesday's Liverpool leg and LSU so the ladder refills after tonight's games start. Dropped as conflicts: Panthers @ Islanders (SBD, TheSpread and Dimers on the Islanders with $6.2k of top-trader money, but Pickswise on Florida); Knicks -8.5 ($6.6k of top-trader money on New York, but five outlets on Chicago +7.5 to +8.5); Raptors +5.5 ($2.8k top-trader money, but PredictEm on Houston -5.5); Avalanche @ Bruins (SBD on Colorado with $2.1k, but BetMGM's model on Boston +1.5 and Nathan MacKinnon out); Golden Knights @ Kings ($2.2k on LA, but Bettors Insider on Vegas); Jazz @ Warriors (experts split on the spread; Warriors ML edge -2.7); Pacers @ Cavaliers, Hawks @ Heat, Clippers @ Suns, Duke @ Florida and Texas @ Louisville (experts split); Forest @ Hull and Everton @ Villa (top traders on the away/home favourite, experts on the draw); Arsenal @ Brentford (experts split, top-trader money against Arsenal). Edge worse than -2.5: Wild ML, Newcastle ML, Tennessee ML, Chelsea ML and Knicks-Bulls Under 222.5. There were no published picks yet for Wednesday's NBA games.",
  "honest": "Every leg costs slightly more than its fair chance after Kalshi's fee, so the expected return is slightly negative and gets worse with every leg added.",
  "ladder": [
   {
-   "id": "KXNBASPREAD-26NOV30SASMIL-SAS14:yes",
-   "league": "NBA",
-   "game": "San Antonio Spurs @ Milwaukee Bucks",
-   "start": "2026-12-01T01:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "San Antonio Spurs −13.5",
-   "ask": 49,
-   "cost": 50.7493,
-   "fair": 49,
-   "sharp": {
-    "for": 1502,
-    "against": 0,
-    "who": [
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Covers' Quinn Allen and FanDuel Research both lay -13.5 with San Antonio (Sports Mole goes -12.5): Allen calls the Spurs dominant on the road while the Bucks struggle badly at home, and FanDuel cites a +11.6 vs -10.4 net-rating gap. Milwaukee is without Myles Turner (knee). Top traders hold $1.5k on Spurs -13.5 and nothing against; the risk is the Spurs' back-to-back (Covers' Jon Metler flags load management).",
-   "sources": [
-    {
-     "name": "Covers / Quinn Allen (Spurs -13.5)",
-     "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-nov-30-2026"
-    },
-    {
-     "name": "FanDuel Research (Spurs -13.5)",
-     "url": "https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30"
-    },
-    {
-     "name": "Sports Mole / Adepoju Marvellous (Spurs -12.5)",
-     "url": "https://www.sportsmole.co.uk/basketball/washington-wizards/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--30-november-2026_610188.html"
-    },
-    {
-     "name": "Covers / Jon Metler (Spurs ML)",
-     "url": "https://www.covers.com/nba/moneyline-predictions-picks-nov-30-2026"
-    }
-   ]
-  },
-  {
-   "id": "KXNBASPREAD-26NOV30DENDET-DET3:no",
-   "league": "NBA",
-   "game": "Denver Nuggets @ Detroit Pistons",
-   "start": "2026-12-01T00:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Denver Nuggets +2.5",
-   "ask": 52,
-   "cost": 53.7472,
-   "fair": 52.5,
-   "sharp": {
-    "for": 265,
-    "against": 0,
-    "who": [
-     "omnibus-076daa"
-    ]
-   },
-   "why": "Covers' Quinn Allen (Nuggets +1.5), WagerTalk (Nuggets +2.5 and ML) and Covers' Jon Metler (Nuggets ML) all fade a short-handed Detroit: Covers says the Pistons are missing Cade Cunningham, Duncan Robinson and Jalen Duren (CBS lists them day-to-day, so check status), and WagerTalk notes Denver covered as the dog in both meetings last season. Top traders lean Denver: $10.6k on the Nuggets moneyline vs $3.4k on Detroit.",
-   "sources": [
-    {
-     "name": "Covers / Quinn Allen (Nuggets +1.5)",
-     "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-nov-30-2026"
-    },
-    {
-     "name": "WagerTalk (Nuggets +2.5)",
-     "url": "https://www.wagertalk.com/news/nba/nuggets-vs-pistons-predictions-picks-and-odds-november-30-2026/"
-    },
-    {
-     "name": "Covers / Jon Metler (Nuggets ML)",
-     "url": "https://www.covers.com/nba/moneyline-predictions-picks-nov-30-2026"
-    }
-   ]
-  },
-  {
-   "id": "KXNBATOTAL-26NOV30OKCBKN-227:yes",
-   "league": "NBA",
-   "game": "Oklahoma City Thunder @ Brooklyn Nets",
-   "start": "2026-12-01T00:30:00.000Z",
-   "mk": "TOTAL",
-   "label": "Over 226.5",
-   "ask": 47,
-   "cost": 48.7437,
-   "fair": 46.5,
-   "sharp": null,
-   "why": "Pickswise's Brandon Sachs (Over 225.5) and Sports Mole (Over 224.5) both take the over: Sachs notes OKC has allowed 113+ in six straight, Brooklyn ranks 29th in defensive efficiency and both teams are top-15 in pace; Sports Mole adds Brooklyn allows 52.6% shooting (28th). Kalshi's line is 1-2 points higher than theirs, and no top-trader money either way.",
-   "sources": [
-    {
-     "name": "Pickswise / Brandon Sachs (Over 225.5)",
-     "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-november-30-picks-predictions/"
-    },
-    {
-     "name": "Sports Mole / Adepoju Marvellous (Over 224.5)",
-     "url": "https://www.sportsmole.co.uk/basketball/washington-wizards/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--30-november-2026_610188.html"
-    }
-   ]
-  },
-  {
-   "id": "KXNHLSPREAD-26NOV30OTTNSH-OTT2:no",
+   "id": "KXNHLGAME-26DEC01CGYDET-DET:yes",
    "league": "NHL",
-   "game": "Ottawa Senators @ Nashville Predators",
-   "start": "2026-11-30T18:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Nashville Predators +1.5",
-   "ask": 65,
-   "cost": 66.5925,
-   "fair": 65.9,
+   "game": "Calgary Flames @ Detroit Red Wings",
+   "start": "2026-12-02T00:00:00.000Z",
+   "mk": "ML",
+   "label": "Detroit Red Wings",
+   "ask": 60,
+   "cost": 61.68,
+   "fair": 59.4,
    "sharp": {
-    "for": 14687,
+    "for": 3559,
     "against": 0,
+    "who": [
+     "chubbytoro"
+    ]
+   },
+   "why": "SportsBettingDime's Michael Harrison and Bang The Book both take Detroit on the moneyline: Bang The Book notes Calgary is 5-9-1 on the road and Detroit allows fewer goals, and Harrison projects a 3-2 Red Wings win. Top traders hold $3.6k on Detroit and nothing on Calgary.",
+   "sources": [
+    {
+     "name": "SportsBettingDime / Michael Harrison (Red Wings ML)",
+     "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-predictions-best-bets-dec-1-2026/"
+    },
+    {
+     "name": "Bang The Book (Red Wings ML)",
+     "url": "https://bangthebook.com/calgary-flames-vs-detroit-red-wings-prediction-2026-12-01/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC01BUFEDM-EDM:yes",
+   "league": "NHL",
+   "game": "Buffalo Sabres @ Edmonton Oilers",
+   "start": "2026-12-02T01:00:00.000Z",
+   "mk": "ML",
+   "label": "Edmonton Oilers",
+   "ask": 56,
+   "cost": 57.7248,
+   "fair": 55.9,
+   "sharp": {
+    "for": 2073,
+    "against": 0,
+    "who": [
+     "VeryLucky888",
+     "hi774c"
+    ]
+   },
+   "why": "SportsBettingDime's Michael Harrison takes Edmonton on the moneyline (projects 4-2, Buffalo struggles at 5-on-5) and TheRX's Casey Whitmore lays -1.5, citing Edmonton's 30% power play against Buffalo's 73.6% penalty kill. Top traders hold $2.1k on the Oilers and nothing against; the risk is Zach Hyman being out (migraines).",
+   "sources": [
+    {
+     "name": "SportsBettingDime / Michael Harrison (Oilers ML)",
+     "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-predictions-best-bets-dec-1-2026/"
+    },
+    {
+     "name": "TheRX / Casey Whitmore (Oilers -1.5)",
+     "url": "https://www.therx.com/nhl/sabres-oilers-betting-guide-dec-1-2026/56436/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC01MEMPHI-PHI5:no",
+   "league": "NBA",
+   "game": "Memphis Grizzlies @ Philadelphia 76ers",
+   "start": "2026-12-02T00:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Memphis Grizzlies +4.5",
+   "ask": 51,
+   "cost": 52.7493,
+   "fair": 50.7,
+   "sharp": {
+    "for": 1443,
+    "against": 319,
+    "who": [
+     "Flaznorp",
+     "HomeRunHazard",
+     "LightParadox"
+    ]
+   },
+   "why": "Sports Mole and PredictEm both take Memphis +5.5, pointing to the Grizzlies' 10-1 road record (about +9 margin) against Philadelphia's roughly +1.5 home margin. Top traders hold $1.4k on Memphis +4.5 vs $0.3k against. The risk: Memphis is missing Cameron Boozer, Zach Edey, Jerami Grant and others, and Covers and Dimers both like Philadelphia to win outright.",
+   "sources": [
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Grizzlies +5.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/new-york-knicks/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--1-december-2026_610258.html"
+    },
+    {
+     "name": "PredictEm / Joe Jensen (Grizzlies +5.5)",
+     "url": "https://www.predictem.com/nba/grizzlies-at-76ers-prediction-nba-odds-pick-for-dec-1/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLTOTAL-26DEC01DALSEA-6:no",
+   "league": "NHL",
+   "game": "Dallas Stars @ Seattle Kraken",
+   "start": "2026-12-02T02:40:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 5.5",
+   "ask": 46,
+   "cost": 47.7388,
+   "fair": 46.9,
+   "sharp": null,
+   "why": "SportsBettingDime's Michael Harrison takes Under 5.5, expecting similar shot volume, few second chances and Dallas's penalty kill to hold it to about 3-1. Top traders hold $1.0k on Under 6.5 and nothing on the over. Dallas' Roope Hintz is day-to-day and Seattle's Philipp Grubauer is on injured reserve.",
+   "sources": [
+    {
+     "name": "SportsBettingDime / Michael Harrison (Under 5.5)",
+     "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-predictions-best-bets-dec-1-2026/"
+    },
+    {
+     "name": "Bang The Book (injury notes)",
+     "url": "https://bangthebook.com/dallas-stars-vs-seattle-kraken-prediction-2026-12-01/"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAMBGAME-26DEC01MISSVT-VT:yes",
+   "league": "NCAAB",
+   "game": "Ole Miss Rebels @ Virginia Tech Hokies",
+   "start": "2026-12-02T02:00:00.000Z",
+   "mk": "ML",
+   "label": "Virginia Tech Hokies",
+   "ask": 53,
+   "cost": 54.7437,
+   "fair": 53.2,
+   "sharp": null,
+   "why": "RotoWire's Steve Peralta lays -1.5 with Virginia Tech (efficient shooting, can win the glass against a poor-rebounding Ole Miss) and CBS's Isaac Trotter also backs the Hokies, saying their two ball-handlers can handle Ole Miss's pressure. Dimers' model has Virginia Tech 54%. No top-trader money either way.",
+   "sources": [
+    {
+     "name": "RotoWire / Steve Peralta (Virginia Tech -1.5)",
+     "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-tuesday-december-1-149472"
+    },
+    {
+     "name": "CBS Sports / Isaac Trotter (Virginia Tech)",
+     "url": "https://www.cbssports.com/college-basketball/news/2026-sec-acc-challenge-picks-schedule-predictions-duke-florida-arkansas-unc-tuesday/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC01SJNJ-NJ:yes",
+   "league": "NHL",
+   "game": "San Jose Sharks @ New Jersey Devils",
+   "start": "2026-12-02T00:30:00.000Z",
+   "mk": "ML",
+   "label": "New Jersey Devils",
+   "ask": 71,
+   "cost": 72.4413,
+   "fair": 70.7,
+   "sharp": {
+    "for": 13737,
+    "against": 5900,
     "who": [
      "keeptheblueflagflyinghigh"
     ]
    },
-   "why": "BetMGM's model (Predators +1.5, NSH 17-9 against the puck line) and an iHeart model preview (+1.5, projects Nashville 4-2) back the Preds, and Covers' Jason Wilson takes the Nashville moneyline with Ottawa on its fourth straight road game. Top traders hold $14.7k on Predators +1.5 with nothing against, though $46k of top-trader money sits on Ottawa's moneyline, so this is a close-game bet rather than a Nashville win bet. Afternoon (1 PM ET) start.",
+   "why": "Bang The Book takes New Jersey (12-3-0 at home, 3.67 goals a game) and SportsBettingDime and TheRX both lay -1.5, with TheRX expecting Connor Hellebuyck in net. Top traders hold $13.7k on the Devils vs $5.9k against.",
    "sources": [
     {
-     "name": "BetMGM model (Predators +1.5)",
-     "url": "https://sports.betmgm.com/en/blog/nhl/senators-predators-prediction-odds-picks-nov-30-2026-jaa/"
+     "name": "Bang The Book (Devils ML)",
+     "url": "https://bangthebook.com/san-jose-sharks-vs-new-jersey-devils-prediction-2026-12-01/"
     },
     {
-     "name": "iHeart 790 Louisville model (Predators +1.5)",
-     "url": "https://790louisville.iheart.com/content/2026-11-30-senators-vs-predators-prediction-picks-nov-30/"
+     "name": "TheRX / Casey Whitmore (Devils -1.5)",
+     "url": "https://www.therx.com/nhl/sharks-devils-odds-picks-dec-1-2026/56438/"
     },
     {
-     "name": "Covers / Jason Wilson (Predators ML)",
-     "url": "https://www.covers.com/picks/nhl"
-    }
-   ]
-  },
-  {
-   "id": "KXNHLGAME-26NOV30CARNYR-CAR:yes",
-   "league": "NHL",
-   "game": "Carolina Hurricanes @ New York Rangers",
-   "start": "2026-12-01T00:00:00.000Z",
-   "mk": "ML",
-   "label": "Carolina Hurricanes",
-   "ask": 66,
-   "cost": 67.5708,
-   "fair": 65,
-   "sharp": {
-    "for": 0,
-    "against": 621,
-    "who": []
-   },
-   "why": "SI's Ryan Gilbert (Carolina -1.5) cites the rest edge with New York on its third game in four nights and Carolina winning 8 of the last 9 meetings; Bettors Insider's Mike Noblin takes the Canes moneyline as his best bet, with Igor Shesterkin out and eight Rangers on IR. An iHeart model projects Carolina 4-3. Top traders: $621 against, none for.",
-   "sources": [
-    {
-     "name": "Sports Illustrated / Ryan Gilbert (Hurricanes -1.5)",
-     "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-hurricanes-rangers-flyers-maple-leafs-canadiens-mammoth"
-    },
-    {
-     "name": "Bettors Insider / Mike Noblin (Hurricanes ML)",
-     "url": "https://bettorsinsider.com/nhl/2026/11/30/hurricanes-vs-rangers-prediction-carolina-rolls-at-msg/"
-    },
-    {
-     "name": "iHeart 104.9 Fox Sports model (Hurricanes ML)",
-     "url": "https://1049foxsports.iheart.com/content/2026-11-29-hurricanes-vs-rangers-prediction-picks-nov-30/"
-    }
-   ]
-  },
-  {
-   "id": "KXNHLGAME-26NOV30CHIWPG-WPG:yes",
-   "league": "NHL",
-   "game": "Chicago Blackhawks @ Winnipeg Jets",
-   "start": "2026-12-01T00:30:00.000Z",
-   "mk": "ML",
-   "label": "Winnipeg Jets",
-   "ask": 72,
-   "cost": 73.4112,
-   "fair": 70.7,
-   "sharp": {
-    "for": 909,
-    "against": 0,
-    "who": [
-     "omnibus-076daa"
-    ]
-   },
-   "why": "Bettors Insider's Nicholas Berault (Jets -1.5) notes Chicago is 3-9 on the road with a -28 goal differential and likely starts Drew Commesso on the second night of a back-to-back; Chicago is also without Connor Bedard. BetMGM's model has Winnipeg winning 71.3% and an iHeart model projects Jets 4-2. Top traders: $909 on Winnipeg, nothing against.",
-   "sources": [
-    {
-     "name": "Bettors Insider / Nicholas Berault (Jets -1.5)",
-     "url": "https://bettorsinsider.com/nhl/2026/11/30/blackhawks-jets-prediction-nov-30/"
-    },
-    {
-     "name": "BetMGM model (Jets win 71.3%)",
-     "url": "https://sports.betmgm.com/en/blog/nhl/blackhawks-jets-prediction-odds-picks-nov-30-2026-jaa/"
-    },
-    {
-     "name": "iHeart 97.3 The Game model (Jets ML)",
-     "url": "https://973thegame.iheart.com/content/2026-11-29-blackhawks-vs-jets-prediction-picks-nov-30/"
+     "name": "SportsBettingDime / Michael Harrison (Devils -1.5)",
+     "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-predictions-best-bets-dec-1-2026/"
     }
    ]
   },
@@ -201,15 +180,106 @@
    "start": "2026-12-02T01:00:00.000Z",
    "mk": "ML",
    "label": "New York Knicks",
-   "ask": 72,
-   "cost": 73.4112,
-   "fair": 72.5,
-   "sharp": null,
-   "why": "Tuesday leg. Sports Mole picks the Knicks (117-108), citing a +4.3 vs -5.7 net-rating gap and New York winning both meetings this season. Chicago is without Norman Powell and Caleb Wilson with Josh Giddey questionable; New York is without Josh Hart but has OG Anunoby back. No top-trader money either way.",
+   "ask": 74,
+   "cost": 75.3468,
+   "fair": 73.4,
+   "sharp": {
+    "for": 15789,
+    "against": 913,
+    "who": [
+     "Flaznorp",
+     "HomeRunHazard",
+     "hi774c"
+    ]
+   },
+   "why": "Covers' Geoff Clark and Sports Mole both pick the Knicks to win, noting they beat Chicago twice already (134 ppg) and the +4.3 vs -5.7 net-rating gap. Chicago is without Norman Powell and Caleb Wilson. Top traders hold $15.8k on New York vs $0.9k against. Five outlets think Chicago covers +7.5 to +8.5, so this is a straight-up win pick, not a blowout pick.",
    "sources": [
     {
+     "name": "Covers / Geoff Clark (Knicks ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-1-2026"
+    },
+    {
      "name": "Sports Mole / Adepoju Marvellous (Knicks ML)",
-     "url": "https://www.sportsmole.co.uk/basketball/chicago-bulls/preview/new-york-knicks-vs-chicago-bulls-player-props-injury-report-and-prediction--nba_610193.html"
+     "url": "https://www.sportsmole.co.uk/basketball/new-york-knicks/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--1-december-2026_610258.html"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC01VANWSH-WSH:yes",
+   "league": "NHL",
+   "game": "Vancouver Canucks @ Washington Capitals",
+   "start": "2026-12-02T00:00:00.000Z",
+   "mk": "ML",
+   "label": "Washington Capitals",
+   "ask": 76,
+   "cost": 77.2768,
+   "fair": 74.8,
+   "sharp": null,
+   "why": "Bettors Insider's Bill Christy and Last Word on Sports' Marcus Yu both take Washington: the Capitals score 3.54 goals a game, and a depleted Vancouver is without Elias Pettersson, Filip Chytil and Thatcher Demko. No top-trader money either way.",
+   "sources": [
+    {
+     "name": "Bettors Insider / Bill Christy (Capitals ML)",
+     "url": "https://bettorsinsider.com/nhl/2026/12/01/canucks-vs-capitals-prediction-washington-heavy-favorite/"
+    },
+    {
+     "name": "Last Word on Sports / Marcus Yu (Capitals ML)",
+     "url": "https://lastwordonsports.com/hockey/2026/12/01/nhl-predictions-van-wsh/"
+    }
+   ]
+  },
+  {
+   "id": "KXEPLGAME-26DEC02LFCSUN-LFC:yes",
+   "league": "EPL",
+   "game": "Sunderland @ Liverpool",
+   "start": "2026-12-02T19:30:00.000Z",
+   "mk": "ML",
+   "label": "Liverpool",
+   "ask": 75,
+   "cost": 76.3125,
+   "fair": 74.1,
+   "sharp": {
+    "for": 91,
+    "against": 0,
+    "who": [
+     "Flaznorp"
+    ]
+   },
+   "why": "SI, Sports Mole, Covers and Racing Post all back Liverpool (Racing Post: to win to nil). Sunderland are the league's lowest scorers, winless in six away, and without the suspended Meunier plus several injured players. Top traders hold $91 on Liverpool and nothing against. This is Wednesday's leg, so it fills in after Tuesday's games start.",
+   "sources": [
+    {
+     "name": "Racing Post / Ian Wilkerson (Liverpool to win to nil)",
+     "url": "https://racingpost.com/sport/football-tips/premier-league/liverpool-vs-sunderland-predictions-team-news-odds-betting-tips-bet-builder-ackcG6m8F0bK"
+    },
+    {
+     "name": "Sports Mole / Saikat Mandal (Liverpool 3-1)",
+     "url": "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-sunderland-prediction-team-news-lineups_610236.html"
+    },
+    {
+     "name": "Covers / Chris Vasile (Liverpool ML)",
+     "url": "https://www.covers.com/soccer/premier-league-moneyline-picks-matchweek-13-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAMBGAME-26DEC01WAKELSU-LSU:yes",
+   "league": "NCAAB",
+   "game": "Wake Forest Demon Deacons @ LSU Tigers",
+   "start": "2026-12-02T02:00:00.000Z",
+   "mk": "ML",
+   "label": "LSU Tigers",
+   "ask": 83,
+   "cost": 83.9877,
+   "fair": 82.2,
+   "sharp": null,
+   "why": "CBS's Cameron Salerno lays -9 with 8-0 LSU, noting Donovan Dent is back to form, and Dimers' model makes LSU an 83% winner (projected 81-70). No top-trader money either way.",
+   "sources": [
+    {
+     "name": "CBS Sports / Cameron Salerno (LSU -9)",
+     "url": "https://www.cbssports.com/college-basketball/news/2026-sec-acc-challenge-picks-schedule-predictions-duke-florida-arkansas-unc-tuesday/"
+    },
+    {
+     "name": "Dimers model (LSU)",
+     "url": "https://www.dimers.com/cbb/predictions/2026_31_lsu_wake"
     }
    ]
   }
