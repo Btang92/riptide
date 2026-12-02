@@ -1,93 +1,118 @@
 {
- "at": "2026-12-01T12:55:23Z",
- "date": "2026-12-01",
+ "at": "2026-12-02T12:53:55Z",
+ "date": "2026-12-02",
  "picks": [
   {
-   "sym": "CBRS",
-   "gap": 21.65,
-   "price": 121.11,
-   "catalyst": "Gap up: multi-year AI inference partnership with Nvidia",
-   "why": "Cerebras is up about 20% pre-market after announcing a multi-year deal to pair its chips with Nvidia's systems for AI inference; a partnership with the biggest name in AI chips is real news, but no dollar amount was given and a 20% gap can swing hard, so wait for the first pullback and keep size small.",
+   "sym": "GTLB",
+   "gap": 25.0,
+   "price": null,
+   "catalyst": "Gap up: earnings beat + raised full-year guidance",
+   "why": "GitLab is up about 25% pre-market after its quarter beat on both sales ($293.6M vs about $282M expected) and profit ($0.24 vs $0.20 a share), new recurring business grew 56%, and it raised its full-year outlook; a clean beat-and-raise is the classic strong gap, but after a 25% jump wait for the first pullback to hold before buying.",
    "quality": "strong",
    "sources": [
     {
-     "name": "Cerebras press release (Dec 1)",
-     "url": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-accelerate-agentic-inference"
+     "name": "OnInvest (U.S. market overview, Dec 2)",
+     "url": "https://en.oninvest.com/article/morning-in-new-york-the-ai-sector-s-rally-is-set-to-pause"
     },
     {
-     "name": "Stocktwits (CBRS jumps on Nvidia deal, Dec 1)",
-     "url": "https://stocktwits.com/news-articles/markets/equity/cbrs-stock-jumps-on-nvidia-deal-chipmaker-also-unveils-space-x-space-computer-at-gtc-washington/cNP6a3DR9oS"
-    },
-    {
-     "name": "TradingKey (US pre-market, Dec 1)",
-     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262329466-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-mrvl-spcx-gtc-tradingkey"
+     "name": "Longbridge / Zhitong (US stock market preview, Dec 2)",
+     "url": "https://longbridge.com/en/news/307485406"
     }
    ]
   },
   {
-   "sym": "NVDA",
-   "gap": 4.68,
-   "price": 159.69,
-   "catalyst": "Gap up: rebound plus Cerebras partnership; CEO testifies to House committee today",
-   "why": "Nvidia is up about 4-5% pre-market as AI chip stocks keep bouncing and it announced a partnership with Cerebras; it is very easy to trade (huge volume), but CEO Jensen Huang's closed-door House hearing today can bring surprise headlines, so use a stop.",
-   "quality": "ok",
-   "sources": [
-    {
-     "name": "TradingKey (US pre-market, Dec 1)",
-     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262329466-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-mrvl-spcx-gtc-tradingkey"
-    },
-    {
-     "name": "Yahoo Finance live (Dec 1)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
-    }
-   ]
-  },
-  {
-   "sym": "BE",
-   "gap": 9.0,
-   "price": 210.73,
-   "catalyst": "Gap up (day 2): SpaceX permit filing lists ~4.3 GW of Bloom fuel cells",
-   "why": "Bloom Energy is up again pre-market after an 18% jump Monday, because a SpaceX permit filing in Texas lists about 4.3 gigawatts of Bloom fuel cells for an AI data center; note it is a permit filing, not a signed contract, so after two big days the move can fade fast if no deal is confirmed.",
-   "quality": "ok",
-   "sources": [
-    {
-     "name": "TradingKey (US pre-market, Dec 1)",
-     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262329466-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-mrvl-spcx-gtc-tradingkey"
-    },
-    {
-     "name": "Financial News (Bloom/SpaceX claim explained, Dec 1)",
-     "url": "https://www.financial-news.co.uk/bloom-energy-soars-18-as-spacex-bloom-energy-deal-claim-unravels/"
-    }
-   ]
-  },
-  {
-   "sym": "SNDK",
-   "gap": 6.0,
+   "sym": "ARGX",
+   "gap": 15.0,
    "price": null,
-   "catalyst": "Gap up: memory-chip rally continues on HBM demand forecast",
-   "why": "SanDisk is up about 6% pre-market for a third strong day as memory stocks rally on a KB Securities forecast that memory makers will shift much more capacity to AI memory (HBM) in 2027; this is sector momentum, not company news, so check the live price and expect big swings.",
+   "catalyst": "Gap up: positive Phase 3 trial (empasiprubart in MMN)",
+   "why": "argenx is up roughly 8-15% early after its drug empasiprubart met the main goal of a large Phase 3 trial in a rare nerve disease (multifocal motor neuropathy), matching or beating the standard IV treatment; a trial win adds real future sales, but this is a ~$1,000 stock, so trade very few shares and use a stop.",
+   "quality": "strong",
+   "sources": [
+    {
+     "name": "RTTNews (argenx Phase 3 results, Dec 2)",
+     "url": "https://www.rttnews.com/3719709/argenx-s-argx-empasiprubart-shows-non-inferiority-to-ivig-in-phase-3-mmn-trial-shares-rise.aspx"
+    },
+    {
+     "name": "Longbridge / Zhitong (US stock market preview, Dec 2)",
+     "url": "https://longbridge.com/en/news/307485406"
+    }
+   ]
+  },
+  {
+   "sym": "CRDO",
+   "gap": -11.0,
+   "price": 104.0,
+   "catalyst": "Gap down: beat on sales/profit but gross-margin guidance below estimates",
+   "why": "Credo is down about 11-12% (around $104 after hours) even though sales doubled to $540M and beat estimates, because next quarter's profit margin forecast (65-67%) came in under the 67.5% analysts wanted; the business is growing fast, so this kind of 'good news, picky reaction' drop can bounce, but only buy if it starts reclaiming levels after the open.",
    "quality": "ok",
    "sources": [
     {
-     "name": "TradingKey (US pre-market, Dec 1)",
-     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262329466-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-ant-mrvl-spcx-gtc-tradingkey"
+     "name": "Longbridge / Zhitong (US stock market preview, Dec 2)",
+     "url": "https://longbridge.com/en/news/307485406"
+    },
+    {
+     "name": "Longbridge / Wallstreetcn (Credo Q2, Dec 1)",
+     "url": "https://longbridge.com/en/news/307404806"
+    },
+    {
+     "name": "GuruFocus (Credo after-hours, Dec 1)",
+     "url": "https://www.gurufocus.com/news/9233448/credo-technology-crdo-shares-slide-afterhours-on-cautious-q3-revenue-outlook"
+    },
+    {
+     "name": "OnInvest (U.S. market overview, Dec 2)",
+     "url": "https://en.oninvest.com/article/morning-in-new-york-the-ai-sector-s-rally-is-set-to-pause"
+    }
+   ]
+  },
+  {
+   "sym": "MDB",
+   "gap": -10.0,
+   "price": null,
+   "catalyst": "Gap down: beat and raised guidance, but growth slowed",
+   "why": "MongoDB is down about 9-11% pre-market even though it beat estimates and raised its full-year outlook, because sales growth slowed from 30% to 24% and fewer new customers signed up; the company is healthy, so the drop is about mood, and it can either keep sliding or bounce, so let the first 15 minutes show direction.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "OnInvest (U.S. market overview, Dec 2)",
+     "url": "https://en.oninvest.com/article/morning-in-new-york-the-ai-sector-s-rally-is-set-to-pause"
+    },
+    {
+     "name": "Longbridge / Zhitong (US stock market preview, Dec 2)",
+     "url": "https://longbridge.com/en/news/307485406"
+    }
+   ]
+  },
+  {
+   "sym": "MRVL",
+   "gap": -7.0,
+   "price": null,
+   "catalyst": "Gap down: solid quarter, worries over big Lumentum acquisition",
+   "why": "Marvell is down about 7% pre-market even though sales grew 52% and next-quarter guidance ($3.9B) beat estimates, because investors worry about regulators and new shares tied to its huge Lumentum purchase; it trades very heavily so it's easy to get in and out, but the deal worries may keep a lid on any bounce.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "OnInvest (U.S. market overview, Dec 2)",
+     "url": "https://en.oninvest.com/article/morning-in-new-york-the-ai-sector-s-rally-is-set-to-pause"
+    },
+    {
+     "name": "Longbridge / Zhitong (US stock market preview, Dec 2)",
+     "url": "https://longbridge.com/en/news/307485406"
     }
    ]
   }
  ],
  "avoid": [
   {
-   "sym": "MRVL",
-   "why": "Up ~4% ($151.21) only ahead of earnings after today's close; the report is a coin flip \u2014 if you trade it, be out before 4 PM"
+   "sym": "OKTA",
+   "why": "Down about 6-9% on a soft profit forecast; the two sources disagree on the size of the drop and the news is mild, so it's a weaker setup than the names above"
   },
   {
-   "sym": "CM",
-   "why": "Shows +20% on a pre-market list but no news found to explain it; could be a data glitch \u2014 don't trade unexplained gaps"
+   "sym": "NVDA",
+   "why": "Only about -2% pre-market on headlines from the CEO's closed-door congressional testimony; small move, surprise-headline risk"
   },
   {
-   "sym": "PCVX",
-   "why": "Vaxcyte shows +20% on a pre-market list but no Dec 1 news found to confirm why; skip until the reason is clear"
+   "sym": "M",
+   "why": "Macy's only about -2% pre-market on mixed earnings (sales down slightly, outlook nudged up); not enough of a gap to trade"
   }
- ],
- "note": "Also moving (not picks, reason not confirmed in an article read today): crypto stocks Strategy MSTR +8.6% ($86.36), Robinhood HOOD +7.0% ($74.18), Coinbase COIN +6.8% ($110.94) per TipRanks' Dec 1 pre-market list; Reuters also reports HOOD/MSTR/COIN up. GSK was cut to Underperform by Bank of America (headline only; move not confirmed). Futures up (Nasdaq ~+0.8-1%) as the AI/chip rebound continues; Broadcom and AMD up ~1-2%. Data today: ISM manufacturing and JOLTS job openings. CNBC, Benzinga and Investing.com mover pages could not be read, so the list may miss names."
+ ]
 }

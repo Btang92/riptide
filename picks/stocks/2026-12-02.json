@@ -1,0 +1,118 @@
+{
+ "at": "2026-12-02T12:53:55Z",
+ "date": "2026-12-02",
+ "picks": [
+  {
+   "sym": "GTLB",
+   "gap": 25.0,
+   "price": null,
+   "catalyst": "Gap up: earnings beat + raised full-year guidance",
+   "why": "GitLab is up about 25% pre-market after its quarter beat on both sales ($293.6M vs about $282M expected) and profit ($0.24 vs $0.20 a share), new recurring business grew 56%, and it raised its full-year outlook; a clean beat-and-raise is the classic strong gap, but after a 25% jump wait for the first pullback to hold before buying.",
+   "quality": "strong",
+   "sources": [
+    {
+     "name": "OnInvest (U.S. market overview, Dec 2)",
+     "url": "https://en.oninvest.com/article/morning-in-new-york-the-ai-sector-s-rally-is-set-to-pause"
+    },
+    {
+     "name": "Longbridge / Zhitong (US stock market preview, Dec 2)",
+     "url": "https://longbridge.com/en/news/307485406"
+    }
+   ]
+  },
+  {
+   "sym": "ARGX",
+   "gap": 15.0,
+   "price": null,
+   "catalyst": "Gap up: positive Phase 3 trial (empasiprubart in MMN)",
+   "why": "argenx is up roughly 8-15% early after its drug empasiprubart met the main goal of a large Phase 3 trial in a rare nerve disease (multifocal motor neuropathy), matching or beating the standard IV treatment; a trial win adds real future sales, but this is a ~$1,000 stock, so trade very few shares and use a stop.",
+   "quality": "strong",
+   "sources": [
+    {
+     "name": "RTTNews (argenx Phase 3 results, Dec 2)",
+     "url": "https://www.rttnews.com/3719709/argenx-s-argx-empasiprubart-shows-non-inferiority-to-ivig-in-phase-3-mmn-trial-shares-rise.aspx"
+    },
+    {
+     "name": "Longbridge / Zhitong (US stock market preview, Dec 2)",
+     "url": "https://longbridge.com/en/news/307485406"
+    }
+   ]
+  },
+  {
+   "sym": "CRDO",
+   "gap": -11.0,
+   "price": 104.0,
+   "catalyst": "Gap down: beat on sales/profit but gross-margin guidance below estimates",
+   "why": "Credo is down about 11-12% (around $104 after hours) even though sales doubled to $540M and beat estimates, because next quarter's profit margin forecast (65-67%) came in under the 67.5% analysts wanted; the business is growing fast, so this kind of 'good news, picky reaction' drop can bounce, but only buy if it starts reclaiming levels after the open.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Longbridge / Zhitong (US stock market preview, Dec 2)",
+     "url": "https://longbridge.com/en/news/307485406"
+    },
+    {
+     "name": "Longbridge / Wallstreetcn (Credo Q2, Dec 1)",
+     "url": "https://longbridge.com/en/news/307404806"
+    },
+    {
+     "name": "GuruFocus (Credo after-hours, Dec 1)",
+     "url": "https://www.gurufocus.com/news/9233448/credo-technology-crdo-shares-slide-afterhours-on-cautious-q3-revenue-outlook"
+    },
+    {
+     "name": "OnInvest (U.S. market overview, Dec 2)",
+     "url": "https://en.oninvest.com/article/morning-in-new-york-the-ai-sector-s-rally-is-set-to-pause"
+    }
+   ]
+  },
+  {
+   "sym": "MDB",
+   "gap": -10.0,
+   "price": null,
+   "catalyst": "Gap down: beat and raised guidance, but growth slowed",
+   "why": "MongoDB is down about 9-11% pre-market even though it beat estimates and raised its full-year outlook, because sales growth slowed from 30% to 24% and fewer new customers signed up; the company is healthy, so the drop is about mood, and it can either keep sliding or bounce, so let the first 15 minutes show direction.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "OnInvest (U.S. market overview, Dec 2)",
+     "url": "https://en.oninvest.com/article/morning-in-new-york-the-ai-sector-s-rally-is-set-to-pause"
+    },
+    {
+     "name": "Longbridge / Zhitong (US stock market preview, Dec 2)",
+     "url": "https://longbridge.com/en/news/307485406"
+    }
+   ]
+  },
+  {
+   "sym": "MRVL",
+   "gap": -7.0,
+   "price": null,
+   "catalyst": "Gap down: solid quarter, worries over big Lumentum acquisition",
+   "why": "Marvell is down about 7% pre-market even though sales grew 52% and next-quarter guidance ($3.9B) beat estimates, because investors worry about regulators and new shares tied to its huge Lumentum purchase; it trades very heavily so it's easy to get in and out, but the deal worries may keep a lid on any bounce.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "OnInvest (U.S. market overview, Dec 2)",
+     "url": "https://en.oninvest.com/article/morning-in-new-york-the-ai-sector-s-rally-is-set-to-pause"
+    },
+    {
+     "name": "Longbridge / Zhitong (US stock market preview, Dec 2)",
+     "url": "https://longbridge.com/en/news/307485406"
+    }
+   ]
+  }
+ ],
+ "avoid": [
+  {
+   "sym": "OKTA",
+   "why": "Down about 6-9% on a soft profit forecast; the two sources disagree on the size of the drop and the news is mild, so it's a weaker setup than the names above"
+  },
+  {
+   "sym": "NVDA",
+   "why": "Only about -2% pre-market on headlines from the CEO's closed-door congressional testimony; small move, surprise-headline risk"
+  },
+  {
+   "sym": "M",
+   "why": "Macy's only about -2% pre-market on mixed earnings (sales down slightly, outlook nudged up); not enough of a gap to trade"
+  }
+ ]
+}
