@@ -11,7 +11,8 @@
    "line": -3,
    "source": "Yahoo Sports / Matt Russell",
    "url": "https://sports.yahoo.com/nfl/betting/article/panthers-bucs-monday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-175549432.html",
-   "note": "Bucs have better OL and elite defense; line overrates Carolina, which got run over in first meeting"
+   "note": "Bucs have better OL and elite defense; line overrates Carolina, which got run over in first meeting",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -25,7 +26,8 @@
    "stat": "receiving yards",
    "source": "Yahoo Sports / Matt Russell",
    "url": "https://sports.yahoo.com/nfl/betting/article/panthers-bucs-monday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-175549432.html",
-   "note": "TB allows big yardage to TEs; Tremble has five 17+ yard catches"
+   "note": "TB allows big yardage to TEs; Tremble has five 17+ yard catches",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -39,7 +41,8 @@
    "stat": "interceptions",
    "source": "Yahoo Sports / Matt Russell",
    "url": "https://sports.yahoo.com/nfl/betting/article/panthers-bucs-monday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-175549432.html",
-   "note": "Young has thrown a pick in 6 of 10 games; Bucs lead NFL in takeaways per game"
+   "note": "Young has thrown a pick in 6 of 10 games; Bucs lead NFL in takeaways per game",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -53,7 +56,8 @@
    "stat": "receptions",
    "source": "Yahoo Sports / Matt Russell",
    "url": "https://sports.yahoo.com/nfl/betting/article/panthers-bucs-monday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-175549432.html",
-   "note": "Seven targets, five catches on just 20 snaps last week"
+   "note": "Seven targets, five catches on just 20 snaps last week",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -67,7 +71,8 @@
    "stat": "anytime TD",
    "source": "Yahoo Sports / Matt Russell",
    "url": "https://sports.yahoo.com/nfl/betting/article/panthers-bucs-monday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-175549432.html",
-   "note": "Five red-zone targets in last four games, also used on carries (+285)"
+   "note": "Five red-zone targets in last four games, also used on carries (+285)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -81,7 +86,8 @@
    "stat": "anytime TD",
    "source": "Yahoo Sports / Matt Russell",
    "url": "https://sports.yahoo.com/nfl/betting/article/panthers-bucs-monday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-175549432.html",
-   "note": "Has scored in every game since Week 8 (-125)"
+   "note": "Has scored in every game since Week 8 (-125)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -95,7 +101,8 @@
    "stat": "anytime TD",
    "source": "Yahoo Sports / Matt Russell",
    "url": "https://sports.yahoo.com/nfl/betting/article/panthers-bucs-monday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-175549432.html",
-   "note": "Two TDs last week, three scores on 16 catches (+350)"
+   "note": "Two TDs last week, three scores on 16 catches (+350)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -107,7 +114,8 @@
    "line": -3.5,
    "source": "Pickswise / Chris Farley",
    "url": "https://www.pickswise.com/nfl/news/panthers-vs-buccaneers-predictions-picks-odds-betting-guide/",
-   "note": "Desperate 3-7 Bucs at home with the better defense; beat CAR 43-13 in Week 7"
+   "note": "Desperate 3-7 Bucs at home with the better defense; beat CAR 43-13 in Week 7",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -119,7 +127,8 @@
    "side": "over",
    "source": "Pickswise / Chris Farley",
    "url": "https://www.pickswise.com/nfl/news/panthers-vs-buccaneers-predictions-picks-odds-betting-guide/",
-   "note": "Expects back-and-forth game in the 40s; calls low total surprising"
+   "note": "Expects back-and-forth game in the 40s; calls low total surprising",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -133,7 +142,8 @@
    "stat": "passing TDs",
    "source": "Pickswise / Bobby Stanley",
    "url": "https://www.pickswise.com/nfl/news/panthers-vs-buccaneers-predictions-picks-odds-betting-guide/",
-   "note": "Carolina ranks last in red-zone TD rate allowed; Mayfield better passer than QBs who fell short (+125)"
+   "note": "Carolina ranks last in red-zone TD rate allowed; Mayfield better passer than QBs who fell short (+125)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -147,7 +157,8 @@
    "stat": "longest rush",
    "source": "Pickswise / Bobby Stanley",
    "url": "https://www.pickswise.com/nfl/games/tampa-bay-buccaneers-carolina-panthers-nfl-2026-11-30-2015/picks/",
-   "note": "Bucs 3rd in opp rush yds/game, no 100-yd rusher allowed, only five 20+ yd rushes allowed"
+   "note": "Bucs 3rd in opp rush yds/game, no 100-yd rusher allowed, only five 20+ yd rushes allowed",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -161,7 +172,8 @@
    "stat": "anytime TD",
    "source": "Pickswise / Justin Martin",
    "url": "https://www.pickswise.com/nfl/news/panthers-vs-buccaneers-predictions-picks-odds-betting-guide/",
-   "note": "Ran most routes for TB last week; Mayfield's steady target (+390/+420)"
+   "note": "Ran most routes for TB last week; Mayfield's steady target (+390/+420)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -175,7 +187,8 @@
    "stat": "anytime TD",
    "source": "Pickswise / Justin Martin",
    "url": "https://www.pickswise.com/nfl/games/tampa-bay-buccaneers-carolina-panthers-nfl-2026-11-30-2015/picks/",
-   "note": "Most routes of any TE last week; expects TB passing game to break out at home (+370)"
+   "note": "Most routes of any TE last week; expects TB passing game to break out at home (+370)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -187,7 +200,8 @@
    "line": -2.5,
    "source": "Covers / Josh Inglis",
    "url": "https://www.covers.com/nfl/panthers-vs-buccaneers-prediction-picks-nov-30-2026",
-   "note": "TB runs more than anyone and CAR front is missing linebackers (also says playable at -3)"
+   "note": "TB runs more than anyone and CAR front is missing linebackers (also says playable at -3)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -201,7 +215,8 @@
    "stat": "rushing yards",
    "source": "Covers / Josh Inglis",
    "url": "https://www.covers.com/nfl/panthers-vs-buccaneers-prediction-picks-nov-30-2026",
-   "note": "~75% carry share, league-high rush rate; CAR allowed 258 rush yds in first meeting"
+   "note": "~75% carry share, league-high rush rate; CAR allowed 258 rush yds in first meeting",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -215,7 +230,8 @@
    "stat": "anytime TD",
    "source": "Covers / Josh Inglis",
    "url": "https://www.covers.com/nfl/panthers-vs-buccaneers-anytime-touchdown-picks-week-12-2026",
-   "note": "Clear focal back: 34 red-zone carries and nine TDs"
+   "note": "Clear focal back: 34 red-zone carries and nine TDs",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -229,7 +245,8 @@
    "stat": "anytime TD",
    "source": "Covers / Josh Inglis",
    "url": "https://www.covers.com/nfl/panthers-vs-buccaneers-anytime-touchdown-picks-week-12-2026",
-   "note": "Passed Tez Johnson on depth chart, led TB in targets/catches/yards last week"
+   "note": "Passed Tez Johnson on depth chart, led TB in targets/catches/yards last week",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -241,7 +258,8 @@
    "line": -2.5,
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/panthers-vs-buccaneers-prediction-picks-odds-early-leans-week-12-2026",
-   "note": "TB top-3 defense by EPA/DVOA, NFL-leading rush offense; rushed for 258 in first meeting"
+   "note": "TB top-3 defense by EPA/DVOA, NFL-leading rush offense; rushed for 258 in first meeting",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -253,7 +271,8 @@
    "side": "over",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/panthers-vs-buccaneers-prediction-picks-odds-early-leans-week-12-2026",
-   "note": "CAR defense struggling (75% red-zone TD rate allowed) and CAR offense explosive and up-tempo"
+   "note": "CAR defense struggling (75% red-zone TD rate allowed) and CAR offense explosive and up-tempo",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -267,7 +286,8 @@
    "stat": "receiving yards",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/panthers-vs-buccaneers-props-best-bets-week-12-2026",
-   "note": "TB is zone-heavy with thin secondary; McMillan is CAR's top zone-beater (listed as 55+ yds)"
+   "note": "TB is zone-heavy with thin secondary; McMillan is CAR's top zone-beater (listed as 55+ yds)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -281,7 +301,8 @@
    "stat": "longest rush",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/panthers-vs-buccaneers-props-best-bets-week-12-2026",
-   "note": "CAR allows explosive runs; Irving has seven 20+ yard runs"
+   "note": "CAR allows explosive runs; Irving has seven 20+ yard runs",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -295,7 +316,8 @@
    "stat": "receptions",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/panthers-vs-buccaneers-props-best-bets-week-12-2026",
-   "note": "3+ targets in 6 of 10 games; quick outlet for Young under pressure (listed as 3+ receptions)"
+   "note": "3+ targets in 6 of 10 games; quick outlet for Young under pressure (listed as 3+ receptions)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -307,7 +329,8 @@
    "line": -3.5,
    "source": "ESPN Betting (unbylined betting outlook)",
    "url": "https://www.espn.com/espn/betting/story/_/id/50453286/nfl-week-12-odds-panthers-buccaneers-betting-preview-props",
-   "note": "Panthers' close-game record and Bucs winning by 8+ at home support a cover"
+   "note": "Panthers' close-game record and Bucs winning by 8+ at home support a cover",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -321,7 +344,8 @@
    "stat": "passing yards",
    "source": "ESPN / Pamela Maldonado",
    "url": "https://www.espn.com/espn/betting/story/_/id/50453286/nfl-week-12-odds-panthers-buccaneers-betting-preview-props",
-   "note": "TB will lean on the run; CAR limits big plays and yards per attempt"
+   "note": "TB will lean on the run; CAR limits big plays and yards per attempt",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -335,7 +359,8 @@
    "stat": "receiving yards",
    "source": "ESPN / Liz Loza",
    "url": "https://www.espn.com/espn/betting/story/_/id/50453286/nfl-week-12-odds-panthers-buccaneers-betting-preview-props",
-   "note": "Frequent target, topped 24 yds in 3 of 5 recent games; TB allows yards to TEs"
+   "note": "Frequent target, topped 24 yds in 3 of 5 recent games; TB allows yards to TEs",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -347,7 +372,8 @@
    "line": -3,
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/panthers-vs-buccaneers-predictions-week-12-monday-night-football-odds-picks-and-player-props/",
-   "note": "Bucs health edge and a secondary rated second-best vs the pass"
+   "note": "Bucs health edge and a secondary rated second-best vs the pass",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -361,7 +387,8 @@
    "stat": "passing TDs",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/panthers-vs-buccaneers-predictions-week-12-monday-night-football-odds-picks-and-player-props/",
-   "note": "Expects CAR to sell out vs Irving, opening passing lanes (+108)"
+   "note": "Expects CAR to sell out vs Irving, opening passing lanes (+108)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -375,7 +402,8 @@
    "stat": "interceptions",
    "source": "SportsBettingDime / Eric Rosales",
    "url": "https://www.sportsbettingdime.com/news/nfl/panthers-vs-buccaneers-touchdown-picks-player-props-mnf/",
-   "note": "INT in 4 of last 5 games; TB forces turnovers"
+   "note": "INT in 4 of last 5 games; TB forces turnovers",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -389,7 +417,8 @@
    "stat": "rushing attempts",
    "source": "SportsBettingDime / Eric Rosales",
    "url": "https://www.sportsbettingdime.com/news/nfl/panthers-vs-buccaneers-touchdown-picks-player-props-mnf/",
-   "note": "Exceeded this in 5 of last 6 games; CAR run D leaks yards"
+   "note": "Exceeded this in 5 of last 6 games; CAR run D leaks yards",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -403,7 +432,8 @@
    "stat": "rushing yards",
    "source": "SportsBettingDime / Eric Rosales",
    "url": "https://www.sportsbettingdime.com/news/nfl/panthers-vs-buccaneers-touchdown-picks-player-props-mnf/",
-   "note": "Under 64.5 in 7 straight vs top-10 run defenses"
+   "note": "Under 64.5 in 7 straight vs top-10 run defenses",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -417,7 +447,8 @@
    "stat": "anytime TD",
    "source": "SportsBettingDime / Eric Rosales",
    "url": "https://www.sportsbettingdime.com/news/nfl/panthers-vs-buccaneers-touchdown-picks-player-props-mnf/",
-   "note": "Primary goal-line back vs a CAR rush D that yields red-zone chances"
+   "note": "Primary goal-line back vs a CAR rush D that yields red-zone chances",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -429,7 +460,8 @@
    "line": -3,
    "source": "CBS Sports / Will Brinson",
    "url": "https://www.cbssports.com/betting/news/panthers-vs-buccaneers-odds-nfl-week-12-picks-player-props-experts-best-bets-for-monday-night-football/",
-   "note": "Panthers' two-game streak fragile; TB defense and run game control the game"
+   "note": "Panthers' two-game streak fragile; TB defense and run game control the game",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -443,7 +475,8 @@
    "stat": "receiving yards",
    "source": "CBS Sports / Will Brinson",
    "url": "https://www.cbssports.com/betting/news/panthers-vs-buccaneers-odds-nfl-week-12-picks-player-props-experts-best-bets-for-monday-night-football/",
-   "note": "Young likely to check down; cleared in 3 of last 4"
+   "note": "Young likely to check down; cleared in 3 of last 4",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -457,7 +490,8 @@
    "stat": "receptions",
    "source": "CBS Sports / Will Brinson",
    "url": "https://www.cbssports.com/betting/news/panthers-vs-buccaneers-odds-nfl-week-12-picks-player-props-experts-best-bets-for-monday-night-football/",
-   "note": "Only 5 catches on 7 targets over last 3 weeks; TB leaning on RBs and young WRs (+105)"
+   "note": "Only 5 catches on 7 targets over last 3 weeks; TB leaning on RBs and young WRs (+105)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -471,7 +505,8 @@
    "stat": "anytime TD",
    "source": "CBS Sports / Will Brinson",
    "url": "https://www.cbssports.com/betting/news/panthers-vs-buccaneers-odds-nfl-week-12-picks-player-props-experts-best-bets-for-monday-night-football/",
-   "note": "CAR's top weapon if Panthers forced to throw (+190)"
+   "note": "CAR's top weapon if Panthers forced to throw (+190)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -485,7 +520,8 @@
    "stat": "anytime TD",
    "source": "CBS Sports / Will Brinson",
    "url": "https://www.cbssports.com/betting/news/panthers-vs-buccaneers-odds-nfl-week-12-picks-player-props-experts-best-bets-for-monday-night-football/",
-   "note": "Multiple paths: goal-line carries, red-zone targets, garbage carries (+295)"
+   "note": "Multiple paths: goal-line carries, red-zone targets, garbage carries (+295)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -497,7 +533,8 @@
    "line": -3,
    "source": "CBS Sports / Ryan Wooden",
    "url": "https://www.cbssports.com/betting/news/buccaneers-vs-panthers-odds-prediction-betting-preview-start-time-monday-night-football-picks-best-bets/",
-   "note": "Bucs outscored CAR/ATL 59-13 in Weeks 7-8; defense leads NFL with 21 forced turnovers"
+   "note": "Bucs outscored CAR/ATL 59-13 in Weeks 7-8; defense leads NFL with 21 forced turnovers",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -511,7 +548,8 @@
    "stat": "rushing yards",
    "source": "CBS Sports / Ryan Wooden (citing SportsLine expert)",
    "url": "https://www.cbssports.com/betting/news/buccaneers-vs-panthers-odds-prediction-betting-preview-start-time-monday-night-football-picks-best-bets/",
-   "note": "Topped this in 3 of last 4; CAR run D vs TB OL"
+   "note": "Topped this in 3 of last 4; CAR run D vs TB OL",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -522,7 +560,8 @@
    "team": "Tampa Bay Buccaneers",
    "source": "CBS Sports / Jared Dubin",
    "url": "https://www.cbssports.com/nfl/news/buccaneers-panthers-how-to-watch-prediction-odds-spread-nfc-south/",
-   "note": "Predicts Bucs 20-16: Irving vs a run D that allowed 157 to BAL; doesn't trust CAR offense"
+   "note": "Predicts Bucs 20-16: Irving vs a run D that allowed 157 to BAL; doesn't trust CAR offense",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -536,7 +575,8 @@
    "stat": "first TD",
    "source": "CBS Sports / James Holliman",
    "url": "https://www.cbssports.com/prediction/news/panthers-vs-buccaneers-odds-first-touchdown-scorer-picks-nfl-week-12-predictions-for-monday-night-football/",
-   "note": "11 total TDs, scored in all but two games, two TDs in each of last two"
+   "note": "11 total TDs, scored in all but two games, two TDs in each of last two",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -550,7 +590,8 @@
    "stat": "first TD",
    "source": "CBS Sports / James Holliman",
    "url": "https://www.cbssports.com/prediction/news/panthers-vs-buccaneers-odds-first-touchdown-scorer-picks-nfl-week-12-predictions-for-monday-night-football/",
-   "note": "3 TDs on 16 catches; downfield threat in Evans-less WR room"
+   "note": "3 TDs on 16 catches; downfield threat in Evans-less WR room",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -561,7 +602,8 @@
    "team": "Tampa Bay Buccaneers",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/panthers-vs-buccaneers-score-prediction-for-nfl-week-12-bet-buccaneers-to-beat-panthers-on-monday-night-football-01m8cjwqhxq4",
-   "note": "Predicts Bucs 24-13; TB defense and run game control vs weak CAR"
+   "note": "Predicts Bucs 24-13; TB defense and run game control vs weak CAR",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -573,7 +615,8 @@
    "line": -3,
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/panthers-vs-buccaneers-score-prediction-for-nfl-week-12-bet-buccaneers-to-beat-panthers-on-monday-night-football-01m8cjwqhxq4",
-   "note": "Bucs defense one of best in league; run game dominant; won first meeting 43-13"
+   "note": "Bucs defense one of best in league; run game dominant; won first meeting 43-13",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -585,7 +628,8 @@
    "side": "under",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/panthers-vs-buccaneers-score-prediction-for-nfl-week-12-bet-buccaneers-to-beat-panthers-on-monday-night-football-01m8cjwqhxq4",
-   "note": "Expects low-scoring game controlled by TB defense (24-13 projection)"
+   "note": "Expects low-scoring game controlled by TB defense (24-13 projection)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -599,7 +643,8 @@
    "stat": "anytime TD",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/best-nfl-picks-and-predictions-today-how-to-bet-panthers-vs-buccaneers-on-monday-night-football-in-nfl-week-12-2026",
-   "note": "TB has allowed 5 TDs and 648 yds to TEs; 17 targets in last 3 weeks (+350)"
+   "note": "TB has allowed 5 TDs and 648 yds to TEs; 17 targets in last 3 weeks (+350)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -613,7 +658,8 @@
    "stat": "rushing yards",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/panthers-vs-buccaneers-best-nfl-prop-bets-for-monday-night-football-in-week-12-fade-bryce-young-2026",
-   "note": "106 yds vs CAR in Week 7; 18+ carries in six straight; CAR last in rush TDs allowed"
+   "note": "106 yds vs CAR in Week 7; 18+ carries in six straight; CAR last in rush TDs allowed",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -627,7 +673,8 @@
    "stat": "interceptions",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/panthers-vs-buccaneers-best-nfl-prop-bets-for-monday-night-football-in-week-12-fade-bryce-young-2026",
-   "note": "INT in 4 of last 5; picked twice by TB in Week 7; TB leads NFL with 16 INTs"
+   "note": "INT in 4 of last 5; picked twice by TB in Week 7; TB leads NFL with 16 INTs",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -641,7 +688,8 @@
    "stat": "receptions",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/panthers-vs-buccaneers-best-nfl-prop-bets-for-monday-night-football-in-week-12-fade-bryce-young-2026",
-   "note": "5+ catches in 6 of 10 games, 33 targets over last four weeks"
+   "note": "5+ catches in 6 of 10 games, 33 targets over last four weeks",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -653,7 +701,8 @@
    "side": "under",
    "source": "Dimers / Mac Douglass",
    "url": "https://www.dimers.com/nfl/news/carolina-panthers-vs-tampa-bay-buccaneers-prediction-week-12-2026-ac",
-   "note": "Model rates Under at 52.1% vs 50% implied; projects TB 23-19"
+   "note": "Model rates Under at 52.1% vs 50% implied; projects TB 23-19",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -665,7 +714,8 @@
    "line": -2.5,
    "source": "Sportsbook Review / Liam Fox",
    "url": "https://www.sportsbookreview.com/picks/nfl/panthers-vs-buccaneers-prediction-odds-picks-week-12-2026/",
-   "note": "Bucs run more than anyone and control the clock vs CAR's 26th-ranked run D"
+   "note": "Bucs run more than anyone and control the clock vs CAR's 26th-ranked run D",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -677,7 +727,8 @@
    "side": "under",
    "source": "Sportsbook Review / Liam Fox",
    "url": "https://www.sportsbookreview.com/picks/nfl/panthers-vs-buccaneers-prediction-odds-picks-week-12-2026/",
-   "note": "Under 5-0 in Panthers road games; TB pass D limits CAR explosives; projects 20-17"
+   "note": "Under 5-0 in Panthers road games; TB pass D limits CAR explosives; projects 20-17",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -689,7 +740,8 @@
    "line": 3,
    "source": "FanDuel Research / Staff",
    "url": "https://www.fanduel.com/research/panthers-vs-buccaneers-props-today-nfl-picks-player-prop-bets-mnf",
-   "note": "Carolina 5-5 vs Tampa 3-7; takes the points at +3"
+   "note": "Carolina 5-5 vs Tampa 3-7; takes the points at +3",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -703,7 +755,8 @@
    "stat": "passing yards",
    "source": "FanDuel Research / Staff",
    "url": "https://www.fanduel.com/research/panthers-vs-buccaneers-props-today-nfl-picks-player-prop-bets-mnf",
-   "note": "265 yds/game, cleared 235.5 in 7 of 10 games"
+   "note": "265 yds/game, cleared 235.5 in 7 of 10 games",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -717,7 +770,8 @@
    "stat": "passing TDs",
    "source": "FanDuel Research / Staff",
    "url": "https://www.fanduel.com/research/panthers-vs-buccaneers-props-today-nfl-picks-player-prop-bets-mnf",
-   "note": "Only 5 pass TDs in 7 games; run-heavy script expected"
+   "note": "Only 5 pass TDs in 7 games; run-heavy script expected",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -728,7 +782,8 @@
    "team": "Tampa Bay Buccaneers",
    "source": "CBS Sports / Pete Prisco",
    "url": "https://sports.yahoo.com/nfl/articles/nfl-week-12-expert-picks-110003462.html",
-   "note": "Straight-up pick: Bucs 23-17"
+   "note": "Straight-up pick: Bucs 23-17",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -739,7 +794,8 @@
    "team": "Tampa Bay Buccaneers",
    "source": "CBS Sports / John Breech",
    "url": "https://sports.yahoo.com/nfl/articles/nfl-week-12-expert-picks-110003462.html",
-   "note": "Straight-up pick: Bucs 23-20"
+   "note": "Straight-up pick: Bucs 23-20",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -750,7 +806,8 @@
    "team": "Tampa Bay Buccaneers",
    "source": "Pro Football Talk / Mike Florio",
    "url": "https://www.buccaneers.com/news/week-twelve-expert-picks-panthers-buccaneers",
-   "note": "Straight-up pick: Bucs by a touchdown"
+   "note": "Straight-up pick: Bucs by a touchdown",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -761,7 +818,8 @@
    "team": "Carolina Panthers",
    "source": "Sporting News / Vinnie Iyer",
    "url": "https://www.buccaneers.com/news/week-twelve-expert-picks-panthers-buccaneers",
-   "note": "Straight-up pick: Panthers by four"
+   "note": "Straight-up pick: Panthers by four",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -772,7 +830,8 @@
    "team": "Tampa Bay Buccaneers",
    "source": "NFL.com / Gennaro Filice",
    "url": "https://www.buccaneers.com/news/week-twelve-expert-picks-panthers-buccaneers",
-   "note": "Straight-up pick: Buccaneers"
+   "note": "Straight-up pick: Buccaneers",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -783,7 +842,8 @@
    "team": "Carolina Panthers",
    "source": "Charlotte Observer / Alex Zietlow",
    "url": "https://sports.yahoo.com/nfl/articles/carolina-panthers-vs-bucs-prime-100000774.html",
-   "note": "Straight-up pick: Panthers 31-28"
+   "note": "Straight-up pick: Panthers 31-28",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -794,7 +854,8 @@
    "team": "Tampa Bay Buccaneers",
    "source": "Charlotte Observer / Scott Fowler",
    "url": "https://sports.yahoo.com/nfl/articles/carolina-panthers-vs-bucs-prime-100000774.html",
-   "note": "Straight-up pick: Bucs 24-20"
+   "note": "Straight-up pick: Bucs 24-20",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -805,7 +866,8 @@
    "team": "Carolina Panthers",
    "source": "Charlotte Observer / Langston Wertz",
    "url": "https://sports.yahoo.com/nfl/articles/carolina-panthers-vs-bucs-prime-100000774.html",
-   "note": "Straight-up pick: Panthers 30-24"
+   "note": "Straight-up pick: Panthers 30-24",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -816,7 +878,8 @@
    "team": "Tampa Bay Buccaneers",
    "source": "Charlotte Observer / Steve Wiseman",
    "url": "https://sports.yahoo.com/nfl/articles/carolina-panthers-vs-bucs-prime-100000774.html",
-   "note": "Straight-up pick: Bucs 23-17"
+   "note": "Straight-up pick: Bucs 23-17",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -827,7 +890,8 @@
    "team": "Draw",
    "source": "Sports Mole / Saikat Mandal",
    "url": "https://www.sportsmole.co.uk/football/coventry-city/preview/coventry-vs-ipswich-prediction-team-news-lineups_610158.html",
-   "note": "Predicts 1-1: both near the drop zone and inconsistent; draw fair result"
+   "note": "Predicts 1-1: both near the drop zone and inconsistent; draw fair result",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -838,7 +902,8 @@
    "team": "Draw",
    "source": "Covers / Jason Ence",
    "url": "https://www.covers.com/soccer/coventry-city-vs-ipswich-town-prediction-picks-dec-1-2026",
-   "note": "Top pick Draw: Coventry thin at striker/CB; Ipswich take points from losing positions"
+   "note": "Top pick Draw: Coventry thin at striker/CB; Ipswich take points from losing positions",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -850,7 +915,8 @@
    "side": "over",
    "source": "Covers / Jason Ence",
    "url": "https://www.covers.com/soccer/coventry-city-vs-ipswich-town-prediction-picks-dec-1-2026",
-   "note": "Ipswich 8 of 12 PL games over 2.5; Coventry D conceding above xG; windy conditions"
+   "note": "Ipswich 8 of 12 PL games over 2.5; Coventry D conceding above xG; windy conditions",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -861,7 +927,8 @@
    "team": "Coventry City",
    "source": "Racing Post / James Milton",
    "url": "https://www.racingpost.com/sport/football-tips/premier-league/coventry-vs-ipswich-predictions-team-news-odds-betting-tips-bet-builder-azHef1T2R0YN/",
-   "note": "Best bet Coventry win & BTTS (3-1); Coventry strong at home, Ipswich conceded 15 in six away"
+   "note": "Best bet Coventry win & BTTS (3-1); Coventry strong at home, Ipswich conceded 15 in six away",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -875,7 +942,8 @@
    "side": "over",
    "source": "Racing Post / James Milton",
    "url": "https://www.racingpost.com/sport/football-tips/premier-league/coventry-vs-ipswich-predictions-team-news-odds-betting-tips-bet-builder-azHef1T2R0YN/",
-   "note": "Mfuni 7 attempts in last six league apps; threat from open play and set pieces (4-6)"
+   "note": "Mfuni 7 attempts in last six league apps; threat from open play and set pieces (4-6)",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -886,7 +954,8 @@
    "team": "Draw",
    "source": "101 Great Goals / Jon Fisher",
    "url": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-arsenal-manchester-city-both-win-chelsea-liverpool-more-misery-for-poch-united/",
-   "note": "Predicts 1-1: Ipswich winless in six, Coventry won last two home games"
+   "note": "Predicts 1-1: Ipswich winless in six, Coventry won last two home games",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1047,7 +1116,8 @@
    "line": 3.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/washington-wizards/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--30-november-2026_610188.html",
-   "note": "Charlotte poor at home, 3 of 10 wins at Spectrum Center"
+   "note": "Charlotte poor at home, 3 of 10 wins at Spectrum Center",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1059,7 +1129,8 @@
    "side": "under",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/washington-wizards/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--30-november-2026_610188.html",
-   "note": "Pistons missing ~41.6 ppg of production (Cunningham, Robinson, Duren etc. ruled out)"
+   "note": "Pistons missing ~41.6 ppg of production (Cunningham, Robinson, Duren etc. ruled out)",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1071,7 +1142,8 @@
    "side": "over",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/washington-wizards/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--30-november-2026_610188.html",
-   "note": "Brooklyn allow 52.6% shooting (28th), suits SGA"
+   "note": "Brooklyn allow 52.6% shooting (28th), suits SGA",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1083,7 +1155,8 @@
    "line": -6.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/washington-wizards/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--30-november-2026_610188.html",
-   "note": "Houston the stronger home side all season"
+   "note": "Houston the stronger home side all season",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1095,7 +1168,8 @@
    "line": 3.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/washington-wizards/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--30-november-2026_610188.html",
-   "note": "Siding with Dallas on home court vs Boston's road form"
+   "note": "Siding with Dallas on home court vs Boston's road form",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1107,7 +1181,8 @@
    "line": -12.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/washington-wizards/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--30-november-2026_610188.html",
-   "note": "Big number but venue splits support it"
+   "note": "Big number but venue splits support it",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1119,7 +1194,8 @@
    "line": -2.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/washington-wizards/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--30-november-2026_610188.html",
-   "note": "Sacramento 1-10 at Golden 1 Center"
+   "note": "Sacramento 1-10 at Golden 1 Center",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1131,7 +1207,8 @@
    "line": 1.5,
    "source": "Covers / Quinn Allen",
    "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-nov-30-2026",
-   "note": "Detroit missing key scorers (Cunningham, Robinson, Duren)"
+   "note": "Detroit missing key scorers (Cunningham, Robinson, Duren)",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1143,7 +1220,8 @@
    "line": 3.5,
    "source": "Covers / Quinn Allen",
    "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-nov-30-2026",
-   "note": "Charlotte lost 7 straight, struggles at home; Wizards already beat them (page lists line inconsistently: Hornets -2.5 heading / -3.5 table)"
+   "note": "Charlotte lost 7 straight, struggles at home; Wizards already beat them (page lists line inconsistently: Hornets -2.5 heading / -3.5 table)",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1155,7 +1233,8 @@
    "line": -8.5,
    "source": "Covers / Quinn Allen",
    "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-nov-30-2026",
-   "note": "Brooklyn weak at home and allows high opponent shooting"
+   "note": "Brooklyn weak at home and allows high opponent shooting",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1167,7 +1246,8 @@
    "line": 7.5,
    "source": "Covers / Quinn Allen",
    "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-nov-30-2026",
-   "note": "Expects LA to stay within eight, Reaves back in lineup"
+   "note": "Expects LA to stay within eight, Reaves back in lineup",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1179,7 +1259,8 @@
    "line": 3.5,
    "source": "Covers / Quinn Allen",
    "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-nov-30-2026",
-   "note": "Dallas on 5-game win streak, strong at home; Boston on B2B second night"
+   "note": "Dallas on 5-game win streak, strong at home; Boston on B2B second night",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1191,7 +1272,8 @@
    "line": -13.5,
    "source": "Covers / Quinn Allen",
    "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-nov-30-2026",
-   "note": "Spurs dominant on road, Bucks struggling badly at home"
+   "note": "Spurs dominant on road, Bucks struggling badly at home",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1203,7 +1285,8 @@
    "line": -2.5,
    "source": "Covers / Quinn Allen",
    "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-nov-30-2026",
-   "note": "New Orleans more recent promise and better net rating"
+   "note": "New Orleans more recent promise and better net rating",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1214,7 +1297,8 @@
    "team": "Washington Wizards",
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-nov-30-2026",
-   "note": "Coaching change boost, Davis likely plays; value at 40%"
+   "note": "Coaching change boost, Davis likely plays; value at 40%",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1225,7 +1309,8 @@
    "team": "Denver Nuggets",
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-nov-30-2026",
-   "note": "Doubts Detroit as favorite; Cunningham injury may be worse than market thinks"
+   "note": "Doubts Detroit as favorite; Cunningham injury may be worse than market thinks",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1236,7 +1321,8 @@
    "team": "Houston Rockets",
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-nov-30-2026",
-   "note": "Prices Houston at 73% vs 66% implied; Lakers on road B2B"
+   "note": "Prices Houston at 73% vs 66% implied; Lakers on road B2B",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1247,7 +1333,8 @@
    "team": "Brooklyn Nets",
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-nov-30-2026",
-   "note": "Thunder overpriced, missing too many key pieces"
+   "note": "Thunder overpriced, missing too many key pieces",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1258,7 +1345,8 @@
    "team": "San Antonio Spurs",
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-nov-30-2026",
-   "note": "Has Spurs at 91% vs 85% implied; watch B2B load management"
+   "note": "Has Spurs at 91% vs 85% implied; watch B2B load management",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1269,7 +1357,8 @@
    "team": "Dallas Mavericks",
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-nov-30-2026",
-   "note": "Prices Dallas at 46%; Boston may manage Tatum/George on B2B"
+   "note": "Prices Dallas at 46%; Boston may manage Tatum/George on B2B",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1280,7 +1369,8 @@
    "team": "Sacramento Kings",
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-nov-30-2026",
-   "note": "Sees ~50/50 game; Pelicans in tough travel spot"
+   "note": "Sees ~50/50 game; Pelicans in tough travel spot",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1292,7 +1382,8 @@
    "side": "over",
    "source": "CBS Sports / Daniel Kohn (SportsLine model)",
    "url": "https://www.cbssports.com/betting/news/nuggets-pistons-prediction-odds-time-2026-nba-picks-monday-november-30/",
-   "note": "Over hit in 6 of last 10 H2H; model projects 224 combined"
+   "note": "Over hit in 6 of last 10 H2H; model projects 224 combined",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1303,7 +1394,8 @@
    "team": "Houston Rockets",
    "source": "FanDuel Research / Data Skrive (numberFire)",
    "url": "https://www.fanduel.com/research/rockets-vs-lakers-prediction-nba-odds-spread-best-bets-for-11-30-2026",
-   "note": "numberFire gives Rockets 71% win probability; Houston 8-3 ATS at home"
+   "note": "numberFire gives Rockets 71% win probability; Houston 8-3 ATS at home",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1314,7 +1406,8 @@
    "team": "Boston Celtics",
    "source": "FanDuel Research / Data Skrive (numberFire)",
    "url": "https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026",
-   "note": "numberFire prediction: Celtics win (62.3%)"
+   "note": "numberFire prediction: Celtics win (62.3%)",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1326,7 +1419,8 @@
    "line": -7.5,
    "source": "FanDuel Research / FanDuel Staff",
    "url": "https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30",
-   "note": "Houston net rating +9.9 vs +6.4; Lakers on B2B second night"
+   "note": "Houston net rating +9.9 vs +6.4; Lakers on B2B second night",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1338,7 +1432,8 @@
    "line": -13.5,
    "source": "FanDuel Research / FanDuel Staff",
    "url": "https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30",
-   "note": "Spurs net rating +11.6 vs Bucks -10.4"
+   "note": "Spurs net rating +11.6 vs Bucks -10.4",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1350,7 +1445,8 @@
    "side": "under",
    "source": "FanDuel Research / FanDuel Staff",
    "url": "https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30",
-   "note": "Boston among slowest teams with elite defensive rating"
+   "note": "Boston among slowest teams with elite defensive rating",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1362,7 +1458,8 @@
    "side": "over",
    "source": "FanDuel Research / FanDuel Staff",
    "url": "https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30",
-   "note": "Both teams weak defensively and play at elevated tempo"
+   "note": "Both teams weak defensively and play at elevated tempo",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1390,7 +1487,8 @@
    "stat": "points",
    "source": "FanDuel Research",
    "url": "https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30",
-   "note": "Topped 20.5 points in only 3 of last 10"
+   "note": "Topped 20.5 points in only 3 of last 10",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1404,7 +1502,8 @@
    "stat": "threes",
    "source": "FanDuel Research",
    "url": "https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30",
-   "note": "3+ threes in 8 of past 10"
+   "note": "3+ threes in 8 of past 10",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1418,7 +1517,8 @@
    "stat": "assists",
    "source": "FanDuel Research",
    "url": "https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30",
-   "note": "6+ assists in 7 of last 10 in major creation role"
+   "note": "6+ assists in 7 of last 10 in major creation role",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1446,7 +1546,8 @@
    "stat": "points",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-11-30-2026-ac",
-   "note": "Model projects 12.2 pts (55.8%)"
+   "note": "Model projects 12.2 pts (55.8%)",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1460,7 +1561,8 @@
    "stat": "assists",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-11-30-2026-ac",
-   "note": "Model projects 4.0 assists; biggest edge on list (10.1%)"
+   "note": "Model projects 4.0 assists; biggest edge on list (10.1%)",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1474,7 +1576,8 @@
    "stat": "points",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-11-30-2026-ac",
-   "note": "Model projects 20.1 points"
+   "note": "Model projects 20.1 points",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1488,7 +1591,8 @@
    "stat": "rebounds",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-11-30-2026-ac",
-   "note": "Model projects 4.6 rebounds at +124"
+   "note": "Model projects 4.6 rebounds at +124",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1502,7 +1606,8 @@
    "stat": "threes",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-11-30-2026-ac",
-   "note": "Model projects 2.5 threes at +128 (6.3% edge)"
+   "note": "Model projects 2.5 threes at +128 (6.3% edge)",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1516,7 +1621,8 @@
    "stat": "rebounds",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-11-30-2026-ac",
-   "note": "Model projects 5.5 rebounds at +124"
+   "note": "Model projects 5.5 rebounds at +124",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1530,7 +1636,8 @@
    "stat": "rebounds",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-11-30-2026-ac",
-   "note": "Model projects 5.1 rebounds, priced 43c"
+   "note": "Model projects 5.1 rebounds, priced 43c",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1544,7 +1651,8 @@
    "stat": "points",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-11-30-2026-ac",
-   "note": "Model projects 23.4 points, priced 42c"
+   "note": "Model projects 23.4 points, priced 42c",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1555,7 +1663,8 @@
    "team": "Charlotte Hornets",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/nba/news/washington-wizards-vs-charlotte-hornets-prediction-11-30-2026-ac",
-   "note": "Model 62.5% vs 58.5% implied (5.1% edge); projects Hornets 109-105"
+   "note": "Model 62.5% vs 58.5% implied (5.1% edge); projects Hornets 109-105",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1569,7 +1678,8 @@
    "stat": "rebounds",
    "source": "SI Betting / Peter Dewey",
    "url": "https://www.si.com/betting/best-nba-prop-bets-today-predictions-for-nikola-jokic-brandon-miller-luka-doncic-and-more",
-   "note": "Detroit 28th in rebound %; Jokic has 12+ boards in six games"
+   "note": "Detroit 28th in rebound %; Jokic has 12+ boards in six games",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1583,7 +1693,8 @@
    "stat": "rebounds",
    "source": "SI Betting / Peter Dewey",
    "url": "https://www.si.com/betting/best-nba-prop-bets-today-predictions-for-nikola-jokic-brandon-miller-luka-doncic-and-more",
-   "note": "OKC frontcourt thin; Randle averages 6.0 reb in 33.4 min"
+   "note": "OKC frontcourt thin; Randle averages 6.0 reb in 33.4 min",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1597,7 +1708,8 @@
    "stat": "threes",
    "source": "SI Betting / Peter Dewey",
    "url": "https://www.si.com/betting/best-nba-prop-bets-today-predictions-for-nikola-jokic-brandon-miller-luka-doncic-and-more",
-   "note": "Averages 13.1 attempts and 4.7 made threes; line too low"
+   "note": "Averages 13.1 attempts and 4.7 made threes; line too low",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1611,7 +1723,8 @@
    "stat": "threes",
    "source": "SI Betting / Peter Dewey",
    "url": "https://www.si.com/betting/best-nba-prop-bets-today-predictions-for-nikola-jokic-brandon-miller-luka-doncic-and-more",
-   "note": "~9.9 3PA/game with Knueppel out; Wizards bottom-10 defense"
+   "note": "~9.9 3PA/game with Knueppel out; Wizards bottom-10 defense",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1623,7 +1736,8 @@
    "line": 3.5,
    "source": "SI Betting / Peter Dewey",
    "url": "https://www.si.com/betting/nba-best-bets-today-predictions-prop-bets-for-darius-acuff-jr-celtics-vs-mavericks-wizards",
-   "note": "Charlotte lost 7 straight, last in offensive rating; Wizards 5-5 ATS as road dogs"
+   "note": "Charlotte lost 7 straight, last in offensive rating; Wizards 5-5 ATS as road dogs",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1635,7 +1749,8 @@
    "line": 2.5,
    "source": "SI Betting / Peter Dewey",
    "url": "https://www.si.com/betting/nba-best-bets-today-predictions-prop-bets-for-darius-acuff-jr-celtics-vs-mavericks-wizards",
-   "note": "Boston dropped 6 of 7 on quick road turnaround; Dallas 11-4 with Kyrie, 7-2 at home"
+   "note": "Boston dropped 6 of 7 on quick road turnaround; Dallas 11-4 with Kyrie, 7-2 at home",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1649,7 +1764,8 @@
    "stat": "points",
    "source": "SI Betting / Peter Dewey",
    "url": "https://www.si.com/betting/nba-best-bets-today-predictions-prop-bets-for-darius-acuff-jr-celtics-vs-mavericks-wizards",
-   "note": "Averages 24.8 pts on 22.4 shots; New Orleans 26th in defensive rating"
+   "note": "Averages 24.8 pts on 22.4 shots; New Orleans 26th in defensive rating",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1661,7 +1777,8 @@
    "side": "over",
    "source": "Pickswise / Brandon Sachs",
    "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-november-30-picks-predictions/",
-   "note": "OKC allowed 113+ in six straight; Brooklyn 29th in defensive efficiency; both top-15 pace"
+   "note": "OKC allowed 113+ in six straight; Brooklyn 29th in defensive efficiency; both top-15 pace",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1673,7 +1790,8 @@
    "line": 3.5,
    "source": "Pickswise / Brandon Sachs",
    "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-november-30-picks-predictions/",
-   "note": "Dallas 5-game win streak, 7-2 home; Boston 1-4 ATS on B2B second night"
+   "note": "Dallas 5-game win streak, 7-2 home; Boston 1-4 ATS on B2B second night",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1687,7 +1805,8 @@
    "stat": "points+assists",
    "source": "Pickswise / Brandon Sachs",
    "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-november-30-picks-predictions/",
-   "note": "Cleared 22.5 P+A in 4 of Charlotte's 7 straight losses; Wizards 24th in defense"
+   "note": "Cleared 22.5 P+A in 4 of Charlotte's 7 straight losses; Wizards 24th in defense",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1699,7 +1818,8 @@
    "side": "under",
    "source": "WagerTalk",
    "url": "https://www.wagertalk.com/news/nba/nuggets-vs-pistons-predictions-picks-and-odds-november-30-2026/",
-   "note": "Both teams on B2B, Detroit slow pace, Denver 23.3% from three last game"
+   "note": "Both teams on B2B, Detroit slow pace, Denver 23.3% from three last game",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1711,7 +1831,8 @@
    "line": 2.5,
    "source": "WagerTalk",
    "url": "https://www.wagertalk.com/news/nba/nuggets-vs-pistons-predictions-picks-and-odds-november-30-2026/",
-   "note": "Detroit short-handed; Denver covered as dog in both meetings last season"
+   "note": "Detroit short-handed; Denver covered as dog in both meetings last season",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1722,7 +1843,8 @@
    "team": "Denver Nuggets",
    "source": "WagerTalk",
    "url": "https://www.wagertalk.com/news/nba/nuggets-vs-pistons-predictions-picks-and-odds-november-30-2026/",
-   "note": "Denver the more complete team behind Jokic and Murray"
+   "note": "Denver the more complete team behind Jokic and Murray",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1733,7 +1855,8 @@
    "team": "Nashville Predators",
    "source": "Dimers / Dimers Data",
    "url": "https://dimers.com/nhl/news/ottawa-senators-vs-nashville-predators-prediction-11-30-2026-ac",
-   "note": "Best value: model gives NSH 46.0% vs ~42.5% implied (+3.5% edge) even though model favors OTT"
+   "note": "Best value: model gives NSH 46.0% vs ~42.5% implied (+3.5% edge) even though model favors OTT",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1745,7 +1868,8 @@
    "line": 1.5,
    "source": "BetMGM / BetMGM Betting (model)",
    "url": "https://sports.betmgm.com/en/blog/nhl/senators-predators-prediction-odds-picks-nov-30-2026-jaa/",
-   "note": "Model ATS pick Predators +1.5 at 66.6% confidence; NSH 17-9 ATS this season"
+   "note": "Model ATS pick Predators +1.5 at 66.6% confidence; NSH 17-9 ATS this season",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1756,7 +1880,8 @@
    "team": "Nashville Predators",
    "source": "iHeartMedia (790 Louisville) / unbylined model preview",
    "url": "https://790louisville.iheart.com/content/2026-11-30-senators-vs-predators-prediction-picks-nov-30/",
-   "note": "Model projects Predators 4-2; NSH PK 1st (89.6%) vs OTT PP 32nd (11.9%)"
+   "note": "Model projects Predators 4-2; NSH PK 1st (89.6%) vs OTT PP 32nd (11.9%)",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1768,7 +1893,8 @@
    "side": "over",
    "source": "iHeartMedia (790 Louisville) / unbylined model preview",
    "url": "https://790louisville.iheart.com/content/2026-11-30-senators-vs-predators-prediction-picks-nov-30/",
-   "note": "Model projects 6.2 total goals"
+   "note": "Model projects 6.2 total goals",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1780,7 +1906,8 @@
    "line": 1.5,
    "source": "iHeartMedia (790 Louisville) / unbylined model preview",
    "url": "https://790louisville.iheart.com/content/2026-11-30-senators-vs-predators-prediction-picks-nov-30/",
-   "note": "Model puck line pick Predators +1.5; NSH 7-2-1 last 10"
+   "note": "Model puck line pick Predators +1.5; NSH 7-2-1 last 10",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1791,7 +1918,8 @@
    "team": "Nashville Predators",
    "source": "Covers / Jason Wilson",
    "url": "https://www.covers.com/picks/nhl",
-   "note": "Value at plus money on healthy home Predators vs Ottawa on 4th straight road game (+120)"
+   "note": "Value at plus money on healthy home Predators vs Ottawa on 4th straight road game (+120)",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1805,7 +1933,8 @@
    "stat": "assists",
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/picks/nhl",
-   "note": "Josi producing lately, one assist from 600 career; OTT on long road trip (+105)"
+   "note": "Josi producing lately, one assist from 600 career; OTT on long road trip (+105)",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1819,7 +1948,8 @@
    "stat": "goals",
    "source": "TheLines / Chris Kubala",
    "url": "https://thelines.com/nhl/player-props/best-nhl-player-props-anytime-goal-scorer-picks-for-nov-30",
-   "note": "Anytime goal +200: 6G 4A in last 10, six-game point streak"
+   "note": "Anytime goal +200: 6G 4A in last 10, six-game point streak",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1833,7 +1963,8 @@
    "stat": "goals",
    "source": "Bettors Insider",
    "url": "https://bettorsinsider.com/sports-betting/2026/11/30/nhl-goal-scorer-points-props-november-30/",
-   "note": "Anytime goal +200: 0.95 pts/gm, third-line role faces softer matchups"
+   "note": "Anytime goal +200: 0.95 pts/gm, third-line role faces softer matchups",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1859,7 +1990,8 @@
    "side": "under",
    "source": "Dimers / Dimers Data (Best Bets)",
    "url": "https://www.dimers.com/nhl/best-bets",
-   "note": "Model 55.3% on Under 6.5, 2.3% edge"
+   "note": "Model 55.3% on Under 6.5, 2.3% edge",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1871,7 +2003,8 @@
    "line": 1.5,
    "source": "BetMGM / BetMGM Betting (model)",
    "url": "https://sports.betmgm.com/en/blog/nhl/blue-jackets-penguins-prediction-odds-picks-nov-30-2026-jaa/",
-   "note": "Model ATS pick Blue Jackets +1.5 at 68.9% confidence"
+   "note": "Model ATS pick Blue Jackets +1.5 at 68.9% confidence",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1882,7 +2015,8 @@
    "team": "Pittsburgh Penguins",
    "source": "iHeartMedia (1390 The Gambler) / unbylined model preview",
    "url": "https://1390thegambler.iheart.com/content/2026-11-29-blue-jackets-vs-penguins-prediction-picks-nov-30/",
-   "note": "Model projects Penguins 4-3; CBJ 2-7-1 last 10 with 31 GA"
+   "note": "Model projects Penguins 4-3; CBJ 2-7-1 last 10 with 31 GA",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1894,7 +2028,8 @@
    "side": "under",
    "source": "iHeartMedia (1390 The Gambler) / unbylined model preview",
    "url": "https://1390thegambler.iheart.com/content/2026-11-29-blue-jackets-vs-penguins-prediction-picks-nov-30/",
-   "note": "Model projects 6.1 total goals"
+   "note": "Model projects 6.1 total goals",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1906,7 +2041,8 @@
    "line": 1.5,
    "source": "iHeartMedia (1390 The Gambler) / unbylined model preview",
    "url": "https://1390thegambler.iheart.com/content/2026-11-29-blue-jackets-vs-penguins-prediction-picks-nov-30/",
-   "note": "Model expects one-goal Penguins win, so CBJ +1.5"
+   "note": "Model expects one-goal Penguins win, so CBJ +1.5",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1920,7 +2056,8 @@
    "stat": "shots on goal",
    "source": "Dimers / Dimers Data",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-11-30-2026-ac",
-   "note": "Model rates Over 1.5 SOG (-110) above implied odds (listed with Blue Jackets)"
+   "note": "Model rates Over 1.5 SOG (-110) above implied odds (listed with Blue Jackets)",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1934,7 +2071,8 @@
    "stat": "goals",
    "source": "TheLines / Chris Kubala",
    "url": "https://thelines.com/nhl/player-props/best-nhl-player-props-anytime-goal-scorer-picks-for-nov-30",
-   "note": "Anytime goal +320: QBs top PP, ~28 min TOI; PIT PK 79.4% and 3.50 GA/gm"
+   "note": "Anytime goal +320: QBs top PP, ~28 min TOI; PIT PK 79.4% and 3.50 GA/gm",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1946,7 +2084,8 @@
    "line": -1.5,
    "source": "Sports Illustrated / Ryan Gilbert",
    "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-hurricanes-rangers-flyers-maple-leafs-canadiens-mammoth",
-   "note": "CAR -1.5 (+124): rest edge, NYR on 3rd game in 4 nights; CAR 20-3-3, won 8 of last 9 vs NYR"
+   "note": "CAR -1.5 (+124): rest edge, NYR on 3rd game in 4 nights; CAR 20-3-3, won 8 of last 9 vs NYR",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1957,7 +2096,8 @@
    "team": "Carolina Hurricanes",
    "source": "Bettors Insider / Mike Noblin",
    "url": "https://bettorsinsider.com/nhl/2026/11/30/hurricanes-vs-rangers-prediction-carolina-rolls-at-msg/",
-   "note": "Best bet CAR ML (~-205): +45 goal diff, NYR without Shesterkin and eight on IR; predicts 4-2"
+   "note": "Best bet CAR ML (~-205): +45 goal diff, NYR without Shesterkin and eight on IR; predicts 4-2",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1969,7 +2109,8 @@
    "line": 1.5,
    "source": "BetMGM / BetMGM Betting (model)",
    "url": "https://sports.betmgm.com/en/blog/nhl/hurricanes-rangers-prediction-odds-picks-nov-30-2026-jaa/",
-   "note": "Model ATS pick Rangers +1.5 at 57.6% (winner pick CAR 64.7%)"
+   "note": "Model ATS pick Rangers +1.5 at 57.6% (winner pick CAR 64.7%)",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1980,7 +2121,8 @@
    "team": "Carolina Hurricanes",
    "source": "iHeartMedia (104.9 Fox Sports) / unbylined model preview",
    "url": "https://1049foxsports.iheart.com/content/2026-11-29-hurricanes-vs-rangers-prediction-picks-nov-30/",
-   "note": "Model projects Hurricanes 4-3; CAR 1st in GA (2.19) and GF (4.08)"
+   "note": "Model projects Hurricanes 4-3; CAR 1st in GA (2.19) and GF (4.08)",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1992,7 +2134,8 @@
    "side": "under",
    "source": "iHeartMedia (104.9 Fox Sports) / unbylined model preview",
    "url": "https://1049foxsports.iheart.com/content/2026-11-29-hurricanes-vs-rangers-prediction-picks-nov-30/",
-   "note": "Model projects 5.9 total goals"
+   "note": "Model projects 5.9 total goals",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -2004,7 +2147,8 @@
    "line": 1.5,
    "source": "iHeartMedia (104.9 Fox Sports) / unbylined model preview",
    "url": "https://1049foxsports.iheart.com/content/2026-11-29-hurricanes-vs-rangers-prediction-picks-nov-30/",
-   "note": "Model expects one-goal CAR win, so NYR +1.5"
+   "note": "Model expects one-goal CAR win, so NYR +1.5",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2018,7 +2162,8 @@
    "stat": "points",
    "source": "Bettors Insider",
    "url": "https://bettorsinsider.com/sports-betting/2026/11/30/nhl-goal-scorer-points-props-november-30/",
-   "note": "Aho has a point in 20 of 25 games and 4 of last 5 vs NYR"
+   "note": "Aho has a point in 20 of 25 games and 4 of last 5 vs NYR",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -2029,7 +2174,8 @@
    "team": "Philadelphia Flyers",
    "source": "Sports Illustrated / Ryan Gilbert",
    "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-hurricanes-rangers-flyers-maple-leafs-canadiens-mammoth",
-   "note": "Near pick'em so PHI +114 is value; Flyers won 4 of 6, TOR outshot 41-17 in last game"
+   "note": "Near pick'em so PHI +114 is value; Flyers won 4 of 6, TOR outshot 41-17 in last game",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2040,7 +2186,8 @@
    "team": "Philadelphia Flyers",
    "source": "Covers / Jason Wilson",
    "url": "https://www.covers.com/sport/hockey/nhl/matchup/382710/picks",
-   "note": "Fade TOR: double-digit regulation home losses, shouldn't be this big a favorite (PHI +115)"
+   "note": "Fade TOR: double-digit regulation home losses, shouldn't be this big a favorite (PHI +115)",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2052,7 +2199,8 @@
    "line": -1.5,
    "source": "Last Word on Sports / Braden Morrison",
    "url": "https://lastwordonsports.com/hockey/2026/11/30/nhl-predictions-tml-phi/",
-   "note": "Predicts TOR 4-1; PHI 28th in goals/gm, TOR special teams edge"
+   "note": "Predicts TOR 4-1; PHI 28th in goals/gm, TOR special teams edge",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2064,7 +2212,8 @@
    "side": "under",
    "source": "Last Word on Sports / Braden Morrison",
    "url": "https://lastwordonsports.com/hockey/2026/11/30/nhl-predictions-tml-phi/",
-   "note": "TOR better xGA/60 (2.49) and PHI struggles to score"
+   "note": "TOR better xGA/60 (2.49) and PHI struggles to score",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -2075,7 +2224,8 @@
    "team": "Toronto Maple Leafs",
    "source": "Bettors Insider / Earnest Horn",
    "url": "https://bettorsinsider.com/sports-betting/2026/11/30/flyers-vs-maple-leafs-prediction-toronto-power-play-edge/",
-   "note": "TOR power-play edge vs PHI PK 18th; predicts TOR 4-3"
+   "note": "TOR power-play edge vs PHI PK 18th; predicts TOR 4-3",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -2087,7 +2237,8 @@
    "line": 1.5,
    "source": "BetMGM / BetMGM Betting (model)",
    "url": "https://sports.betmgm.com/en/blog/nhl/flyers-maple-leafs-prediction-odds-picks-nov-30-2026-jaa/",
-   "note": "Model ATS pick Flyers +1.5 at 65.7% (winner pick TOR 55.5%)"
+   "note": "Model ATS pick Flyers +1.5 at 65.7% (winner pick TOR 55.5%)",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -2098,7 +2249,8 @@
    "team": "Toronto Maple Leafs",
    "source": "iHeartMedia (Fox PHL Gambler) / unbylined model preview",
    "url": "https://foxphlgambler.iheart.com/content/2026-11-29-flyers-vs-maple-leafs-prediction-picks-nov-30/",
-   "note": "Model projects Maple Leafs 4-3 (TOR -136)"
+   "note": "Model projects Maple Leafs 4-3 (TOR -136)",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -2110,7 +2262,8 @@
    "side": "under",
    "source": "iHeartMedia (Fox PHL Gambler) / unbylined model preview",
    "url": "https://foxphlgambler.iheart.com/content/2026-11-29-flyers-vs-maple-leafs-prediction-picks-nov-30/",
-   "note": "Model projects 6.3 total goals"
+   "note": "Model projects 6.3 total goals",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -2122,7 +2275,8 @@
    "line": 1.5,
    "source": "iHeartMedia (Fox PHL Gambler) / unbylined model preview",
    "url": "https://foxphlgambler.iheart.com/content/2026-11-29-flyers-vs-maple-leafs-prediction-picks-nov-30/",
-   "note": "Model expects one-goal TOR win, so PHI +1.5"
+   "note": "Model expects one-goal TOR win, so PHI +1.5",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -2136,7 +2290,8 @@
    "stat": "shots on goal",
    "source": "Dimers / Dimers Data",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-11-30-2026-ac",
-   "note": "Model rates Over 1.5 SOG (-130) above implied odds"
+   "note": "Model rates Over 1.5 SOG (-130) above implied odds",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -2150,7 +2305,8 @@
    "stat": "shots on goal",
    "source": "Dimers / Dimers Data",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-11-30-2026-ac",
-   "note": "Model rates Over 3.5 SOG (+115) above implied odds"
+   "note": "Model rates Over 3.5 SOG (+115) above implied odds",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2162,7 +2318,8 @@
    "line": 1.5,
    "source": "Dimers / Dimers Data (Best Bets)",
    "url": "https://www.dimers.com/nhl/best-bets",
-   "note": "Model 57.6% on CHI +1.5 (-111), 5.0% edge"
+   "note": "Model 57.6% on CHI +1.5 (-111), 5.0% edge",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -2174,7 +2331,8 @@
    "line": -1.5,
    "source": "Bettors Insider / Nicholas Berault",
    "url": "https://bettorsinsider.com/nhl/2026/11/30/blackhawks-jets-prediction-nov-30/",
-   "note": "CHI 3-9 on road, -28 goal diff, likely Commesso in net; predicts WPG 4-2"
+   "note": "CHI 3-9 on road, -28 goal diff, likely Commesso in net; predicts WPG 4-2",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2186,7 +2344,8 @@
    "line": -1.5,
    "source": "BetMGM / BetMGM Betting (model)",
    "url": "https://sports.betmgm.com/en/blog/nhl/blackhawks-jets-prediction-odds-picks-nov-30-2026-jaa/",
-   "note": "Model ATS pick Jets -1.5 at 50.3% (coin flip); winner pick WPG 71.3%"
+   "note": "Model ATS pick Jets -1.5 at 50.3% (coin flip); winner pick WPG 71.3%",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2197,7 +2356,8 @@
    "team": "Winnipeg Jets",
    "source": "iHeartMedia (97.3 The Game) / unbylined model preview",
    "url": "https://973thegame.iheart.com/content/2026-11-29-blackhawks-vs-jets-prediction-picks-nov-30/",
-   "note": "Model projects Jets 4-2 (WPG -292)"
+   "note": "Model projects Jets 4-2 (WPG -292)",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2209,7 +2369,8 @@
    "side": "over",
    "source": "iHeartMedia (97.3 The Game) / unbylined model preview",
    "url": "https://973thegame.iheart.com/content/2026-11-29-blackhawks-vs-jets-prediction-picks-nov-30/",
-   "note": "Model projects 6.4 total goals"
+   "note": "Model projects 6.4 total goals",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2221,7 +2382,8 @@
    "line": -1.5,
    "source": "iHeartMedia (97.3 The Game) / unbylined model preview",
    "url": "https://973thegame.iheart.com/content/2026-11-29-blackhawks-vs-jets-prediction-picks-nov-30/",
-   "note": "Model projects two-goal Jets win"
+   "note": "Model projects two-goal Jets win",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2235,7 +2397,8 @@
    "stat": "goals",
    "source": "Dimers / Dimers Data",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-11-30-2026-ac",
-   "note": "Top prop: anytime goal +230, model 43.1% vs 30.3% implied"
+   "note": "Top prop: anytime goal +230, model 43.1% vs 30.3% implied",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2249,7 +2412,8 @@
    "stat": "goals",
    "source": "TheLines / Chris Kubala",
    "url": "https://thelines.com/nhl/player-props/best-nhl-player-props-anytime-goal-scorer-picks-for-nov-30",
-   "note": "Anytime goal +165: 5G 11A in last 10, 1G 4A in two games vs CHI"
+   "note": "Anytime goal +165: 5G 11A in last 10, 1G 4A in two games vs CHI",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2263,7 +2427,8 @@
    "stat": "goals",
    "source": "TheLines / Chris Kubala",
    "url": "https://thelines.com/nhl/player-props/best-nhl-player-props-anytime-goal-scorer-picks-for-nov-30",
-   "note": "Anytime goal -105: scored in 15 of 24 games (article mislabels opponent as Utah)"
+   "note": "Anytime goal -105: scored in 15 of 24 games (article mislabels opponent as Utah)",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2277,7 +2442,8 @@
    "stat": "goals",
    "source": "Bettors Insider",
    "url": "https://bettorsinsider.com/sports-betting/2026/11/30/nhl-goal-scorer-points-props-november-30/",
-   "note": "Anytime goal -105: 22 G in 27 GP; CHI on road B2B allowing 4.21 GA/gm away"
+   "note": "Anytime goal -105: 22 G in 27 GP; CHI on road B2B allowing 4.21 GA/gm away",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2288,7 +2454,8 @@
    "team": "Montreal Canadiens",
    "source": "Sports Illustrated / Ryan Gilbert",
    "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-hurricanes-rangers-flyers-maple-leafs-canadiens-mammoth",
-   "note": "Fade Utah on 3rd game in 4 nights after road trip; MTL better rested (-110)"
+   "note": "Fade Utah on 3rd game in 4 nights after road trip; MTL better rested (-110)",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2299,7 +2466,8 @@
    "team": "Utah Mammoth",
    "source": "Covers / Luc LeBlanc",
    "url": "https://www.covers.com/picks/nhl",
-   "note": "MTL lost 4 straight in regulation, poor shot/goal share; UTA strong at home and on PP (-110)"
+   "note": "MTL lost 4 straight in regulation, poor shot/goal share; UTA strong at home and on PP (-110)",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -2313,7 +2481,8 @@
    "stat": "assists",
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/picks/nhl",
-   "note": "Utah 2nd-best PP and Keller racks up PP points; MTL on 4-game skid (-125)"
+   "note": "Utah 2nd-best PP and Keller racks up PP points; MTL on 4-game skid (-125)",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2324,7 +2493,8 @@
    "team": "Montreal Canadiens",
    "source": "Last Word on Sports / Lori Bennett",
    "url": "https://lastwordonsports.com/hockey/2026/11/30/nhl-predictions-habs-utah/",
-   "note": "Goalie edge to MTL (Fowler confirmed) vs Vejmelka .867; predicts MTL 5-3 (-115)"
+   "note": "Goalie edge to MTL (Fowler confirmed) vs Vejmelka .867; predicts MTL 5-3 (-115)",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2349,7 +2519,8 @@
    "url": "https://www.sportsmole.co.uk/basketball/chicago-bulls/preview/new-york-knicks-vs-chicago-bulls-player-props-injury-report-and-prediction--nba_610193.html",
    "type": "ML",
    "team": "New York Knicks",
-   "note": "Knicks net rating +4.3 vs Bulls -5.7, won both meetings this season; predicts Knicks 117-108"
+   "note": "Knicks net rating +4.3 vs Bulls -5.7, won both meetings this season; predicts Knicks 117-108",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2361,7 +2532,8 @@
    "type": "TOTAL",
    "line": 220.5,
    "side": "over",
-   "note": "Both meetings this season went over 230; Chicago plays at a faster pace"
+   "note": "Both meetings this season went over 230; Chicago plays at a faster pace",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2375,7 +2547,8 @@
    "stat": "points",
    "line": 24.5,
    "side": "over",
-   "note": "Scored well in both meetings vs Chicago; Josh Hart (calf) out shifts more load to him"
+   "note": "Scored well in both meetings vs Chicago; Josh Hart (calf) out shifts more load to him",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2389,7 +2562,8 @@
    "stat": "rebounds",
    "line": 11.5,
    "side": "over",
-   "note": "Andre Drummond out (concussion) leaves Towns little competition on the boards"
+   "note": "Andre Drummond out (concussion) leaves Towns little competition on the boards",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2403,7 +2577,8 @@
    "stat": "points",
    "line": 16.5,
    "side": "over",
-   "note": "With Norman Powell and Caleb Wilson out, Buzelis has taken on more scoring"
+   "note": "With Norman Powell and Caleb Wilson out, Buzelis has taken on more scoring",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -2414,7 +2589,8 @@
    "team": "UConn Huskies",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-30-2026",
-   "note": "UConn's defense should smother Rider (99% win prob per Polymarket)"
+   "note": "UConn's defense should smother Rider (99% win prob per Polymarket)",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -2426,7 +2602,8 @@
    "side": "over",
    "source": "CBS Sports / Daniel Kohn (SportsLine model)",
    "url": "https://www.cbssports.com/betting/news/uconn-rider-prediction-odds-time-2026-college-basketball-picks-november-30/",
-   "note": "SportsLine simulation model leans Over 138.5; UConn coming off 77-63 loss to Duke, Rider 0-6 on road"
+   "note": "SportsLine simulation model leans Over 138.5; UConn coming off 77-63 loss to Duke, Rider 0-6 on road",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -2438,7 +2615,8 @@
    "side": "over",
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/college-basketball/rider-at-uconn-college-basketball-odds-pick-nov-30/",
-   "note": "Rider defense 364th on Torvik; UConn three-point volume and steals fuel transition; projects 89-52"
+   "note": "Rider defense 364th on Torvik; UConn three-point volume and steals fuel transition; projects 89-52",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -2450,7 +2628,8 @@
    "line": 44.5,
    "source": "Pickswise / Chad Hartsock",
    "url": "https://www.pickswise.com/college-basketball/picks/",
-   "note": "Rider bottom-5 on KenPom/Torvik but 43-44 points is excessive; UConn may look ahead to Illinois Friday"
+   "note": "Rider bottom-5 on KenPom/Torvik but 43-44 points is excessive; UConn may look ahead to Illinois Friday",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -2462,7 +2641,8 @@
    "line": 44.5,
    "source": "Dimers / Dimers model",
    "url": "https://www.dimers.com/best-bets/cbb",
-   "note": "Model gives Rider +44.5 a 62% cover probability (10.1% edge at -108)"
+   "note": "Model gives Rider +44.5 a 62% cover probability (10.1% edge at -108)",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -2474,7 +2654,8 @@
    "line": 10.5,
    "source": "VSiN / Adam Burke",
    "url": "https://vsin.com/college-basketball/washington-state-vs-murray-state-basketball-prediction-monday-november-30-2026/",
-   "note": "WSU defense improved (3 of last 4 foes under 1 PPP); Racers' stats padded vs weak competition"
+   "note": "WSU defense improved (3 of last 4 foes under 1 PPP); Racers' stats padded vs weak competition",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -2485,7 +2666,8 @@
    "team": "Murray State Racers",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-30-2026",
-   "note": "Murray State is strong (83% win prob), though long layoff is a concern; author's ATS lean is WSU"
+   "note": "Murray State is strong (83% win prob), though long layoff is a concern; author's ATS lean is WSU",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -2496,7 +2678,8 @@
    "team": "Murray State Racers",
    "source": "Bang The Book / staff",
    "url": "https://bangthebook.com/washington-state-cougars-vs-murray-state-racers-prediction-2026-11-30/",
-   "note": "Murray State 3-0 at home averaging 87.9 ppg; Washington State 0-2 on the road"
+   "note": "Murray State 3-0 at home averaging 87.9 ppg; Washington State 0-2 on the road",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -2507,7 +2690,8 @@
    "team": "Arizona State Sun Devils",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-30-2026",
-   "note": "ASU rebounding from losses to top-100 teams against a much weaker Montana"
+   "note": "ASU rebounding from losses to top-100 teams against a much weaker Montana",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -2519,7 +2703,8 @@
    "line": 23.5,
    "source": "BetMGM / staff (win probability model)",
    "url": "https://sports.betmgm.com/en/blog/ncaab/montana-vs-arizona-state-prediction-win-probability-model-nov-30-bm31/",
-   "note": "Model projects ASU by ~20.3, short of 23.5; Montana's perimeter volume vs ASU's 342nd-ranked 3PT defense"
+   "note": "Model projects ASU by ~20.3, short of 23.5; Montana's perimeter volume vs ASU's 342nd-ranked 3PT defense",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -2530,7 +2715,8 @@
    "team": "Wichita State Shockers",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-30-2026",
-   "note": "Wichita State's top-50 defense should limit SEMO's second chances"
+   "note": "Wichita State's top-50 defense should limit SEMO's second chances",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -2541,7 +2727,8 @@
    "team": "Montana State Bobcats",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-30-2026",
-   "note": "Montana State has played a much tougher schedule; South Dakota's defense is weak"
+   "note": "Montana State has played a much tougher schedule; South Dakota's defense is weak",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -2552,7 +2739,8 @@
    "team": "Lindenwood Lions",
    "source": "Covers / Colby Marchio",
    "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-30-2026",
-   "note": "Upset pick: Lindenwood has faced tougher competition and should compete as a heavy underdog"
+   "note": "Upset pick: Lindenwood has faced tougher competition and should compete as a heavy underdog",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -2564,7 +2752,8 @@
    "line": 8.5,
    "source": "Dimers / Dimers model",
    "url": "https://www.dimers.com/best-bets/cbb",
-   "note": "Model gives Chicago State +8.5 a 57.3% cover probability (4.9% edge)"
+   "note": "Model gives Chicago State +8.5 a 57.3% cover probability (4.9% edge)",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -2576,7 +2765,8 @@
    "line": 3.5,
    "source": "Dimers / Dimers Data",
    "url": "https://www.dimers.com/cbb/news/binghamton-vs-fairleigh-dickinson-prediction-11-30-2026-ac",
-   "note": "Model projects FDU 69-67; Binghamton +3.5 covers 58.4% (6.0% edge, best value on the board)"
+   "note": "Model projects FDU 69-67; Binghamton +3.5 covers 58.4% (6.0% edge, best value on the board)",
+   "result": "loss"
   }
  ]
 }

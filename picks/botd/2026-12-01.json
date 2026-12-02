@@ -31,7 +31,8 @@
      "name": "Bang The Book (Red Wings ML)",
      "url": "https://bangthebook.com/calgary-flames-vs-detroit-red-wings-prediction-2026-12-01/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNHLGAME-26DEC01BUFEDM-EDM:yes",
@@ -61,7 +62,8 @@
      "name": "TheRX / Casey Whitmore (Oilers -1.5)",
      "url": "https://www.therx.com/nhl/sabres-oilers-betting-guide-dec-1-2026/56436/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBASPREAD-26DEC01MEMPHI-PHI5:no",
@@ -92,7 +94,8 @@
      "name": "PredictEm / Joe Jensen (Grizzlies +5.5)",
      "url": "https://www.predictem.com/nba/grizzlies-at-76ers-prediction-nba-odds-pick-for-dec-1/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNHLTOTAL-26DEC01DALSEA-6:no",
@@ -115,7 +118,8 @@
      "name": "Bang The Book (injury notes)",
      "url": "https://bangthebook.com/dallas-stars-vs-seattle-kraken-prediction-2026-12-01/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNCAAMBGAME-26DEC01MISSVT-VT:yes",
@@ -138,7 +142,8 @@
      "name": "CBS Sports / Isaac Trotter (Virginia Tech)",
      "url": "https://www.cbssports.com/college-basketball/news/2026-sec-acc-challenge-picks-schedule-predictions-duke-florida-arkansas-unc-tuesday/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNHLGAME-26DEC01SJNJ-NJ:yes",
@@ -171,7 +176,8 @@
      "name": "SportsBettingDime / Michael Harrison (Devils -1.5)",
      "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-predictions-best-bets-dec-1-2026/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBAGAME-26DEC01NYKCHI-NYK:yes",
@@ -202,7 +208,8 @@
      "name": "Sports Mole / Adepoju Marvellous (Knicks ML)",
      "url": "https://www.sportsmole.co.uk/basketball/new-york-knicks/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--1-december-2026_610258.html"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNHLGAME-26DEC01VANWSH-WSH:yes",
@@ -225,7 +232,8 @@
      "name": "Last Word on Sports / Marcus Yu (Capitals ML)",
      "url": "https://lastwordonsports.com/hockey/2026/12/01/nhl-predictions-van-wsh/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXEPLGAME-26DEC02LFCSUN-LFC:yes",
@@ -281,7 +289,8 @@
      "name": "Dimers model (LSU)",
      "url": "https://www.dimers.com/cbb/predictions/2026_31_lsu_wake"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }
