@@ -32,7 +32,8 @@
      "name": "VegasOdds / Nikola Velickovic (Clippers +4.5)",
      "url": "https://www.vegasodds.com/nba/picks/nba-picks-today-best-bets-dec-2/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBASPREAD-26DEC02CHABOS-BOS13:yes",
@@ -65,7 +66,8 @@
      "name": "Bang The Book (Celtics ML)",
      "url": "https://bangthebook.com/charlotte-hornets-vs-boston-celtics-prediction-2026-12-02/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNBASPREAD-26DEC02BKNOKC-OKC12:no",
@@ -94,7 +96,8 @@
      "name": "Covers / Jon Metler (Nets ML)",
      "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-2-2026"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBATOTAL-26DEC02MEMDET-217:no",
@@ -119,7 +122,8 @@
      "name": "Covers / Quinn Allen (Under 216.5)",
      "url": "https://www.covers.com/nba/grizzlies-vs-pistons-prediction-picks-dec-2-2026"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBASPREAD-26DEC02LALNOP-LAL9:no",
@@ -148,7 +152,8 @@
      "name": "TheSpread / Alex Becker (Pelicans +9)",
      "url": "https://www.thespread.com/nba-articles/lakers-vs-pelicans-prediction-december-2-2026/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBASPREAD-26DEC02TORSAS-SAS14:no",
@@ -179,7 +184,8 @@
      "name": "Covers / Jon Metler (Spurs ML)",
      "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-2-2026"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNHLGAME-26DEC02WPGUTA-UTA:yes",
@@ -210,7 +216,8 @@
      "name": "BetMGM model (Mammoth ML)",
      "url": "https://sports.betmgm.com/en/blog/nhl/jets-mammoth-prediction-odds-picks-dec-2-2026-jaa/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNFLTOTAL-26DEC03KCLAR-45:no",
@@ -264,7 +271,8 @@
      "name": "Covers / Jon Metler (Suns ML)",
      "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-2-2026"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBAGAME-26DEC03UTAPOR-POR:yes",

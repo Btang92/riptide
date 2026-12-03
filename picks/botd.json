@@ -1,268 +1,239 @@
 {
- "at": "2026-12-02T15:53:49Z",
- "date": "2026-12-02",
- "method": "Shortlisted Kalshi legs at 30-85c with edge >= about -2.5, no flags and one leg per game. Kept only legs where at least two of these agreed and none disagreed: Polymarket top-trader money on the side, a published expert pick or model, and concrete news or matchup reasoning. Tonight's NBA spreads lead (Clippers +5.5, Celtics -12.5, Nets +11.5, Grizzlies-Pistons Under, Pelicans +8.5, Raptors +13.5), then Mammoth ML, Thursday's Chiefs-Rams Under 44.5, and short favourites Suns and Trail Blazers (Thursday) so the ladder refills after tonight's games start. Dropped as conflicts: Penguins @ Blues ($36k of top-trader money on Pittsburgh, but Bang The Book, TheRX, iHeart and BetMGM on St. Louis); Forest @ Hull ($20.6k on Forest, experts on Hull or the draw); Crystal Palace @ Chelsea (experts on Chelsea, $5.6k top-trader money against); Fulham @ Tottenham (four outlets on Spurs, top-trader money slightly against); Knicks -7.5 (top traders on New York, Dimers on Bucks +7.5); Pistons ML (Dimers on Detroit, Covers on Memphis); Magic @ Mavericks (top traders on Orlando, Covers/Dimers/Bang The Book on Dallas); Hawks -6.5 (VegasOdds on Atlanta, Dimers on Pacers +6.5); 76ers +6.5 (top traders split, TheSpread on Denver -6.5); Lightning @ Canadiens (experts split); Jets-Mammoth Under 6.5 (Dimers and TheRX on the Under, top-trader money against); Wild @ Kings (PuckCast on Minnesota, price favours LA). Chiefs-Rams side skipped (experts mostly on the Rams but the Rams moneyline is flagged for a 17-point line move). Most Thursday NHL games had no published picks yet.",
+ "at": "2026-12-03T15:57:03Z",
+ "date": "2026-12-03",
+ "method": "Shortlisted Kalshi legs at 30-85c with edge >= about -2.5, no flags and one leg per game, then kept only legs where at least two of these agreed and none disagreed: Polymarket top-trader money on the side, a published expert pick or model, and concrete news or matchup reasoning. Tonight leads with Senators ML and the Chiefs-Rams Under 43.5, Friday's Liberty -13.5 and Boise State -16.5 conference-title spreads are mixed in so later legs refill, then Idaho, James Madison, Rangers and Utah Valley moneylines tonight, and short favourites Spurs (Friday) and Trail Blazers. Dropped as conflicts: Trail Blazers -10.5 ($8.7k top-trader money on Portland, but Dimers, VegasOdds, TheSpread and WagerTalk on Jazz +10.5); Avalanche @ Red Wings (three outlets on Colorado, $2.9k top-trader money on Detroit); Fulham @ Tottenham (Covers and Sportsgambler on Spurs, $9.6k top-trader money against); Wizards +10.5/+11.5 (four outlets and top traders on Washington, VegasOdds on Heat -10.5); Wizards-Heat total (outlets split); Hurricanes ML (three outlets on Carolina, top-trader money split and $10k against the puck line); Chiefs-Rams side (five outlets and $66k top-trader money on the Rams, but the Rams ML is flagged for a 14-point line move and FanDuel takes Chiefs -2.5); Texas Tech @ Utah (five outlets on Utah -2.5, Action Network on Texas Tech ML); Louisiana Tech @ Georgia Southern and NDSU @ New Mexico (outlets split on the side; ESPN Under 39.5 vs $3k top-trader money on the Over); Panthers @ Leafs, Stars @ Kraken, Capitals @ Oilers, 76ers @ Hawks, Wild @ Kings (outlets split, or price too far below fair); Islanders-Flyers Under 6.5 ($4.7k top-trader money but no expert or news support).",
  "honest": "Every leg costs slightly more than its fair (de-vigged) price, so the expected return is slightly negative and gets worse with every leg added.",
  "ladder": [
   {
-   "id": "KXNBASPREAD-26DEC02MINLAC-MIN6:no",
-   "league": "NBA",
-   "game": "Minnesota Timberwolves @ LA Clippers",
-   "start": "2026-12-03T03:30:00.000Z",
-   "mk": "SPREAD",
-   "label": "LA Clippers +5.5",
-   "ask": 52,
-   "cost": 53.7472,
-   "fair": 52.5,
+   "id": "KXNHLGAME-26DEC03NJOTT-OTT:yes",
+   "league": "NHL",
+   "game": "New Jersey Devils @ Ottawa Senators",
+   "start": "2026-12-04T00:00:00.000Z",
+   "mk": "ML",
+   "label": "Ottawa Senators",
+   "ask": 56,
+   "cost": 57.7248,
+   "fair": 55.3,
    "sharp": {
-    "for": 2538,
-    "against": 556,
-    "who": [
-     "HomeRunHazard",
-     "MadridTime"
-    ]
-   },
-   "why": "Covers' Jon Metler backs the Clippers on the moneyline, saying Lopez and Hachimura can pull Gobert away from the rim with Minnesota playing without Anthony Edwards and LaMelo Ball; VegasOdds' Nikola Velickovic takes the Clippers +4.5 with Brandon Ingram back. Top traders hold $2.5k on the Clippers against $0.6k on Minnesota.",
-   "sources": [
-    {
-     "name": "Covers / Jon Metler (Clippers ML)",
-     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-2-2026"
-    },
-    {
-     "name": "VegasOdds / Nikola Velickovic (Clippers +4.5)",
-     "url": "https://www.vegasodds.com/nba/picks/nba-picks-today-best-bets-dec-2/"
-    }
-   ]
-  },
-  {
-   "id": "KXNBASPREAD-26DEC02CHABOS-BOS13:yes",
-   "league": "NBA",
-   "game": "Charlotte Hornets @ Boston Celtics",
-   "start": "2026-12-03T00:30:00.000Z",
-   "mk": "SPREAD",
-   "label": "Boston Celtics −12.5",
-   "ask": 48,
-   "cost": 49.7472,
-   "fair": 49.1,
-   "sharp": {
-    "for": 1441,
-    "against": 424,
-    "who": [
-     "HomeRunHazard"
-    ]
-   },
-   "why": "BettingPros' Phil Wood lays -13.5 with Boston (won the last meeting 119-80 and allows the fewest points in the league); Covers makes Boston about 87% and Bang The Book also backs the Celtics, with Charlotte 1-7 on the road and without Kon Knueppel and Dennis Schroder. Top traders hold $1.4k on Boston -12.5 against $0.4k.",
-   "sources": [
-    {
-     "name": "BettingPros / Phil Wood (Celtics -13.5)",
-     "url": "https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-2-2026/"
-    },
-    {
-     "name": "Covers / Jon Metler (Celtics ML)",
-     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-2-2026"
-    },
-    {
-     "name": "Bang The Book (Celtics ML)",
-     "url": "https://bangthebook.com/charlotte-hornets-vs-boston-celtics-prediction-2026-12-02/"
-    }
-   ]
-  },
-  {
-   "id": "KXNBASPREAD-26DEC02BKNOKC-OKC12:no",
-   "league": "NBA",
-   "game": "Brooklyn Nets @ Oklahoma City Thunder",
-   "start": "2026-12-03T01:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Brooklyn Nets +11.5",
-   "ask": 48,
-   "cost": 49.7472,
-   "fair": 48.2,
-   "sharp": {
-    "for": 1825,
-    "against": 119,
-    "who": [
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Dimers' model rates Nets +11.5 its biggest NBA edge of the day (56.1% to cover), and Covers takes a Nets moneyline shot because OKC's rotation is thin with Holmgren, Jalen Williams and Cason Wallace out. Top traders hold $1.8k on Brooklyn +11.5 against $0.1k.",
-   "sources": [
-    {
-     "name": "Dimers model (Nets +11.5)",
-     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-02-2026-ac"
-    },
-    {
-     "name": "Covers / Jon Metler (Nets ML)",
-     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-2-2026"
-    }
-   ]
-  },
-  {
-   "id": "KXNBATOTAL-26DEC02MEMDET-217:no",
-   "league": "NBA",
-   "game": "Memphis Grizzlies @ Detroit Pistons",
-   "start": "2026-12-03T00:00:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 216.5",
-   "ask": 48,
-   "cost": 49.7472,
-   "fair": 48.7,
-   "sharp": {
-    "for": 1478,
-    "against": 515,
-    "who": [
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Covers' Quinn Allen takes Under 216.5, citing Detroit's defense and Memphis scoring 96 a game over its last two; both teams are short in the frontcourt (Duren out for Detroit, Cade Cunningham likely out). Top traders hold $1.5k on the Under against $0.5k.",
-   "sources": [
-    {
-     "name": "Covers / Quinn Allen (Under 216.5)",
-     "url": "https://www.covers.com/nba/grizzlies-vs-pistons-prediction-picks-dec-2-2026"
-    }
-   ]
-  },
-  {
-   "id": "KXNBASPREAD-26DEC02LALNOP-LAL9:no",
-   "league": "NBA",
-   "game": "Los Angeles Lakers @ New Orleans Pelicans",
-   "start": "2026-12-03T01:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "New Orleans Pelicans +8.5",
-   "ask": 48,
-   "cost": 49.7472,
-   "fair": 48.1,
-   "sharp": {
-    "for": 544,
+    "for": 253,
     "against": 0,
     "who": [
-     "MadridTime"
+     "HomeRunHazard"
     ]
    },
-   "why": "Dimers' model has the Pelicans covering +8.5 56% of the time, and TheSpread's Alex Becker takes New Orleans +9, noting the Lakers have averaged about 103 points over their last six and a reverse line move toward New Orleans. Top traders hold $0.5k on New Orleans and nothing against.",
+   "why": "Bang The Book picks Ottawa on the moneyline for its strong home record and lower goals-against, and TheRX's Casey Whitmore takes Senators -1.5 citing home form and Linus Ullmark in net. Covers' Todd Cordell adds that New Jersey may struggle to score without Jesper Bratt. Top traders hold $253 on Ottawa and $1.6k on the Senators -1.5 puck line, none against.",
    "sources": [
     {
-     "name": "Dimers model (Pelicans +8.5)",
-     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-02-2026-ac"
+     "name": "Bang The Book (Senators ML)",
+     "url": "https://bangthebook.com/new-jersey-devils-vs-ottawa-senators-prediction-2026-12-03/"
     },
     {
-     "name": "TheSpread / Alex Becker (Pelicans +9)",
-     "url": "https://www.thespread.com/nba-articles/lakers-vs-pelicans-prediction-december-2-2026/"
+     "name": "TheRX / Casey Whitmore (Senators -1.5)",
+     "url": "https://www.therx.com/nhl/devils-senators-betting-preview-dec-3-2026/56601/"
+    },
+    {
+     "name": "Covers / Todd Cordell (Under 5.5; Bratt note)",
+     "url": "https://www.covers.com/picks/nhl"
     }
    ]
   },
   {
-   "id": "KXNBASPREAD-26DEC02TORSAS-SAS14:no",
-   "league": "NBA",
-   "game": "Toronto Raptors @ San Antonio Spurs",
-   "start": "2026-12-03T01:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Toronto Raptors +13.5",
-   "ask": 50,
-   "cost": 51.75,
-   "fair": 50,
-   "sharp": {
-    "for": 6896,
-    "against": 226,
-    "who": [
-     "HomeRunHazard",
-     "VeryLucky888",
-     "Zzzz87"
-    ]
-   },
-   "why": "Dimers' model gives Raptors +12.5 a 53.8% cover chance, and this line is a point better. Toronto is without RJ Barrett and Kawhi Leonard (Covers still backs a Spurs win outright, which doesn't conflict with a 13.5-point cushion). Top traders hold $6.9k on Toronto +13.5 against $0.2k.",
-   "sources": [
-    {
-     "name": "Dimers model (Raptors +12.5)",
-     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-02-2026-ac"
-    },
-    {
-     "name": "Covers / Jon Metler (Spurs ML)",
-     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-2-2026"
-    }
-   ]
-  },
-  {
-   "id": "KXNHLGAME-26DEC02WPGUTA-UTA:yes",
-   "league": "NHL",
-   "game": "Winnipeg Jets @ Utah Mammoth",
-   "start": "2026-12-03T02:30:00.000Z",
-   "mk": "ML",
-   "label": "Utah Mammoth",
-   "ask": 54,
-   "cost": 55.7388,
-   "fair": 53.9,
-   "sharp": null,
-   "why": "SI's Ryan Gilbert, Bang The Book, TheRX's Casey Whitmore and BetMGM's model all pick Utah to win: SI says the price is deflated by the Sergachev and Cooley injuries, TheRX cites Utah's better 5-on-5 expected-goals share and home record, and Bang The Book Utah's power play against Winnipeg's penalty kill. No top-trader money either way.",
-   "sources": [
-    {
-     "name": "Sports Illustrated / Ryan Gilbert (Mammoth ML)",
-     "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-lightning-canadiens-penguins-blues-jets-mammoth-dec-2"
-    },
-    {
-     "name": "TheRX / Casey Whitmore (Mammoth ML)",
-     "url": "https://www.therx.com/nhl/jets-mammoth-nhl-prediction-december-2-2026/56528/"
-    },
-    {
-     "name": "Bang The Book (Mammoth ML)",
-     "url": "https://bangthebook.com/winnipeg-jets-vs-utah-mammoth-prediction-2026-12-02/"
-    },
-    {
-     "name": "BetMGM model (Mammoth ML)",
-     "url": "https://sports.betmgm.com/en/blog/nhl/jets-mammoth-prediction-odds-picks-dec-2-2026-jaa/"
-    }
-   ]
-  },
-  {
-   "id": "KXNFLTOTAL-26DEC03KCLAR-45:no",
+   "id": "KXNFLTOTAL-26DEC03KCLAR-44:no",
    "league": "NFL",
    "game": "Kansas City Chiefs @ Los Angeles Rams",
    "start": "2026-12-04T01:15:00.000Z",
    "mk": "TOTAL",
-   "label": "Under 44.5",
-   "ask": 57,
-   "cost": 58.7157,
-   "fair": 56.5,
-   "sharp": {
-    "for": 5219,
-    "against": 2434,
-    "who": [
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Thursday night: Covers' Joe Osborne takes Under 43.5 (both defenses top-seven in several categories) and Sportsgambler's Scott Miller predicts a 21-13 Rams win; the Rams are without Davante Adams and Puka Nacua (IR). Top traders hold $5.2k on Under 44.5 against $2.4k.",
+   "label": "Under 43.5",
+   "ask": 52,
+   "cost": 53.7472,
+   "fair": 51.7,
+   "sharp": null,
+   "why": "Covers' Joe Osborne takes the Under 43.5, noting both defenses rank top-seven in several categories and Kansas City is 17-6 to the Under in its last 23. Yahoo's Jeremy Pond also points to a Rams defense near the top in yards allowed. No outlet we read picked the Over; top-trader money on the neighbouring 44.5 total leans Under ($5.1k vs $3.2k).",
    "sources": [
     {
      "name": "Covers / Joe Osborne (Under 43.5)",
      "url": "https://www.covers.com/nfl/chiefs-vs-rams-prediction-picks-dec-3-2026"
     },
     {
-     "name": "Sportsgambler / Scott Miller (Rams ML, predicts 21-13)",
-     "url": "https://www.sportsgambler.com/betting-tips/nfl/kansas-city-chiefs-vs-los-angeles-rams-prediction-odds-2026-12-03/"
+     "name": "Yahoo Sports / Jeremy Pond (Rams +2.5; defense note)",
+     "url": "https://sports.yahoo.com/nfl/betting/article/chiefs-at-rams-thursday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-173351650.html"
     }
    ]
   },
   {
-   "id": "KXNBAGAME-26DEC02SACPHX-PHX:yes",
-   "league": "NBA",
-   "game": "Sacramento Kings @ Phoenix Suns",
-   "start": "2026-12-03T02:00:00.000Z",
-   "mk": "ML",
-   "label": "Phoenix Suns",
-   "ask": 78,
-   "cost": 79.2012,
-   "fair": 77.3,
-   "sharp": {
-    "for": 1515,
-    "against": 0,
-    "who": [
-     "VeryLucky888"
-    ]
-   },
-   "why": "Covers projects Phoenix at 82% against a 77% market price, with the caveat that the Suns are on the second night of a back-to-back (Dimers likes Kings +10.5, which doesn't conflict with a Suns win). Top traders hold $1.5k on Phoenix and nothing on Sacramento.",
+   "id": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14:yes",
+   "league": "College football",
+   "game": "Jacksonville State Gamecocks @ Liberty Flames",
+   "start": "2026-12-04T23:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Liberty Flames −13.5",
+   "ask": 50,
+   "cost": 51.75,
+   "fair": 50.2,
+   "sharp": null,
+   "why": "Three outlets lay the 13-13.5 with Liberty in the C-USA title game. ESPN's Pamela Maldonado notes Liberty runs on 62% of plays and leads in rushing success while Jacksonville State struggles against the run; Covers' Rob Paul has Liberty No. 1 in offensive success rate; SI's Iain MacMillan ranks Liberty 16th in schedule-adjusted EPA per play.",
    "sources": [
     {
-     "name": "Covers / Jon Metler (Suns ML)",
-     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-2-2026"
+     "name": "ESPN / Pamela Maldonado (Liberty -13.5)",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50646841/cfp-conference-championship-games-odds-picks-bets-2026"
+    },
+    {
+     "name": "Covers / Rob Paul (Liberty -13.5)",
+     "url": "https://www.covers.com/ncaaf/conference-championship-predictions-2026"
+    },
+    {
+     "name": "Sports Illustrated / Iain MacMillan (Liberty -13)",
+     "url": "https://www.si.com/betting/college-football-ats-picks-for-conference-championship-week-bet-on-utah-to-win-and-cover-in-big-12-championship-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAMBGAME-26DEC03IDHOUNCO-IDHO:yes",
+   "league": "College basketball",
+   "game": "Idaho Vandals @ Northern Colorado Bears",
+   "start": "2026-12-04T01:00:00.000Z",
+   "mk": "ML",
+   "label": "Idaho Vandals",
+   "ask": 51,
+   "cost": 52.7493,
+   "fair": 50.4,
+   "sharp": null,
+   "why": "Dimers' model backs Idaho in two separate articles: Ryan Leaver's best bets give the Vandals a 57.5% win probability (6.1% edge at -106), and Dave Garofolo's college best bets give Idaho +1.5 a 60.5% cover probability. No outlet we read sided with Northern Colorado.",
+   "sources": [
+    {
+     "name": "Dimers / Ryan Leaver (Idaho ML)",
+     "url": "https://www.dimers.com/news/best-bets-12-03-2026-ac"
+    },
+    {
+     "name": "Dimers / Dave Garofolo (Idaho +1.5)",
+     "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-03-2026-ac"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFSPREAD-26DEC04SDSUBSU-BSU17:yes",
+   "league": "College football",
+   "game": "San Diego State Aztecs @ Boise State Broncos",
+   "start": "2026-12-05T01:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Boise State Broncos −16.5",
+   "ask": 54,
+   "cost": 55.7388,
+   "fair": 53.5,
+   "sharp": null,
+   "why": "SI, ESPN and Covers all lay -16.5 with Boise State. ESPN notes Boise scored touchdowns on 22 of 27 home red-zone trips while San Diego State rarely reaches the 20; SI ranks SDSU 98th in net adjusted EPA and 134th in net success rate.",
+   "sources": [
+    {
+     "name": "ESPN / Pamela Maldonado (Boise -16.5)",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50646841/cfp-conference-championship-games-odds-picks-bets-2026"
+    },
+    {
+     "name": "Sports Illustrated / Iain MacMillan (Boise -16.5)",
+     "url": "https://www.si.com/betting/college-football-ats-picks-for-conference-championship-week-bet-on-utah-to-win-and-cover-in-big-12-championship-2026"
+    },
+    {
+     "name": "Covers / Rob Paul (Boise -16.5)",
+     "url": "https://www.covers.com/ncaaf/conference-championship-predictions-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAMBGAME-26DEC03JMUELON-JMU:yes",
+   "league": "College basketball",
+   "game": "James Madison Dukes @ Elon Phoenix",
+   "start": "2026-12-04T00:00:00.000Z",
+   "mk": "ML",
+   "label": "James Madison Dukes",
+   "ask": 58,
+   "cost": 59.7052,
+   "fair": 57.2,
+   "sharp": null,
+   "why": "FanDuel Research's Austan Kas calls the Dukes moneyline his favourite bet of the day for JMU's more balanced profile, and Bang The Book also picks James Madison on its higher scoring and rebounding averages and a recent road win. No outlet we read picked Elon.",
+   "sources": [
+    {
+     "name": "FanDuel Research / Austan Kas (JMU ML)",
+     "url": "https://www.fanduel.com/research/college-basketball-picks-predictions-today-thursday-dec-3"
+    },
+    {
+     "name": "Bang The Book (JMU ML)",
+     "url": "https://bangthebook.com/james-madison-dukes-vs-elon-phoenix-prediction-2026-12-03/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC03SJNYR-NYR:yes",
+   "league": "NHL",
+   "game": "San Jose Sharks @ New York Rangers",
+   "start": "2026-12-04T00:00:00.000Z",
+   "mk": "ML",
+   "label": "New York Rangers",
+   "ask": 62,
+   "cost": 63.6492,
+   "fair": 61.2,
+   "sharp": {
+    "for": 112,
+    "against": 64,
+    "who": [
+     "omnibus-076daa"
+    ]
+   },
+   "why": "Bang The Book picks New York for its 10-4-0 home record and better goals-against and penalty kill against a Sharks team that is 5-9-1 on the road. iHeart's computer model projects Rangers 4-2, and Dimers' model makes Rangers -1.5 its best bet.",
+   "sources": [
+    {
+     "name": "Bang The Book (Rangers ML)",
+     "url": "https://bangthebook.com/san-jose-sharks-vs-new-york-rangers-prediction-2026-12-03/"
+    },
+    {
+     "name": "iHeart Sports model (Rangers ML)",
+     "url": "https://foxsportsradio1340.iheart.com/content/2026-12-02-sharks-vs-rangers-prediction-picks-dec-3/"
+    },
+    {
+     "name": "Dimers model (Rangers -1.5)",
+     "url": "https://www.dimers.com/nhl/news/san-jose-sharks-vs-ny-rangers-prediction-12-03-2026-ac"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAMBGAME-26DEC03UVULBSU-UVU:yes",
+   "league": "College basketball",
+   "game": "Utah Valley Wolverines @ Long Beach State Beach",
+   "start": "2026-12-04T03:00:00.000Z",
+   "mk": "ML",
+   "label": "Utah Valley Wolverines",
+   "ask": 72,
+   "cost": 73.4112,
+   "fair": 71,
+   "sharp": null,
+   "why": "Dimers' Dave Garofolo backs Utah Valley on both the moneyline (model 76.5% win probability) and -6.5 (55% cover probability). No outlet we read picked Long Beach State.",
+   "sources": [
+    {
+     "name": "Dimers / Dave Garofolo (Utah Valley ML and -6.5)",
+     "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-03-2026-ac"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-26DEC04SASDAL-SAS:yes",
+   "league": "NBA",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:30:00.000Z",
+   "mk": "ML",
+   "label": "San Antonio Spurs",
+   "ask": 74,
+   "cost": 75.3468,
+   "fair": 73.6,
+   "sharp": {
+    "for": 745,
+    "against": 255,
+    "who": [
+     "hi774c"
+    ]
+   },
+   "why": "Sports Mole's Vladimir Kovacevic picks San Antonio in Friday's NBA Cup quarterfinal, noting the Spurs already beat Dallas twice this season with stronger defense and rebounding. Top traders hold $745 on San Antonio against $255 on Dallas.",
+   "sources": [
+    {
+     "name": "Sports Mole / Vladimir Kovacevic (Spurs ML)",
+     "url": "https://www.sportsmole.co.uk/basketball/dallas-mavericks/preview/san-antonio-spurs-vs-dallas-mavericks-player-props-injury-report-and-prediction--nba-cup_610404.html"
     }
    ]
   },
@@ -273,15 +244,25 @@
    "start": "2026-12-04T03:00:00.000Z",
    "mk": "ML",
    "label": "Portland Trail Blazers",
-   "ask": 80,
-   "cost": 81.12,
-   "fair": 79,
-   "sharp": null,
-   "why": "Thursday's late game: Statz's model gives Portland 82% to win; Portland has won five of the last six meetings, including 112-90 on Oct 31, and Utah is without Lauri Markkanen and Jaren Jackson Jr. (Portland is also missing Lillard and Sharpe). No top-trader money either way.",
+   "ask": 78,
+   "cost": 79.2012,
+   "fair": 77.3,
+   "sharp": {
+    "for": 3265,
+    "against": 0,
+    "who": [
+     "VeryLucky888"
+    ]
+   },
+   "why": "Covers' Phil Naessens takes Portland on the moneyline: the Blazers outscore opponents by 6.2 points a game while Utah is outscored by 6.6. SI's Peter Dewey notes Portland is 7-0 against sub-.500 teams, won the first meeting by 22, and Utah's offense ranks 28th with Markkanen and Jaren Jackson Jr. out. Top traders hold $3.3k on Portland, none on Utah. (Several outlets like Utah +10.5 with Lillard out, which doesn't conflict with a Portland win.)",
    "sources": [
     {
-     "name": "Statz.ai model (Blazers ML)",
-     "url": "https://statz.ai/nba/games/portland-trail-blazers-vs-utah-jazz-2026-12-03/preview"
+     "name": "Covers / Phil Naessens (Blazers ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-3-2026"
+    },
+    {
+     "name": "Sports Illustrated / Peter Dewey (Blazers -10.5)",
+     "url": "https://www.si.com/betting/jazz-vs-trail-blazers-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-3-2026"
     }
    ]
   }
