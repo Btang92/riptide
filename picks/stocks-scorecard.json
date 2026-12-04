@@ -178,6 +178,144 @@
           "result": "unknown"
         }
       ]
+    },
+    {
+      "week_ending": "2026-12-04",
+      "note": "Not graded: still no free intraday price feed reachable from the cloud run (Yahoo chart API blocked) and no record of the desk's trigger/stop levels, so whether each setup triggered or hit 2R vs. the stop can't be checked. Marked unknown rather than guessed.",
+      "results": [
+        {
+          "date": "2026-11-30",
+          "sym": "SKHY",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-11-30",
+          "sym": "MU",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-11-30",
+          "sym": "SNDK",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-11-30",
+          "sym": "ANT",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-01",
+          "sym": "CBRS",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-01",
+          "sym": "NVDA",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-01",
+          "sym": "BE",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-01",
+          "sym": "SNDK",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-02",
+          "sym": "GTLB",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-02",
+          "sym": "ARGX",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-02",
+          "sym": "CRDO",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-02",
+          "sym": "MDB",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-02",
+          "sym": "MRVL",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-03",
+          "sym": "SNOW",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-03",
+          "sym": "CRM",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-03",
+          "sym": "NET",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-03",
+          "sym": "PANW",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-04",
+          "sym": "S",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-04",
+          "sym": "DOCU",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-04",
+          "sym": "VEEV",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-04",
+          "sym": "GWRE",
+          "triggered": null,
+          "result": "unknown"
+        },
+        {
+          "date": "2026-12-04",
+          "sym": "NVDA",
+          "triggered": null,
+          "result": "unknown"
+        }
+      ]
     }
   ]
 }
