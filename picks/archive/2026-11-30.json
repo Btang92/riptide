@@ -966,7 +966,8 @@
    "team": "Draw",
    "source": "Sports Mole / Ben Knapton",
    "url": "https://www.sportsmole.co.uk/football/arsenal/preview/brentford-vs-arsenal-prediction-team-news-lineups_610203.html",
-   "note": "Predicts 2-2: Arsenal drawing often, Rice doubt, Brentford attack strong"
+   "note": "Predicts 2-2: Arsenal drawing often, Rice doubt, Brentford attack strong",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -977,7 +978,8 @@
    "team": "Hull City",
    "source": "Sports Mole / Seye Omidiora",
    "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-nottm-forest-prediction-team-news-lineups_610184.html",
-   "note": "Predicts Hull 2-1: Forest blank in two straight away games; McBurnie scored in last four"
+   "note": "Predicts Hull 2-1: Forest blank in two straight away games; McBurnie scored in last four",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -991,7 +993,8 @@
    "side": "over",
    "source": "SoccerNews / Tom Dunstan",
    "url": "https://www.soccernews.com/december-2nd-wednesdays-premier-league-accumulator-4-1-special-betting-tips-analysis/409099/",
-   "note": "Acca leg (7/10); Hull unbeaten in six home league games"
+   "note": "Acca leg (7/10); Hull unbeaten in six home league games",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1016,7 +1019,8 @@
    "team": "Newcastle United",
    "source": "SoccerNews / Tom Dunstan",
    "url": "https://www.soccernews.com/december-2nd-wednesdays-premier-league-accumulator-4-1-special-betting-tips-analysis/409099/",
-   "note": "Acca leg (7/5); United 1 win in 12, in drop zone; Newcastle won last four home meetings 9-2"
+   "note": "Acca leg (7/5); United 1 win in 12, in drop zone; Newcastle won last four home meetings 9-2",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1027,7 +1031,8 @@
    "team": "Chelsea",
    "source": "101 Great Goals / Jon Fisher",
    "url": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-arsenal-manchester-city-both-win-chelsea-liverpool-more-misery-for-poch-united/",
-   "note": "Predicts 3-1: Chelsea leaky but attacking quality beats struggling Palace"
+   "note": "Predicts 3-1: Chelsea leaky but attacking quality beats struggling Palace",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1038,7 +1043,8 @@
    "team": "Nottingham Forest",
    "source": "101 Great Goals / Jon Fisher",
    "url": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-arsenal-manchester-city-both-win-chelsea-liverpool-more-misery-for-poch-united/",
-   "note": "Predicts Forest 2-1: slight edge to Forest, Hull's results fortunate"
+   "note": "Predicts Forest 2-1: slight edge to Forest, Hull's results fortunate",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1049,7 +1055,8 @@
    "team": "Liverpool",
    "source": "101 Great Goals / Jon Fisher",
    "url": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-arsenal-manchester-city-both-win-chelsea-liverpool-more-misery-for-poch-united/",
-   "note": "Predicts 4-0: Sunderland in bottom three with injuries and errors"
+   "note": "Predicts 4-0: Sunderland in bottom three with injuries and errors",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1060,7 +1067,8 @@
    "team": "Manchester City",
    "source": "101 Great Goals / Jon Fisher",
    "url": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-arsenal-manchester-city-both-win-chelsea-liverpool-more-misery-for-poch-united/",
-   "note": "Predicts 3-1: City motivated after draw at Arsenal; open game"
+   "note": "Predicts 3-1: City motivated after draw at Arsenal; open game",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1071,7 +1079,8 @@
    "team": "Draw",
    "source": "101 Great Goals / Jon Fisher",
    "url": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-arsenal-manchester-city-both-win-chelsea-liverpool-more-misery-for-poch-united/",
-   "note": "Predicts 1-1: Villa inconsistent, Everton buoyed by derby draw"
+   "note": "Predicts 1-1: Villa inconsistent, Everton buoyed by derby draw",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1082,7 +1091,8 @@
    "team": "Bournemouth",
    "source": "101 Great Goals / Jon Fisher",
    "url": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-arsenal-manchester-city-both-win-chelsea-liverpool-more-misery-for-poch-united/",
-   "note": "Predicts 2-1: Bournemouth on a long winning run, Brighton lost last two"
+   "note": "Predicts 2-1: Bournemouth on a long winning run, Brighton lost last two",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1093,7 +1103,8 @@
    "team": "Arsenal",
    "source": "101 Great Goals / Jon Fisher",
    "url": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-arsenal-manchester-city-both-win-chelsea-liverpool-more-misery-for-poch-united/",
-   "note": "Predicts Arsenal 2-1: Brentford in form but Arsenal quality wins out"
+   "note": "Predicts Arsenal 2-1: Brentford in form but Arsenal quality wins out",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1104,7 +1115,8 @@
    "team": "Newcastle United",
    "source": "101 Great Goals / Jon Fisher",
    "url": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-arsenal-manchester-city-both-win-chelsea-liverpool-more-misery-for-poch-united/",
-   "note": "Predicts 2-1: Newcastle more resolve, doubts United away"
+   "note": "Predicts 2-1: Newcastle more resolve, doubts United away",
+   "result": "win"
   },
   {
    "league": "NBA",

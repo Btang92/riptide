@@ -35,7 +35,8 @@
      "name": "Covers / Todd Cordell (Under 5.5; Bratt note)",
      "url": "https://www.covers.com/picks/nhl"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLTOTAL-26DEC03KCLAR-44:no",
@@ -58,7 +59,8 @@
      "name": "Yahoo Sports / Jeremy Pond (Rams +2.5; defense note)",
      "url": "https://sports.yahoo.com/nfl/betting/article/chiefs-at-rams-thursday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-173351650.html"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14:yes",
@@ -66,7 +68,7 @@
    "game": "Jacksonville State Gamecocks @ Liberty Flames",
    "start": "2026-12-04T23:00:00.000Z",
    "mk": "SPREAD",
-   "label": "Liberty Flames −13.5",
+   "label": "Liberty Flames \u221213.5",
    "ask": 50,
    "cost": 51.75,
    "fair": 50.2,
@@ -108,7 +110,8 @@
      "name": "Dimers / Dave Garofolo (Idaho +1.5)",
      "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-03-2026-ac"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNCAAFSPREAD-26DEC04SDSUBSU-BSU17:yes",
@@ -116,7 +119,7 @@
    "game": "San Diego State Aztecs @ Boise State Broncos",
    "start": "2026-12-05T01:00:00.000Z",
    "mk": "SPREAD",
-   "label": "Boise State Broncos −16.5",
+   "label": "Boise State Broncos \u221216.5",
    "ask": 54,
    "cost": 55.7388,
    "fair": 53.5,
@@ -158,7 +161,8 @@
      "name": "Bang The Book (JMU ML)",
      "url": "https://bangthebook.com/james-madison-dukes-vs-elon-phoenix-prediction-2026-12-03/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNHLGAME-26DEC03SJNYR-NYR:yes",
@@ -191,7 +195,8 @@
      "name": "Dimers model (Rangers -1.5)",
      "url": "https://www.dimers.com/nhl/news/san-jose-sharks-vs-ny-rangers-prediction-12-03-2026-ac"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNCAAMBGAME-26DEC03UVULBSU-UVU:yes",
@@ -210,7 +215,8 @@
      "name": "Dimers / Dave Garofolo (Utah Valley ML and -6.5)",
      "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-03-2026-ac"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNBAGAME-26DEC04SASDAL-SAS:yes",
@@ -264,7 +270,8 @@
      "name": "Sports Illustrated / Peter Dewey (Blazers -10.5)",
      "url": "https://www.si.com/betting/jazz-vs-trail-blazers-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-3-2026"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }

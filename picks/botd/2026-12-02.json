@@ -41,7 +41,7 @@
    "game": "Charlotte Hornets @ Boston Celtics",
    "start": "2026-12-03T00:30:00.000Z",
    "mk": "SPREAD",
-   "label": "Boston Celtics −12.5",
+   "label": "Boston Celtics \u221212.5",
    "ask": 48,
    "cost": 49.7472,
    "fair": 49.1,
@@ -246,7 +246,8 @@
      "name": "Sportsgambler / Scott Miller (Rams ML, predicts 21-13)",
      "url": "https://www.sportsgambler.com/betting-tips/nfl/kansas-city-chiefs-vs-los-angeles-rams-prediction-odds-2026-12-03/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBAGAME-26DEC02SACPHX-PHX:yes",
@@ -291,7 +292,8 @@
      "name": "Statz.ai model (Blazers ML)",
      "url": "https://statz.ai/nba/games/portland-trail-blazers-vs-utah-jazz-2026-12-03/preview"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }
