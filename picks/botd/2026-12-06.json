@@ -1,0 +1,343 @@
+{
+ "at": "2026-12-06T15:59:46Z",
+ "date": "2026-12-06",
+ "method": "Shortlisted Kalshi legs priced 30-85c with edge >= about -2.5, no flags and one leg per game, matched against today's 264 expert picks (140 new plus still-live carry-overs from yesterday), and kept a leg only when at least two of top-trader money, published expert picks/models and concrete news agreed with nothing material disagreeing (a lone dissent against four or more outlets plus one-sided top-trader money was tolerated and is named in the leg). Coin-flip legs lead: Spurs-Arsenal Under 2.5 (five outlets, no dissent), Eagles -4.5 and Panthers +6.5 (four outlets each plus $12k-$24k top-trader money), MNF Under 52.5 and Clippers-Wolves Over 217.5, then the weather-driven Texans-Steelers Under 38.5 and short favourites UNC, Bills, Vanderbilt and Bengals. Dropped as conflicts: Lions @ Falcons (four outlets on Detroit but $2.4k top-trader money against the Lions ML); 49ers -7.5 (SI's lines at -6/-6.5 short of the number, Covers dissent); Bucks @ Jazz ($13.5k on Utah -3.5 but Bang The Book on Milwaukee); Wizards @ Knicks (Sports Mole on Washington +12.5); Rockets ML ($618 top-trader money against); Cowboys @ Seahawks spread (outlets 4-3 split); Texans @ Steelers side, Commanders @ Titans, Jaguars @ Bears, Senators @ Canadiens (outlets split); Jets @ Ducks (Covers on Winnipeg, BetMGM model on Anaheim); Oilers ML (model dissent, small money against). Monday NBA/NHL/college slates had too few published picks yet to qualify.",
+ "honest": "Every leg costs slightly more than its fair chance (Kalshi's fee), so the expected return is slightly negative and gets worse with every leg added.",
+ "ladder": [
+  {
+   "id": "KXEPLTOTAL-26DEC06TOTARS-3:no",
+   "league": "Premier League",
+   "game": "Arsenal @ Tottenham Hotspur",
+   "start": "2026-12-06T16:30:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 2.5",
+   "ask": 50,
+   "cost": 51.75,
+   "fair": 49.5,
+   "sharp": null,
+   "why": "Five previews take Under 2.5 in the north London derby: Racing Post's James Milton and Andrew Collinson note ten of Spurs' last 12 league games went under 2.5, GOAL's Mark Richard Sochon says these are the league's two best defences by expected goals against, and BetMGM's Nick Hennion adds that Arsenal stayed under 1.4 post-shot xG in five of six away games. No outlet we read took the over; no top-trader money on this market.",
+   "sources": [
+    {
+     "name": "Racing Post / James Milton (Under 2.5)",
+     "url": "https://www.racingpost.com/sport/football-tips/premier-league/tottenham-vs-arsenal-predictions-team-news-odds-betting-tips-bet-builder-a0Q4E8i0rWyH/"
+    },
+    {
+     "name": "GOAL / Mark Richard Sochon (Under 2.5)",
+     "url": "https://www.goal.com/en-in/betting/tips/tottenham-hotspur-vs-arsenal-predictions-06-12-2026/A%3Ablt0873657a08746ccd"
+    },
+    {
+     "name": "BetMGM / Nick Hennion (Under 2.5)",
+     "url": "https://sports.betmgm.com/en/blog/premier-league/tottenham-vs-arsenal-prediction-odds-preview-epl-dec-6-bm16/"
+    },
+    {
+     "name": "Covers / James Eastham (Under 2.5)",
+     "url": "https://www.covers.com/picks/premier-league"
+    },
+    {
+     "name": "Racing Post Betfred Bitesize / Andrew Collinson (Under 2.5)",
+     "url": "https://www.racingpost.com/news/betting-offers/betfreds-bitesize-premier-league-tips-predictions-for-all-ten-games-this-weekend-aTUHm9A5MvqW/"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLSPREAD-26DEC06PHIARI-PHI5:yes",
+   "league": "NFL",
+   "game": "Philadelphia Eagles @ Arizona Cardinals",
+   "start": "2026-12-06T21:05:00.000Z",
+   "mk": "SPREAD",
+   "label": "Philadelphia Eagles −4.5",
+   "ask": 48,
+   "cost": 49.7472,
+   "fair": 47.5,
+   "sharp": {
+    "for": 12263,
+    "against": 0,
+    "who": [
+     "HomeRunHazard",
+     "Venusian"
+    ]
+   },
+   "why": "Arizona has lost four straight, ranks last in EPA/play and starts Kedon Slovis for the first time (Covers' Neil Parker); the Eagles are 2-0 with Joe Milton (CBS's Mike Tierney). Four write-ups lay the points with Philadelphia and top traders hold $12.3k on Eagles -4.5 with nothing against. Lone dissent: Covers' Chris Vasile (Arizona +4.5, citing Eagles injuries).",
+   "sources": [
+    {
+     "name": "Covers / Neil Parker (Eagles -3.5)",
+     "url": "https://www.covers.com/nfl/week-13-top-picks-sunday-dec-6-2026"
+    },
+    {
+     "name": "CBS Sports / Mike Tierney (Eagles -4.5)",
+     "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-13-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-6/"
+    },
+    {
+     "name": "Sports Illustrated / Ryan Gilbert (Eagles -4.5)",
+     "url": "https://www.si.com/betting/eagles-vs-cardinals-prediction-odds-spread-injuries-trends-for-nfl-week-13-01m8scy5qg7t"
+    },
+    {
+     "name": "Sports Illustrated / Iain MacMillan (Eagles -4.5)",
+     "url": "https://www.si.com/betting/nfl-week-13-ats-picks-for-every-game-bet-bills-to-cover-vs-patriots-in-afc-east-clash-01m8w9fng9f3"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLSPREAD-26DEC06CARMIN-MIN7:no",
+   "league": "NFL",
+   "game": "Carolina Panthers @ Minnesota Vikings",
+   "start": "2026-12-06T21:25:00.000Z",
+   "mk": "SPREAD",
+   "label": "Carolina Panthers +6.5",
+   "ask": 48,
+   "cost": 49.7472,
+   "fair": 47.5,
+   "sharp": {
+    "for": 24431,
+    "against": 4155,
+    "who": [
+     "keeptheblueflagflyinghigh",
+     "VeryLucky888",
+     "Venusian"
+    ]
+   },
+   "why": "Four write-ups take Carolina with 6.5-7: The Ringer's Anthony Dabbundo notes Minnesota is 27th in EPA/rush allowed since its bye and leaned on short fields, and CBS's Eric Cohen projects Vikings 23-20 with Minnesota 1-3 ATS in its last four home games. Top traders hold $24.4k on Panthers +6.5 vs $4.2k against. Lone dissent: Covers' Shawn Krest (Vikings -6.5, Carolina's banged-up tackles vs the blitz).",
+   "sources": [
+    {
+     "name": "The Ringer / Anthony Dabbundo (Panthers +6.5)",
+     "url": "https://www.theringer.com/2026/12/03/nfl/nfl-best-bets-week-13"
+    },
+    {
+     "name": "CBS Sports / Eric Cohen (Panthers +7)",
+     "url": "https://www.cbssports.com/nfl/news/nfl-score-predictions-best-picks-today-week-13-2026"
+    },
+    {
+     "name": "Sports Illustrated / Iain MacMillan (Panthers +7)",
+     "url": "https://www.si.com/betting/nfl-week-13-ats-picks-for-every-game-bet-bills-to-cover-vs-patriots-in-afc-east-clash-01m8w9fng9f3"
+    },
+    {
+     "name": "Covers / Chris Vasile (Panthers +6.5)",
+     "url": "https://www.covers.com/nfl/picks-against-the-spread-week-13-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLTOTAL-26DEC07DALSEA-53:no",
+   "league": "NFL",
+   "game": "Dallas Cowboys @ Seattle Seahawks",
+   "start": "2026-12-08T01:15:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 52.5",
+   "ask": 52,
+   "cost": 53.7472,
+   "fair": 53.5,
+   "sharp": null,
+   "why": "Four Monday-night previews take Under 51.5, so 52.5 gives an extra point: Covers' Josh Inglis says Seattle's Darnold-led offense is bottom-half and doesn't see the total past about 48.5, and Pickswise's Chris Farley expects Seattle's defense to keep it under 52. Nobody we read took the over; Kalshi's price is almost exactly fair (edge -0.25). No top-trader money yet.",
+   "sources": [
+    {
+     "name": "Covers / Josh Inglis (Under 51.5)",
+     "url": "https://www.covers.com/nfl/cowboys-vs-seahawks-prediction-picks-dec-7-2026"
+    },
+    {
+     "name": "Pickswise / Chris Farley (Under 51.5)",
+     "url": "https://www.pickswise.com/nfl/games/seattle-seahawks-dallas-cowboys-nfl-2026-12-07-2015/picks/"
+    },
+    {
+     "name": "DocSports staff (Under 51.5)",
+     "url": "https://www.docsports.com/2026/monday-night-football-picks-dallas-cowboys-seattle-seahawks-best-bets.html"
+    },
+    {
+     "name": "Winners and Whiners staff (Under 51.5)",
+     "url": "https://winnersandwhiners.com/free-picks/nfl/dallas-cowboys-vs-seattle-seahawks-picks-prediction-odds-and-line-movement-for-monday-december-7-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNBATOTAL-26DEC06LACMIN-218:yes",
+   "league": "NBA",
+   "game": "LA Clippers @ Minnesota Timberwolves",
+   "start": "2026-12-07T00:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Over 217.5",
+   "ask": 46,
+   "cost": 47.7388,
+   "fair": 45.5,
+   "sharp": {
+    "for": 9681,
+    "against": 4163,
+    "who": [
+     "keeptheblueflagflyinghigh",
+     "HomeRunHazard",
+     "hi774c"
+    ]
+   },
+   "why": "Top traders hold $9.7k on Over 217.5 vs $4.2k against (and $1.9k against Under 221.5). The Data Skrive computer model on iHeart projects 223.7 points with a 16-point Wolves win; no outlet we read took the under.",
+   "sources": [
+    {
+     "name": "iHeart Sports / Data Skrive model (Over 221.5)",
+     "url": "https://mykfan.iheart.com/content/2026-12-05-clippers-vs-timberwolves-predictions-odds-stats-dec-6/"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLTOTAL-26DEC06HOUPIT-39:no",
+   "league": "NFL",
+   "game": "Houston Texans @ Pittsburgh Steelers",
+   "start": "2026-12-07T01:20:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 38.5",
+   "ask": 59,
+   "cost": 60.6933,
+   "fair": 58.5,
+   "sharp": {
+    "for": 133,
+    "against": 60,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Rain and 15-30 mph winds are forecast for Pittsburgh (TheLines' Justin Bales); Covers' Jason Logan notes Stroud is worse outdoors and the Steelers run game averages only 3.8 yards per carry, and The Ringer's Anthony Dabbundo also takes the under. Small top-trader lean the same way ($133 vs $60).",
+   "sources": [
+    {
+     "name": "TheLines / Justin Bales (Under 37.5)",
+     "url": "https://www.thelines.com/nfl/picks/texans-vs-steelers-prediction-odds-picks-for-dec-6-weather-impact/"
+    },
+    {
+     "name": "Covers / Jason Logan (Under 40.5)",
+     "url": "https://www.covers.com/nfl/texans-vs-steelers-prediction-picks-odds-early-leans-week-13-2026"
+    },
+    {
+     "name": "The Ringer / Anthony Dabbundo (Under 38.5)",
+     "url": "https://www.theringer.com/2026/12/03/nfl/nfl-best-bets-week-13"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAMBGAME-26DEC06BUTUNC-UNC:yes",
+   "league": "College basketball",
+   "game": "Butler Bulldogs @ North Carolina Tar Heels",
+   "start": "2026-12-06T20:00:00.000Z",
+   "mk": "ML",
+   "label": "North Carolina Tar Heels",
+   "ask": 72,
+   "cost": 73.4112,
+   "fair": 71,
+   "sharp": null,
+   "why": "Three previews back North Carolina: Action Network's Sean Paul notes UNC holds opponents to 40% on twos (3rd nationally) while Butler is turnover-prone and 87th in offensive efficiency; Pickswise's Chad Hartsock cites UNC's rim protection against Butler's high-volume, low-percentage threes. No dissent found.",
+   "sources": [
+    {
+     "name": "Action Network via Yahoo / Sean Paul (UNC -6.5)",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/butler-vs-unc-prediction-pick-100047010.html"
+    },
+    {
+     "name": "Pickswise / Chad Hartsock (UNC -6.5)",
+     "url": "https://www.pickswise.com/college-basketball/games/north-carolina-tar-heels-butler-college-basketball-2026-12-06-1500/picks/"
+    },
+    {
+     "name": "Bang The Book staff (UNC ML)",
+     "url": "https://bangthebook.com/butler-bulldogs-vs-north-carolina-tar-heels-prediction-2026-12-06/"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLGAME-26DEC06BUFNE-BUF:yes",
+   "league": "NFL",
+   "game": "Buffalo Bills @ New England Patriots",
+   "start": "2026-12-06T21:25:00.000Z",
+   "mk": "ML",
+   "label": "Buffalo Bills",
+   "ask": 80,
+   "cost": 81.12,
+   "fair": 79.2,
+   "sharp": {
+    "for": 38669,
+    "against": 145,
+    "who": [
+     "nigiri99",
+     "HomeRunHazard",
+     "hi774c",
+     "darkumbreon88"
+    ]
+   },
+   "why": "New England starts backup Tommy DeVito; Covers' Jason Logan notes Buffalo's defense went from 31st to 1st in EPA/play since its Week 7 bye. Five write-ups take Buffalo -9.5, and top traders hold $38.7k on the Bills moneyline vs $145 against.",
+   "sources": [
+    {
+     "name": "Covers / Jason Logan (Bills -9.5)",
+     "url": "https://www.covers.com/nfl/bills-vs-patriots-prediction-picks-dec-6-2026"
+    },
+    {
+     "name": "The Ringer / Anthony Dabbundo (Bills -9.5)",
+     "url": "https://www.theringer.com/2026/12/03/nfl/nfl-best-bets-week-13"
+    },
+    {
+     "name": "Sports Illustrated / Ryan Gilbert (Bills -9.5)",
+     "url": "https://www.si.com/betting/bills-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+    },
+    {
+     "name": "Sports Illustrated / Iain MacMillan (Bills -9.5)",
+     "url": "https://www.si.com/betting/nfl-week-13-ats-picks-for-every-game-bet-bills-to-cover-vs-patriots-in-afc-east-clash-01m8w9fng9f3"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAMBGAME-26DEC06VANCAL-VAN:yes",
+   "league": "College basketball",
+   "game": "Vanderbilt Commodores @ California Golden Bears",
+   "start": "2026-12-07T01:00:00.000Z",
+   "mk": "ML",
+   "label": "Vanderbilt Commodores",
+   "ask": 80,
+   "cost": 81.12,
+   "fair": 79.1,
+   "sharp": null,
+   "why": "Unbeaten Vanderbilt (9-0) scores 89.3 a game on 52% shooting and has already won at Notre Dame and Ohio State (Bang The Book); Action Network's Sean Paul expects Vandy to dominate the glass against Cal's weak interior, though he lists Indrusaitis as questionable. Three outlets on Vandy, none against.",
+   "sources": [
+    {
+     "name": "Action Network via Yahoo / Sean Paul (Vanderbilt -9.5)",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/vanderbilt-vs-cal-prediction-pick-130023939.html"
+    },
+    {
+     "name": "TheLines staff (Vanderbilt -9.5)",
+     "url": "https://www.thelines.com/college-basketball/picks/college-basketball-picks-parlays-for-dec-6-back-tennessee-and-vanderbilt/"
+    },
+    {
+     "name": "Bang The Book staff (Vanderbilt ML)",
+     "url": "https://bangthebook.com/vanderbilt-commodores-vs-california-golden-bears-prediction-2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLGAME-26DEC06CINCLE-CIN:yes",
+   "league": "NFL",
+   "game": "Cincinnati Bengals @ Cleveland Browns",
+   "start": "2026-12-06T18:00:00.000Z",
+   "mk": "ML",
+   "label": "Cincinnati Bengals",
+   "ask": 77,
+   "cost": 78.2397,
+   "fair": 76.1,
+   "sharp": {
+    "for": 10344,
+    "against": 1932,
+    "who": [
+     "VeryLucky888",
+     "darkumbreon88"
+    ]
+   },
+   "why": "Cleveland turns to Shedeur Sanders after scoring just 13 last time out (Covers' Chris Vasile); SI's Ryan Gilbert backs Cincinnati even with Burrow's ankle, and Fox19's Friday injury report listed Burrow (ankle) and Tee Higgins questionable, though Zac Taylor said both 'look good to play'. Three outlets on Cincinnati; top traders hold $10.3k on the Bengals moneyline vs $1.9k against.",
+   "sources": [
+    {
+     "name": "Covers / Chris Vasile (Bengals -6.5)",
+     "url": "https://www.covers.com/nfl/picks-against-the-spread-week-13-2026"
+    },
+    {
+     "name": "Sports Illustrated / Ryan Gilbert (Bengals -7)",
+     "url": "https://www.si.com/betting/bengals-vs-browns-prediction-odds-spread-injuries-trends-for-nfl-week-13-01m8qwnd9cnw"
+    },
+    {
+     "name": "Sports Illustrated / Iain MacMillan (Bengals -7)",
+     "url": "https://www.si.com/betting/nfl-week-13-ats-picks-for-every-game-bet-bills-to-cover-vs-patriots-in-afc-east-clash-01m8w9fng9f3"
+    },
+    {
+     "name": "Fox19 injury report (Burrow, Higgins questionable)",
+     "url": "https://www.fox19.com/2026/12/04/burrow-higgins-questionable-sundays-game-injury-report/"
+    }
+   ]
+  }
+ ]
+}

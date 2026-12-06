@@ -39,7 +39,8 @@
      "name": "SportsBettingDime / Blair Johnson (UCLA Bruins +14)",
      "url": "https://www.sportsbettingdime.com/?p=867234"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBATOTAL-26DEC04SASDAL-225:no",
@@ -132,7 +133,7 @@
    "game": "Texas Tech Red Raiders @ Utah Utes",
    "start": "2026-12-05T01:00:00.000Z",
    "mk": "SPREAD",
-   "label": "Utah Utes \u22121.5",
+   "label": "Utah Utes −1.5",
    "ask": 53,
    "cost": 54.7437,
    "fair": 52.5,
@@ -193,7 +194,8 @@
      "name": "ToffeeWeb / James Jones (Leeds United ML)",
      "url": "https://www.toffeeweb.com/leeds-united-v-ipswich-town-betting-tips-premier-league-05-12-2026/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNCAAFSPREAD-26DEC05TEXUGA-UGA6:yes",
@@ -201,7 +203,7 @@
    "game": "Texas Longhorns @ Georgia Bulldogs",
    "start": "2026-12-05T21:00:00.000Z",
    "mk": "SPREAD",
-   "label": "Georgia Bulldogs \u22125.5",
+   "label": "Georgia Bulldogs −5.5",
    "ask": 60,
    "cost": 61.68,
    "fair": 59.5,
@@ -228,7 +230,8 @@
      "name": "SportsBettingDime / Juan Pablo Aravena (Georgia Bulldogs -9.5)",
      "url": "https://www.sportsbettingdime.com/?p=867237"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBAGAME-26DEC05MEMPOR-POR:yes",
@@ -251,7 +254,8 @@
      "name": "Sports Mole / Vladimir Kovacevic (Portland Trail Blazers -4.5)",
      "url": "https://www.sportsmole.co.uk/basketball/memphis-grizzlies/preview/memphis-grizzlies-vs-portland-trail-blazers-player-props-injury-report-and-prediction--nba-cup_610529.html"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNCAAMBGAME-26DEC05LOUMICH-LOU:yes",
@@ -274,7 +278,8 @@
      "name": "YouWager / Greg Williams (Louisville Cardinals ML)",
      "url": "https://blog.youwager.lv/2026/12/04/louisville-vs-michigan-betting-prediction-december-5-2026/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXUFCFIGHT-26DEC05SILFIL-FIL:yes",
@@ -303,7 +308,8 @@
      "name": "WagerTalk / Andy Lang (Jafel Filho ML)",
      "url": "https://www.wagertalk.com/news/mma/ufc-fight-night-adesanya-vs-kopylov-picks-predictions-and-odds-december-5-2026/"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }

@@ -46,7 +46,8 @@
      "name": "SportsBettingDime / Blair Johnson (UCLA Bruins +14)",
      "url": "https://www.sportsbettingdime.com/?p=867234"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNFLSPREAD-26DEC06PHIARI-PHI5:yes",
@@ -54,7 +55,7 @@
    "game": "Philadelphia Eagles @ Arizona Cardinals",
    "start": "2026-12-06T21:05:00.000Z",
    "mk": "SPREAD",
-   "label": "Philadelphia Eagles \u22124.5",
+   "label": "Philadelphia Eagles −4.5",
    "ask": 47,
    "cost": 48.7437,
    "fair": 47,
@@ -87,7 +88,7 @@
    "game": "Memphis Grizzlies @ Portland Trail Blazers",
    "start": "2026-12-06T03:00:00.000Z",
    "mk": "SPREAD",
-   "label": "Portland Trail Blazers \u22124.5",
+   "label": "Portland Trail Blazers −4.5",
    "ask": 51,
    "cost": 52.7493,
    "fair": 50.2,
@@ -109,7 +110,8 @@
      "name": "Sports Mole / Vladimir Kovacevic (Portland Trail Blazers -4.5)",
      "url": "https://www.sportsmole.co.uk/basketball/memphis-grizzlies/preview/memphis-grizzlies-vs-portland-trail-blazers-player-props-injury-report-and-prediction--nba-cup_610529.html"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXEPLTOTAL-26DEC06TOTARS-3:no",
@@ -175,7 +177,8 @@
      "name": "BetMGM (model) (Carolina Hurricanes)",
      "url": "https://sports.betmgm.com/en/blog/nhl/maple-leafs-hurricanes-prediction-odds-picks-dec-5-2026-jaa/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNCAAFGAME-26DEC05TEXUGA-UGA:yes",
@@ -217,7 +220,8 @@
      "name": "SportsBettingDime / Juan Pablo Aravena (Georgia Bulldogs -9.5)",
      "url": "https://www.sportsbettingdime.com/?p=867237"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNFLGAME-26DEC06BUFNE-BUF:yes",
@@ -285,7 +289,8 @@
      "name": "Ball Exclusives / Staff (North Dakota Fighting Hawks)",
      "url": "https://ballexclusives.com/fcs-playoffs-second-round-saturdays-eight-games-every-channel-and-our-picks-after-going-7-for-8/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNBAGAME-26DEC06PHXHOU-HOU:yes",
