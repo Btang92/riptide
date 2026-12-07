@@ -1,0 +1,102 @@
+{
+ "at": "2026-12-07T12:52:00Z",
+ "date": "2026-12-07",
+ "picks": [
+  {
+   "sym": "TSLA",
+   "gap": -8.7,
+   "price": null,
+   "catalyst": "Gap down: SpaceX merger talks ended",
+   "why": "Tesla is down about 9% early after a filing said it ended talks to combine with SpaceX because the two sides could not agree on terms like valuation; that hurts the story but not Tesla's actual business, so this kind of gap down can bounce — only buy if it starts reclaiming levels after the open, never just because it is 'cheap'.",
+   "quality": "strong",
+   "sources": [
+    {
+     "name": "Investing.com (Premarket movers: Tesla drops; Nvidia, Anthropic slides, Dec 7)",
+     "url": "https://www.investing.com/news/stock-market-news/premarket-movers-tesla-drops-nvidia-anthropic-slides-5070738"
+    }
+   ]
+  },
+  {
+   "sym": "BBWI",
+   "gap": -4.0,
+   "price": 17.35,
+   "catalyst": "Gap down: JPMorgan downgrade to Underweight",
+   "why": "Bath & Body Works is down about 4% pre-market (around $17.35) because JPMorgan downgraded it to Underweight and cut its target to $16 from $23, worried about weaker store traffic and profits; a downgrade dents sentiment but is not a business emergency, so watch for a bounce only if it holds its early low.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "GuruFocus (BBWI falls after JPMorgan downgrade, Dec 7)",
+     "url": "https://www.gurufocus.com/news/9241811/bbwi-stock-falls-after-jpmorgan-downgrade-to-underweight-on-gross-profit-risk"
+    },
+    {
+     "name": "Investing.com (Premarket movers, Dec 7)",
+     "url": "https://www.investing.com/news/stock-market-news/premarket-movers-tesla-drops-nvidia-anthropic-slides-5070738"
+    }
+   ]
+  },
+  {
+   "sym": "MU",
+   "gap": -3.0,
+   "price": null,
+   "catalyst": "Gap down: Bernstein downgrade (sees memory-chip prices peaking)",
+   "why": "Micron is down a bit over 3% pre-market after Bernstein downgraded it to Market Perform and cut its target, saying memory-chip prices may be near a peak, and other memory stocks are slipping with it; it is a huge, heavily traded name and an analyst call is not bad company news, so it can reverse — wait for it to reclaim levels after the open.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "TradingKey (US pre-market, Dec 7)",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262337538-us-pre-market-spcx-anthropic-openai-nsa-pqc-tradingkey"
+    },
+    {
+     "name": "CNBC (Micron downgraded by Bernstein, Dec 7)",
+     "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html"
+    }
+   ]
+  },
+  {
+   "sym": "IONQ",
+   "gap": 6.0,
+   "price": null,
+   "catalyst": "Gap up: sector news — AI labs speeding up new encryption",
+   "why": "IonQ is up about 6% early (Rigetti RGTI +5%, D-Wave QBTS +4%) after OpenAI and Anthropic said they are speeding up the move to new 'post-quantum' encryption, which keeps attention on quantum stocks; this is sector excitement rather than company news and the group has already run this past week, so trade it only while it holds above its opening range and expect big swings.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Investing.com (Premarket movers, Dec 7)",
+     "url": "https://www.investing.com/news/stock-market-news/premarket-movers-tesla-drops-nvidia-anthropic-slides-5070738"
+    }
+   ]
+  },
+  {
+   "sym": "MOD",
+   "gap": 49.0,
+   "price": 213.0,
+   "catalyst": "Gap up: report Samsung is in advanced talks to buy Modexus (~$15B cash)",
+   "why": "Modexus Solutions is up about 49% pre-market (around $213) on a report that Samsung is in advanced talks to buy it for about $15 billion in cash, possibly announced this week, but Samsung says no decision has been made; huge rumor gaps swing wildly and if a deal is signed at a fixed price the move stops, so use small size or just watch.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "TradingKey (US pre-market, Dec 7)",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262337538-us-pre-market-spcx-anthropic-openai-nsa-pqc-tradingkey"
+    },
+    {
+     "name": "CoinCentral (MOD jumps 44% premarket as Samsung nears $15B deal)",
+     "url": "https://coincentral.com/modexus-solutions-mod-stock-jumps-44-premarket-as-samsung-nears-15-billion-cash-deal"
+    }
+   ]
+  }
+ ],
+ "avoid": [
+  {
+   "sym": "NVDA",
+   "why": "Down ~4%: late quarterly filing, 'material weaknesses' in financial controls from the board's probe of the CEO, plus a new DOJ probe report — accounting/investigation news, avoid"
+  },
+  {
+   "sym": "BHF",
+   "why": "Down ~14% to $39.50: its $4.1B take-private deal was terminated after the buyer failed to show financing — broken-buyout unwind, messy, avoid"
+  },
+  {
+   "sym": "ANT",
+   "why": "Down ~3% on CEO comments about an AI pause, no business news — no real catalyst"
+  }
+ ]
+}
