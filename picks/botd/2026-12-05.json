@@ -80,7 +80,8 @@
      "name": "SportsBettingDime / Sascha Paruk (Philadelphia Eagles)",
      "url": "https://www.sportsbettingdime.com/?p=867782"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNBASPREAD-26DEC05MEMPOR-POR5:yes",
@@ -146,7 +147,8 @@
      "name": "Racing Post (Betfred Bitesize) / Andrew Collinson (Under 2.5)",
      "url": "https://www.racingpost.com/news/betting-offers/betfreds-bitesize-premier-league-tips-predictions-for-all-ten-games-this-weekend-aTUHm9A5MvqW/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNHLGAME-26DEC05TORCAR-CAR:yes",
@@ -259,7 +261,8 @@
      "name": "Sports Illustrated / Ryan Gilbert (Buffalo Bills -9.5)",
      "url": "https://www.si.com/betting/bills-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNCAAFGAME-26DEC05UNDMER-UND:yes",
@@ -313,7 +316,8 @@
      "name": "iHeart Sports / Data Skrive computer model (Houston Rockets)",
      "url": "https://foxsports1450.iheart.com/content/2026-12-05-suns-vs-rockets-predictions-odds-stats-dec-6/"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }

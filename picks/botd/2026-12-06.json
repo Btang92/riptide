@@ -37,7 +37,8 @@
      "name": "Racing Post Betfred Bitesize / Andrew Collinson (Under 2.5)",
      "url": "https://www.racingpost.com/news/betting-offers/betfreds-bitesize-premier-league-tips-predictions-for-all-ten-games-this-weekend-aTUHm9A5MvqW/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNFLSPREAD-26DEC06PHIARI-PHI5:yes",
@@ -75,7 +76,8 @@
      "name": "Sports Illustrated / Iain MacMillan (Eagles -4.5)",
      "url": "https://www.si.com/betting/nfl-week-13-ats-picks-for-every-game-bet-bills-to-cover-vs-patriots-in-afc-east-clash-01m8w9fng9f3"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLSPREAD-26DEC06CARMIN-MIN7:no",
@@ -114,7 +116,8 @@
      "name": "Covers / Chris Vasile (Panthers +6.5)",
      "url": "https://www.covers.com/nfl/picks-against-the-spread-week-13-2026"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLTOTAL-26DEC07DALSEA-53:no",
@@ -172,7 +175,8 @@
      "name": "iHeart Sports / Data Skrive model (Over 221.5)",
      "url": "https://mykfan.iheart.com/content/2026-12-05-clippers-vs-timberwolves-predictions-odds-stats-dec-6/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLTOTAL-26DEC06HOUPIT-39:no",
@@ -205,7 +209,8 @@
      "name": "The Ringer / Anthony Dabbundo (Under 38.5)",
      "url": "https://www.theringer.com/2026/12/03/nfl/nfl-best-bets-week-13"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNCAAMBGAME-26DEC06BUTUNC-UNC:yes",
@@ -232,7 +237,8 @@
      "name": "Bang The Book staff (UNC ML)",
      "url": "https://bangthebook.com/butler-bulldogs-vs-north-carolina-tar-heels-prediction-2026-12-06/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNFLGAME-26DEC06BUFNE-BUF:yes",
@@ -272,7 +278,8 @@
      "name": "Sports Illustrated / Iain MacMillan (Bills -9.5)",
      "url": "https://www.si.com/betting/nfl-week-13-ats-picks-for-every-game-bet-bills-to-cover-vs-patriots-in-afc-east-clash-01m8w9fng9f3"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNCAAMBGAME-26DEC06VANCAL-VAN:yes",
@@ -299,7 +306,8 @@
      "name": "Bang The Book staff (Vanderbilt ML)",
      "url": "https://bangthebook.com/vanderbilt-commodores-vs-california-golden-bears-prediction-2026-12-06"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNFLGAME-26DEC06CINCLE-CIN:yes",
@@ -337,7 +345,8 @@
      "name": "Fox19 injury report (Burrow, Higgins questionable)",
      "url": "https://www.fox19.com/2026/12/04/burrow-higgins-questionable-sundays-game-injury-report/"
     }
-   ]
+   ],
+   "result": "loss"
   }
  ]
 }
