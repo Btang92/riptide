@@ -1,144 +1,114 @@
 {
- "at": "2026-12-07T15:58:15Z",
- "date": "2026-12-07",
- "method": "Shortlisted Kalshi legs priced 30-85c with edge >= about -2.5, no flags and one leg per game, matched against today's 154 expert picks, and kept a leg only when at least two of top-trader money, published expert picks/models and concrete news agreed and outlets on the leg's side outnumbered dissenters at least 2:1 (dissents are named in each leg). Only five legs qualified, so the ladder is short today: Warriors -3.5, Bulls -3.5 and Heat +1.5 lead as coin-flips, then Islanders +1.5 and Tuesday's Spurs ML. Dropped as conflicts: Cowboys @ Seahawks (outlets 13-7 on Dallas +6.5 but not 2:1, totals split 4-4, top-trader money on Seattle ML); Hornets @ Raptors (seven outlets on Toronto, $3.7k top-trader money on Charlotte); Blue Jackets @ Lightning ($3.3k on Tampa ML vs Pickswise and TheLines on Columbus); Capitals @ Canucks (three outlets on Washington -1.5, $1.9k on Vancouver +1.5); Devils ML (edge -3.3); Celtics ML (edge -3.0); Indiana @ Iowa (outlets split, Iowa line moved). Tuesday NHL and the Celtics-Hawks semifinal had no published picks or models yet.",
+ "at": "2026-12-08T15:57:51Z",
+ "date": "2026-12-08",
+ "method": "Shortlisted Kalshi legs priced 30-85c with edge >= about -2.5, no flags and one leg per game, matched against today's 132 expert picks, and kept a leg only when at least two of top-trader money, published expert picks and concrete news agreed and outlets on its side outnumbered dissenters at least 2:1. Five legs qualified, all tonight: Hurricanes -1.5 leads, then Blues ML, Predators ML and Kraken ML as near coin-flips, with the Spurs ML (edge -2.5) as the short favourite last. No Wednesday leg qualified because no Wednesday picks were published yet. Dropped as conflicts: Bruins @ Panthers (three outlets on Florida ML, $1.5k top-trader money against it); Golden Knights @ Canadiens (three outlets on Vegas, $3.5k on Montreal); Ducks @ Senators (Doc's on Anaheim, $2.8k on Ottawa); Flyers @ Jets (outlets split 1-1, top-trader money on Philadelphia); Oilers @ Wild (outlets split); Celtics @ Hawks (three outlets on Boston vs four on Atlanta, top-trader money split on totals); Purdue @ Wisconsin and Illinois @ Minnesota (outlets split); Kings ML Wednesday ($797 against, no picks); Hurricanes ML (edge -3.0).",
  "honest": "Every leg costs slightly more than the de-vigged fair price, so expected return is slightly negative and gets worse with each leg added.",
  "ladder": [
   {
-   "id": "KXNBASPREAD-26DEC07GSWNOP-GSW4:yes",
-   "league": "NBA",
-   "game": "Golden State Warriors @ New Orleans Pelicans",
-   "start": "2026-12-08T01:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Golden State Warriors −3.5",
-   "ask": 48,
-   "cost": 49.7472,
-   "fair": 47.5,
-   "sharp": {
-    "for": 2711,
-    "against": 188,
-    "who": [
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Steph Curry is expected back from his oblique tear (Kerr floated a ~30-minute cap), and Predictem argues the line hasn't adjusted for it; New Orleans is 4-9 at home and 26th in defensive rating per SI. Dimers' model gives Golden State 61.8%. Top-trader money $2.7k for vs $188 against. Dissent: Covers (Pelicans ML if Curry is limited) and VegasOdds (Pelicans +3.5).",
-   "sources": [
-    {
-     "name": "Predictem / Joe Jensen (Warriors -3.5)",
-     "url": "https://www.predictem.com/nba/warriors-vs-pelicans-expert-pick-curry-watch-in-new-orleans/"
-    },
-    {
-     "name": "Sports Illustrated / Peter Dewey (Warriors ML)",
-     "url": "https://www.si.com/betting/warriors-vs-pelicans-prediction-odds-and-best-nba-prop-bets-for-monday-dec-7-2026"
-    },
-    {
-     "name": "Dimers / Mac Douglass (Warriors ML)",
-     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-07-2026-ac"
-    },
-    {
-     "name": "Sports Mole (Warriors ML)",
-     "url": "https://www.sportsmole.co.uk/basketball/new-orleans-pelicans/preview/golden-state-warriors-vs-new-orleans-pelicans-player-props-injury-report-and-prediction--nba_610586.html"
-    }
-   ]
-  },
-  {
-   "id": "KXNBASPREAD-26DEC07BKNCHI-CHI4:yes",
-   "league": "NBA",
-   "game": "Brooklyn Nets @ Chicago Bulls",
-   "start": "2026-12-08T01:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Chicago Bulls −3.5",
-   "ask": 50,
-   "cost": 51.75,
-   "fair": 49.5,
-   "sharp": {
-    "for": 1781,
-    "against": 0,
-    "who": [
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Brooklyn is without Jefferson, C. Johnson, Drake Powell, Saraf, Traore and Wagner and is on its sixth road game in 15 days; TheSpread notes Chicago's top-10-day offense vs Brooklyn's worst defense per 100 and the Bulls are 4-2 without Norman Powell (doubtful). Dimers' model has Chicago 63.8%, Pickswise's 58.1%. Top-trader money $1.8k for, none against. Dissent: Covers (Nets ML) and SI (Nets +3.5).",
-   "sources": [
-    {
-     "name": "TheSpread.com / Alex Becker (Bulls -3.5)",
-     "url": "https://www.thespread.com/nba-articles/nets-vs-bulls-prediction-december-7-2026/"
-    },
-    {
-     "name": "Dimers / Mac Douglass (Bulls ML)",
-     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-07-2026-ac"
-    },
-    {
-     "name": "Pickswise model (Bulls ML)",
-     "url": "https://www.pickswise.com/nba/games/chicago-bulls-brooklyn-nets-nba-2026-12-07-2000/"
-    },
-    {
-     "name": "VegasOdds / Nikola Velickovic (Bulls ML)",
-     "url": "https://www.vegasodds.com/nba/picks/nba-picks-today-best-bets-dec-7/"
-    }
-   ]
-  },
-  {
-   "id": "KXNBASPREAD-26DEC07MIAIND-IND2:no",
-   "league": "NBA",
-   "game": "Miami Heat @ Indiana Pacers",
-   "start": "2026-12-08T00:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Miami Heat +1.5",
-   "ask": 50,
-   "cost": 51.75,
-   "fair": 49.3,
-   "sharp": {
-    "for": 4628,
-    "against": 274,
-    "who": [
-     "HomeRunHazard",
-     "hi774c",
-     "Flaznorp"
-    ]
-   },
-   "why": "Miami is on a four-game win streak and 5th in offensive rating vs Indiana's 24th, while Tyrese Haliburton is likely limited in his second game back from a hamstring injury (SI, BetMGM). Top-trader money $4.6k for vs $274 against. Risk: Giannis Antetokounmpo is questionable (toe), and TheSpread says the Heat case weakens sharply if he sits. Dissent: Dimers model and Covers on Indiana.",
-   "sources": [
-    {
-     "name": "Sports Illustrated / Peter Dewey (Heat +1.5)",
-     "url": "https://www.si.com/betting/heat-vs-pacers-prediction-odds-and-best-nba-prop-bets-for-monday-dec-7-2026"
-    },
-    {
-     "name": "TheSpread.com / Alex Becker (Heat +1)",
-     "url": "https://www.thespread.com/nba-articles/heat-vs-pacers-prediction-december-7-2026/"
-    },
-    {
-     "name": "BetMGM / Anatoly Pimentel (Heat ML)",
-     "url": "https://sports.betmgm.com/en/blog/nba/heat-vs-pacers-prediction-dec-7-2026-bm05/"
-    },
-    {
-     "name": "Sports Mole (Heat ML)",
-     "url": "https://www.sportsmole.co.uk/basketball/golden-state-warriors/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--7-december-2026_610678.html"
-    }
-   ]
-  },
-  {
-   "id": "KXNHLSPREAD-26DEC07COLNYI-COL2:no",
+   "id": "KXNHLSPREAD-26DEC08NYRCAR-CAR2:yes",
    "league": "NHL",
-   "game": "Colorado Avalanche @ New York Islanders",
-   "start": "2026-12-07T18:00:00.000Z",
+   "game": "New York Rangers @ Carolina Hurricanes",
+   "start": "2026-12-09T00:00:00.000Z",
    "mk": "SPREAD",
-   "label": "New York Islanders +1.5",
-   "ask": 64,
-   "cost": 65.61280000000001,
-   "fair": 63.6,
+   "label": "Carolina Hurricanes −1.5",
+   "ask": 55,
+   "cost": 56.7325,
+   "fair": 54.4,
    "sharp": {
-    "for": 2493,
-    "against": 0,
+    "for": 1307,
+    "against": 116,
     "who": [
      "chubbytoro"
     ]
    },
-   "why": "Colorado is without Nathan MacKinnon (out since Nov 12) and Mackenzie Blackwood (ankle), so backup Scott Wedgewood (.896) is expected in goal; New York only needs to lose by one or win. Top-trader money $2.5k for, none against. No published pick against the Islanders' side; Pickswise's pick here is Over 6.",
+   "why": "The Rangers are on the second night of a back-to-back after a 9-2 loss to New Jersey and are without Shesterkin, while Carolina (22-4-3) is rested with Kochetkov confirmed in net. SI takes Carolina -1.5 and two other outlets take Carolina to win, with no outlet on New York; top Polymarket traders have $1.3k on Carolina -1.5 against $116.",
    "sources": [
     {
-     "name": "Pickswise / Connor Grootenhuis (game preview, injury news)",
-     "url": "https://www.pickswise.com/nhl/games/new-york-islanders-colorado-avalanche-nhl-2026-12-07-1300/picks/"
+     "name": "Sports Illustrated / Ryan Gilbert (Hurricanes -1.5)",
+     "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-rangers-hurricanes-predators-flames-kraken-sharks"
+    },
+    {
+     "name": "Bettors Insider / Wade Reeser (Hurricanes ML, predicts 4-2)",
+     "url": "https://bettorsinsider.com/nhl/2026/12/08/rangers-vs-hurricanes-prediction-carolina-heavy-favorite/"
+    },
+    {
+     "name": "Doc's Sports / Parlays Pundit (Hurricanes ML)",
+     "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/new-york-rangers-vs-carolina-hurricanes-prediction-12-8-2026-nhl-picks-best-bets-odds.html"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC08COLSTL-STL:yes",
+   "league": "NHL",
+   "game": "Colorado Avalanche @ St. Louis Blues",
+   "start": "2026-12-09T01:00:00.000Z",
+   "mk": "ML",
+   "label": "St. Louis Blues",
+   "ask": 49,
+   "cost": 50.7493,
+   "fair": 48.7,
+   "sharp": null,
+   "why": "Colorado is on a back-to-back with Blackwood (ankle) out, so Wedgewood starts, and MacKinnon is on IR until mid-February; Joel Hofer starts for St. Louis. Bettors Insider and Doc's Sports both take the Blues; only an unsigned iHeart computer model leans Colorado.",
+   "sources": [
+    {
+     "name": "Bettors Insider / Nicholas Berault (Blues ML, predicts 3-2)",
+     "url": "https://bettorsinsider.com/nhl/2026/12/08/avalanche-vs-blues-prediction-hofer-edge-on-a-back-to-back/"
+    },
+    {
+     "name": "Doc's Sports / Josh Schonwald (Blues ML)",
+     "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/colorado-avalanche-vs-st-louis-blues-prediction-12-8-2026-nhl-picks-best-bets-odds.html"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC08NSHCGY-NSH:yes",
+   "league": "NHL",
+   "game": "Nashville Predators @ Calgary Flames",
+   "start": "2026-12-09T01:00:00.000Z",
+   "mk": "ML",
+   "label": "Nashville Predators",
+   "ask": 58,
+   "cost": 59.7052,
+   "fair": 57.9,
+   "sharp": null,
+   "why": "SI calls Nashville the better team against a Calgary side that has lost several recent games, and Doc's Sports points to Nashville's 24.2% power play against Calgary's 24th-ranked unit; Saros starts against Dustin Wolf. No outlet takes Calgary to win (BetMGM's model only has Calgary +1.5).",
+   "sources": [
+    {
+     "name": "Sports Illustrated / Ryan Gilbert (Predators ML)",
+     "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-rangers-hurricanes-predators-flames-kraken-sharks"
+    },
+    {
+     "name": "Doc's Sports / Tony Sink (Predators ML)",
+     "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/nashville-predators-vs-calgary-flames-prediction-12-8-2026-nhl-picks-best-bets-odds.html"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC08SEASJ-SEA:yes",
+   "league": "NHL",
+   "game": "Seattle Kraken @ San Jose Sharks",
+   "start": "2026-12-09T03:00:00.000Z",
+   "mk": "ML",
+   "label": "Seattle Kraken",
+   "ask": 45,
+   "cost": 46.7325,
+   "fair": 44.2,
+   "sharp": {
+    "for": 836,
+    "against": 0,
+    "who": [
+     "VeryLucky888"
+    ]
+   },
+   "why": "SI takes Seattle at plus money because San Jose is tired coming off a long road trip, BetMGM's model has Seattle +1.5, and top Polymarket traders have $836 on the Kraken with nothing against. Doc's Sports dissents with San Jose, so this sits later in the ladder.",
+   "sources": [
+    {
+     "name": "Sports Illustrated / Ryan Gilbert (Kraken ML)",
+     "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-rangers-hurricanes-predators-flames-kraken-sharks"
+    },
+    {
+     "name": "BetMGM model (Kraken +1.5)",
+     "url": "https://sports.betmgm.com/en/blog/nhl/kraken-sharks-prediction-odds-picks-dec-8-2026-jaa/"
     }
    ]
   },
@@ -149,19 +119,34 @@
    "start": "2026-12-09T02:30:00.000Z",
    "mk": "ML",
    "label": "San Antonio Spurs",
-   "ask": 74,
-   "cost": 75.3468,
-   "fair": 73.1,
-   "sharp": null,
-   "why": "NBA Cup semifinal: San Antonio is 19-5 while Memphis is missing Cameron Boozer, Jerami Grant, GG Jackson, Scotty Pippen Jr. and Richie Saunders (Sports Mole); the Spurs are without Tobias Harris. Bang The Book takes the Spurs ML and Sports Mole predicts Spurs 120-109. No top-trader money yet; Memphis is 11-3 ATS on the road.",
+   "ask": 77,
+   "cost": 78.2397,
+   "fair": 75.7,
+   "sharp": {
+    "for": 6515,
+    "against": 2697,
+    "who": [
+     "HomeRunHazard",
+     "Flaznorp"
+    ]
+   },
+   "why": "NBA Cup semifinal: Memphis is without Cameron Boozer, GG Jackson and Richie Saunders, with Jerami Grant, Ty Jerome, Scotty Pippen Jr. and Cedric Coward listed questionable or out, while Wembanyama has scored 50, 44, 25, 40, 34 and 40 in his last six (SI). Four outlets take San Antonio to cover and Bang The Book takes the Spurs to win; the three Memphis picks are only +7.5/+8.5 on the spread. Top traders have $6.5k on San Antonio vs $2.7k against.",
    "sources": [
+    {
+     "name": "Sports Illustrated / Peter Dewey (Spurs -8.5)",
+     "url": "https://www.si.com/betting/spurs-vs-grizzlies-prediction-odds-and-best-prop-bets-for-nba-cup-semifinals-2026"
+    },
+    {
+     "name": "Bettors Insider / Earnest Horn (Spurs -7.5, predicts 117-104)",
+     "url": "https://bettorsinsider.com/nba/2026/12/08/spurs-vs-grizzlies-prediction-nba-cup-semifinal-pick/"
+    },
+    {
+     "name": "Lineups.com / Thom Cunningham (Spurs -8.5)",
+     "url": "https://www.lineups.com/articles/spurs-grizzlies-nba-cup-semifinal-picks-predictions-odds-for-tuesday-december-8-2026/"
+    },
     {
      "name": "Bang The Book (Spurs ML)",
      "url": "https://bangthebook.com/san-antonio-spurs-vs-memphis-grizzlies-prediction-2026-12-08/"
-    },
-    {
-     "name": "Sports Mole (Spurs -7.5)",
-     "url": "https://www.sportsmole.co.uk/basketball/memphis-grizzlies/preview/san-antonio-spurs-vs-memphis-grizzlies-player-props-injury-report-and-prediction--nba-cup_610705.html"
     }
    ]
   }

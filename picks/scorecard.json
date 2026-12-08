@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:00:37Z",
+ "updated": "2026-12-08T15:58:11Z",
  "graded_files": [
   "2026-10-31",
   "2026-11-01",
@@ -36,7 +36,8 @@
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-05"
+  "2026-12-05",
+  "2026-12-06"
  ],
  "sources": {
   "Action Network (via Yahoo) / Alex Kolodziej": {
@@ -146,7 +147,7 @@
   },
   "Covers / Colby Marchio": {
    "w": 35,
-   "l": 21,
+   "l": 23,
    "p": 0
   },
   "Covers / Dustin Saracini": {
@@ -165,18 +166,18 @@
    "p": 0
   },
   "Covers / James Eastham": {
-   "w": 2,
+   "w": 4,
    "l": 5,
    "p": 0
   },
   "Covers / Jason Ence": {
-   "w": 13,
-   "l": 9,
+   "w": 14,
+   "l": 11,
    "p": 0
   },
   "Covers / Jason Logan": {
-   "w": 46,
-   "l": 54,
+   "w": 52,
+   "l": 59,
    "p": 0
   },
   "Covers / Joe Osborne": {
@@ -185,18 +186,18 @@
    "p": 1
   },
   "Covers / Jon Metler": {
-   "w": 85,
+   "w": 86,
    "l": 59,
    "p": 0
   },
   "Covers / Josh Inglis": {
-   "w": 12,
-   "l": 17,
+   "w": 13,
+   "l": 19,
    "p": 0
   },
   "Covers / Neil Parker": {
-   "w": 39,
-   "l": 43,
+   "w": 40,
+   "l": 45,
    "p": 0
   },
   "Covers / Nick Galaida": {
@@ -220,7 +221,7 @@
    "p": 0
   },
   "Covers / Shawn Krest": {
-   "w": 10,
+   "w": 11,
    "l": 6,
    "p": 0
   },
@@ -235,8 +236,8 @@
    "p": 0
   },
   "Dimers (model)": {
-   "w": 91,
-   "l": 86,
+   "w": 97,
+   "l": 87,
    "p": 1
   },
   "Dimers / Best Bets": {
@@ -276,7 +277,7 @@
   },
   "Dimers / Mac Douglass": {
    "w": 26,
-   "l": 27,
+   "l": 28,
    "p": 0
   },
   "Dimers / Mac Douglass (model)": {
@@ -286,7 +287,7 @@
   },
   "Dimers / Ryan Leaver": {
    "w": 39,
-   "l": 35,
+   "l": 37,
    "p": 0
   },
   "Dimers / Ryan Leaver (model)": {
@@ -295,8 +296,8 @@
    "p": 0
   },
   "FanDuel Research / Data Skrive (numberFire model)": {
-   "w": 7,
-   "l": 7,
+   "w": 8,
+   "l": 8,
    "p": 0
   },
   "FanDuel Research / Data Skrive (numberFire)": {
@@ -315,7 +316,7 @@
    "p": 0
   },
   "Last Word On Sports / Dan Mount": {
-   "w": 1,
+   "w": 2,
    "l": 1,
    "p": 0
   },
@@ -355,7 +356,7 @@
    "p": 0
   },
   "Pickswise / Chris Farley": {
-   "w": 15,
+   "w": 17,
    "l": 9,
    "p": 0
   },
@@ -475,7 +476,7 @@
    "p": 0
   },
   "TheLines / Justin Bales": {
-   "w": 11,
+   "w": 14,
    "l": 16,
    "p": 0
   },
@@ -545,8 +546,8 @@
    "p": 0
   },
   "Predictem / Joe Jensen": {
-   "w": 43,
-   "l": 56,
+   "w": 44,
+   "l": 57,
    "p": 0
   },
   "Pickswise / Robby Nardini": {
@@ -555,8 +556,8 @@
    "p": 0
   },
   "Pickswise / Jason Fragomeni": {
-   "w": 13,
-   "l": 10,
+   "w": 14,
+   "l": 11,
    "p": 0
   },
   "WagerTalk / GoldSheet": {
@@ -596,7 +597,7 @@
   },
   "Pickswise / Chad Hartsock": {
    "w": 5,
-   "l": 8,
+   "l": 9,
    "p": 0
   },
   "SI / Ryan Gilbert": {
@@ -605,8 +606,8 @@
    "p": 1
   },
   "Covers / Chris Vasile": {
-   "w": 40,
-   "l": 49,
+   "w": 46,
+   "l": 56,
    "p": 0
   },
   "Yahoo Sports / Matt Jacob": {
@@ -615,18 +616,18 @@
    "p": 0
   },
   "Sports Illustrated / Iain MacMillan": {
-   "w": 73,
-   "l": 63,
+   "w": 83,
+   "l": 82,
    "p": 2
   },
   "Sports Illustrated / Ryan Gilbert": {
-   "w": 28,
-   "l": 30,
+   "w": 31,
+   "l": 35,
    "p": 0
   },
   "Sports Illustrated / Peter Dewey": {
-   "w": 32,
-   "l": 41,
+   "w": 33,
+   "l": 45,
    "p": 1
   },
   "CBS Sports / Ross Kelly (SportsLine model)": {
@@ -765,7 +766,7 @@
    "p": 0
   },
   "Last Word On Sports / Lori Bennett": {
-   "w": 2,
+   "w": 3,
    "l": 2,
    "p": 0
   },
@@ -795,8 +796,8 @@
    "p": 0
   },
   "Dimers / Damien Souness": {
-   "w": 3,
-   "l": 12,
+   "w": 4,
+   "l": 13,
    "p": 0
   },
   "Sky Sports / Lewis Jones": {
@@ -841,7 +842,7 @@
   },
   "Covers / Tom Oldfield": {
    "w": 4,
-   "l": 5,
+   "l": 7,
    "p": 0
   },
   "CBS Sports / Brady Kannon": {
@@ -850,12 +851,12 @@
    "p": 0
   },
   "CBS Sports / Alex Selesnick": {
-   "w": 2,
-   "l": 2,
+   "w": 3,
+   "l": 3,
    "p": 0
   },
   "CBS Sports / David Bearman": {
-   "w": 1,
+   "w": 2,
    "l": 0,
    "p": 0
   },
@@ -880,7 +881,7 @@
    "p": 0
   },
   "CBS Sports / R.J. White": {
-   "w": 3,
+   "w": 4,
    "l": 5,
    "p": 0
   },
@@ -935,8 +936,8 @@
    "p": 0
   },
   "Sports Mole / Adepoju Marvellous": {
-   "w": 50,
-   "l": 57,
+   "w": 54,
+   "l": 63,
    "p": 0
   },
   "Action Network (via Yahoo) / Matt Moore": {
@@ -950,8 +951,8 @@
    "p": 0
   },
   "Covers / Chris Faria": {
-   "w": 2,
-   "l": 7,
+   "w": 5,
+   "l": 10,
    "p": 0
   },
   "RotoWire / Eric Timm": {
@@ -1010,8 +1011,8 @@
    "p": 0
   },
   "BetMGM (model)": {
-   "w": 38,
-   "l": 22,
+   "w": 47,
+   "l": 25,
    "p": 0
   },
   "Last Word On Hockey / Lori Bennett": {
@@ -1051,7 +1052,7 @@
   },
   "Action Network / Jonathan Jorcin": {
    "w": 3,
-   "l": 1,
+   "l": 2,
    "p": 0
   },
   "CBS Sports / Matt Norlander": {
@@ -1075,7 +1076,7 @@
    "p": 0
   },
   "Sports Mole / Vladimir Kovacevic": {
-   "w": 34,
+   "w": 38,
    "l": 32,
    "p": 1
   },
@@ -1115,8 +1116,8 @@
    "p": 0
   },
   "BetMGM / Nick Hennion": {
-   "w": 7,
-   "l": 11,
+   "w": 11,
+   "l": 12,
    "p": 0
   },
   "Action Network / Collin Wilson": {
@@ -1165,7 +1166,7 @@
    "p": 0
   },
   "DraftKings Network / Hunter Skoczylas": {
-   "w": 9,
+   "w": 11,
    "l": 6,
    "p": 0
   },
@@ -1250,8 +1251,8 @@
    "p": 0
   },
   "Bettors Insider / Mike Noblin": {
-   "w": 3,
-   "l": 3,
+   "w": 5,
+   "l": 4,
    "p": 0
   },
   "FOX Sports 550 (iHeart) (model)": {
@@ -1275,8 +1276,8 @@
    "p": 0
   },
   "Action Network / Sean Paul": {
-   "w": 1,
-   "l": 5,
+   "w": 2,
+   "l": 7,
    "p": 0
   },
   "CBS Sports / SportsLine (model)": {
@@ -1491,7 +1492,7 @@
   },
   "CBS Sports / Mike Tierney": {
    "w": 1,
-   "l": 0,
+   "l": 1,
    "p": 0
   },
   "Action Network (via Yahoo) / Stuckey": {
@@ -1695,7 +1696,7 @@
    "p": 0
   },
   "Bettors Insider / Jason Martinak": {
-   "w": 0,
+   "w": 1,
    "l": 1,
    "p": 0
   },
@@ -1765,7 +1766,7 @@
    "p": 0
   },
   "Bettors Insider / Max Gilson": {
-   "w": 4,
+   "w": 5,
    "l": 3,
    "p": 0
   },
@@ -1860,8 +1861,8 @@
    "p": 0
   },
   "FootballPredictions.com / Bojan Jovanovic": {
-   "w": 19,
-   "l": 13,
+   "w": 22,
+   "l": 14,
    "p": 0
   },
   "MMA Mania (Yahoo) / Tim Edwards": {
@@ -1880,7 +1881,7 @@
    "p": 0
   },
   "SoccerNews / Janko Glavonjić": {
-   "w": 1,
+   "w": 2,
    "l": 1,
    "p": 0
   },
@@ -1975,18 +1976,18 @@
    "p": 0
   },
   "Sports Illustrated / Zach Lowy": {
-   "w": 1,
-   "l": 1,
+   "w": 2,
+   "l": 3,
    "p": 0
   },
   "The Ringer / Anthony Dabbundo": {
-   "w": 2,
-   "l": 2,
+   "w": 3,
+   "l": 5,
    "p": 0
   },
   "CBS Sports / SportsLine model": {
-   "w": 7,
-   "l": 3,
+   "w": 9,
+   "l": 4,
    "p": 0
   },
   "ClutchPoints / Tim Crean": {
@@ -2255,8 +2256,8 @@
    "p": 0
   },
   "The Stats Zone / Trystan Pugh": {
-   "w": 1,
-   "l": 0,
+   "w": 2,
+   "l": 1,
    "p": 0
   },
   "Action Network (via Yahoo) / Collin Wilson": {
@@ -2650,8 +2651,8 @@
    "p": 0
   },
   "Racing Post / James Milton": {
-   "w": 4,
-   "l": 3,
+   "w": 5,
+   "l": 4,
    "p": 0
   },
   "101 Great Goals / Jon Fisher": {
@@ -3016,26 +3017,26 @@
   },
   "CBS Sports / Eric Cohen": {
    "w": 0,
-   "l": 2,
+   "l": 4,
    "p": 0
   },
   "SportsBettingDime / Sascha Paruk": {
-   "w": 3,
-   "l": 2,
+   "w": 6,
+   "l": 4,
    "p": 0
   },
   "Bang The Book (staff, no byline)": {
-   "w": 4,
-   "l": 2,
+   "w": 8,
+   "l": 4,
    "p": 0
   },
   "iHeart Sports / Data Skrive computer model": {
-   "w": 10,
-   "l": 5,
+   "w": 20,
+   "l": 10,
    "p": 0
   },
   "BettingNews / BN Computer Picks (model)": {
-   "w": 1,
+   "w": 2,
    "l": 0,
    "p": 0
   },
@@ -3045,8 +3046,8 @@
    "p": 0
   },
   "YouWager blog / Greg Williams": {
-   "w": 1,
-   "l": 0,
+   "w": 3,
+   "l": 1,
    "p": 0
   },
   "Opta Analyst / Craig Haley": {
@@ -3091,21 +3092,21 @@
   },
   "Sporting Life (Super Sunday tips)": {
    "w": 0,
-   "l": 1,
+   "l": 2,
    "p": 0
   },
   "GOAL / Mark Richard Sochon": {
-   "w": 2,
-   "l": 1,
+   "w": 3,
+   "l": 2,
    "p": 0
   },
   "Flashscore USA / Frank Monkhouse": {
    "w": 0,
-   "l": 2,
+   "l": 3,
    "p": 0
   },
   "Racing Post (Betfred Bitesize) / Andrew Collinson": {
-   "w": 2,
+   "w": 3,
    "l": 0,
    "p": 0
   },
@@ -3125,11 +3126,101 @@
    "p": 0
   },
   "Telecom Asia / Braimoh Usman Daniel": {
+   "w": 2,
+   "l": 2,
+   "p": 0
+  },
+  "Sportsgambler / Steven Jackson": {
+   "w": 2,
+   "l": 0,
+   "p": 0
+  },
+  "Opta Analyst (model)": {
+   "w": 2,
+   "l": 1,
+   "p": 0
+  },
+  "Action Network staff": {
+   "w": 1,
+   "l": 0,
+   "p": 0
+  },
+  "TheLines staff": {
+   "w": 4,
+   "l": 1,
+   "p": 0
+  },
+  "Bang The Book staff": {
+   "w": 4,
+   "l": 3,
+   "p": 0
+  },
+  "FanDuel Research (model)": {
+   "w": 1,
+   "l": 0,
+   "p": 0
+  },
+  "FOX Sports / Doug McIntyre": {
+   "w": 2,
+   "l": 0,
+   "p": 0
+  },
+  "MLSsoccer.com / Joseph Lowery": {
+   "w": 2,
+   "l": 0,
+   "p": 0
+  },
+  "SportsBettingDime staff": {
+   "w": 1,
+   "l": 3,
+   "p": 0
+  },
+  "SportsbookReview / Mike Spector": {
+   "w": 0,
+   "l": 2,
+   "p": 0
+  },
+  "Pickswise (model)": {
+   "w": 2,
+   "l": 2,
+   "p": 0
+  },
+  "Sportsgambler / Kevin Thompson": {
+   "w": 1,
+   "l": 0,
+   "p": 0
+  },
+  "Sportsgambler / Robert Carter": {
+   "w": 0,
+   "l": 1,
+   "p": 0
+  },
+  "Action Network / Sam Farley": {
    "w": 1,
    "l": 1,
    "p": 0
   },
-  "Sportsgambler / Steven Jackson": {
+  "Statz (model)": {
+   "w": 1,
+   "l": 0,
+   "p": 0
+  },
+  "PredictEm staff": {
+   "w": 0,
+   "l": 1,
+   "p": 0
+  },
+  "DocSports staff": {
+   "w": 2,
+   "l": 1,
+   "p": 0
+  },
+  "BetMGM staff": {
+   "w": 1,
+   "l": 1,
+   "p": 0
+  },
+  "Winners and Whiners staff": {
    "w": 1,
    "l": 0,
    "p": 0
@@ -3138,23 +3229,23 @@
  "Bet of the Day": {
   "1": {
    "w": 18,
-   "l": 12
+   "l": 13
   },
   "2": {
    "w": 6,
-   "l": 24
+   "l": 25
   },
   "3": {
    "w": 2,
-   "l": 28
+   "l": 29
   },
   "4": {
    "w": 1,
-   "l": 29
+   "l": 30
   },
   "5": {
    "w": 0,
-   "l": 30
+   "l": 31
   },
   "6": {
    "w": 0,
@@ -3208,7 +3299,8 @@
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "ungradable": {
   "2026-11-12": "Van Jefferson anytime TD (no box-score line; likely inactive)",
@@ -3243,7 +3335,8 @@
   "2026-12-03": "all legs settled; leg 1 Senators ML lost so all lengths lost; leg 3 Liberty -13.5 lost (17-20), leg 5 Boise State -16.5 lost (28-17), leg 9 Spurs ML won (129-122); no tally change",
   "2026-12-04": "all lengths settled; leg 1 UCLA +13.5 won (lost 21-31), so length 1 won (tallied Dec 6); legs 6 Leeds, 7 Georgia -5.5 and 10 Filho won, legs 8 Portland and 9 Louisville lost",
   "2026-12-05": "all lengths settled; leg 2 Eagles -4.5 lost (38-39 at Arizona), so length 2 tallied loss on Dec 7; leg 4 Under 2.5 won (1-1), leg 7 Bills lost (24-26), leg 9 Rockets won (121-110)",
-  "2026-12-06": "all lengths settled on Dec 7; leg 1 Spurs-Arsenal Under 2.5 won (1-1), leg 2 Eagles -4.5 lost (38-39), so length 1 won and lengths 2-10 lost; leg 4 MNF Under 52.5 still pending (does not change any tally)"
+  "2026-12-06": "all lengths settled; leg 4 Cowboys @ Seahawks Under 52.5 won (10-36, 46 total); no tally change",
+  "2026-12-07": "all lengths settled (leg 1 lost): Warriors -3.5 lost (120-119), Bulls -3.5 lost (91-118), Heat +1.5 lost (110-138), Islanders +1.5 won (1-2 SO); leg 5 Spurs ML pending"
  },
  "corrections": {
   "2026-11-19": "leg 2 Carolina ML re-graded win->loss (Montreal won 2-1 in OT per ESPN); length-2 tally moved from win to loss"
