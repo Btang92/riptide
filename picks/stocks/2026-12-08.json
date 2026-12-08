@@ -1,0 +1,60 @@
+{
+ "at": "2026-12-08T13:25:00Z",
+ "date": "2026-12-08",
+ "picks": [
+  {
+   "sym": "SKHY",
+   "gap": 4.0,
+   "price": null,
+   "catalyst": "Gap up: memory/AI chip rebound after two days of tech selling",
+   "why": "SK Hynix is up a little over 4% pre-market as memory and AI chip stocks bounce (Micron, SanDisk, AMD also up 2-3%) after two days of heavy tech selling; there is no company news, so this is a sector bounce — only trade it if it holds above its opening range, and be careful around the Fed decision on Wednesday.",
+   "quality": "ok",
+   "sources": [
+    { "name": "TradingKey (US pre-market, Dec 8)", "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262339538-us-pre-market-spcx-anthropic-nvidia-ai-fomc-tradingkey" },
+    { "name": "Longbridge/Zhitong (US stock preview, Dec 8)", "url": "https://longbridge.com/en/news/308075034" }
+   ]
+  },
+  {
+   "sym": "COHR",
+   "gap": 4.4,
+   "price": null,
+   "catalyst": "Gap up: AI optics names rebound with chips",
+   "why": "Coherent is up about 4% pre-market alongside other AI optical-network stocks (Lumentum, Astera Labs up 3%+) as the chip sell-off reverses; no company-specific news was found, so treat it as a sector bounce that needs to hold its early gains.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Eurasia Business News (Stock market today, Dec 8)", "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/" },
+    { "name": "Longbridge/Zhitong (US stock preview, Dec 8)", "url": "https://longbridge.com/en/news/308075034" }
+   ]
+  },
+  {
+   "sym": "AMD",
+   "gap": 3.0,
+   "price": null,
+   "catalyst": "Gap up: chip sector rebound",
+   "why": "AMD is up about 3% pre-market as chip stocks bounce after a rough Monday; TipRanks notes there is no AMD-specific news, so it is a heavily traded large stock riding the sector — watch whether it keeps pace with SK Hynix and Micron after the open.",
+   "quality": "ok",
+   "sources": [
+    { "name": "TipRanks (Chip stocks rising in premarket, Dec 8)", "url": "https://www.tipranks.com/news/chip-stocks-nvidia-micron-sandisk-and-amd-are-rising-in-premarket-today-heres-why" },
+    { "name": "Longbridge/Zhitong (US stock preview, Dec 8)", "url": "https://longbridge.com/en/news/308075034" }
+   ]
+  },
+  {
+   "sym": "BKV",
+   "gap": 17.5,
+   "price": 13.45,
+   "catalyst": "Gap up: company withdrew its $475M stock offering",
+   "why": "BKV is up about 17% pre-market (around $13.45) after it cancelled a planned $475 million share sale, citing volatile markets, the day after the stock crashed about 36% on that offering and a $2 billion asset purchase; removing the share sale is good news, but this is a wild rebound in a smaller stock, so use small size and only trade it if it holds above its early low.",
+   "quality": "ok",
+   "sources": [
+    { "name": "GuruFocus (Why is BKV stock up premarket, Dec 8)", "url": "https://www.gurufocus.com/news/9244495/why-is-bkv-bkv-stock-up-in-premarket-trading-today-scrapped-475m-stock-offering" }
+   ]
+  }
+ ],
+ "avoid": [
+  { "sym": "COGT", "why": "Down ~31%: FDA wants extra safety restrictions (REMS) on its drug and the approval date will likely slip — biotech regulatory setback, avoid" },
+  { "sym": "TKO", "why": "Listed up ~22% pre-market but no news found to explain it — unexplained gap, could be bad data, avoid" },
+  { "sym": "NVDA", "why": "Bouncing ~1% but late quarterly filing due Wednesday, internal-control weaknesses and a shareholder lawsuit — accounting/investigation overhang, avoid" },
+  { "sym": "CRWV", "why": "Up ~3% but just announced a $3B stock and warrant offering on Monday — dilution, avoid" },
+  { "sym": "SRE", "why": "Down ~4% with no news found — no clear catalyst" }
+ ]
+}
