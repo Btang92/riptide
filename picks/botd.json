@@ -1,152 +1,91 @@
 {
- "at": "2026-12-08T15:57:51Z",
- "date": "2026-12-08",
- "method": "Shortlisted Kalshi legs priced 30-85c with edge >= about -2.5, no flags and one leg per game, matched against today's 132 expert picks, and kept a leg only when at least two of top-trader money, published expert picks and concrete news agreed and outlets on its side outnumbered dissenters at least 2:1. Five legs qualified, all tonight: Hurricanes -1.5 leads, then Blues ML, Predators ML and Kraken ML as near coin-flips, with the Spurs ML (edge -2.5) as the short favourite last. No Wednesday leg qualified because no Wednesday picks were published yet. Dropped as conflicts: Bruins @ Panthers (three outlets on Florida ML, $1.5k top-trader money against it); Golden Knights @ Canadiens (three outlets on Vegas, $3.5k on Montreal); Ducks @ Senators (Doc's on Anaheim, $2.8k on Ottawa); Flyers @ Jets (outlets split 1-1, top-trader money on Philadelphia); Oilers @ Wild (outlets split); Celtics @ Hawks (three outlets on Boston vs four on Atlanta, top-trader money split on totals); Purdue @ Wisconsin and Illinois @ Minnesota (outlets split); Kings ML Wednesday ($797 against, no picks); Hurricanes ML (edge -3.0).",
+ "at": "2026-12-09T15:49:25Z",
+ "date": "2026-12-09",
+ "method": "Shortlisted Kalshi legs priced 30-85c with edge >= about -2.5, no flags and one leg per game, matched against today's 63 expert picks. The dump returned no Polymarket top-trader positions on any leg today, so a leg needed a published expert pick plus concrete news/matchup reasoning, with outlets on its side outnumbering dissenters at least 2:1. Three legs qualified, all Wednesday night: Red Wings @ Devils Over 5.5 leads, then Kings ML and Maryland ML. No Thursday leg qualified because almost no Thursday NBA/NHL picks were published yet (TNF aside). Dropped: Vikings @ Patriots (totals split 3 Under vs 2 Over, spread split Vikings -4.5 vs Patriots +5.5); Maple Leafs @ Stars (totals split Over 5.5 x2 vs Under 6.5, puck line split, Stars ML edge -3.0); Utah State @ BYU (two outlets on Utah State +5.5, three on BYU); West Virginia @ Pittsburgh (TheSpread on WVU vs Bang The Book and Fox Gambler on Pitt; Pitt ML flagged for line move); Devils ML (kept the game's stronger total leg instead); Sharks @ Kings Under 6.5 (Dimers Under vs Lineups Over).",
  "honest": "Every leg costs slightly more than the de-vigged fair price, so expected return is slightly negative and gets worse with each leg added.",
  "ladder": [
   {
-   "id": "KXNHLSPREAD-26DEC08NYRCAR-CAR2:yes",
+   "id": "KXNHLTOTAL-26DEC09DETNJ-6:yes",
    "league": "NHL",
-   "game": "New York Rangers @ Carolina Hurricanes",
-   "start": "2026-12-09T00:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Carolina Hurricanes −1.5",
+   "game": "Detroit Red Wings @ New Jersey Devils",
+   "start": "2026-12-10T00:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Over 5.5",
    "ask": 55,
    "cost": 56.7325,
-   "fair": 54.4,
-   "sharp": {
-    "for": 1307,
-    "against": 116,
-    "who": [
-     "chubbytoro"
-    ]
-   },
-   "why": "The Rangers are on the second night of a back-to-back after a 9-2 loss to New Jersey and are without Shesterkin, while Carolina (22-4-3) is rested with Kochetkov confirmed in net. SI takes Carolina -1.5 and two other outlets take Carolina to win, with no outlet on New York; top Polymarket traders have $1.3k on Carolina -1.5 against $116.",
-   "sources": [
-    {
-     "name": "Sports Illustrated / Ryan Gilbert (Hurricanes -1.5)",
-     "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-rangers-hurricanes-predators-flames-kraken-sharks"
-    },
-    {
-     "name": "Bettors Insider / Wade Reeser (Hurricanes ML, predicts 4-2)",
-     "url": "https://bettorsinsider.com/nhl/2026/12/08/rangers-vs-hurricanes-prediction-carolina-heavy-favorite/"
-    },
-    {
-     "name": "Doc's Sports / Parlays Pundit (Hurricanes ML)",
-     "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/new-york-rangers-vs-carolina-hurricanes-prediction-12-8-2026-nhl-picks-best-bets-odds.html"
-    }
-   ]
-  },
-  {
-   "id": "KXNHLGAME-26DEC08COLSTL-STL:yes",
-   "league": "NHL",
-   "game": "Colorado Avalanche @ St. Louis Blues",
-   "start": "2026-12-09T01:00:00.000Z",
-   "mk": "ML",
-   "label": "St. Louis Blues",
-   "ask": 49,
-   "cost": 50.7493,
-   "fair": 48.7,
+   "fair": 54.8,
    "sharp": null,
-   "why": "Colorado is on a back-to-back with Blackwood (ankle) out, so Wedgewood starts, and MacKinnon is on IR until mid-February; Joel Hofer starts for St. Louis. Bettors Insider and Doc's Sports both take the Blues; only an unsigned iHeart computer model leans Colorado.",
+   "why": "Three outlets expect goals and none takes the under: the Over has hit in six of the last seven New Jersey-Detroit meetings, the Devils are on a 4-0 Over run and scored 26 goals in their last four games, and the October 13 meeting finished 5-4 in overtime. Kalshi's 5.5 line sits below the 6 and 6.5 those outlets played.",
    "sources": [
     {
-     "name": "Bettors Insider / Nicholas Berault (Blues ML, predicts 3-2)",
-     "url": "https://bettorsinsider.com/nhl/2026/12/08/avalanche-vs-blues-prediction-hofer-edge-on-a-back-to-back/"
+     "name": "Lineups.com / Thom Cunningham (Over 6)",
+     "url": "https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/"
     },
     {
-     "name": "Doc's Sports / Josh Schonwald (Blues ML)",
-     "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/colorado-avalanche-vs-st-louis-blues-prediction-12-8-2026-nhl-picks-best-bets-odds.html"
+     "name": "TheRX / Casey Whitmore (Over 6.5)",
+     "url": "https://www.therx.com/nhl/red-wings-devils-prediction-december-9-2026/56944/"
+    },
+    {
+     "name": "Sportsgambler / Kevin Thompson (SGP incl. Over 5.5)",
+     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/detroit-red-wings-vs-new-jersey-devils-prediction-odds-2026-12-09/"
     }
    ]
   },
   {
-   "id": "KXNHLGAME-26DEC08NSHCGY-NSH:yes",
+   "id": "KXNHLGAME-26DEC09SJLA-LA:yes",
    "league": "NHL",
-   "game": "Nashville Predators @ Calgary Flames",
-   "start": "2026-12-09T01:00:00.000Z",
+   "game": "San Jose Sharks @ Los Angeles Kings",
+   "start": "2026-12-10T02:30:00.000Z",
    "mk": "ML",
-   "label": "Nashville Predators",
-   "ask": 58,
-   "cost": 59.7052,
-   "fair": 57.9,
+   "label": "Los Angeles Kings",
+   "ask": 66,
+   "cost": 67.5708,
+   "fair": 66.1,
    "sharp": null,
-   "why": "SI calls Nashville the better team against a Calgary side that has lost several recent games, and Doc's Sports points to Nashville's 24.2% power play against Calgary's 24th-ranked unit; Saros starts against Dustin Wolf. No outlet takes Calgary to win (BetMGM's model only has Calgary +1.5).",
+   "why": "San Jose is on the second night of a back-to-back with Nedeljkovic (about 4.0 GAA) expected in goal, and the Sharks allow 3.82-3.88 goals a game, 31st in the league; Kuemper (3.09 GAA) starts for LA. Bettors Insider's best bet is Kings ML and OutKick takes Kings -1.5; Doc's Sports takes San Jose +170 without a written reason.",
    "sources": [
     {
-     "name": "Sports Illustrated / Ryan Gilbert (Predators ML)",
-     "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-rangers-hurricanes-predators-flames-kraken-sharks"
+     "name": "Bettors Insider / Mitchell Lebrun (Kings ML)",
+     "url": "https://bettorsinsider.com/nhl/2026/12/09/sharks-vs-kings-prediction-los-angeles-edge-at-home/"
     },
     {
-     "name": "Doc's Sports / Tony Sink (Predators ML)",
-     "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/nashville-predators-vs-calgary-flames-prediction-12-8-2026-nhl-picks-best-bets-odds.html"
+     "name": "Fox News OutKick / Colin Lynch (Kings -1.5)",
+     "url": "https://www.foxnews.com/outkick-betting/nhl-best-bets-props-wednesday-five-plays-three-game-slate"
+    },
+    {
+     "name": "Doc's Sports / Josh Schonwald (Sharks ML, dissent)",
+     "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/san-jose-sharks-vs-los-angeles-kings-prediction-12-9-2026-nhl-picks-best-bets-odds.html"
     }
    ]
   },
   {
-   "id": "KXNHLGAME-26DEC08SEASJ-SEA:yes",
-   "league": "NHL",
-   "game": "Seattle Kraken @ San Jose Sharks",
-   "start": "2026-12-09T03:00:00.000Z",
+   "id": "KXNCAAMBGAME-26DEC09MSUMD-MD:yes",
+   "league": "College basketball",
+   "game": "Michigan State Spartans @ Maryland Terrapins",
+   "start": "2026-12-10T01:30:00.000Z",
    "mk": "ML",
-   "label": "Seattle Kraken",
-   "ask": 45,
-   "cost": 46.7325,
-   "fair": 44.2,
-   "sharp": {
-    "for": 836,
-    "against": 0,
-    "who": [
-     "VeryLucky888"
-    ]
-   },
-   "why": "SI takes Seattle at plus money because San Jose is tired coming off a long road trip, BetMGM's model has Seattle +1.5, and top Polymarket traders have $836 on the Kraken with nothing against. Doc's Sports dissents with San Jose, so this sits later in the ladder.",
+   "label": "Maryland Terrapins",
+   "ask": 37,
+   "cost": 38.6317,
+   "fair": 36.9,
+   "sharp": null,
+   "why": "Home underdog with three outlets on its side: FanDuel's Austan Kas takes Maryland ML (+160), noting the Terps grab 40.3% of available offensive rebounds, nearly matching Michigan State's 40.5%; Dimers' model rates Maryland +4.5 its best value and Doc's Tony Sink takes Maryland. Bang The Book is on Michigan State.",
    "sources": [
     {
-     "name": "Sports Illustrated / Ryan Gilbert (Kraken ML)",
-     "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-rangers-hurricanes-predators-flames-kraken-sharks"
+     "name": "FanDuel Research / Austan Kas (Maryland ML)",
+     "url": "https://www.fanduel.com/research/college-basketball-picks-predictions-today-wednesday-dec-9"
     },
     {
-     "name": "BetMGM model (Kraken +1.5)",
-     "url": "https://sports.betmgm.com/en/blog/nhl/kraken-sharks-prediction-odds-picks-dec-8-2026-jaa/"
-    }
-   ]
-  },
-  {
-   "id": "KXNBAGAME-26DEC08SASMEM-SAS:yes",
-   "league": "NBA",
-   "game": "San Antonio Spurs @ Memphis Grizzlies",
-   "start": "2026-12-09T02:30:00.000Z",
-   "mk": "ML",
-   "label": "San Antonio Spurs",
-   "ask": 77,
-   "cost": 78.2397,
-   "fair": 75.7,
-   "sharp": {
-    "for": 6515,
-    "against": 2697,
-    "who": [
-     "HomeRunHazard",
-     "Flaznorp"
-    ]
-   },
-   "why": "NBA Cup semifinal: Memphis is without Cameron Boozer, GG Jackson and Richie Saunders, with Jerami Grant, Ty Jerome, Scotty Pippen Jr. and Cedric Coward listed questionable or out, while Wembanyama has scored 50, 44, 25, 40, 34 and 40 in his last six (SI). Four outlets take San Antonio to cover and Bang The Book takes the Spurs to win; the three Memphis picks are only +7.5/+8.5 on the spread. Top traders have $6.5k on San Antonio vs $2.7k against.",
-   "sources": [
-    {
-     "name": "Sports Illustrated / Peter Dewey (Spurs -8.5)",
-     "url": "https://www.si.com/betting/spurs-vs-grizzlies-prediction-odds-and-best-prop-bets-for-nba-cup-semifinals-2026"
+     "name": "Dimers (Maryland +4.5)",
+     "url": "https://www.dimers.com/cbb/news/michigan-state-vs-maryland-prediction-12-09-2026-ac"
     },
     {
-     "name": "Bettors Insider / Earnest Horn (Spurs -7.5, predicts 117-104)",
-     "url": "https://bettorsinsider.com/nba/2026/12/08/spurs-vs-grizzlies-prediction-nba-cup-semifinal-pick/"
+     "name": "Doc's Sports / Tony Sink (Maryland)",
+     "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/michigan-state-spartans-vs-maryland-terrapins-prediction-12-9-2026-college-basketball-picks-best-bets-odds.html"
     },
     {
-     "name": "Lineups.com / Thom Cunningham (Spurs -8.5)",
-     "url": "https://www.lineups.com/articles/spurs-grizzlies-nba-cup-semifinal-picks-predictions-odds-for-tuesday-december-8-2026/"
-    },
-    {
-     "name": "Bang The Book (Spurs ML)",
-     "url": "https://bangthebook.com/san-antonio-spurs-vs-memphis-grizzlies-prediction-2026-12-08/"
+     "name": "Bang The Book (Michigan State ML, dissent)",
+     "url": "https://bangthebook.com/michigan-state-spartans-vs-maryland-terrapins-prediction-2026-12-09/"
     }
    ]
   }

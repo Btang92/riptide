@@ -35,7 +35,8 @@
      "name": "Doc's Sports / Parlays Pundit (Hurricanes ML)",
      "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/new-york-rangers-vs-carolina-hurricanes-prediction-12-8-2026-nhl-picks-best-bets-odds.html"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNHLGAME-26DEC08COLSTL-STL:yes",
@@ -58,7 +59,8 @@
      "name": "Doc's Sports / Josh Schonwald (Blues ML)",
      "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/colorado-avalanche-vs-st-louis-blues-prediction-12-8-2026-nhl-picks-best-bets-odds.html"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNHLGAME-26DEC08NSHCGY-NSH:yes",
@@ -81,7 +83,8 @@
      "name": "Doc's Sports / Tony Sink (Predators ML)",
      "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/nashville-predators-vs-calgary-flames-prediction-12-8-2026-nhl-picks-best-bets-odds.html"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNHLGAME-26DEC08SEASJ-SEA:yes",
@@ -110,7 +113,8 @@
      "name": "BetMGM model (Kraken +1.5)",
      "url": "https://sports.betmgm.com/en/blog/nhl/kraken-sharks-prediction-odds-picks-dec-8-2026-jaa/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNBAGAME-26DEC08SASMEM-SAS:yes",
@@ -148,7 +152,8 @@
      "name": "Bang The Book (Spurs ML)",
      "url": "https://bangthebook.com/san-antonio-spurs-vs-memphis-grizzlies-prediction-2026-12-08/"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }

@@ -11,7 +11,8 @@
    "side": "over",
    "source": "Pickswise / Connor Grootenhuis",
    "url": "https://www.pickswise.com/nhl/games/new-york-islanders-colorado-avalanche-nhl-2026-12-07-1300/picks/",
-   "note": "Colorado has scored 4+ in seven straight; Sorokin .881 in December; Wedgewood expected in for injured Blackwood."
+   "note": "Colorado has scored 4+ in seven straight; Sorokin .881 in December; Wedgewood expected in for injured Blackwood.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -25,7 +26,8 @@
    "side": "over",
    "source": "Dimers / Dave Garofolo",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-07-2026-ac",
-   "note": "Anytime goal scorer +230 (FanDuel), one of Dimers' top 5 model props."
+   "note": "Anytime goal scorer +230 (FanDuel), one of Dimers' top 5 model props.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -37,7 +39,8 @@
    "line": 1.5,
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/heat-vs-pacers-prediction-odds-and-best-nba-prop-bets-for-monday-dec-7-2026",
-   "note": "Miami 5th in ORtg vs Indiana 24th; Haliburton likely limited in 2nd game back"
+   "note": "Miami 5th in ORtg vs Indiana 24th; Haliburton likely limited in 2nd game back",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -62,7 +65,8 @@
    "team": "Indiana Pacers",
    "source": "Dimers / Mac Douglass",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-07-2026-ac",
-   "note": "Model 58% Pacers win prob, 7% edge at -104; top play on slate"
+   "note": "Model 58% Pacers win prob, 7% edge at -104; top play on slate",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -74,7 +78,8 @@
    "line": -1.5,
    "source": "Dimers / Mac Douglass",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-07-2026-ac",
-   "note": "Model 52.5% to cover at +104"
+   "note": "Model 52.5% to cover at +104",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -86,7 +91,8 @@
    "side": "under",
    "source": "Dimers / Mac Douglass",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-07-2026-ac",
-   "note": "Model 52.3% under at +104"
+   "note": "Model 52.3% under at +104",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -114,7 +120,8 @@
    "stat": "rebounds",
    "source": "Dimers model",
    "url": "https://www.dimers.com/nba/news/nba-player-props-12-07-2026-ac",
-   "note": "Model projects 4.6 reb, 50.5% over at +125"
+   "note": "Model projects 4.6 reb, 50.5% over at +125",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -125,7 +132,8 @@
    "team": "Indiana Pacers",
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-7-2026",
-   "note": "Makes Indiana ~48% vs 45% market; Zubac rim protection key vs Miami bigs"
+   "note": "Makes Indiana ~48% vs 45% market; Zubac rim protection key vs Miami bigs",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -136,7 +144,8 @@
    "team": "Miami Heat",
    "source": "Sports Mole (NBA picks today index)",
    "url": "https://www.sportsmole.co.uk/basketball/golden-state-warriors/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--7-december-2026_610678.html",
-   "note": "Miami 14-7 and 6-4 away; Indiana 3-7 at home; Heat won 145-125 on Oct 31"
+   "note": "Miami 14-7 and 6-4 away; Indiana 3-7 at home; Heat won 145-125 on Oct 31",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -150,7 +159,8 @@
    "stat": "points",
    "source": "BettingPros",
    "url": "https://www.bettingpros.com/articles/nba-picks-predictions-monday-12-7-2026/",
-   "note": "Siakam averaging 22.7 ppg, 24 and 38 last two; both teams top-5 pace, 237.5 total"
+   "note": "Siakam averaging 22.7 ppg, 24 and 38 last two; both teams top-5 pace, 237.5 total",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -162,7 +172,8 @@
    "side": "under",
    "source": "TheSpread.com / Alex Becker",
    "url": "https://www.thespread.com/nba-articles/heat-vs-pacers-prediction-december-7-2026/",
-   "note": "Top play: Indiana home offense ranks last per possession; Miami offense drops on road"
+   "note": "Top play: Indiana home offense ranks last per possession; Miami offense drops on road",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -174,7 +185,8 @@
    "line": 1.0,
    "source": "TheSpread.com / Alex Becker",
    "url": "https://www.thespread.com/nba-articles/heat-vs-pacers-prediction-december-7-2026/",
-   "note": "Provisional: Heat better by net rating/form if Giannis plays; weakens sharply if he sits"
+   "note": "Provisional: Heat better by net rating/form if Giannis plays; weakens sharply if he sits",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -185,7 +197,8 @@
    "team": "Miami Heat",
    "source": "BetMGM / Anatoly Pimentel",
    "url": "https://sports.betmgm.com/en/blog/nba/heat-vs-pacers-prediction-dec-7-2026-bm05/",
-   "note": "Heat on 4-game win streak; beat OKC without Giannis; Haliburton on limited minutes"
+   "note": "Heat on 4-game win streak; beat OKC without Giannis; Haliburton on limited minutes",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -196,7 +209,8 @@
    "team": "Fordham Rams",
    "source": "YouWager blog / Greg Williams",
    "url": "https://blog.youwager.lv/2026/12/06/college-basketball-predictions-december-7-2026/",
-   "note": "Listed Fordham to win in Dec. 7 slate predictions."
+   "note": "Listed Fordham to win in Dec. 7 slate predictions.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -207,7 +221,8 @@
    "team": "Iowa Hawkeyes",
    "source": "YouWager blog / Greg Williams",
    "url": "https://blog.youwager.lv/2026/12/06/indiana-vs-iowa-betting-prediction-december-7-2026/",
-   "note": "Projects Iowa 75-73 at home; Hawkeyes' 53.6% FG/40.1% 3P shooting edge."
+   "note": "Projects Iowa 75-73 at home; Hawkeyes' 53.6% FG/40.1% 3P shooting edge.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -219,7 +234,8 @@
    "line": 3.5,
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/indiana-vs-iowa-prediction-and-odds-for-college-basketball-on-monday-dec-7-2026",
-   "note": "Indiana's defense (35th adj. efficiency) better than Iowa's (51st); five Hoosiers average double figures."
+   "note": "Indiana's defense (35th adj. efficiency) better than Iowa's (51st); five Hoosiers average double figures.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -231,7 +247,8 @@
    "side": "over",
    "source": "CBS Sports (SportsLine model) / Daniel Kohn",
    "url": "https://www.cbssports.com/betting/news/indiana-iowa-prediction-odds-time-2026-college-basketball-picks-monday-december-7/",
-   "note": "Model projects 154 combined points; Over hits in 86% of simulations."
+   "note": "Model projects 154 combined points; Over hits in 86% of simulations.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -243,7 +260,8 @@
    "line": 2.5,
    "source": "TheSpread.com / Alex Becker",
    "url": "https://www.thespread.com/ncaab-articles/indiana-vs-iowa-prediction-december-7-2026/",
-   "note": "Indiana elite offensive rebounding (6th nationally) vs thin Iowa frontcourt with both centers questionable; ML moved toward Indiana."
+   "note": "Indiana elite offensive rebounding (6th nationally) vs thin Iowa frontcourt with both centers questionable; ML moved toward Indiana.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -255,7 +273,8 @@
    "side": "over",
    "source": "TheSpread.com / Alex Becker",
    "url": "https://www.thespread.com/ncaab-articles/indiana-vs-iowa-prediction-december-7-2026/",
-   "note": "Both offenses KenPom top-15; KenPom projection sums to 143."
+   "note": "Both offenses KenPom top-15; KenPom projection sums to 143.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -267,7 +286,8 @@
    "line": 3.5,
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/college-basketball/indiana-vs-iowa-prediction-odds-big-ten-hoops-monday-pick/",
-   "note": "Indiana size edge on the glass vs Iowa's short-handed frontcourt; projects Indiana 71-70."
+   "note": "Indiana size edge on the glass vs Iowa's short-handed frontcourt; projects Indiana 71-70.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -278,7 +298,8 @@
    "team": "Iowa Hawkeyes",
    "source": "Action Network (via Yahoo Sports) / Ryan Minion",
    "url": "https://sports.yahoo.com/mens-college-basketball/articles/indiana-vs-iowa-prediction-pick-120036393.html",
-   "note": "Iowa's spread ball-screen offense attacks Indiana's drop coverage (12th percentile vs P&R ball-handlers)."
+   "note": "Iowa's spread ball-screen offense attacks Indiana's drop coverage (12th percentile vs P&R ball-handlers).",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -289,7 +310,8 @@
    "team": "Iowa Hawkeyes",
    "source": "Bang The Book",
    "url": "https://bangthebook.com/indiana-hoosiers-vs-iowa-hawkeyes-prediction-2026-12-07/",
-   "note": "Iowa 4-0 at home, shooting 54% FG/40% 3PT; Indiana yet to play a road game."
+   "note": "Iowa 4-0 at home, shooting 54% FG/40% 3PT; Indiana yet to play a road game.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -301,7 +323,8 @@
    "line": 2.5,
    "source": "Doc's Sports / Guy Bruhn",
    "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/indiana-hoosiers-vs-iowa-hawkeyes-prediction-12-7-2026-college-basketball-picks-best-bets-odds.html",
-   "note": "Take Indiana +2.5; Indiana 10-0 averaging 86.7 ppg."
+   "note": "Take Indiana +2.5; Indiana 10-0 averaging 86.7 ppg.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -313,7 +336,8 @@
    "line": 4.5,
    "source": "Fox Sports The Gambler (FoxPHLGambler)",
    "url": "https://foxphlgambler.iheart.com/content/2026-12-07-pennsylvania-vs-lafayette-predictions-dec-7/",
-   "note": "Predicts Lafayette 77-76; Lafayette allows fewer points and lower FG%."
+   "note": "Predicts Lafayette 77-76; Lafayette allows fewer points and lower FG%.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -325,7 +349,8 @@
    "side": "over",
    "source": "Fox Sports The Gambler (FoxPHLGambler)",
    "url": "https://foxphlgambler.iheart.com/content/2026-12-07-pennsylvania-vs-lafayette-predictions-dec-7/",
-   "note": "Score prediction 77-76 = 153, over the 150.5 total."
+   "note": "Score prediction 77-76 = 153, over the 150.5 total.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -337,7 +362,8 @@
    "line": 4.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/pennsylvania-vs-lafayette-prediction-12-07-2026-ac",
-   "note": "Model projects Penn 75-72; Lafayette covers 58.4% vs 52.4% implied (6.1% edge)."
+   "note": "Model projects Penn 75-72; Lafayette covers 58.4% vs 52.4% implied (6.1% edge).",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -348,7 +374,8 @@
    "team": "Lafayette Leopards",
    "source": "YouWager blog / Greg Williams",
    "url": "https://blog.youwager.lv/2026/12/06/penn-vs-lafayette-betting-prediction-december-7-2026/",
-   "note": "Projects Lafayette 76-74; Lafayette 5-1 at home."
+   "note": "Projects Lafayette 76-74; Lafayette 5-1 at home.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -360,7 +387,8 @@
    "line": 26.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/alabama-am-vs-mississippi-state-prediction-12-07-2026-ac",
-   "note": "Model projects MSU 85-61; A&M covers 54.0% vs 51.5% implied."
+   "note": "Model projects MSU 85-61; A&M covers 54.0% vs 51.5% implied.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -372,7 +400,8 @@
    "line": 25.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/njit-vs-seton-hall-prediction-12-07-2026-ac",
-   "note": "Model projects Seton Hall 80-56; NJIT covers 53.0% vs 51.9% implied."
+   "note": "Model projects Seton Hall 80-56; NJIT covers 53.0% vs 51.9% implied.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -384,7 +413,8 @@
    "line": 25.5,
    "source": "BetMGM blog",
    "url": "https://sports.betmgm.com/en/blog/ncaab/njit-vs-seton-hall-prediction-win-probability-model-dec-7-bm31/",
-   "note": "Model projects Seton Hall by 24.5, a point inside the 25.5 spread."
+   "note": "Model projects Seton Hall by 24.5, a point inside the 25.5 spread.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -395,7 +425,8 @@
    "team": "New Jersey Devils",
    "source": "Pickswise / Jon Yaremko",
    "url": "https://www.pickswise.com/nhl/games/new-york-rangers-new-jersey-devils-nhl-2026-12-07-1900/picks/",
-   "note": "Devils on seven-game road win streak, beat NYR 7-1 earlier; Rangers 22nd in goals per game. Playable to -155."
+   "note": "Devils on seven-game road win streak, beat NYR 7-1 earlier; Rangers 22nd in goals per game. Playable to -155.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -406,7 +437,8 @@
    "team": "New Jersey Devils",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nhl/player-props/nhl-parlay-picks-for-dec-7-four-games-four-parlays/",
-   "note": "Parlay leg (-155): Devils on win streak and scoring heavily; Rangers short-handed and losing most recent games."
+   "note": "Parlay leg (-155): Devils on win streak and scoring heavily; Rangers short-handed and losing most recent games.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -418,7 +450,8 @@
    "side": "over",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nhl/player-props/nhl-parlay-picks-for-dec-7-four-games-four-parlays/",
-   "note": "Parlay leg: earlier meeting went over; both teams in recent high-scoring games."
+   "note": "Parlay leg: earlier meeting went over; both teams in recent high-scoring games.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -432,7 +465,8 @@
    "side": "over",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nhl/player-props/nhl-parlay-picks-for-dec-7-four-games-four-parlays/",
-   "note": "Prop parlay leg, 2+ points (+126): fifth in NHL in points, 2+ points in three of last five."
+   "note": "Prop parlay leg, 2+ points (+126): fifth in NHL in points, 2+ points in three of last five.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -446,7 +480,8 @@
    "side": "over",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nhl/player-props/nhl-parlay-picks-for-dec-7-four-games-four-parlays/",
-   "note": "Prop parlay leg, 2+ shots (-146): 2+ shots in four of last five."
+   "note": "Prop parlay leg, 2+ shots (-146): 2+ shots in four of last five.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -457,7 +492,8 @@
    "team": "Columbus Blue Jackets",
    "source": "Pickswise / Tyler Mortimer",
    "url": "https://www.pickswise.com/nhl/games/tampa-bay-lightning-columbus-blue-jackets-nhl-2026-12-07-1900/picks/",
-   "note": "Columbus on three-game win streak and healthy; Tampa missing Hedman, Hagel, Cernak and others. +140 at publish, playable to +100."
+   "note": "Columbus on three-game win streak and healthy; Tampa missing Hedman, Hagel, Cernak and others. +140 at publish, playable to +100.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -468,7 +504,8 @@
    "team": "Columbus Blue Jackets",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nhl/player-props/nhl-parlay-picks-for-dec-7-four-games-four-parlays/",
-   "note": "Parlay leg (+125): CBJ won three straight on road allowing six goals; Tampa lost four of six."
+   "note": "Parlay leg (+125): CBJ won three straight on road allowing six goals; Tampa lost four of six.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -480,7 +517,8 @@
    "side": "under",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nhl/player-props/nhl-parlay-picks-for-dec-7-four-games-four-parlays/",
-   "note": "Parlay leg: earlier meeting went under; both teams in recent low-scoring games."
+   "note": "Parlay leg: earlier meeting went under; both teams in recent low-scoring games.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -491,7 +529,8 @@
    "team": "Tampa Bay Lightning",
    "source": "Dimers (model)",
    "url": "https://dimers.com/nhl/news/columbus-blue-jackets-vs-tampa-bay-lightning-prediction-12-07-2026-ac",
-   "note": "Model gives Tampa 58.9% vs 58% implied; small 0.9% edge, best value of markets covered."
+   "note": "Model gives Tampa 58.9% vs 58% implied; small 0.9% edge, best value of markets covered.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -505,7 +544,8 @@
    "side": "under",
    "source": "Dimers / Dave Garofolo",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-07-2026-ac",
-   "note": "Under 1.5 SOG at +100 (DraftKings), 7.2% model edge."
+   "note": "Under 1.5 SOG at +100 (DraftKings), 7.2% model edge.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -519,7 +559,8 @@
    "side": "over",
    "source": "Dimers / Dave Garofolo",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-07-2026-ac",
-   "note": "Anytime goal scorer longshot at +1300 (DraftKings) flagged by model."
+   "note": "Anytime goal scorer longshot at +1300 (DraftKings) flagged by model.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -530,7 +571,8 @@
    "team": "Toronto Raptors",
    "source": "Statz (model)",
    "url": "https://statz.ai/nba/news/charlotte-hornets-vs-toronto-raptors-prediction-picks-odds-december-7-2026",
-   "note": "Model 67% Toronto, projects 107.1-101.3; Charlotte 2-8 last 10, missing Knueppel and Schroder"
+   "note": "Model 67% Toronto, projects 107.1-101.3; Charlotte 2-8 last 10, missing Knueppel and Schroder",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -541,7 +583,8 @@
    "team": "Toronto Raptors",
    "source": "Dimers / Mac Douglass",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-07-2026-ac",
-   "note": "Model 72.3% Toronto win prob, 3.3% edge"
+   "note": "Model 72.3% Toronto win prob, 3.3% edge",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -552,7 +595,8 @@
    "team": "Toronto Raptors",
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-7-2026",
-   "note": "Makes Toronto ~72%; Charlotte lacks a wing to slow Scottie Barnes"
+   "note": "Makes Toronto ~72%; Charlotte lacks a wing to slow Scottie Barnes",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -564,7 +608,8 @@
    "line": -5.5,
    "source": "Sports Mole (NBA picks today index)",
    "url": "https://www.sportsmole.co.uk/basketball/golden-state-warriors/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--7-december-2026_610678.html",
-   "note": "Charlotte 1-8 on road scoring 99.2 ppg; Toronto scores 112.3 at home"
+   "note": "Charlotte 1-8 on road scoring 99.2 ppg; Toronto scores 112.3 at home",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -575,7 +620,8 @@
    "team": "Toronto Raptors",
    "source": "VegasOdds / Nikola Velickovic",
    "url": "https://www.vegasodds.com/nba/picks/nba-picks-today-best-bets-dec-7/",
-   "note": "Charlotte 2-14 SU last 16 with 3rd-worst offense"
+   "note": "Charlotte 2-14 SU last 16 with 3rd-worst offense",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -587,7 +633,8 @@
    "line": -5.5,
    "source": "BettingPros",
    "url": "https://www.bettingpros.com/articles/nba-picks-predictions-monday-12-7-2026/",
-   "note": "Hornets 2-8 last 10, 28th offense; Raptors bounce-back spot after two close losses"
+   "note": "Hornets 2-8 last 10, 28th offense; Raptors bounce-back spot after two close losses",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -599,7 +646,8 @@
    "line": -6.5,
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/hornets-vs-raptors-prediction-odds-and-best-nba-prop-bets-for-monday-dec-7-2026",
-   "note": "Toronto 7th ORtg vs Charlotte 29th; Hornets 1-8 on road"
+   "note": "Toronto 7th ORtg vs Charlotte 29th; Hornets 1-8 on road",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -613,7 +661,8 @@
    "stat": "points",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/hornets-vs-raptors-prediction-odds-and-best-nba-prop-bets-for-monday-dec-7-2026",
-   "note": "Barnes primary scorer with Kawhi Leonard out"
+   "note": "Barnes primary scorer with Kawhi Leonard out",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -625,7 +674,8 @@
    "line": -7.5,
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/news/florida-gulf-coast-vs-loyola-marymount-prediction-12-07-2026-ac",
-   "note": "Model projects LMU 77-69; LMU covers 54.8% vs 52.4% implied."
+   "note": "Model projects LMU 77-69; LMU covers 54.8% vs 52.4% implied.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -636,7 +686,8 @@
    "team": "Loyola Marymount Lions",
    "source": "Bang The Book",
    "url": "https://bangthebook.com/florida-gulf-coast-eagles-vs-loyola-marymount-lions-prediction-2026-12-07/",
-   "note": "Expects LMU (3-2 home) to bounce back after two straight losses; FGCU 1-4 on road."
+   "note": "Expects LMU (3-2 home) to bounce back after two straight losses; FGCU 1-4 on road.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -647,7 +698,8 @@
    "team": "Loyola Marymount Lions",
    "source": "YouWager blog / Greg Williams",
    "url": "https://blog.youwager.lv/2026/12/06/college-basketball-predictions-december-7-2026/",
-   "note": "Listed LMU to win in Dec. 7 slate predictions."
+   "note": "Listed LMU to win in Dec. 7 slate predictions.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -658,7 +710,8 @@
    "team": "McNeese Cowboys",
    "source": "Bang The Book",
    "url": "https://bangthebook.com/incarnate-word-cardinals-vs-mcneese-cowboys-prediction-2026-12-07/",
-   "note": "McNeese 3-0 at home, 86.0 ppg led by Larry Johnson (23.2); UIW winless on road."
+   "note": "McNeese 3-0 at home, 86.0 ppg led by Larry Johnson (23.2); UIW winless on road.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -669,7 +722,8 @@
    "team": "McNeese Cowboys",
    "source": "YouWager blog / Greg Williams",
    "url": "https://blog.youwager.lv/2026/12/06/college-basketball-predictions-december-7-2026/",
-   "note": "Projects McNeese 84-72."
+   "note": "Projects McNeese 84-72.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -680,7 +734,8 @@
    "team": "Texas A&M-Corpus Christi Islanders",
    "source": "YouWager blog / Greg Williams",
    "url": "https://blog.youwager.lv/2026/12/06/college-basketball-predictions-december-7-2026/",
-   "note": "Projects TAMU-CC 78-73 on the road."
+   "note": "Projects TAMU-CC 78-73 on the road.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -691,7 +746,8 @@
    "team": "Chicago Bulls",
    "source": "Pickswise (model)",
    "url": "https://www.pickswise.com/nba/games/chicago-bulls-brooklyn-nets-nba-2026-12-07-2000/",
-   "note": "Listed as best moneyline at -150; 58.1% win probability"
+   "note": "Listed as best moneyline at -150; 58.1% win probability",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -702,7 +758,8 @@
    "team": "Chicago Bulls",
    "source": "Dimers / Mac Douglass",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-07-2026-ac",
-   "note": "Model 63.8% Bulls win prob, 4.1% edge at -148"
+   "note": "Model 63.8% Bulls win prob, 4.1% edge at -148",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -713,7 +770,8 @@
    "team": "Brooklyn Nets",
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-7-2026",
-   "note": "Doubts Chicago above 50% with Caleb Wilson and Norman Powell out; Nets frontcourt size edge"
+   "note": "Doubts Chicago above 50% with Caleb Wilson and Norman Powell out; Nets frontcourt size edge",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -725,7 +783,8 @@
    "side": "over",
    "source": "Sports Mole (NBA picks today index)",
    "url": "https://www.sportsmole.co.uk/basketball/golden-state-warriors/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--7-december-2026_610678.html",
-   "note": "Bulls home games avg 239.1 combined; Nets concede 117.5 on road"
+   "note": "Bulls home games avg 239.1 combined; Nets concede 117.5 on road",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -736,7 +795,8 @@
    "team": "Chicago Bulls",
    "source": "VegasOdds / Nikola Velickovic",
    "url": "https://www.vegasodds.com/nba/picks/nba-picks-today-best-bets-dec-7/",
-   "note": "Brooklyn's 6th road game in 15 days; improved Chicago defense"
+   "note": "Brooklyn's 6th road game in 15 days; improved Chicago defense",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -748,7 +808,8 @@
    "line": 3.5,
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/nets-vs-bulls-prediction-odds-and-best-nba-prop-bets-for-monday-dec-7-2026",
-   "note": "Bulls allow most ppg in NBA; Brooklyn covered 9 of 13 road games"
+   "note": "Bulls allow most ppg in NBA; Brooklyn covered 9 of 13 road games",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -774,7 +835,8 @@
    "line": -3.5,
    "source": "TheSpread.com / Alex Becker",
    "url": "https://www.thespread.com/nba-articles/nets-vs-bulls-prediction-december-7-2026/",
-   "note": "Lean: Chicago top offense last 10, Brooklyn worst D per 100; Bulls 4-2 without Powell"
+   "note": "Lean: Chicago top offense last 10, Brooklyn worst D per 100; Bulls 4-2 without Powell",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -788,7 +850,8 @@
    "stat": "points",
    "source": "TheSpread.com / Alex Becker",
    "url": "https://www.thespread.com/nba-articles/nets-vs-bulls-prediction-december-7-2026/",
-   "note": "Listed as 20+ pts (-120); averages 20.7 in games Powell missed; depends on Powell sitting"
+   "note": "Listed as 20+ pts (-120); averages 20.7 in games Powell missed; depends on Powell sitting",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -799,7 +862,8 @@
    "team": "Golden State Warriors",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/new-orleans-pelicans/preview/golden-state-warriors-vs-new-orleans-pelicans-player-props-injury-report-and-prediction--nba_610586.html",
-   "note": "Better season defensive rating and five days of rest; predicts GSW 111-106"
+   "note": "Better season defensive rating and five days of rest; predicts GSW 111-106",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -811,7 +875,8 @@
    "side": "under",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/new-orleans-pelicans/preview/golden-state-warriors-vs-new-orleans-pelicans-player-props-injury-report-and-prediction--nba_610586.html",
-   "note": "Both meetings this season stayed under; GSW road games average 225.0"
+   "note": "Both meetings this season stayed under; GSW road games average 225.0",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -825,7 +890,8 @@
    "side": "over",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/new-orleans-pelicans/preview/golden-state-warriors-vs-new-orleans-pelicans-player-props-injury-report-and-prediction--nba_610586.html",
-   "note": "Averaging 18.6 over last five; Pelicans allow 118.8 at home"
+   "note": "Averaging 18.6 over last five; Pelicans allow 118.8 at home",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -839,7 +905,8 @@
    "side": "over",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/new-orleans-pelicans/preview/golden-state-warriors-vs-new-orleans-pelicans-player-props-injury-report-and-prediction--nba_610586.html",
-   "note": "Averaging 7.2 assists over last five; had 10 in Nov 16 meeting"
+   "note": "Averaging 7.2 assists over last five; had 10 in Nov 16 meeting",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -850,7 +917,8 @@
    "team": "Golden State Warriors",
    "source": "Dimers / Mac Douglass",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-07-2026-ac",
-   "note": "Model 61.8% Warriors win prob, 3.8% edge"
+   "note": "Model 61.8% Warriors win prob, 3.8% edge",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -861,7 +929,8 @@
    "team": "New Orleans Pelicans",
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-7-2026",
-   "note": "Fair value on NOP at 40%; bigger edge if Curry sits or is limited to ~25-28 min"
+   "note": "Fair value on NOP at 40%; bigger edge if Curry sits or is limited to ~25-28 min",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -873,7 +942,8 @@
    "side": "over",
    "source": "Sports Mole (NBA picks today index)",
    "url": "https://www.sportsmole.co.uk/basketball/golden-state-warriors/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--7-december-2026_610678.html",
-   "note": "Pelicans home games avg 233.4; flagged as weakest of the four picks"
+   "note": "Pelicans home games avg 233.4; flagged as weakest of the four picks",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -885,7 +955,8 @@
    "line": 3.5,
    "source": "VegasOdds / Nikola Velickovic",
    "url": "https://www.vegasodds.com/nba/picks/nba-picks-today-best-bets-dec-7/",
-   "note": "GSW on 6-game road losing streak; Pelicans won 115-94 three weeks ago"
+   "note": "GSW on 6-game road losing streak; Pelicans won 115-94 three weeks ago",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -896,7 +967,8 @@
    "team": "Golden State Warriors",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/warriors-vs-pelicans-prediction-odds-and-best-nba-prop-bets-for-monday-dec-7-2026",
-   "note": "GSW 7-2 in games Curry completed; NOP 26th DRtg, 3-10 vs .500+ teams"
+   "note": "GSW 7-2 in games Curry completed; NOP 26th DRtg, 3-10 vs .500+ teams",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -910,7 +982,8 @@
    "stat": "points",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/warriors-vs-pelicans-prediction-odds-and-best-nba-prop-bets-for-monday-dec-7-2026",
-   "note": "Curry 22+ in every full game; NOP allows most pts to PGs; may be on minutes limit"
+   "note": "Curry 22+ in every full game; NOP allows most pts to PGs; may be on minutes limit",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -922,7 +995,8 @@
    "line": -3.5,
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/nba/warriors-vs-pelicans-expert-pick-curry-watch-in-new-orleans/",
-   "note": "Line hasn't adjusted for Curry return; NOP 4-9 at home; void-ish if Curry out"
+   "note": "Line hasn't adjusted for Curry return; NOP 4-9 at home; void-ish if Curry out",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -936,7 +1010,8 @@
    "stat": "points",
    "source": "Dimers model",
    "url": "https://www.dimers.com/nba/news/nba-player-props-12-07-2026-ac",
-   "note": "Model projects 15.7 pts, 52.7% over, ~9.9% edge"
+   "note": "Model projects 15.7 pts, 52.7% over, ~9.9% edge",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -947,7 +1022,8 @@
    "team": "Ole Miss Rebels",
    "source": "YouWager blog / Greg Williams",
    "url": "https://blog.youwager.lv/2026/12/06/william-mary-vs-ole-miss-betting-prediction-december-7-2026/",
-   "note": "Ole Miss allows 60.6 ppg, 4-0 at home; projects 81-72."
+   "note": "Ole Miss allows 60.6 ppg, 4-0 at home; projects 81-72.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -959,7 +1035,8 @@
    "side": "under",
    "source": "Dimers (model)",
    "url": "https://dimers.com/cbb/news/william-mary-vs-ole-miss-prediction-12-07-2026-ac",
-   "note": "Model projects Ole Miss 87-66 (153 total); Under 52.6% vs 51.2% implied."
+   "note": "Model projects Ole Miss 87-66 (153 total); Under 52.6% vs 51.2% implied.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -971,7 +1048,8 @@
    "line": 21.5,
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/college-basketball/tribe-vs-rebels-william-mary-at-ole-miss-betting-preview/",
-   "note": "Lean: adjusted numbers project Ole Miss by ~19, short of the 21.5 spread."
+   "note": "Lean: adjusted numbers project Ole Miss by ~19, short of the 21.5 spread.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -983,7 +1061,8 @@
    "side": "under",
    "source": "Covers / Josh Inglis",
    "url": "https://www.covers.com/nfl/cowboys-vs-seahawks-prediction-picks-dec-7-2026",
-   "note": "Seattle offense bottom-half with Darnold; Dallas D had extra rest; doesn't see total past ~48.5"
+   "note": "Seattle offense bottom-half with Darnold; Dallas D had extra rest; doesn't see total past ~48.5",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -997,7 +1076,8 @@
    "side": "over",
    "source": "Covers / Josh Inglis",
    "url": "https://www.covers.com/nfl/cowboys-vs-seahawks-prediction-picks-dec-7-2026",
-   "note": "League-high 13 TD passes last 4 games; Seattle allows TDs on 66% of red-zone trips (-104)"
+   "note": "League-high 13 TD passes last 4 games; Seattle allows TDs on 66% of red-zone trips (-104)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1011,7 +1091,8 @@
    "side": "over",
    "source": "Covers / Josh Inglis",
    "url": "https://www.covers.com/sport/football/nfl/matchup/380103/picks",
-   "note": "Seattle's No. 2 target vs a Dallas D allowing most WR receiving TDs (+285)"
+   "note": "Seattle's No. 2 target vs a Dallas D allowing most WR receiving TDs (+285)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1023,7 +1104,8 @@
    "line": -6.5,
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/sport/football/nfl/matchup/380103/picks",
-   "note": "Model makes Seattle an 8-point favorite; line sits below key numbers 7/7.5"
+   "note": "Model makes Seattle an 8-point favorite; line sits below key numbers 7/7.5",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1035,7 +1117,8 @@
    "line": 6.5,
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/sport/football/nfl/matchup/380103/picks",
-   "note": "Darnold struggles under pressure behind a hurt Seattle O-line; Dallas pass rush heating up"
+   "note": "Darnold struggles under pressure behind a hurt Seattle O-line; Dallas pass rush heating up",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1047,7 +1130,8 @@
    "line": -6.5,
    "source": "Pickswise / Chris Farley",
    "url": "https://www.pickswise.com/nfl/games/seattle-seahawks-dallas-cowboys-nfl-2026-12-07-2015/picks/",
-   "note": "Seattle's league-best defense contains Dallas offense; Dallas D among NFL's worst"
+   "note": "Seattle's league-best defense contains Dallas offense; Dallas D among NFL's worst",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1059,7 +1143,8 @@
    "side": "under",
    "source": "Pickswise / Chris Farley",
    "url": "https://www.pickswise.com/nfl/games/seattle-seahawks-dallas-cowboys-nfl-2026-12-07-2015/picks/",
-   "note": "Seattle defense and offense unlikely to push this past 52 despite Dallas overs trend (-105)"
+   "note": "Seattle defense and offense unlikely to push this past 52 despite Dallas overs trend (-105)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1071,7 +1156,8 @@
    "line": 6.5,
    "source": "PredictEm staff",
    "url": "https://www.predictem.com/nfl/cowboys-at-seahawks-mnf-prediction-week-13-odds-pick/",
-   "note": "Seattle hasn't topped 21 pts in six games; Dallas scoring 27+ and has rest edge; projects SEA 26-23"
+   "note": "Seattle hasn't topped 21 pts in six games; Dallas scoring 27+ and has rest edge; projects SEA 26-23",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1083,7 +1169,8 @@
    "line": -6.5,
    "source": "DocSports staff",
    "url": "https://www.docsports.com/2026/monday-night-football-picks-dallas-cowboys-seattle-seahawks-best-bets.html",
-   "note": "Seattle hard to score on at home vs a bottom-tier Dallas defense"
+   "note": "Seattle hard to score on at home vs a bottom-tier Dallas defense",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1095,7 +1182,8 @@
    "side": "under",
    "source": "DocSports staff",
    "url": "https://www.docsports.com/2026/monday-night-football-picks-dallas-cowboys-seattle-seahawks-best-bets.html",
-   "note": "Expects a methodical game; Seattle D limits big plays"
+   "note": "Expects a methodical game; Seattle D limits big plays",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1109,7 +1197,8 @@
    "side": "over",
    "source": "DocSports staff",
    "url": "https://www.docsports.com/2026/monday-night-football-picks-dallas-cowboys-seattle-seahawks-best-bets.html",
-   "note": "90+ yards in four of last six; Dallas near bottom vs the pass"
+   "note": "90+ yards in four of last six; Dallas near bottom vs the pass",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1123,7 +1212,8 @@
    "side": "under",
    "source": "BetMGM staff",
    "url": "https://sports.betmgm.com/en/blog/nfl/best-nfl-player-prop-bets-mnf-seahawks-vs-cowboys-week-13-bm1/",
-   "note": "Seattle 5th in rush defense DVOA; Dallas struggles to run vs top-10 run Ds"
+   "note": "Seattle 5th in rush defense DVOA; Dallas struggles to run vs top-10 run Ds",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1137,7 +1227,8 @@
    "side": "over",
    "source": "BetMGM staff",
    "url": "https://sports.betmgm.com/en/blog/nfl/best-nfl-player-prop-bets-mnf-seahawks-vs-cowboys-week-13-bm1/",
-   "note": "Averages 37+ attempts; Dallas trailing script pushes volume"
+   "note": "Averages 37+ attempts; Dallas trailing script pushes volume",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1151,7 +1242,8 @@
    "side": "over",
    "source": "The Ringer / Anthony Dabbundo",
    "url": "https://www.theringer.com/2026/12/03/nfl/nfl-best-bets-week-13",
-   "note": "Averages ~122 ypg vs one of the worst pass defenses in recent history (-110)"
+   "note": "Averages ~122 ypg vs one of the worst pass defenses in recent history (-110)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1165,7 +1257,8 @@
    "side": "over",
    "source": "SportsBettingDime staff",
    "url": "https://www.sportsbettingdime.com/news/nfl/week-13-nfl-player-props-picks-best-bets-every-matchup/",
-   "note": "Plus-money TD price for Dallas' WR (+164)"
+   "note": "Plus-money TD price for Dallas' WR (+164)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1179,7 +1272,8 @@
    "side": "over",
    "source": "SportsBettingDime staff",
    "url": "https://www.sportsbettingdime.com/news/nfl/week-13-nfl-player-props-picks-best-bets-every-matchup/",
-   "note": "Seattle's top TD threat (-185)"
+   "note": "Seattle's top TD threat (-185)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1190,7 +1284,8 @@
    "team": "Dallas Cowboys",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/cowboys-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
-   "note": "+250; Seattle too big a favorite with Darnold-led offense; Dallas top-3 offense keeps pace"
+   "note": "+250; Seattle too big a favorite with Darnold-led offense; Dallas top-3 offense keeps pace",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1202,7 +1297,8 @@
    "line": -6.5,
    "source": "CBS Sports / R.J. White",
    "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-13-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-6/",
-   "note": "Seattle D first in yards/rush and net yards/pass; Dallas 2-6 ATS last eight"
+   "note": "Seattle D first in yards/rush and net yards/pass; Dallas 2-6 ATS last eight",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1214,7 +1310,8 @@
    "side": "under",
    "source": "Winners and Whiners staff",
    "url": "https://winnersandwhiners.com/free-picks/nfl/dallas-cowboys-vs-seattle-seahawks-picks-prediction-odds-and-line-movement-for-monday-december-7-2026",
-   "note": "Seattle controls pace; Dallas O-line injuries limit drives; projects 27-20 (-105)"
+   "note": "Seattle controls pace; Dallas O-line injuries limit drives; projects 27-20 (-105)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1226,7 +1323,8 @@
    "line": 7,
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/cowboys-vs-seahawks-predictions-week-13-monday-night-football-odds-picks-and-player-props/",
-   "note": "Dallas 4-2 ATS after upset losses, rest edge after Thanksgiving, No. 3 offense in EPA/play."
+   "note": "Dallas 4-2 ATS after upset losses, rest edge after Thanksgiving, No. 3 offense in EPA/play.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1240,7 +1338,8 @@
    "side": "over",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/cowboys-vs-seahawks-predictions-week-13-monday-night-football-odds-picks-and-player-props/",
-   "note": "Prop lean: OptaAI projects 69.3 yards, 11.7% edge to the over."
+   "note": "Prop lean: OptaAI projects 69.3 yards, 11.7% edge to the over.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1252,7 +1351,8 @@
    "side": "over",
    "source": "Fantasy Alarm / Mark Lammey",
    "url": "https://www.fantasyalarm.com/articles/nfl/predictions/cowboys-vs-seahawks-predictions-picks-odds-monday-night-football-week-13/199577",
-   "note": "Best bet; Dallas games high-scoring (158 pts last two), JSN/Darnold can exploit weak Dallas D."
+   "note": "Best bet; Dallas games high-scoring (158 pts last two), JSN/Darnold can exploit weak Dallas D.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1264,7 +1364,8 @@
    "line": 6.5,
    "source": "Sportsbook Review / Liam Fox",
    "url": "https://www.sportsbookreview.com/picks/nfl/cowboys-vs-seahawks-prediction-odds-picks-week-13-2026/",
-   "note": "Best bet; SEA 1-5-1 ATS in Darnold full games, Dallas leads NFL in scoring; predicts 30-26 SEA."
+   "note": "Best bet; SEA 1-5-1 ATS in Darnold full games, Dallas leads NFL in scoring; predicts 30-26 SEA.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1276,7 +1377,8 @@
    "side": "over",
    "source": "Sportsbook Review / Liam Fox",
    "url": "https://www.sportsbookreview.com/picks/nfl/cowboys-vs-seahawks-prediction-odds-picks-week-13-2026/",
-   "note": "Half-unit play; projected score Seahawks 30, Cowboys 26."
+   "note": "Half-unit play; projected score Seahawks 30, Cowboys 26.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1290,7 +1392,8 @@
    "side": "over",
    "source": "ESPN / Matt Bowen",
    "url": "https://www.espn.com/espn/betting/story/_/id/50673105/nfl-week-13-odds-cowboys-seahawks-betting-preview-props",
-   "note": "Lead role with Jadarian Price out; 15+ carries 3 straight; Dallas allows 5.1 YPC."
+   "note": "Lead role with Jadarian Price out; 15+ carries 3 straight; Dallas allows 5.1 YPC.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1304,7 +1407,8 @@
    "side": "over",
    "source": "ESPN / Matt Bowen",
    "url": "https://www.espn.com/espn/betting/story/_/id/50673105/nfl-week-13-odds-cowboys-seahawks-betting-preview-props",
-   "note": "32+ receiving yards in three straight; Darnold's middle-of-field quick-game target."
+   "note": "32+ receiving yards in three straight; Darnold's middle-of-field quick-game target.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1316,7 +1420,8 @@
    "line": 6.5,
    "source": "Bleacher Report / Gary Davenport",
    "url": "https://bleacherreport.com/articles/25540361-bleacher-reports-expert-week-13-2026-nfl-picks",
-   "note": "Dallas scores 31.3 ppg; Seattle hasn't scored 27 since Week 5. 'Take the points.'"
+   "note": "Dallas scores 31.3 ppg; Seattle hasn't scored 27 since Week 5. 'Take the points.'",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1328,7 +1433,8 @@
    "line": -6.5,
    "source": "Bleacher Report / Brad Gagnon",
    "url": "https://bleacherreport.com/articles/25540361-bleacher-reports-expert-week-13-2026-nfl-picks",
-   "note": "Dallas deflated after Thanksgiving loss; Seattle defense far stronger."
+   "note": "Dallas deflated after Thanksgiving loss; Seattle defense far stronger.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1340,7 +1446,8 @@
    "line": -6.5,
    "source": "Bleacher Report / Wes O'Donnell",
    "url": "https://bleacherreport.com/articles/25540361-bleacher-reports-expert-week-13-2026-nfl-picks",
-   "note": "Listed in B/R staff predictions table; no written reasoning."
+   "note": "Listed in B/R staff predictions table; no written reasoning.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1352,7 +1459,8 @@
    "line": 6.5,
    "source": "Bleacher Report / Ian Hanford",
    "url": "https://bleacherreport.com/articles/25540361-bleacher-reports-expert-week-13-2026-nfl-picks",
-   "note": "Listed in B/R staff predictions table; no written reasoning."
+   "note": "Listed in B/R staff predictions table; no written reasoning.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1364,7 +1472,8 @@
    "line": 6.5,
    "source": "Bleacher Report / Kris Knox",
    "url": "https://bleacherreport.com/articles/25540361-bleacher-reports-expert-week-13-2026-nfl-picks",
-   "note": "Listed in B/R staff predictions table; no written reasoning."
+   "note": "Listed in B/R staff predictions table; no written reasoning.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1376,7 +1485,8 @@
    "line": 6.5,
    "source": "Bleacher Report / Moe Moton",
    "url": "https://bleacherreport.com/articles/25540361-bleacher-reports-expert-week-13-2026-nfl-picks",
-   "note": "Listed in B/R staff predictions table; no written reasoning."
+   "note": "Listed in B/R staff predictions table; no written reasoning.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1388,7 +1498,8 @@
    "line": 6.5,
    "source": "Bleacher Report / Brent Sobleski",
    "url": "https://bleacherreport.com/articles/25540361-bleacher-reports-expert-week-13-2026-nfl-picks",
-   "note": "Listed in B/R staff predictions table; no written reasoning."
+   "note": "Listed in B/R staff predictions table; no written reasoning.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1400,7 +1511,8 @@
    "side": "over",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/cowboys-vs-seahawks-prediction-picks-odds-early-leans-week-13-2026",
-   "note": "Dallas 9-3 to the over; Seattle can run on Dallas (5.1 YPC allowed); JSN explosive plays."
+   "note": "Dallas 9-3 to the over; Seattle can run on Dallas (5.1 YPC allowed); JSN explosive plays.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1412,7 +1524,8 @@
    "line": 6.5,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/nfl/picks-against-the-spread-week-13-2026",
-   "note": "Dak and Lamb keep Dallas in games; extra prep time; 'nearly a touchdown feels generous'."
+   "note": "Dak and Lamb keep Dallas in games; extra prep time; 'nearly a touchdown feels generous'.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1424,7 +1537,8 @@
    "line": 6.5,
    "source": "RotoWire / Beating the Book",
    "url": "https://www.rotowire.com/football/article/nfl-week-13-picks-predictions-149756",
-   "note": "Dallas offense 2nd in EPA/play, Darnold under pressure; predicts Seahawks 31-27."
+   "note": "Dallas offense 2nd in EPA/play, Darnold under pressure; predicts Seahawks 31-27.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1436,7 +1550,8 @@
    "line": 6.5,
    "source": "SportsBettingDime / Chris Amberley",
    "url": "https://www.sportsbettingdime.com/news/nfl/cowboys-seahawks-predictions-odds-best-bets/",
-   "note": "Dallas 79.2% red-zone TD rate vs SEA 50%; Seattle missing starting RT and RG."
+   "note": "Dallas 79.2% red-zone TD rate vs SEA 50%; Seattle missing starting RT and RG.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1448,7 +1563,8 @@
    "side": "over",
    "source": "SportsBettingDime / Chris Amberley",
    "url": "https://www.sportsbettingdime.com/news/nfl/cowboys-seahawks-predictions-odds-best-bets/",
-   "note": "Dallas scores 31.3, allows 29.3 ppg; over in 9 of 12 Dallas games."
+   "note": "Dallas scores 31.3, allows 29.3 ppg; over in 9 of 12 Dallas games.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1462,7 +1578,8 @@
    "side": "over",
    "source": "SportsBettingDime / Chris Amberley",
    "url": "https://www.sportsbettingdime.com/news/nfl/cowboys-seahawks-predictions-odds-best-bets/",
-   "note": "Best prop; NFL leader in targets/yards, 103.5 ypg, extra volume with Ferguson and WRs out."
+   "note": "Best prop; NFL leader in targets/yards, 103.5 ypg, extra volume with Ferguson and WRs out.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1476,7 +1593,8 @@
    "side": "over",
    "source": "Pickswise / Justin Martin",
    "url": "https://www.pickswise.com/nfl/news/cowboys-vs-seahawks-predictions-picks-odds-mnf-betting-guide/",
-   "note": "+210; most targets since Week 3, only SEA TE running routes recently."
+   "note": "+210; most targets since Week 3, only SEA TE running routes recently.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1490,7 +1608,8 @@
    "side": "over",
    "source": "Pickswise / Bobby Stanley",
    "url": "https://www.pickswise.com/nfl/news/cowboys-vs-seahawks-predictions-picks-odds-mnf-betting-guide/",
-   "note": "Could chase single-game receiving record vs a poor Dallas defense (author attribution per page link text)."
+   "note": "Could chase single-game receiving record vs a poor Dallas defense (author attribution per page link text).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1504,7 +1623,8 @@
    "side": "over",
    "source": "Bettors Insider / Matt Brown",
    "url": "https://bettorsinsider.com/sports-betting/2026/12/06/3-skill-position-props-to-back-for-cowboys-vs-seahawks-on-mnf/",
-   "note": "Averages 122.3 ypg, 80+ in 9 of 11; projects 118-127."
+   "note": "Averages 122.3 ypg, 80+ in 9 of 11; projects 118-127.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1518,7 +1638,8 @@
    "side": "over",
    "source": "Bettors Insider / Matt Brown",
    "url": "https://bettorsinsider.com/sports-betting/2026/12/06/3-skill-position-props-to-back-for-cowboys-vs-seahawks-on-mnf/",
-   "note": "Lead back with Price out; Dallas allows most rushing yards; projects 69-73."
+   "note": "Lead back with Price out; Dallas allows most rushing yards; projects 69-73.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1532,7 +1653,8 @@
    "side": "under",
    "source": "Bettors Insider / Matt Brown",
    "url": "https://bettorsinsider.com/sports-betting/2026/12/06/3-skill-position-props-to-back-for-cowboys-vs-seahawks-on-mnf/",
-   "note": "Contrarian, smaller stake; SEA allows 3.37 YPC to backs, game script may go pass-heavy."
+   "note": "Contrarian, smaller stake; SEA allows 3.37 YPC to backs, game script may go pass-heavy.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1546,7 +1668,8 @@
    "side": "over",
    "source": "The Big Lead (via Yahoo) / Harry Friedl",
    "url": "https://sports.yahoo.com/betting/articles/best-prop-bets-monday-night-150000346.html",
-   "note": "Dallas allows 243.2 pass ypg (31st)."
+   "note": "Dallas allows 243.2 pass ypg (31st).",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1560,7 +1683,8 @@
    "side": "over",
    "source": "The Big Lead (via Yahoo) / Harry Friedl",
    "url": "https://sports.yahoo.com/betting/articles/best-prop-bets-monday-night-150000346.html",
-   "note": "~86.4 scrimmage ypg; receiving work offsets Seattle's strong run D."
+   "note": "~86.4 scrimmage ypg; receiving work offsets Seattle's strong run D.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1574,7 +1698,8 @@
    "side": "over",
    "source": "The Big Lead (via Yahoo) / Harry Friedl",
    "url": "https://sports.yahoo.com/betting/articles/best-prop-bets-monday-night-150000346.html",
-   "note": "63 rush ypg; Dallas allows 29.3 ppg, Seattle can lean on the run."
+   "note": "63 rush ypg; Dallas allows 29.3 ppg, Seattle can lean on the run.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1588,7 +1713,8 @@
    "side": "over",
    "source": "The Big Lead (via Yahoo) / Harry Friedl",
    "url": "https://sports.yahoo.com/betting/articles/best-prop-bets-monday-night-150000346.html",
-   "note": "Dallas allows 243.2 pass ypg; JSN big-play threat."
+   "note": "Dallas allows 243.2 pass ypg; JSN big-play threat.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1600,7 +1726,8 @@
    "line": 7,
    "source": "ClutchPoints (via Yahoo) / Richard Pereira",
    "url": "https://sports.yahoo.com/betting/articles/cowboys-vs-seahawks-prediction-odds-070237779.html",
-   "note": "Seattle increasingly shorthanded by injuries while Dallas offense healthy and in form."
+   "note": "Seattle increasingly shorthanded by injuries while Dallas offense healthy and in form.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1614,7 +1741,8 @@
    "side": "over",
    "source": "TheLines / Nick Crain",
    "url": "https://www.thelines.com/nfl/player-props/mnf-week-13-nfl-parlay-picks-player-props-for-cowboys-vs-seahawks/",
-   "note": "Cleared this number four straight games; workload should hold up."
+   "note": "Cleared this number four straight games; workload should hold up.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1628,7 +1756,8 @@
    "side": "over",
    "source": "TheLines / Nick Crain",
    "url": "https://www.thelines.com/nfl/player-props/mnf-week-13-nfl-parlay-picks-player-props-for-cowboys-vs-seahawks/",
-   "note": "86 catches, nearly eight per game."
+   "note": "86 catches, nearly eight per game.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1642,7 +1771,8 @@
    "side": "over",
    "source": "TheLines / Nick Crain",
    "url": "https://www.thelines.com/nfl/player-props/mnf-week-13-nfl-parlay-picks-player-props-for-cowboys-vs-seahawks/",
-   "note": "Seven INTs; Seattle's top pass D and zone looks; Dallas may have to throw from behind."
+   "note": "Seven INTs; Seattle's top pass D and zone looks; Dallas may have to throw from behind.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1653,7 +1783,8 @@
    "team": "Seattle Seahawks",
    "source": "ProFootballTalk / Mike Florio",
    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-13-2026-nfl-picks",
-   "note": "Straight-up pick, Seahawks 34-20: 'Seahawks are good enough to do something about it.'"
+   "note": "Straight-up pick, Seahawks 34-20: 'Seahawks are good enough to do something about it.'",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1665,7 +1796,8 @@
    "line": -1.5,
    "source": "Pickswise / Jon Yaremko",
    "url": "https://www.pickswise.com/nhl/games/vancouver-canucks-washington-capitals-nhl-2026-12-07-2100/picks/",
-   "note": "5-star Best Bet: Vancouver lost seven straight, allows league-worst 4.44 GA/gm; WSH beat VAN 3-0 Dec 1."
+   "note": "5-star Best Bet: Vancouver lost seven straight, allows league-worst 4.44 GA/gm; WSH beat VAN 3-0 Dec 1.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1677,7 +1809,8 @@
    "line": -1.5,
    "source": "Covers / Kyle LaRusic",
    "url": "https://www.covers.com/picks/nhl",
-   "note": "Listed as Covers expert pick (WSH -1.5, ~+100); full write-up page could not be read."
+   "note": "Listed as Covers expert pick (WSH -1.5, ~+100); full write-up page could not be read.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1689,7 +1822,8 @@
    "line": -1.5,
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nhl/player-props/nhl-parlay-picks-for-dec-7-four-games-four-parlays/",
-   "note": "Parlay leg (-115): Canucks on long losing streak, last in goals against, most losses by 2+."
+   "note": "Parlay leg (-115): Canucks on long losing streak, last in goals against, most losses by 2+.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1701,7 +1835,8 @@
    "side": "over",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nhl/player-props/nhl-parlay-picks-for-dec-7-four-games-four-parlays/",
-   "note": "Parlay leg: Vancouver's weak defense, Washington's recent 10-goal game, recent overs in VAN games."
+   "note": "Parlay leg: Vancouver's weak defense, Washington's recent 10-goal game, recent overs in VAN games.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1715,7 +1850,8 @@
    "side": "over",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nhl/player-props/nhl-parlay-picks-for-dec-7-four-games-four-parlays/",
-   "note": "Prop parlay leg, 3+ shots (+104): leads WSH in shots, 3+ in four of last six; VAN allows many shots."
+   "note": "Prop parlay leg, 3+ shots (+104): leads WSH in shots, 3+ in four of last six; VAN allows many shots.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1726,7 +1862,8 @@
    "team": "Vancouver Canucks",
    "source": "Doc's Sports / Parlays Pundit",
    "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/washington-capitals-vs-vancouver-canucks-prediction-12-7-2026-nhl-picks-best-bets-odds.html",
-   "note": "Contrarian value play on Canucks at +230; no detailed reasoning given."
+   "note": "Contrarian value play on Canucks at +230; no detailed reasoning given.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1738,7 +1875,8 @@
    "side": "under",
    "source": "Doc's Sports / Parlays Pundit",
    "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/washington-capitals-vs-vancouver-canucks-prediction-12-7-2026-nhl-picks-best-bets-odds.html",
-   "note": "Under 6.5 paired with Canucks; expects Thompson vs Merilainen in goal."
+   "note": "Under 6.5 paired with Canucks; expects Thompson vs Merilainen in goal.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1752,7 +1890,8 @@
    "side": "over",
    "source": "Dimers / Dave Garofolo",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-07-2026-ac",
-   "note": "To record a point at -110 (DraftKings), top-5 model prop."
+   "note": "To record a point at -110 (DraftKings), top-5 model prop.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1766,7 +1905,8 @@
    "side": "over",
    "source": "Dimers / Dave Garofolo",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-07-2026-ac",
-   "note": "To record an assist at +115 (DraftKings), top-5 model prop."
+   "note": "To record an assist at +115 (DraftKings), top-5 model prop.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1777,7 +1917,8 @@
    "team": "Boston Celtics",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/preview/boston-celtics-vs-atlanta-hawks-player-props-injury-report-and-prediction--nba-cup_610703.html",
-   "note": "Predicts Celtics 113-108; Boston road D and fuller rotation"
+   "note": "Predicts Celtics 113-108; Boston road D and fuller rotation",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1789,7 +1930,8 @@
    "line": -3.5,
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/preview/boston-celtics-vs-atlanta-hawks-player-props-injury-report-and-prediction--nba-cup_610703.html",
-   "note": "Atlanta without McCollum, Dort a game-time decision"
+   "note": "Atlanta without McCollum, Dort a game-time decision",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1801,7 +1943,8 @@
    "side": "over",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/preview/boston-celtics-vs-atlanta-hawks-player-props-injury-report-and-prediction--nba-cup_610703.html",
-   "note": "Hawks home games avg 232.3 combined; over 220 in 7 of last 10"
+   "note": "Hawks home games avg 232.3 combined; over 220 in 7 of last 10",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1815,7 +1958,8 @@
    "stat": "rebounds",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/preview/boston-celtics-vs-atlanta-hawks-player-props-injury-report-and-prediction--nba-cup_610703.html",
-   "note": "10.0 reb over last five; had 12 vs Boston in November"
+   "note": "10.0 reb over last five; had 12 vs Boston in November",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1829,7 +1973,8 @@
    "stat": "assists",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/preview/boston-celtics-vs-atlanta-hawks-player-props-injury-report-and-prediction--nba-cup_610703.html",
-   "note": "7.0 ast last five, 6.9 season"
+   "note": "7.0 ast last five, 6.9 season",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1840,7 +1985,8 @@
    "team": "Boston Celtics",
    "source": "Bang The Book",
    "url": "https://bangthebook.com/boston-celtics-vs-atlanta-hawks-prediction-2026-12-08/",
-   "note": "Boston allows 103 ppg, on 3-game win streak; expects close game"
+   "note": "Boston allows 103 ppg, on 3-game win streak; expects close game",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1852,7 +1998,8 @@
    "line": -7.5,
    "source": "Sports Mole (Spurs-Grizzlies preview)",
    "url": "https://www.sportsmole.co.uk/basketball/memphis-grizzlies/preview/san-antonio-spurs-vs-memphis-grizzlies-player-props-injury-report-and-prediction--nba-cup_610705.html",
-   "note": "Predicts Spurs 120-109; Memphis missing three forwards, Spurs rest edge"
+   "note": "Predicts Spurs 120-109; Memphis missing three forwards, Spurs rest edge",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1864,7 +2011,8 @@
    "side": "over",
    "source": "Sports Mole (Spurs-Grizzlies preview)",
    "url": "https://www.sportsmole.co.uk/basketball/memphis-grizzlies/preview/san-antonio-spurs-vs-memphis-grizzlies-player-props-injury-report-and-prediction--nba-cup_610705.html",
-   "note": "Spurs score well on road and have allowed more recently"
+   "note": "Spurs score well on road and have allowed more recently",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1878,7 +2026,8 @@
    "stat": "points",
    "source": "Sports Mole (Spurs-Grizzlies preview)",
    "url": "https://www.sportsmole.co.uk/basketball/memphis-grizzlies/preview/san-antonio-spurs-vs-memphis-grizzlies-player-props-injury-report-and-prediction--nba-cup_610705.html",
-   "note": "Averages 31.4, 34.8 last five; Memphis without Boozer and Grant"
+   "note": "Averages 31.4, 34.8 last five; Memphis without Boozer and Grant",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1892,7 +2041,8 @@
    "stat": "assists",
    "source": "Sports Mole (Spurs-Grizzlies preview)",
    "url": "https://www.sportsmole.co.uk/basketball/memphis-grizzlies/preview/san-antonio-spurs-vs-memphis-grizzlies-player-props-injury-report-and-prediction--nba-cup_610705.html",
-   "note": "6.5 ast season, 7.5 last five"
+   "note": "6.5 ast season, 7.5 last five",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1903,7 +2053,8 @@
    "team": "San Antonio Spurs",
    "source": "Bang The Book",
    "url": "https://bangthebook.com/san-antonio-spurs-vs-memphis-grizzlies-prediction-2026-12-08/",
-   "note": "Spurs 19-5, ~118 ppg scored/107 allowed; doubts Memphis offense"
+   "note": "Spurs 19-5, ~118 ppg scored/107 allowed; doubts Memphis offense",
+   "result": "win"
   }
  ]
 }
