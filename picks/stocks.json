@@ -1,60 +1,62 @@
 {
- "at": "2026-12-08T13:25:00Z",
- "date": "2026-12-08",
+ "at": "2026-12-09T13:15:00Z",
+ "date": "2026-12-09",
  "picks": [
   {
-   "sym": "SKHY",
-   "gap": 4.0,
-   "price": null,
-   "catalyst": "Gap up: memory/AI chip rebound after two days of tech selling",
-   "why": "SK Hynix is up a little over 4% pre-market as memory and AI chip stocks bounce (Micron, SanDisk, AMD also up 2-3%) after two days of heavy tech selling; there is no company news, so this is a sector bounce — only trade it if it holds above its opening range, and be careful around the Fed decision on Wednesday.",
-   "quality": "ok",
+   "sym": "AVAV",
+   "gap": 14.4,
+   "price": 119.7,
+   "catalyst": "Gap up: earnings beat + raised full-year outlook + record orders",
+   "why": "AeroVironment (military drones) earned $0.89 a share vs $0.39 expected, beat on sales, booked a record $1.2B of new orders and raised its full-year revenue forecast, so buyers have a real reason to keep coming in today; the Fed decision at 2 PM ET can shake the whole market, so take profits before then.",
+   "quality": "strong",
    "sources": [
-    { "name": "TradingKey (US pre-market, Dec 8)", "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262339538-us-pre-market-spcx-anthropic-nvidia-ai-fomc-tradingkey" },
-    { "name": "Longbridge/Zhitong (US stock preview, Dec 8)", "url": "https://longbridge.com/en/news/308075034" }
+    { "name": "KuCoin News (Benzinga flash, Dec 9)", "url": "https://www.kucoin.com/news/flash/aerovironment-stock-surges-14-39-pre-market-on-strong-q2-results-and-raised-outlook" },
+    { "name": "GuruFocus (AVAV raises FY2027 outlook, Dec 9)", "url": "https://www.gurufocus.com/news/9247223/aerovironment-avav-raises-fy2027-outlook-on-record-revenue-and-2b-backlog" }
    ]
   },
   {
-   "sym": "COHR",
-   "gap": 4.4,
-   "price": null,
-   "catalyst": "Gap up: AI optics names rebound with chips",
-   "why": "Coherent is up about 4% pre-market alongside other AI optical-network stocks (Lumentum, Astera Labs up 3%+) as the chip sell-off reverses; no company-specific news was found, so treat it as a sector bounce that needs to hold its early gains.",
-   "quality": "ok",
+   "sym": "SNPS",
+   "gap": 7.8,
+   "price": 452.45,
+   "catalyst": "Gap up: earnings beat + next-quarter forecast well above estimates + record $14B backlog",
+   "why": "Synopsys (chip-design software) beat on profit and sales and guided next quarter far above what analysts expected, with a record $14 billion order backlog; it is a big, heavily traded stock with clean news, though chip stocks are weak this morning so it may need a few minutes to find its footing.",
+   "quality": "strong",
    "sources": [
-    { "name": "Eurasia Business News (Stock market today, Dec 8)", "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/" },
-    { "name": "Longbridge/Zhitong (US stock preview, Dec 8)", "url": "https://longbridge.com/en/news/308075034" }
+    { "name": "KuCoin News (Benzinga flash, Dec 9)", "url": "https://www.kucoin.com/news/flash/synopsys-stock-surges-7-77-pre-market-on-strong-q4-results-and-guidance" },
+    { "name": "TradingKey (Synopsys $14B backlog, Dec 9)", "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262341264-synopsys-stock-14b-backlog-q1-guidance-snps-438-10-december-9-2026-tradingkey" },
+    { "name": "Finwire (Why is Synopsys stock surging today)", "url": "https://finwire.io/news/stock-markets-news/why-is-synopsys-stock-surging-today" }
    ]
   },
   {
-   "sym": "AMD",
-   "gap": 3.0,
+   "sym": "NAVN",
+   "gap": 15.0,
    "price": null,
-   "catalyst": "Gap up: chip sector rebound",
-   "why": "AMD is up about 3% pre-market as chip stocks bounce after a rough Monday; TipRanks notes there is no AMD-specific news, so it is a heavily traded large stock riding the sector — watch whether it keeps pace with SK Hynix and Micron after the open.",
+   "catalyst": "Gap up: earnings beat, first operating profit, raised full-year outlook",
+   "why": "Navan (business-travel software) grew sales 40%, beat estimates, posted its first-ever operating profit and raised its full-year forecast, and shares jumped about 15% after hours; it is a younger, choppier stock and its next-quarter forecast is soft, so use smaller size and check the live price is above $10 before trading.",
    "quality": "ok",
    "sources": [
-    { "name": "TipRanks (Chip stocks rising in premarket, Dec 8)", "url": "https://www.tipranks.com/news/chip-stocks-nvidia-micron-sandisk-and-amd-are-rising-in-premarket-today-heres-why" },
-    { "name": "Longbridge/Zhitong (US stock preview, Dec 8)", "url": "https://longbridge.com/en/news/308075034" }
+    { "name": "Startup Fortune (Navan first operating profit, Dec 9)", "url": "https://startupfortune.com/navan-stock-jumps-after-the-travel-company-posts-its-first-operating-profit/" }
    ]
   },
   {
-   "sym": "BKV",
-   "gap": 17.5,
-   "price": 13.45,
-   "catalyst": "Gap up: company withdrew its $475M stock offering",
-   "why": "BKV is up about 17% pre-market (around $13.45) after it cancelled a planned $475 million share sale, citing volatile markets, the day after the stock crashed about 36% on that offering and a $2 billion asset purchase; removing the share sale is good news, but this is a wild rebound in a smaller stock, so use small size and only trade it if it holds above its early low.",
+   "sym": "LULU",
+   "gap": -8.7,
+   "price": null,
+   "catalyst": "Gap down: full-year forecast cut, exiting footwear (but beat on profit, added $1B buyback)",
+   "why": "Lululemon is down about 9% pre-market because it cut its full-year sales forecast and is quitting footwear, but it beat on profit and added $1 billion to its buyback, so the business is not in danger — this is the kind of gap down that sometimes bounces; only buy if it reclaims its opening-range high, otherwise leave it.",
    "quality": "ok",
    "sources": [
-    { "name": "GuruFocus (Why is BKV stock up premarket, Dec 8)", "url": "https://www.gurufocus.com/news/9244495/why-is-bkv-bkv-stock-up-in-premarket-trading-today-scrapped-475m-stock-offering" }
+    { "name": "PiQ Markets (futures slip before Fed, Dec 9)", "url": "https://piqmarkets.com/story/us-equity-futures-slip-as-nvidia-drags-chips-before-fed-decision" },
+    { "name": "Yahoo Finance live blog (Dec 9)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html" },
+    { "name": "SquawkNews LiveCast brief (Dec 9)", "url": "https://squawknews.com/brief/livecast/2026-12-09" }
    ]
   }
  ],
  "avoid": [
-  { "sym": "COGT", "why": "Down ~31%: FDA wants extra safety restrictions (REMS) on its drug and the approval date will likely slip — biotech regulatory setback, avoid" },
-  { "sym": "TKO", "why": "Listed up ~22% pre-market but no news found to explain it — unexplained gap, could be bad data, avoid" },
-  { "sym": "NVDA", "why": "Bouncing ~1% but late quarterly filing due Wednesday, internal-control weaknesses and a shareholder lawsuit — accounting/investigation overhang, avoid" },
-  { "sym": "CRWV", "why": "Up ~3% but just announced a $3B stock and warrant offering on Monday — dilution, avoid" },
-  { "sym": "SRE", "why": "Down ~4% with no news found — no clear catalyst" }
+  { "sym": "MOD", "why": "Up ~23% to ~$252 because Samsung is buying the company for $267.35 cash per share — fixed-price buyout, little movement left, avoid" },
+  { "sym": "NVDA", "why": "Down ~1-2%; delayed quarterly filing (due today) while it reviews internal controls — accounting overhang, avoid" },
+  { "sym": "SMCI", "why": "Responding to a DOJ indictment (says it is not a target) — legal/investigation news, avoid" },
+  { "sym": "APLD", "why": "Dropping overnight after pricing $1.49B of new debt for a data center — financing news, no clear % move found, avoid" },
+  { "sym": "GME", "why": "Down ~5% on a sales miss — meme stock with mixed news and erratic trading, avoid for a beginner" }
  ]
 }
