@@ -1,0 +1,120 @@
+{
+ "at": "2026-12-10T13:05:00Z",
+ "date": "2026-12-10",
+ "picks": [
+  {
+   "sym": "FEIM",
+   "gap": 26.8,
+   "price": 77.01,
+   "catalyst": "Gap up: earnings roughly double estimates + big sales beat",
+   "why": "Frequency Electronics (satellite and defense timing parts) earned 46 cents a share vs 23 cents expected and sales of $23.1M beat the $18.4M estimate, so there is a real reason for buyers; it is a smaller, jumpy stock, so use small size and only buy if it holds above its opening-range high.",
+   "quality": "strong",
+   "sources": [
+    {
+     "name": "Benzinga (20 stocks moving premarket, Dec 10)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64023404/why-frequency-electronics-shares-are-trading-higher-by-over-26-here-are-20-stocks-moving-premarket"
+    },
+    {
+     "name": "RTTNews (morning market movers, Dec 10)",
+     "url": "https://www.rttnews.com/3722199/morning-market-movers-agxi-licn-mei-feim-see-big-swings.aspx"
+    },
+    {
+     "name": "MarketScreener / Dow Jones (stocks to watch, Dec 9)",
+     "url": "https://www.marketscreener.com/news/stocks-to-watch-adobe-frequency-electronics-methode-electronics-ce7850dbdc89f32d"
+    }
+   ]
+  },
+  {
+   "sym": "ADBE",
+   "gap": -5.7,
+   "price": 196.21,
+   "catalyst": "Gap down: beat on the quarter but next year's sales forecast below estimates",
+   "why": "Adobe beat on last quarter's results but its forecast for next year's sales came in below what analysts wanted, so it is down about 5-6%; the business is not in danger and it is a huge, heavily traded stock, so this is the kind of gap down that can bounce — only buy if it reclaims its opening-range high, otherwise leave it.",
+   "quality": "strong",
+   "sources": [
+    {
+     "name": "MarketScreener / Dow Jones (stocks to watch, Dec 9)",
+     "url": "https://www.marketscreener.com/news/stocks-to-watch-adobe-frequency-electronics-methode-electronics-ce7850dbdc89f32d"
+    },
+    {
+     "name": "Rolling Out (5 movers before CPI, Dec 10)",
+     "url": "https://rollingout.com/2026/12/10/stock-market-today-today-cpi-fed-hike/"
+    },
+    {
+     "name": "CoinCentral (market movers before CPI, Dec 10)",
+     "url": "https://coincentral.com/todays-market-movers-nvidia-broadcom-and-adobe-in-focus-before-cpi/"
+    }
+   ]
+  },
+  {
+   "sym": "OXM",
+   "gap": -20.0,
+   "price": 17.4,
+   "catalyst": "Gap down: mixed quarter + full-year forecast cut below estimates",
+   "why": "Oxford Industries (Tommy Bahama clothing) is down about 20% after mixed results and cutting its full-year forecast below estimates; a guidance cut hurts but does not threaten the company, so a bounce is possible, but it is a small company ($325M) — small size, and only trade it if it reclaims the opening-range high.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Benzinga (20 stocks moving premarket, Dec 10)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64023404/why-frequency-electronics-shares-are-trading-higher-by-over-26-here-are-20-stocks-moving-premarket"
+    },
+    {
+     "name": "RTTNews (morning market movers, Dec 10)",
+     "url": "https://www.rttnews.com/3722199/morning-market-movers-agxi-licn-mei-feim-see-big-swings.aspx"
+    }
+   ]
+  },
+  {
+   "sym": "DAKT",
+   "gap": -12.3,
+   "price": 14.7,
+   "catalyst": "Gap down: quarterly results worse than expected",
+   "why": "Daktronics (big LED scoreboards and signs) is down about 12% because its quarter came in worse than expected; that is a disappointment, not a survival problem, so it can bounce if sellers run out — treat it as a lower-quality idea and wait for a clean reclaim of the opening-range high.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Benzinga (20 stocks moving premarket, Dec 10)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64023404/why-frequency-electronics-shares-are-trading-higher-by-over-26-here-are-20-stocks-moving-premarket"
+    },
+    {
+     "name": "RTTNews (morning market movers, Dec 10)",
+     "url": "https://www.rttnews.com/3722199/morning-market-movers-agxi-licn-mei-feim-see-big-swings.aspx"
+    }
+   ]
+  }
+ ],
+ "avoid": [
+  {
+   "sym": "CRL",
+   "why": "Down ~15% to ~$290 with no confirmed reason found this morning (it priced $1B of convertible notes on Dec 7) — unexplained drop, avoid until the news is clear"
+  },
+  {
+   "sym": "BIRK",
+   "why": "Down ~18% to ~$26.65 after its Q4 report this morning, but no article explaining why was found yet — don't trade a drop you can't explain"
+  },
+  {
+   "sym": "MEI",
+   "why": "Down ~27-31% to ~$7.20-7.39 on an earnings miss and cut outlook — now under $10, avoid"
+  },
+  {
+   "sym": "AGXI",
+   "why": "Up ~129% to ~$75 with no reason given — unexplained spike, likely thin trading, avoid"
+  },
+  {
+   "sym": "MSTR",
+   "why": "Down ~4-6% because bitcoin is falling — a crypto proxy that swings with bitcoin, not company news, avoid for a beginner"
+  },
+  {
+   "sym": "ACRV",
+   "why": "Down ~42% to ~$0.51 after its drug trial missed — failed trial and under $10, avoid"
+  },
+  {
+   "sym": "LOVE",
+   "why": "Down ~28% to ~$8.40 after earnings — under $10, avoid"
+  },
+  {
+   "sym": "TOPP",
+   "why": "Up ~80-100% to under $1 on a small acquisition deal — penny stock, avoid"
+  }
+ ]
+}
