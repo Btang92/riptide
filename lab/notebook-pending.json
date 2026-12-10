@@ -70,6 +70,26 @@
    "at": "2026-12-09 eve",
    "topic": "small run-up into lock family — forward",
    "text": "Since Dec 8 12:00 UTC: 18a 13 bets 10–3 (−8.6¢/ct ±11.7). ≤8¢ 2:00→4:00 group 5 bets 3–2 (−20.9¢); ≤15¢ from 0:00–3:00 low 4 bets 2–2 (−28.5¢); neither 8 bets 7–1 (−0.9¢). Forward so far runs against the lead (tiny n); keep watching, no action."
+  },
+  {
+   "at": "2026-12-10",
+   "topic": "server outage (cont.)",
+   "text": "Morning pull: notebook null, Kalshi history 0, 279 calls. Rebuilt 6,402 rounds Oct 3–Dec 10 (dlpar2 72 days, 10 workers ~16 min). 18a: 495 bets +2.6¢/ct ±1.4, 89%; quarters +3.7/+2.7/+4.3/−0.5 (newest Nov 23–Dec 10, 117 bets ±3.2). Autopsy (278 calls): turned against by 5:00 45 calls 40% won −19.7¢/ct; held through 10:00 82% +11.4¢ (158); 12–16 ET −14.6¢ (48); 80–90% conf −18.0¢ (25); 55–65¢ −2.8¢ (96); 28 of 101 losses flipped after 10:00."
+  },
+  {
+   "at": "2026-12-10",
+   "topic": "previous rounds’ results (A) — settled negative",
+   "text": "At the 4:00 lock under 18a: previous round settled our side, last 2 our side, last 4 count, previous 2 split, previous round an upset (its 10:00 favourite lost). Buckets: prev2Same 1 −1.0¢ (163) vs 0 +4.4 (332); prev2Mixed 1 +5.2 (233) vs 0 +0.3 (262); prevUpset 1 +0.2 (94). WF Q2–Q4 (group+action picked on older rounds): best prev2Same 2×=0 +0.168±0.094, prev2Mixed 2× +0.160±0.076, prevUpset +0.133±0.112, prevSame +0.030; groups hold 1/2–2/3 of bets so random-2× nulls are +0.15–0.20. No round-to-round carry-over beyond noise."
+  },
+  {
+   "at": "2026-12-10",
+   "topic": "round-number levels (B) — weak lead",
+   "text": "$500 multiple between spot and strike at 4:00: 160 bets −2.3¢/ct ±2.7 (86%) vs none 335 +4.9 ±1.6 (90%), both halves same way. 2× when none: WF Q2–Q4 +0.246±0.093 (231 changed) vs random-2/3 2× null 95th +0.204; Q4 −0.071±0.192; skip-when-between only +0.086±0.082 (1.1 SE, 121 changed). Placebo: $500 grid shifted 100–400 gives diffs −3.9..+3.3 (real 7.2, most extreme of 8), but $1000 levels show no effect (+1.0 vs +2.9) while $500-not-$1000 levels do (−4.5); holds inside $-distance and σ-distance terciles mostly. Picked from 10 features; not proposed. Re-check forward from Dec 10 12:00 UTC; act only at 150+ forward changed bets >2 SE. Scripts lab/replay/test-1210.mjs, test-1210b.mjs."
+  },
+  {
+   "at": "2026-12-10",
+   "topic": "small run-up into lock family — forward",
+   "text": "Since Dec 8 12:00 UTC: 18a 16 bets 13–3 (−3.6¢/ct ±9.8). ≤8¢ 2:00→4:00 5 bets 3–2 (−20.9¢); ≤15¢ from 0:00–3:00 low 4 bets 2–2 (−28.5¢); neither 11 bets 10–1 (+4.3¢). Still against the lead (tiny n)."
   }
  ]
 }
