@@ -16,4 +16,4 @@ RIPTIDE's Day Trade desk builds "🔥 Fire trades of the day" from live movers a
 ```
    `gap` and `price` are the pre-market % change and price at the time you looked. `date` must be today's date in New York or the desk ignores the file.
 5. Validate the JSON parses; commit and push only `picks/`.
-6. Grading (Fridays): for each pick this week, note in `picks/stocks-scorecard.json` whether the desk's setup triggered and the result if known (from the user's journal is not available — use the day's price action: did it break the trigger level, and did it reach 2R or the stop first). Keep it honest; this tells us whether the morning research adds anything.
+6. Grading is done by the RIPTIDE server after each close (it replays the desk's setups on real 1-minute bars, including for your picks), and the Friday research run scores it. Don't write `picks/stocks-scorecard.json` any more.
