@@ -1,91 +1,271 @@
 {
- "at": "2026-12-09T15:49:25Z",
- "date": "2026-12-09",
- "method": "Shortlisted Kalshi legs priced 30-85c with edge >= about -2.5, no flags and one leg per game, matched against today's 63 expert picks. The dump returned no Polymarket top-trader positions on any leg today, so a leg needed a published expert pick plus concrete news/matchup reasoning, with outlets on its side outnumbering dissenters at least 2:1. Three legs qualified, all Wednesday night: Red Wings @ Devils Over 5.5 leads, then Kings ML and Maryland ML. No Thursday leg qualified because almost no Thursday NBA/NHL picks were published yet (TNF aside). Dropped: Vikings @ Patriots (totals split 3 Under vs 2 Over, spread split Vikings -4.5 vs Patriots +5.5); Maple Leafs @ Stars (totals split Over 5.5 x2 vs Under 6.5, puck line split, Stars ML edge -3.0); Utah State @ BYU (two outlets on Utah State +5.5, three on BYU); West Virginia @ Pittsburgh (TheSpread on WVU vs Bang The Book and Fox Gambler on Pitt; Pitt ML flagged for line move); Devils ML (kept the game's stronger total leg instead); Sharks @ Kings Under 6.5 (Dimers Under vs Lineups Over).",
+ "at": "2026-12-10T15:57:12Z",
+ "date": "2026-12-10",
+ "method": "Shortlisted Kalshi legs priced 30-85c with edge >= about -2.5, no flags and one leg per game, matched them by hand against today's 174 expert picks (the dump's automatic pick matching returned none), and kept a leg only when at least two of top-trader money, published expert picks and concrete news agreed and outlets on its side outnumbered dissenters at least 2:1. Top-trader figures come from the 15:43Z dump; two later re-runs returned no Polymarket positions. Eight legs qualified, all Thursday night: Pacers -5.5 leads, then the TNF Under 39.5, Bulls +8.5, Clippers +8.5 and Jazz +6.5 as near coin-flips, then Wolves-Kings Over 217.5, with Knicks ML and Predators ML as the short favourites last. No Friday leg qualified (Montana State ML is 86c, Hurricanes ML edge -3.6, Spurs @ Celtics has $405 top-trader money against ClutchPoints' Spurs pick). Dropped as conflicts: Warriors +1.5/ML (three outlets, $16k top-trader money on Denver); Suns +3.5/ML (Covers, SI, Predictem vs $7.4k on OKC); Vikings -4.5/-5.5 (Covers, Doc's vs $10k on Patriots +4.5); Islanders ML ($6.7k on Calgary); Oilers ML ($1.4k on Buffalo); Panthers ML ($1.2k on Pittsburgh); Pistons-76ers side and Under (outlets split, $7.8k on the Over); Nets ML ($2.3k on New Orleans); Knicks-Hornets Over (top traders on the Under); Senators-Golden Knights Under 5.5 (top traders on Over 6.5); Lightning ML (edge -2.8, Kucherov, Cirelli and Hagel listed out); Raptors-Bucks, Cavaliers-Heat, Blazers-Mavericks and Iowa State-Iowa (outlets split or edge below -3).",
  "honest": "Every leg costs slightly more than the de-vigged fair price, so expected return is slightly negative and gets worse with each leg added.",
  "ladder": [
   {
-   "id": "KXNHLTOTAL-26DEC09DETNJ-6:yes",
-   "league": "NHL",
-   "game": "Detroit Red Wings @ New Jersey Devils",
-   "start": "2026-12-10T00:00:00.000Z",
+   "id": "KXNBASPREAD-26DEC10INDWAS-IND6:yes",
+   "league": "NBA",
+   "game": "Indiana Pacers @ Washington Wizards",
+   "start": "2026-12-11T00:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Indiana Pacers \u22125.5",
+   "ask": 48,
+   "cost": 49.7472,
+   "fair": 47.5,
+   "sharp": {
+    "for": 342,
+    "against": 0,
+    "who": [
+     "MadridTime",
+     "Limousin"
+    ]
+   },
+   "why": "Indiana is 4-2 since Tyrese Haliburton returned (121.3 ppg) and beat Washington 114-101 last month, while the Wizards are 3-7 at home and just fired coach Brian Keefe. SI and Predictem take Pacers -5.5 and Covers and Dimers take the Pacers to win; top Polymarket traders have $342 on Indiana -5.5 and nothing against.",
+   "sources": [
+    {
+     "name": "Sports Illustrated / Ryan Gilbert (Pacers -5.5)",
+     "url": "https://www.si.com/betting/pacers-vs-wizards-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-10-2026"
+    },
+    {
+     "name": "Predictem / Joe Jensen (Pacers -5.5, projects 123-112)",
+     "url": "https://www.predictem.com/nba/pacers-at-wizards-odds-pick-thursday-nba-prediction/"
+    },
+    {
+     "name": "Covers / Geoff Clark (Pacers ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-10-2026"
+    },
+    {
+     "name": "Dimers / Ryan Leaver (Pacers ML, model 67.9%)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-10-2026-ac"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLTOTAL-26DEC10MINNE-40:no",
+   "league": "NFL",
+   "game": "Minnesota Vikings @ New England Patriots",
+   "start": "2026-12-11T01:15:00.000Z",
    "mk": "TOTAL",
-   "label": "Over 5.5",
-   "ask": 55,
-   "cost": 56.7325,
-   "fair": 54.8,
+   "label": "Under 39.5",
+   "ask": 49,
+   "cost": 50.7493,
+   "fair": 48.8,
    "sharp": null,
-   "why": "Three outlets expect goals and none takes the under: the Over has hit in six of the last seven New Jersey-Detroit meetings, the Devils are on a 4-0 Over run and scored 26 goals in their last four games, and the October 13 meeting finished 5-4 in overtime. Kalshi's 5.5 line sits below the 6 and 6.5 those outlets played.",
+   "why": "Drake Maye is out, so Tommy DeVito makes his third start on a short week against a Vikings defense allowing 16 points a game; the Under has hit in 9 of Minnesota's 12 games and the total has dropped from 43.5 to 39.5. Covers, Doc's Sports, SI and Predictem take the Under (VSiN and ClutchPoints take the Over); top-trader money on the totals is roughly balanced, with $5.5k on Under 36.5.",
    "sources": [
     {
-     "name": "Lineups.com / Thom Cunningham (Over 6)",
-     "url": "https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/"
+     "name": "Covers / Jason Logan (Under 39.5)",
+     "url": "https://www.covers.com/nfl/vikings-vs-patriots-prediction-picks-odds-early-leans-week-14-2026"
     },
     {
-     "name": "TheRX / Casey Whitmore (Over 6.5)",
-     "url": "https://www.therx.com/nhl/red-wings-devils-prediction-december-9-2026/56944/"
+     "name": "Doc's Sports / Joey House (Under 39.5)",
+     "url": "https://www.docsports.com/2026/thursday-night-football-picks-minnesota-vikings-new-england-patriots-best-bets.html"
     },
     {
-     "name": "Sportsgambler / Kevin Thompson (SGP incl. Over 5.5)",
-     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/detroit-red-wings-vs-new-jersey-devils-prediction-odds-2026-12-09/"
+     "name": "Sports Illustrated / Peter Dewey (Under 39.5)",
+     "url": "https://www.si.com/betting/vikings-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+    },
+    {
+     "name": "Predictem / Joe Jensen (Under 39.5)",
+     "url": "https://www.predictem.com/nfl/vikings-at-patriots-odds-pick-thursday-night-football-week-14/"
     }
    ]
   },
   {
-   "id": "KXNHLGAME-26DEC09SJLA-LA:yes",
+   "id": "KXNBASPREAD-26DEC10CHIORL-ORL9:no",
+   "league": "NBA",
+   "game": "Chicago Bulls @ Orlando Magic",
+   "start": "2026-12-11T00:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Chicago Bulls +8.5",
+   "ask": 52,
+   "cost": 53.7472,
+   "fair": 52.2,
+   "sharp": {
+    "for": 978,
+    "against": 0,
+    "who": [
+     "HomeRunHazard",
+     "VeryLucky888"
+    ]
+   },
+   "why": "Orlando is without Paolo Banchero and Jonathan Isaac and is 1-6 straight up and 0-7 against the spread at home, while Chicago is 13-6 ATS as an underdog. SI, Dimers and Predictem take Bulls +7.5, so +8.5 here is a point better; top traders have $978 on Bulls +8.5 and none against.",
+   "sources": [
+    {
+     "name": "Sports Illustrated / Ryan Gilbert (Bulls +7.5)",
+     "url": "https://www.si.com/betting/bulls-vs-magic-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-10-2026"
+    },
+    {
+     "name": "Dimers / Ryan Leaver (Bulls +7.5, model 54.4%)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-10-2026-ac"
+    },
+    {
+     "name": "Predictem / Joe Jensen (lean Bulls +7.5, projects 114-109)",
+     "url": "https://www.predictem.com/nba/bulls-at-magic-nba-thursday-preview-odds-matchup-breakdown-pick/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC10HOULAC-HOU9:no",
+   "league": "NBA",
+   "game": "Houston Rockets @ LA Clippers",
+   "start": "2026-12-11T03:30:00.000Z",
+   "mk": "SPREAD",
+   "label": "LA Clippers +8.5",
+   "ask": 47,
+   "cost": 48.7437,
+   "fair": 47.5,
+   "sharp": {
+    "for": 1238,
+    "against": 0,
+    "who": [
+     "HomeRunHazard",
+     "VeryLucky888"
+    ]
+   },
+   "why": "The Clippers are 4-1 ATS as home underdogs and have covered four straight at home, while Houston is only 3-4 ATS as a road favourite. SI takes Clippers +8.5 and TheRX +9.5; top traders have $1.2k on Clippers +8.5 and none against. Bradley Beal is out for Los Angeles.",
+   "sources": [
+    {
+     "name": "Sports Illustrated / Ryan Gilbert (Clippers +8.5)",
+     "url": "https://www.si.com/betting/rockets-vs-clippers-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-10-2026"
+    },
+    {
+     "name": "TheRX / Jordan Harlow (Clippers +9.5)",
+     "url": "https://www.therx.com/nba/rockets-vs-clippers-prediction-december-10-2026-nba-picks/57002/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC10UTALAL-LAL7:no",
+   "league": "NBA",
+   "game": "Utah Jazz @ Los Angeles Lakers",
+   "start": "2026-12-11T03:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Utah Jazz +6.5",
+   "ask": 51,
+   "cost": 52.7493,
+   "fair": 50.2,
+   "sharp": {
+    "for": 58,
+    "against": 50,
+    "who": [
+     "VeryLucky888"
+    ]
+   },
+   "why": "Luka Doncic is out with a calf contusion and Utah has won three of four and covered four of five. Four outlets (TheRX, Predictem, VegasOdds, Dimers) take Jazz +6.5 and Squawka, while backing the Lakers to win, passes on -6.5. Top-trader money is mixed: $2.1k on Jazz +8.5 but $1.3k on Lakers -7.5.",
+   "sources": [
+    {
+     "name": "TheRX / Jordan Harlow (Jazz +6.5)",
+     "url": "https://www.therx.com/nba/jazz-lakers-prediction-december-10-2026/57004/"
+    },
+    {
+     "name": "Predictem / Joe Jensen (Jazz +6.5, projects 113-109)",
+     "url": "https://www.predictem.com/nba/jazz-at-lakers-pick-and-preview-nba-thursday-night-odds/"
+    },
+    {
+     "name": "VegasOdds / Nikola Velickovic (Jazz +6.5)",
+     "url": "https://www.vegasodds.com/nba/picks/nba-picks-today-best-bets-dec-10/"
+    },
+    {
+     "name": "Dimers / Ryan Leaver (Jazz +6.5)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-10-2026-ac"
+    }
+   ]
+  },
+  {
+   "id": "KXNBATOTAL-26DEC10MINSAC-218:yes",
+   "league": "NBA",
+   "game": "Minnesota Timberwolves @ Sacramento Kings",
+   "start": "2026-12-11T03:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Over 217.5",
+   "ask": 45,
+   "cost": 46.7325,
+   "fair": 44.5,
+   "sharp": {
+    "for": 2612,
+    "against": 1268,
+    "who": [
+     "HomeRunHazard",
+     "VeryLucky888"
+    ]
+   },
+   "why": "Minnesota games average about 222 points and Sacramento's about 225, above this 217.5 line. TheRX takes Over 216.5 and Dimers' model Over 217.5; top traders have $2.6k on the Over against $1.3k.",
+   "sources": [
+    {
+     "name": "TheRX / Jordan Harlow (Over 216.5)",
+     "url": "https://www.therx.com/nba/minnesota-timberwolves-sacramento-kings-prediction-december-10-2026/57008/"
+    },
+    {
+     "name": "Dimers / Ryan Leaver (Over 217.5)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-10-2026-ac"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-26DEC10NYKCHA-NYK:yes",
+   "league": "NBA",
+   "game": "New York Knicks @ Charlotte Hornets",
+   "start": "2026-12-11T00:00:00.000Z",
+   "mk": "ML",
+   "label": "New York Knicks",
+   "ask": 63,
+   "cost": 64.6317,
+   "fair": 63.6,
+   "sharp": {
+    "for": 10353,
+    "against": 3045,
+    "who": [
+     "HomeRunHazard",
+     "VeryLucky888"
+    ]
+   },
+   "why": "New York has lost five straight but is still ninth in net rating, and Charlotte is 0-7 straight up against top-10 net-rating teams and without Kon Knueppel. Covers and Dimers (model 67.3%) take the Knicks to win; Bleacher Nation's model takes Hornets +4.5. Top traders have $10.4k on New York against $3.0k.",
+   "sources": [
+    {
+     "name": "Covers / Geoff Clark (Knicks ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-10-2026"
+    },
+    {
+     "name": "Dimers / Ryan Leaver (Knicks ML)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-10-2026-ac"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC10NSHVAN-NSH:yes",
    "league": "NHL",
-   "game": "San Jose Sharks @ Los Angeles Kings",
-   "start": "2026-12-10T02:30:00.000Z",
+   "game": "Nashville Predators @ Vancouver Canucks",
+   "start": "2026-12-11T02:00:00.000Z",
    "mk": "ML",
-   "label": "Los Angeles Kings",
-   "ask": 66,
-   "cost": 67.5708,
-   "fair": 66.1,
-   "sharp": null,
-   "why": "San Jose is on the second night of a back-to-back with Nedeljkovic (about 4.0 GAA) expected in goal, and the Sharks allow 3.82-3.88 goals a game, 31st in the league; Kuemper (3.09 GAA) starts for LA. Bettors Insider's best bet is Kings ML and OutKick takes Kings -1.5; Doc's Sports takes San Jose +170 without a written reason.",
+   "label": "Nashville Predators",
+   "ask": 72,
+   "cost": 73.4112,
+   "fair": 71.7,
+   "sharp": {
+    "for": 6338,
+    "against": 0,
+    "who": [
+     "keeptheblueflagflyinghigh",
+     "HomeRunHazard",
+     "VeryLucky888"
+    ]
+   },
+   "why": "Vancouver is 6-25-2, has lost eight straight and is last in goals allowed (4.42) and penalty kill (58.3%), with Demko, Pettersson, Buium and Chytil out. Pickswise's Tyler Mortimer makes Nashville a 5-star best bet, SBD takes Nashville -1.5, and top traders have $6.3k on Nashville and nothing on Vancouver.",
    "sources": [
     {
-     "name": "Bettors Insider / Mitchell Lebrun (Kings ML)",
-     "url": "https://bettorsinsider.com/nhl/2026/12/09/sharks-vs-kings-prediction-los-angeles-edge-at-home/"
+     "name": "Pickswise / Tyler Mortimer (Predators regulation win, 5-star)",
+     "url": "https://www.pickswise.com/nhl/picks/"
     },
     {
-     "name": "Fox News OutKick / Colin Lynch (Kings -1.5)",
-     "url": "https://www.foxnews.com/outkick-betting/nhl-best-bets-props-wednesday-five-plays-three-game-slate"
+     "name": "Pickswise / Ricky Dimon (Predators regulation win, parlay leg)",
+     "url": "https://www.pickswise.com/nhl/games/vancouver-canucks-nashville-predators-nhl-2026-12-10-2100/parlays/"
     },
     {
-     "name": "Doc's Sports / Josh Schonwald (Sharks ML, dissent)",
-     "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/san-jose-sharks-vs-los-angeles-kings-prediction-12-9-2026-nhl-picks-best-bets-odds.html"
-    }
-   ]
-  },
-  {
-   "id": "KXNCAAMBGAME-26DEC09MSUMD-MD:yes",
-   "league": "College basketball",
-   "game": "Michigan State Spartans @ Maryland Terrapins",
-   "start": "2026-12-10T01:30:00.000Z",
-   "mk": "ML",
-   "label": "Maryland Terrapins",
-   "ask": 37,
-   "cost": 38.6317,
-   "fair": 36.9,
-   "sharp": null,
-   "why": "Home underdog with three outlets on its side: FanDuel's Austan Kas takes Maryland ML (+160), noting the Terps grab 40.3% of available offensive rebounds, nearly matching Michigan State's 40.5%; Dimers' model rates Maryland +4.5 its best value and Doc's Tony Sink takes Maryland. Bang The Book is on Michigan State.",
-   "sources": [
-    {
-     "name": "FanDuel Research / Austan Kas (Maryland ML)",
-     "url": "https://www.fanduel.com/research/college-basketball-picks-predictions-today-wednesday-dec-9"
-    },
-    {
-     "name": "Dimers (Maryland +4.5)",
-     "url": "https://www.dimers.com/cbb/news/michigan-state-vs-maryland-prediction-12-09-2026-ac"
-    },
-    {
-     "name": "Doc's Sports / Tony Sink (Maryland)",
-     "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/michigan-state-spartans-vs-maryland-terrapins-prediction-12-9-2026-college-basketball-picks-best-bets-odds.html"
-    },
-    {
-     "name": "Bang The Book (Michigan State ML, dissent)",
-     "url": "https://bangthebook.com/michigan-state-spartans-vs-maryland-terrapins-prediction-2026-12-09/"
+     "name": "SportsBettingDime / Blair Johnson (Predators -1.5, predicts 4-1)",
+     "url": "https://www.sportsbettingdime.com/news/nhl/nhl-picks-today-thursday-predictions-best-bets-dec-10/"
     }
    ]
   }

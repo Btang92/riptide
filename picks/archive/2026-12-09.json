@@ -11,7 +11,8 @@
    "line": 1.5,
    "source": "Fox News OutKick / Colin Lynch",
    "url": "https://www.foxnews.com/outkick-betting/nhl-best-bets-props-wednesday-five-plays-three-game-slate",
-   "note": "Red Wings +1.5 (-130): Detroit rested with Tarasov (.921) in goal; Devils on 8-game win streak, 13-3-0 at home."
+   "note": "Red Wings +1.5 (-130): Detroit rested with Tarasov (.921) in goal; Devils on 8-game win streak, 13-3-0 at home.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -23,7 +24,8 @@
    "side": "over",
    "source": "Fox News OutKick / Colin Lynch",
    "url": "https://www.foxnews.com/outkick-betting/nhl-best-bets-props-wednesday-five-plays-three-game-slate",
-   "note": "Over 5.5 (-125): Stars games over 5.5 in five straight (7.8 goals avg); Toronto allows 3.35 GPG."
+   "note": "Over 5.5 (-125): Stars games over 5.5 in five straight (7.8 goals avg); Toronto allows 3.35 GPG.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -35,7 +37,8 @@
    "line": -1.5,
    "source": "Fox News OutKick / Colin Lynch",
    "url": "https://www.foxnews.com/outkick-betting/nhl-best-bets-props-wednesday-five-plays-three-game-slate",
-   "note": "Kings -1.5 (+120): Sharks on back half of back-to-back with Nedeljkovic (4.02 GAA); San Jose allows 3.88 GPG."
+   "note": "Kings -1.5 (+120): Sharks on back half of back-to-back with Nedeljkovic (4.02 GAA); San Jose allows 3.88 GPG.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -49,7 +52,8 @@
    "stat": "points",
    "source": "Fox News OutKick / Colin Lynch",
    "url": "https://www.foxnews.com/outkick-betting/nhl-best-bets-props-wednesday-five-plays-three-game-slate",
-   "note": "Rantanen point (-265, parlay leg): points in five straight games, nine points in that span."
+   "note": "Rantanen point (-265, parlay leg): points in five straight games, nine points in that span.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -63,7 +67,8 @@
    "stat": "shots on goal",
    "source": "Fox News OutKick / Colin Lynch",
    "url": "https://www.foxnews.com/outkick-betting/nhl-best-bets-props-wednesday-five-plays-three-game-slate",
-   "note": "Celebrini Over 3.5 SOG (+110): averages about four shots a game; 287 shots last season (4th)."
+   "note": "Celebrini Over 3.5 SOG (+110): averages about four shots a game; 287 shots last season (4th).",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -91,7 +96,8 @@
    "stat": "goals",
    "source": "Dimers / Dave Garofolo",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-09-2026-ac",
-   "note": "Anytime goal +600; model-edge pick."
+   "note": "Anytime goal +600; model-edge pick.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -105,7 +111,8 @@
    "stat": "goals",
    "source": "Dimers / Dave Garofolo",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-09-2026-ac",
-   "note": "Anytime goal +550; model-edge pick."
+   "note": "Anytime goal +550; model-edge pick.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -119,7 +126,8 @@
    "stat": "goals",
    "source": "Dimers / Dave Garofolo",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-09-2026-ac",
-   "note": "Anytime goal +1800; model-edge pick."
+   "note": "Anytime goal +1800; model-edge pick.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -133,7 +141,8 @@
    "stat": "goals",
    "source": "Dimers / Dave Garofolo",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-09-2026-ac",
-   "note": "Anytime goal +650; model-edge pick."
+   "note": "Anytime goal +650; model-edge pick.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -145,7 +154,8 @@
    "line": null,
    "source": "Bettors Insider / Wade Reeser",
    "url": "https://bettorsinsider.com/sports-betting/2026/12/09/red-wings-vs-devils-prediction-new-jersey-rolls-on/",
-   "note": "Devils ML (-218) best bet: 8-game win streak, 13-3 at home; Detroit scores 2.52 GPG."
+   "note": "Devils ML (-218) best bet: 8-game win streak, 13-3 at home; Detroit scores 2.52 GPG.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -157,7 +167,8 @@
    "line": null,
    "source": "Bettors Insider / Mitchell Lebrun",
    "url": "https://bettorsinsider.com/nhl/2026/12/09/maple-leafs-vs-stars-prediction-dallas-edge-on-special-teams/",
-   "note": "Stars ML (-198) best bet: 7-3-0 last 10, Oettinger 2.10 GAA; Toronto 3-4-3, allows 3.29 GPG."
+   "note": "Stars ML (-198) best bet: 7-3-0 last 10, Oettinger 2.10 GAA; Toronto 3-4-3, allows 3.29 GPG.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -169,7 +180,8 @@
    "line": null,
    "source": "Bettors Insider / Mitchell Lebrun",
    "url": "https://bettorsinsider.com/nhl/2026/12/09/sharks-vs-kings-prediction-los-angeles-edge-at-home/",
-   "note": "Kings ML (-205) best bet: San Jose allows 3.82 GPG (31st); Kuemper 3.09 GAA vs Nedeljkovic 4.01."
+   "note": "Kings ML (-205) best bet: San Jose allows 3.82 GPG (31st); Kuemper 3.09 GAA vs Nedeljkovic 4.01.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -181,7 +193,8 @@
    "line": null,
    "source": "Doc's Sports / Josh Schonwald",
    "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/san-jose-sharks-vs-los-angeles-kings-prediction-12-9-2026-nhl-picks-best-bets-odds.html",
-   "note": "Take San Jose (+170); no rationale written beyond stats recap."
+   "note": "Take San Jose (+170); no rationale written beyond stats recap.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -193,7 +206,8 @@
    "line": -1.5,
    "source": "Last Word on Sports / Braden Morrison",
    "url": "https://lastwordonsports.com/hockey/2026/12/09/nhl-predictions-dal-tor-wed/",
-   "note": "Stars -1.5 (+135): projects Stars 3-1; Oettinger leads league with five shutouts."
+   "note": "Stars -1.5 (+135): projects Stars 3-1; Oettinger leads league with five shutouts.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -205,7 +219,8 @@
    "side": "under",
    "source": "Last Word on Sports / Braden Morrison",
    "url": "https://lastwordonsports.com/hockey/2026/12/09/nhl-predictions-dal-tor-wed/",
-   "note": "Under 6.5: Oettinger 2.10 GAA and Stolarz 2.68 GAA."
+   "note": "Under 6.5: Oettinger 2.10 GAA and Stolarz 2.68 GAA.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -219,7 +234,8 @@
    "stat": "points",
    "source": "Last Word on Sports / Braden Morrison",
    "url": "https://lastwordonsports.com/hockey/2026/12/09/nhl-predictions-dal-tor-wed/",
-   "note": "Seguin to record a point (favourite prop): 35 points in 36 career games vs Toronto."
+   "note": "Seguin to record a point (favourite prop): 35 points in 36 career games vs Toronto.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -233,7 +249,8 @@
    "stat": "goals",
    "source": "Last Word on Sports / Braden Morrison",
    "url": "https://lastwordonsports.com/hockey/2026/12/09/nhl-predictions-dal-tor-wed/",
-   "note": "Rantanen to score: nine points during five-game point streak."
+   "note": "Rantanen to score: nine points during five-game point streak.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -247,7 +264,8 @@
    "stat": "goals",
    "source": "Last Word on Sports / Braden Morrison",
    "url": "https://lastwordonsports.com/hockey/2026/12/09/nhl-predictions-dal-tor-wed/",
-   "note": "Roslovic to score: due for his 11th goal."
+   "note": "Roslovic to score: due for his 11th goal.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -259,7 +277,8 @@
    "line": 1.5,
    "source": "TheRX / Casey Whitmore",
    "url": "https://www.therx.com/nhl/maple-leafs-stars-prediction-december-9-2026/56943/",
-   "note": "Leafs +1.5: four of Toronto's last five decided by one goal; points in nine of 13 road games."
+   "note": "Leafs +1.5: four of Toronto's last five decided by one goal; points in nine of 13 road games.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -271,7 +290,8 @@
    "side": "over",
    "source": "TheRX / Casey Whitmore",
    "url": "https://www.therx.com/nhl/maple-leafs-stars-prediction-december-9-2026/56943/",
-   "note": "Over 5.5: Stars scored 22 goals in last five and allowed 4+ in three of them."
+   "note": "Over 5.5: Stars scored 22 goals in last five and allowed 4+ in three of them.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -283,7 +303,8 @@
    "line": 1.5,
    "source": "TheRX / Casey Whitmore",
    "url": "https://www.therx.com/nhl/red-wings-devils-prediction-december-9-2026/56944/",
-   "note": "Red Wings +1.5: Detroit forced OT in Oct 13 meeting (5-4 Devils)."
+   "note": "Red Wings +1.5: Detroit forced OT in Oct 13 meeting (5-4 Devils).",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -295,7 +316,8 @@
    "side": "over",
    "source": "TheRX / Casey Whitmore",
    "url": "https://www.therx.com/nhl/red-wings-devils-prediction-december-9-2026/56944/",
-   "note": "Over 6.5: Devils scored 26 goals in last four; Oct 13 meeting had nine goals."
+   "note": "Over 6.5: Devils scored 26 goals in last four; Oct 13 meeting had nine goals.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -307,7 +329,8 @@
    "line": null,
    "source": "iHeart AM 1300 The Zone (model)",
    "url": "https://am1300thezone.iheart.com/content/2026-12-08-maple-leafs-vs-stars-prediction-picks-dec-9/",
-   "note": "Stars ML (-206): model projects Stars 4-2; Toronto 3-4-3 in last 10."
+   "note": "Stars ML (-206): model projects Stars 4-2; Toronto 3-4-3 in last 10.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -319,7 +342,8 @@
    "side": "over",
    "source": "Lineups.com / Thom Cunningham",
    "url": "https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/",
-   "note": "Over 6 (-110) best bet: Over in six of seven NJ-DET meetings; Devils on 4-0 Over run."
+   "note": "Over 6 (-110) best bet: Over in six of seven NJ-DET meetings; Devils on 4-0 Over run.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -331,7 +355,8 @@
    "side": "over",
    "source": "Lineups.com / Thom Cunningham",
    "url": "https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/",
-   "note": "Over 6 (-120) best bet: Over in last seven SJ-LA games; 6+ goals in 10 of last 12 meetings."
+   "note": "Over 6 (-120) best bet: Over in last seven SJ-LA games; 6+ goals in 10 of last 12 meetings.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -343,7 +368,8 @@
    "side": "under",
    "source": "Dimers / Dimers Data",
    "url": "https://www.dimers.com/nhl/news/san-jose-sharks-vs-los-angeles-kings-prediction-12-09-2026-ac",
-   "note": "Under 6.5 best value: model 55.5% vs 51.5% implied."
+   "note": "Under 6.5 best value: model 55.5% vs 51.5% implied.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -355,7 +381,8 @@
    "line": null,
    "source": "FanDuel Research / Austan Kas",
    "url": "https://www.fanduel.com/research/college-basketball-picks-predictions-today-wednesday-dec-9",
-   "note": "Maryland ML (+160): Terps grab 40.3% of offensive rebounds, nearly matching MSU's 40.5%."
+   "note": "Maryland ML (+160): Terps grab 40.3% of offensive rebounds, nearly matching MSU's 40.5%.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -367,7 +394,8 @@
    "line": null,
    "source": "Bang The Book",
    "url": "https://bangthebook.com/michigan-state-spartans-vs-maryland-terrapins-prediction-2026-12-09/",
-   "note": "Michigan State ML (-175): MSU scores 81.9 PPG, allows 66.3, shoots 39% from three."
+   "note": "Michigan State ML (-175): MSU scores 81.9 PPG, allows 66.3, shoots 39% from three.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -379,7 +407,8 @@
    "line": 4.5,
    "source": "Dimers / Dimers Data",
    "url": "https://www.dimers.com/cbb/news/michigan-state-vs-maryland-prediction-12-09-2026-ac",
-   "note": "Maryland +4.5 best value: model 55.5% cover vs 52.4% implied."
+   "note": "Maryland +4.5 best value: model 55.5% cover vs 52.4% implied.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -391,7 +420,8 @@
    "line": 5.5,
    "source": "FanDuel Research / Austan Kas",
    "url": "https://www.fanduel.com/research/college-basketball-picks-predictions-today-wednesday-dec-9",
-   "note": "Utah State +5.5: 18th in KenPom (nine spots above BYU); 34th in adj. defense vs BYU's 76th."
+   "note": "Utah State +5.5: 18th in KenPom (nine spots above BYU); 34th in adj. defense vs BYU's 76th.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -403,7 +433,8 @@
    "line": -5,
    "source": "Dimers / Jason Bevilacqua",
    "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-09-2026-ac",
-   "note": "BYU -5 best bet: 5.4% model edge."
+   "note": "BYU -5 best bet: 5.4% model edge.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -415,7 +446,8 @@
    "line": -5.5,
    "source": "VSiN / Adam Burke",
    "url": "https://vsin.com/college-basketball/utah-state-vs-byu-basketball-prediction-wednesday-december-9-2026/",
-   "note": "BYU -5.5: Cougars 5th nationally in eFG% (Torvik) against a top-40 schedule."
+   "note": "BYU -5.5: Cougars 5th nationally in eFG% (Torvik) against a top-40 schedule.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -427,7 +459,8 @@
    "side": "under",
    "source": "VSiN / Adam Burke",
    "url": "https://vsin.com/college-basketball/utah-state-vs-byu-basketball-prediction-wednesday-december-9-2026/",
-   "note": "Lean Under 164.5: Utah State holds opponents to 25.3% success from three."
+   "note": "Lean Under 164.5: Utah State holds opponents to 25.3% success from three.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -439,7 +472,8 @@
    "line": null,
    "source": "Bang The Book",
    "url": "https://bangthebook.com/utah-state-aggies-vs-byu-cougars-prediction-2026-12-09/",
-   "note": "BYU ML (-185): BYU 4-0 at home, Utah State 0-1 on the road."
+   "note": "BYU ML (-185): BYU 4-0 at home, Utah State 0-1 on the road.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -451,7 +485,8 @@
    "line": 5.5,
    "source": "PickDawgz / Hans Geevers",
    "url": "https://pickdawgz.com/college-basketball-picks/utah-state-vs-byu-prediction-12-9-2026-todays-college-basketball-picks/",
-   "note": "Utah State +5.5: 34th adj. defensive efficiency; 2nd nationally in eFG%, 3P% and TO%."
+   "note": "Utah State +5.5: 34th adj. defensive efficiency; 2nd nationally in eFG%, 3P% and TO%.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -463,7 +498,8 @@
    "line": -2,
    "source": "TheSpread / Alex Becker",
    "url": "https://www.thespread.com/ncaab-articles/west-virginia-vs-pittsburgh-prediction-december-9-2026/",
-   "note": "West Virginia -2: WVU 9th nationally in forced turnover rate (24.4%, Torvik)."
+   "note": "West Virginia -2: WVU 9th nationally in forced turnover rate (24.4%, Torvik).",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -475,7 +511,8 @@
    "side": "over",
    "source": "TheSpread / Alex Becker",
    "url": "https://www.thespread.com/ncaab-articles/west-virginia-vs-pittsburgh-prediction-december-9-2026/",
-   "note": "Over 136.5: Pitt games average 145.6 points; seven of 10 cleared 136.5."
+   "note": "Over 136.5: Pitt games average 145.6 points; seven of 10 cleared 136.5.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -487,7 +524,8 @@
    "line": null,
    "source": "Bang The Book",
    "url": "https://bangthebook.com/west-virginia-mountaineers-vs-pittsburgh-panthers-prediction-2026-12-09/",
-   "note": "Pitt ML (+105): Pitt shoots 38% from three vs WVU's 32%."
+   "note": "Pitt ML (+105): Pitt shoots 38% from three vs WVU's 32%.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -499,7 +537,8 @@
    "side": "over",
    "source": "Dimers / Dimers Data",
    "url": "https://www.dimers.com/cbb/news/west-virginia-vs-pittsburgh-prediction-12-09-2026-ac",
-   "note": "Over 136.5 best value: model 52.9% vs 51.2% implied."
+   "note": "Over 136.5 best value: model 52.9% vs 51.2% implied.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -511,7 +550,8 @@
    "line": 2.5,
    "source": "Fox Sports The Gambler (iHeart)",
    "url": "https://foxphlgambler.iheart.com/content/2026-12-09-west-virginia-vs-pittsburgh-predictions-dec-9/",
-   "note": "Pick ATS Pitt +2.5; projects Pitt 72-71."
+   "note": "Pick ATS Pitt +2.5; projects Pitt 72-71.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -523,7 +563,8 @@
    "side": "over",
    "source": "Fox Sports The Gambler (iHeart)",
    "url": "https://foxphlgambler.iheart.com/content/2026-12-09-west-virginia-vs-pittsburgh-predictions-dec-9/",
-   "note": "Pick OU Over 135.5."
+   "note": "Pick OU Over 135.5.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -535,7 +576,8 @@
    "side": "under",
    "source": "PickDawgz / David Racey",
    "url": "https://pickdawgz.com/college-basketball-picks/west-virginia-vs-pittsburgh-prediction-12-9-2026-todays-college-basketball-picks/",
-   "note": "Under 135.5: WVU allows 62.8 PPG, Pitt 64.4."
+   "note": "Under 135.5: WVU allows 62.8 PPG, Pitt 64.4.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -547,7 +589,8 @@
    "line": null,
    "source": "FanDuel Research / Austan Kas",
    "url": "https://www.fanduel.com/research/college-basketball-picks-predictions-today-wednesday-dec-9",
-   "note": "Rutgers ML (+180): Rutgers 39th in KenPom adj. offense, four spots behind Michigan."
+   "note": "Rutgers ML (+180): Rutgers 39th in KenPom adj. offense, four spots behind Michigan.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -559,7 +602,8 @@
    "side": "under",
    "source": "Dimers / Jason Bevilacqua",
    "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-09-2026-ac",
-   "note": "Under 162.5 best bet: 4.9% model edge."
+   "note": "Under 162.5 best bet: 4.9% model edge.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -571,7 +615,8 @@
    "side": "over",
    "source": "Dimers / Jason Bevilacqua",
    "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-09-2026-ac",
-   "note": "Over 136.5 best bet: 4.8% model edge."
+   "note": "Over 136.5 best bet: 4.8% model edge.",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -583,7 +628,8 @@
    "line": 5.5,
    "source": "Dimers / Jason Bevilacqua",
    "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-09-2026-ac",
-   "note": "North Alabama +5.5 best bet: 4.7% model edge."
+   "note": "North Alabama +5.5 best bet: 4.7% model edge.",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -595,7 +641,8 @@
    "line": 1.5,
    "source": "Dimers / Jason Bevilacqua",
    "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-09-2026-ac",
-   "note": "NJIT +1.5 best bet: 4.3% model edge."
+   "note": "NJIT +1.5 best bet: 4.3% model edge.",
+   "result": "win"
   },
   {
    "league": "NFL",
