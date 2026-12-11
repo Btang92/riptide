@@ -12,5 +12,6 @@ const calls = await get("action=calls&since=0"); save("calls", calls.calls);
 const cps = await get("action=checkpoints&since=0"); save("checkpoints", cps.cps);
 const kh = await get("action=khist&since=0"); save("khist", kh.rounds);
 const rs = await get("action=research"); save("research", rs);
+let arena = null; try { const ar = await getJSON(`${S}?key=${encodeURIComponent(K)}&action=arena`); if (Array.isArray(ar.days)) { save("arena", ar); arena = ar.days.length; } } catch (e) {} // Strategy arena (Dec 11 server update)
 let stk = null; try { const sk = await getJSON(`${S}?key=${encodeURIComponent(K)}&action=stocks`); if (Array.isArray(sk.calls)) { save("stockcalls", sk.calls); stk = sk.calls.length; } } catch (e) {} // Day Trade desk graded calls (needs the Dec 10 server update)
-console.log(JSON.stringify({ calls: calls.calls.length, checkpoints: cps.cps.length, kalshiRounds: kh.rounds.length, live: rs.ver, notebook: !!rs.notebook, stockCalls: stk }));
+console.log(JSON.stringify({ calls: calls.calls.length, checkpoints: cps.cps.length, kalshiRounds: kh.rounds.length, live: rs.ver, notebook: !!rs.notebook, stockCalls: stk, arenaRows: arena }));
