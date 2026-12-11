@@ -40,7 +40,8 @@
      "name": "Dimers / Ryan Leaver (Pacers ML, model 67.9%)",
      "url": "https://www.dimers.com/nba/news/nba-best-bets-12-10-2026-ac"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLTOTAL-26DEC10MINNE-40:no",
@@ -71,7 +72,8 @@
      "name": "Predictem / Joe Jensen (Under 39.5)",
      "url": "https://www.predictem.com/nfl/vikings-at-patriots-odds-pick-thursday-night-football-week-14/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBASPREAD-26DEC10CHIORL-ORL9:no",
@@ -105,7 +107,8 @@
      "name": "Predictem / Joe Jensen (lean Bulls +7.5, projects 114-109)",
      "url": "https://www.predictem.com/nba/bulls-at-magic-nba-thursday-preview-odds-matchup-breakdown-pick/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBASPREAD-26DEC10HOULAC-HOU9:no",
@@ -135,7 +138,8 @@
      "name": "TheRX / Jordan Harlow (Clippers +9.5)",
      "url": "https://www.therx.com/nba/rockets-vs-clippers-prediction-december-10-2026-nba-picks/57002/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNBASPREAD-26DEC10UTALAL-LAL7:no",
@@ -172,7 +176,8 @@
      "name": "Dimers / Ryan Leaver (Jazz +6.5)",
      "url": "https://www.dimers.com/nba/news/nba-best-bets-12-10-2026-ac"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBATOTAL-26DEC10MINSAC-218:yes",
@@ -202,7 +207,8 @@
      "name": "Dimers / Ryan Leaver (Over 217.5)",
      "url": "https://www.dimers.com/nba/news/nba-best-bets-12-10-2026-ac"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNBAGAME-26DEC10NYKCHA-NYK:yes",
@@ -232,7 +238,8 @@
      "name": "Dimers / Ryan Leaver (Knicks ML)",
      "url": "https://www.dimers.com/nba/news/nba-best-bets-12-10-2026-ac"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNHLGAME-26DEC10NSHVAN-NSH:yes",
@@ -267,7 +274,8 @@
      "name": "SportsBettingDime / Blair Johnson (Predators -1.5, predicts 4-1)",
      "url": "https://www.sportsbettingdime.com/news/nhl/nhl-picks-today-thursday-predictions-best-bets-dec-10/"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }

@@ -654,7 +654,8 @@
    "side": "under",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/vikings-vs-patriots-prediction-picks-dec-10-2026",
-   "note": "Under 39.5: DeVito faces league-leading Vikings pass rush (44 sacks); sub-40 totals 56% Under."
+   "note": "Under 39.5: DeVito faces league-leading Vikings pass rush (44 sacks); sub-40 totals 56% Under.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -668,7 +669,8 @@
    "stat": "rushing yards",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/vikings-vs-patriots-prediction-picks-dec-10-2026",
-   "note": "Stevenson 50+ rush yards: 35 carries for 201 yards last two games; MIN allows 4.3 YPC."
+   "note": "Stevenson 50+ rush yards: 35 carries for 201 yards last two games; MIN allows 4.3 YPC.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -680,7 +682,8 @@
    "side": "over",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/vikings-vs-patriots-predictions-week-14-thursday-night-football-odds-picks-and-player-props/",
-   "note": "Over 39.5: Minnesota scored 28+ in three of last four; NE 3rd in EPA/play last two weeks."
+   "note": "Over 39.5: Minnesota scored 28+ in three of last four; NE 3rd in EPA/play last two weeks.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -694,7 +697,8 @@
    "stat": "passing yards",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/vikings-vs-patriots-predictions-week-14-thursday-night-football-odds-picks-and-player-props/",
-   "note": "Lean DeVito Over 179.5 pass yds: averaging 226.5 over two starts; OptaAI projects 190."
+   "note": "Lean DeVito Over 179.5 pass yds: averaging 226.5 over two starts; OptaAI projects 190.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -706,7 +710,8 @@
    "line": -4.5,
    "source": "FanDuel Research",
    "url": "https://www.fanduel.com/research/vikings-vs-patriots-nfl-picks-player-props-thursday-night-football",
-   "note": "Vikings -4.5: Minnesota 2nd in pass defense (174.3 YPG allowed)."
+   "note": "Vikings -4.5: Minnesota 2nd in pass defense (174.3 YPG allowed).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -720,7 +725,8 @@
    "stat": "passing yards",
    "source": "FanDuel Research",
    "url": "https://www.fanduel.com/research/vikings-vs-patriots-nfl-picks-player-props-thursday-night-football",
-   "note": "DeVito Under 179.5 pass yds: sacked 6 times on 31 dropbacks vs Flores' defense; NE ran on 48.9% of plays."
+   "note": "DeVito Under 179.5 pass yds: sacked 6 times on 31 dropbacks vs Flores' defense; NE ran on 48.9% of plays.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -734,7 +740,8 @@
    "stat": "receiving yards",
    "source": "FanDuel Research",
    "url": "https://www.fanduel.com/research/vikings-vs-patriots-nfl-picks-player-props-thursday-night-football",
-   "note": "Addison 40+ rec yds: 13.5 yards per catch."
+   "note": "Addison 40+ rec yds: 13.5 yards per catch.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -746,7 +753,8 @@
    "line": 5.5,
    "source": "ClutchPoints / Enzo Flojo",
    "url": "https://clutchpoints.com/betting/vikings-patriots-prediction-odds-pick-nfl-week-14-2026",
-   "note": "Patriots +5.5: projects Vikings 23-20; Minnesota leads league with 44 sacks."
+   "note": "Patriots +5.5: projects Vikings 23-20; Minnesota leads league with 44 sacks.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -758,7 +766,8 @@
    "side": "over",
    "source": "ClutchPoints / Enzo Flojo",
    "url": "https://clutchpoints.com/betting/vikings-patriots-prediction-odds-pick-nfl-week-14-2026",
-   "note": "Over 39.5: both offenses can find the end zone."
+   "note": "Over 39.5: both offenses can find the end zone.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -770,7 +779,8 @@
    "side": "under",
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/nfl/vikings-at-patriots-odds-pick-thursday-night-football-week-14/",
-   "note": "Under 39.5: Vikings allow 16 PPG (2nd fewest); Under 9-3 in Minnesota games; DeVito on short rest."
+   "note": "Under 39.5: Vikings allow 16 PPG (2nd fewest); Under 9-3 in Minnesota games; DeVito on short rest.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -784,7 +794,8 @@
    "stat": "receiving yards",
    "source": "Forbes / Josh Shepardson",
    "url": "https://www.forbes.com/sites/joshshepardson/2026/12/08/nfl-week-14-thursday-night-football-best-player-props-patriots-vs-vikings/",
-   "note": "Jefferson Over 80.5 rec yds: 36.6% target share, 113.3 YPG since Week 10; NE 26th vs receivers."
+   "note": "Jefferson Over 80.5 rec yds: 36.6% target share, 113.3 YPG since Week 10; NE 26th vs receivers.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -798,7 +809,8 @@
    "stat": "receiving yards",
    "source": "Forbes / Josh Shepardson",
    "url": "https://www.forbes.com/sites/joshshepardson/2026/12/08/nfl-week-14-thursday-night-football-best-player-props-patriots-vs-vikings/",
-   "note": "Douglas Under 30.5 rec yds: Minnesota allows 128.5 receiving YPG (5th)."
+   "note": "Douglas Under 30.5 rec yds: Minnesota allows 128.5 receiving YPG (5th).",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -810,7 +822,8 @@
    "side": "under",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/vikings-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
-   "note": "Under 39.5: Under 9-3 in Vikings games; DeVito on a short week; Maye out."
+   "note": "Under 39.5: Under 9-3 in Vikings games; DeVito on a short week; Maye out.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -824,7 +837,8 @@
    "stat": "passing touchdowns",
    "source": "Sports Interaction / Payton Matthews",
    "url": "https://news.sportsinteraction.com/nfl/story/vikings-vs-patriots-odds-prediction-121026-216107",
-   "note": "Cousins Under 1.5 pass TDs: under two TD passes in two of four starts since the trade."
+   "note": "Cousins Under 1.5 pass TDs: under two TD passes in two of four starts since the trade.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -838,7 +852,8 @@
    "stat": "touchdowns",
    "source": "Sports Interaction / Payton Matthews",
    "url": "https://news.sportsinteraction.com/nfl/story/vikings-vs-patriots-odds-prediction-121026-216107",
-   "note": "Stevenson anytime TD: 8 total TDs this season."
+   "note": "Stevenson anytime TD: 8 total TDs this season.",
+   "result": "loss"
   }
  ]
 }
