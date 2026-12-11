@@ -2297,7 +2297,7 @@ async function setups(){const[sess,k]=session();const mNow=et(Date.now()).min;if
   }catch(e){}
   SU.cards=SU.cards.filter(c=>Date.now()-c.at<20*60e3);renderSetups();renderPlan();}
 function renderSetups(){const box=$d("dtSetups");if(!box)return;
-  if(!SU.cards.length){const[s,k]=session(),m=et(Date.now()).min;box.innerHTML=`<p class="note" style="margin:0">${k===2&&m>=575&&m<690?"Watching your watchlist and the top gappers for Gap &amp; go (10%+ gap on news). Setups show here with step-by-step orders. Gap reversal is paused: it lost −0.58R per trade over 217 graded trades (Nov 13–Dec 10).":"Setups are checked 9:35–11:30 AM ET on market days."}</p>`;return;}
+  if(!SU.cards.length){const[s,k]=session(),m=et(Date.now()).min;box.innerHTML=`<p class="note" style="margin:0">${k===2&&m>=575&&m<690?"Watching your watchlist and the top gappers for Gap &amp; go (10%+ gap on news). Setups show here with step-by-step orders. Gap reversal is paused: it lost −0.58R per trade over 217 graded trades (Nov 13–Dec 10).":"Setups are checked 9:35–11:30 AM ET on market days. Only Gap &amp; go (10%+ gap on news) alerts for now: Gap reversal is paused after losing −0.58R per trade over 217 graded trades (Nov 13–Dec 10)."}</p>`;return;}
   box.innerHTML=SU.cards.map(c=>{const long=c.dir>0,name=c.k==="rev"?"Gap reversal":"Gap & go",side=long?"Buy":"Sell short",age=Math.round((Date.now()-c.at)/60e3);
     const why=c.k==="rev"?`gapped ${pc(c.gap*100)}, broke the 5-min ${long?"high":"low"} ${fm(c.lvl)} and is ${long?"above":"below"} VWAP ${fm(c.vw)}`:`gapped ${pc(c.gap*100)} on news and broke the first 1-min high ${fm(c.lvl)}`;
     const steps=c.k==="rev"?[
