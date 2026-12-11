@@ -1,0 +1,73 @@
+{
+ "at": "2026-12-11T13:00:00Z",
+ "date": "2026-12-11",
+ "note": "Futures are down about 0.5-1% this morning (AI build-out and Fed worries), so gap-ups may fade faster than usual; be picky and keep size small.",
+ "picks": [
+  {
+   "sym": "RBLX",
+   "gap": 3.0,
+   "price": null,
+   "catalyst": "Gap up: two big-bank analyst upgrades on the same morning",
+   "why": "Piper Sandler and JPMorgan both upgraded Roblox to Overweight and raised their targets a lot ($52 to $86 and $46 to $80), after Bank of America upgraded it earlier this week; several big banks turning bullish at once can bring steady buyers into a heavily traded stock, so it is worth watching for a hold above the opening-range high.",
+   "quality": "strong",
+   "sources": [
+    { "name": "Yahoo Finance / Investing.com (premarket movers, Dec 11)", "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html" }
+   ]
+  },
+  {
+   "sym": "RH",
+   "gap": -12.2,
+   "price": 73.16,
+   "catalyst": "Gap down: quarterly loss vs expected profit + full-year forecast cut",
+   "why": "RH (the furniture company formerly Restoration Hardware) lost 16 cents a share when analysts expected a 69-cent profit and cut its full-year sales growth forecast to about 3% from 5.5-7%; that is a bad quarter but not a survival problem, so after a 12-13% drop it can bounce if sellers run out — only buy if it reclaims its opening-range high.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Benzinga (20 stocks moving premarket, Dec 11)", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64065820/why-stitch-fix-shares-are-trading-higher-by-around-12-here-are-20-stocks-moving-premarket" },
+    { "name": "Yahoo Finance / Investing.com (premarket movers, Dec 11)", "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html" }
+   ]
+  },
+  {
+   "sym": "DUOL",
+   "gap": 3.1,
+   "price": null,
+   "catalyst": "Gap up: JPMorgan upgrade to Overweight",
+   "why": "JPMorgan upgraded Duolingo (the language-learning app) to Overweight and raised its price target to $200 from $155; a big-bank upgrade can bring buyers in, but a 3% move is modest, so only trade it if it holds above its opening-range high.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Yahoo Finance / Investing.com (premarket movers, Dec 11)", "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html" }
+   ]
+  },
+  {
+   "sym": "PL",
+   "gap": -16.0,
+   "price": 10.39,
+   "catalyst": "Gap down: beat on the quarter but next-quarter sales forecast below estimates",
+   "why": "Planet Labs (satellite imaging) actually beat on last quarter (sales $107.1M vs about $104.3M expected, up 32%) but guided next quarter to $113-118M vs about $123.5M expected, so it is down about 16%; the business is growing and not in danger, so a bounce is possible, but it is barely above $10 and jumpy — small size, and only on a reclaim of the opening-range high.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Yahoo Finance / Investing.com (premarket movers, Dec 11)", "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html" },
+    { "name": "Benzinga (20 stocks moving premarket, Dec 11)", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64065820/why-stitch-fix-shares-are-trading-higher-by-around-12-here-are-20-stocks-moving-premarket" }
+   ]
+  },
+  {
+   "sym": "NX",
+   "gap": 5.0,
+   "price": 17.72,
+   "catalyst": "Gap up: quarterly results better than expected",
+   "why": "Quanex Building Products (window and door parts) is up about 5% after better-than-expected quarterly results; that is a real reason for buyers, but the article gives no numbers and it is a smaller, less-traded stock, so treat it as a lower-priority idea.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Benzinga (20 stocks moving premarket, Dec 11)", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64065820/why-stitch-fix-shares-are-trading-higher-by-around-12-here-are-20-stocks-moving-premarket" }
+   ]
+  }
+ ],
+ "avoid": [
+  { "sym": "GME", "why": "Stock offering: GameStop filed to sell up to 600M new shares (more than it has now) to help pay for its eBay deal — heavy dilution, down about 14%" },
+  { "sym": "IMXI", "why": "Up about 12% on a court ruling, but it is a fixed $16/share cash buyout — little room left to move" },
+  { "sym": "MICC", "why": "Up about 8% with no news found — no catalyst to trust" },
+  { "sym": "SFIX", "why": "Real earnings beat, but the stock is under $10 (about $2.48)" },
+  { "sym": "OPTU", "why": "Reports it may file for bankruptcy (Chapter 11); under $1" },
+  { "sym": "TRNR", "why": "Under-$1 stock up 100%+ with no news — pump-style move" },
+  { "sym": "PASW", "why": "Under-$2 stock up 100%+ with no news" }
+ ]
+}

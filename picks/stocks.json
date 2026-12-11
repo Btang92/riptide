@@ -1,120 +1,73 @@
 {
- "at": "2026-12-10T13:05:00Z",
- "date": "2026-12-10",
+ "at": "2026-12-11T13:00:00Z",
+ "date": "2026-12-11",
+ "note": "Futures are down about 0.5-1% this morning (AI build-out and Fed worries), so gap-ups may fade faster than usual; be picky and keep size small.",
  "picks": [
   {
-   "sym": "FEIM",
-   "gap": 26.8,
-   "price": 77.01,
-   "catalyst": "Gap up: earnings roughly double estimates + big sales beat",
-   "why": "Frequency Electronics (satellite and defense timing parts) earned 46 cents a share vs 23 cents expected and sales of $23.1M beat the $18.4M estimate, so there is a real reason for buyers; it is a smaller, jumpy stock, so use small size and only buy if it holds above its opening-range high.",
+   "sym": "RBLX",
+   "gap": 3.0,
+   "price": null,
+   "catalyst": "Gap up: two big-bank analyst upgrades on the same morning",
+   "why": "Piper Sandler and JPMorgan both upgraded Roblox to Overweight and raised their targets a lot ($52 to $86 and $46 to $80), after Bank of America upgraded it earlier this week; several big banks turning bullish at once can bring steady buyers into a heavily traded stock, so it is worth watching for a hold above the opening-range high.",
    "quality": "strong",
    "sources": [
-    {
-     "name": "Benzinga (20 stocks moving premarket, Dec 10)",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64023404/why-frequency-electronics-shares-are-trading-higher-by-over-26-here-are-20-stocks-moving-premarket"
-    },
-    {
-     "name": "RTTNews (morning market movers, Dec 10)",
-     "url": "https://www.rttnews.com/3722199/morning-market-movers-agxi-licn-mei-feim-see-big-swings.aspx"
-    },
-    {
-     "name": "MarketScreener / Dow Jones (stocks to watch, Dec 9)",
-     "url": "https://www.marketscreener.com/news/stocks-to-watch-adobe-frequency-electronics-methode-electronics-ce7850dbdc89f32d"
-    }
+    { "name": "Yahoo Finance / Investing.com (premarket movers, Dec 11)", "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html" }
    ]
   },
   {
-   "sym": "ADBE",
-   "gap": -5.7,
-   "price": 196.21,
-   "catalyst": "Gap down: beat on the quarter but next year's sales forecast below estimates",
-   "why": "Adobe beat on last quarter's results but its forecast for next year's sales came in below what analysts wanted, so it is down about 5-6%; the business is not in danger and it is a huge, heavily traded stock, so this is the kind of gap down that can bounce — only buy if it reclaims its opening-range high, otherwise leave it.",
-   "quality": "strong",
-   "sources": [
-    {
-     "name": "MarketScreener / Dow Jones (stocks to watch, Dec 9)",
-     "url": "https://www.marketscreener.com/news/stocks-to-watch-adobe-frequency-electronics-methode-electronics-ce7850dbdc89f32d"
-    },
-    {
-     "name": "Rolling Out (5 movers before CPI, Dec 10)",
-     "url": "https://rollingout.com/2026/12/10/stock-market-today-today-cpi-fed-hike/"
-    },
-    {
-     "name": "CoinCentral (market movers before CPI, Dec 10)",
-     "url": "https://coincentral.com/todays-market-movers-nvidia-broadcom-and-adobe-in-focus-before-cpi/"
-    }
-   ]
-  },
-  {
-   "sym": "OXM",
-   "gap": -20.0,
-   "price": 17.4,
-   "catalyst": "Gap down: mixed quarter + full-year forecast cut below estimates",
-   "why": "Oxford Industries (Tommy Bahama clothing) is down about 20% after mixed results and cutting its full-year forecast below estimates; a guidance cut hurts but does not threaten the company, so a bounce is possible, but it is a small company ($325M) — small size, and only trade it if it reclaims the opening-range high.",
+   "sym": "RH",
+   "gap": -12.2,
+   "price": 73.16,
+   "catalyst": "Gap down: quarterly loss vs expected profit + full-year forecast cut",
+   "why": "RH (the furniture company formerly Restoration Hardware) lost 16 cents a share when analysts expected a 69-cent profit and cut its full-year sales growth forecast to about 3% from 5.5-7%; that is a bad quarter but not a survival problem, so after a 12-13% drop it can bounce if sellers run out — only buy if it reclaims its opening-range high.",
    "quality": "ok",
    "sources": [
-    {
-     "name": "Benzinga (20 stocks moving premarket, Dec 10)",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64023404/why-frequency-electronics-shares-are-trading-higher-by-over-26-here-are-20-stocks-moving-premarket"
-    },
-    {
-     "name": "RTTNews (morning market movers, Dec 10)",
-     "url": "https://www.rttnews.com/3722199/morning-market-movers-agxi-licn-mei-feim-see-big-swings.aspx"
-    }
+    { "name": "Benzinga (20 stocks moving premarket, Dec 11)", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64065820/why-stitch-fix-shares-are-trading-higher-by-around-12-here-are-20-stocks-moving-premarket" },
+    { "name": "Yahoo Finance / Investing.com (premarket movers, Dec 11)", "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html" }
    ]
   },
   {
-   "sym": "DAKT",
-   "gap": -12.3,
-   "price": 14.7,
-   "catalyst": "Gap down: quarterly results worse than expected",
-   "why": "Daktronics (big LED scoreboards and signs) is down about 12% because its quarter came in worse than expected; that is a disappointment, not a survival problem, so it can bounce if sellers run out — treat it as a lower-quality idea and wait for a clean reclaim of the opening-range high.",
+   "sym": "DUOL",
+   "gap": 3.1,
+   "price": null,
+   "catalyst": "Gap up: JPMorgan upgrade to Overweight",
+   "why": "JPMorgan upgraded Duolingo (the language-learning app) to Overweight and raised its price target to $200 from $155; a big-bank upgrade can bring buyers in, but a 3% move is modest, so only trade it if it holds above its opening-range high.",
    "quality": "ok",
    "sources": [
-    {
-     "name": "Benzinga (20 stocks moving premarket, Dec 10)",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64023404/why-frequency-electronics-shares-are-trading-higher-by-over-26-here-are-20-stocks-moving-premarket"
-    },
-    {
-     "name": "RTTNews (morning market movers, Dec 10)",
-     "url": "https://www.rttnews.com/3722199/morning-market-movers-agxi-licn-mei-feim-see-big-swings.aspx"
-    }
+    { "name": "Yahoo Finance / Investing.com (premarket movers, Dec 11)", "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html" }
+   ]
+  },
+  {
+   "sym": "PL",
+   "gap": -16.0,
+   "price": 10.39,
+   "catalyst": "Gap down: beat on the quarter but next-quarter sales forecast below estimates",
+   "why": "Planet Labs (satellite imaging) actually beat on last quarter (sales $107.1M vs about $104.3M expected, up 32%) but guided next quarter to $113-118M vs about $123.5M expected, so it is down about 16%; the business is growing and not in danger, so a bounce is possible, but it is barely above $10 and jumpy — small size, and only on a reclaim of the opening-range high.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Yahoo Finance / Investing.com (premarket movers, Dec 11)", "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html" },
+    { "name": "Benzinga (20 stocks moving premarket, Dec 11)", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64065820/why-stitch-fix-shares-are-trading-higher-by-around-12-here-are-20-stocks-moving-premarket" }
+   ]
+  },
+  {
+   "sym": "NX",
+   "gap": 5.0,
+   "price": 17.72,
+   "catalyst": "Gap up: quarterly results better than expected",
+   "why": "Quanex Building Products (window and door parts) is up about 5% after better-than-expected quarterly results; that is a real reason for buyers, but the article gives no numbers and it is a smaller, less-traded stock, so treat it as a lower-priority idea.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Benzinga (20 stocks moving premarket, Dec 11)", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64065820/why-stitch-fix-shares-are-trading-higher-by-around-12-here-are-20-stocks-moving-premarket" }
    ]
   }
  ],
  "avoid": [
-  {
-   "sym": "CRL",
-   "why": "Down ~15% to ~$290 with no confirmed reason found this morning (it priced $1B of convertible notes on Dec 7) — unexplained drop, avoid until the news is clear"
-  },
-  {
-   "sym": "BIRK",
-   "why": "Down ~18% to ~$26.65 after its Q4 report this morning, but no article explaining why was found yet — don't trade a drop you can't explain"
-  },
-  {
-   "sym": "MEI",
-   "why": "Down ~27-31% to ~$7.20-7.39 on an earnings miss and cut outlook — now under $10, avoid"
-  },
-  {
-   "sym": "AGXI",
-   "why": "Up ~129% to ~$75 with no reason given — unexplained spike, likely thin trading, avoid"
-  },
-  {
-   "sym": "MSTR",
-   "why": "Down ~4-6% because bitcoin is falling — a crypto proxy that swings with bitcoin, not company news, avoid for a beginner"
-  },
-  {
-   "sym": "ACRV",
-   "why": "Down ~42% to ~$0.51 after its drug trial missed — failed trial and under $10, avoid"
-  },
-  {
-   "sym": "LOVE",
-   "why": "Down ~28% to ~$8.40 after earnings — under $10, avoid"
-  },
-  {
-   "sym": "TOPP",
-   "why": "Up ~80-100% to under $1 on a small acquisition deal — penny stock, avoid"
-  }
+  { "sym": "GME", "why": "Stock offering: GameStop filed to sell up to 600M new shares (more than it has now) to help pay for its eBay deal — heavy dilution, down about 14%" },
+  { "sym": "IMXI", "why": "Up about 12% on a court ruling, but it is a fixed $16/share cash buyout — little room left to move" },
+  { "sym": "MICC", "why": "Up about 8% with no news found — no catalyst to trust" },
+  { "sym": "SFIX", "why": "Real earnings beat, but the stock is under $10 (about $2.48)" },
+  { "sym": "OPTU", "why": "Reports it may file for bankruptcy (Chapter 11); under $1" },
+  { "sym": "TRNR", "why": "Under-$1 stock up 100%+ with no news — pump-style move" },
+  { "sym": "PASW", "why": "Under-$2 stock up 100%+ with no news" }
  ]
 }
