@@ -23,8 +23,8 @@ let req = 0;
 const goal = Date.now() - DAYS * 86400000;
 while (st.oldestTs > goal && Date.now() - t0 < BUDGET) { const p = await page(st.oldestId); req++; if (!p.length) break;
   for (const t of p) add(t); st.oldestId = p[p.length - 1].trade_id; st.oldestTs = Date.parse(p[p.length - 1].time); await sleep(130); }
-// keep 30 days, round sizes
-const cut = Math.floor((Date.now() - 30 * 86400000) / 1000); for (const k of Object.keys(st.m)) { if (+k < cut) delete st.m[k]; else st.m[k] = st.m[k].map(x => +(+x).toFixed(4)); }
+// keep 90 days (was 30 until Dec 11 eve, so a 150+-bet flow test can accumulate), round sizes
+const cut = Math.floor((Date.now() - 90 * 86400000) / 1000); for (const k of Object.keys(st.m)) { if (+k < cut) delete st.m[k]; else st.m[k] = st.m[k].map(x => +(+x).toFixed(4)); }
 writeFileSync(F, JSON.stringify(st));
 const ks = Object.keys(st.m).map(Number).sort((a, b) => a - b);
 console.log(JSON.stringify({ requests: req, minutes: ks.length, from: new Date(ks[0] * 1000).toISOString(), to: new Date(ks.at(-1) * 1000).toISOString(), reachedGoal: st.oldestTs <= goal }));
