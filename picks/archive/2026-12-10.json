@@ -1715,7 +1715,8 @@
    "side": "over",
    "source": "FantraxHQ / Steven Pintado",
    "url": "https://fantraxhq.com/nfl-week-14-thursday-night-football-player-props-and-best-bets/",
-   "note": "More red-zone touches than Mason; scored in 4 straight with Cousins; NE allowed rushing TD in 4 straight"
+   "note": "More red-zone touches than Mason; scored in 4 straight with Cousins; NE allowed rushing TD in 4 straight",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2300,7 +2301,8 @@
    "line": -2.5,
    "source": "ClutchPoints / Rishabh Bhatnagar",
    "url": "https://clutchpoints.com/betting/spurs-vs-celtics-prediction-odds-pick-for-nba-cup-final",
-   "note": "Spurs 20-5, only team top-3 in ORtg/DRtg/net; Wemby scored 40 in Nov 29 win over Boston."
+   "note": "Spurs 20-5, only team top-3 in ORtg/DRtg/net; Wemby scored 40 in Nov 29 win over Boston.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2312,7 +2314,8 @@
    "side": "under",
    "source": "ClutchPoints / Rishabh Bhatnagar",
    "url": "https://clutchpoints.com/betting/spurs-vs-celtics-prediction-odds-pick-for-nba-cup-final",
-   "note": "Boston allows league-fewest 102.7 ppg and plays 28th in pace; NBA Cup final."
+   "note": "Boston allows league-fewest 102.7 ppg and plays 28th in pace; NBA Cup final.",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2324,7 +2327,8 @@
    "line": -14.5,
    "source": "VegasOdds / Tom McNeil",
    "url": "https://www.vegasodds.com/ncaaf/picks/mercer-vs-montana-state-prediction/",
-   "note": "Defending champ and No. 1 seed with 16 straight home wins; expects MSU to pull away after halftime"
+   "note": "Defending champ and No. 1 seed with 16 straight home wins; expects MSU to pull away after halftime",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2335,7 +2339,8 @@
    "team": "Montana State Bobcats",
    "source": "SportsBettingDime / Juan Pablo Aravena",
    "url": "https://www.sportsbettingdime.com/news/college-football/early-mercer-vs-montana-state-prediction-odds-fcs-quarterfinal/",
-   "note": "Home field, top seed, balanced offense; prefers outright win over laying points vs Mercer's passing threat"
+   "note": "Home field, top seed, balanced offense; prefers outright win over laying points vs Mercer's passing threat",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2346,7 +2351,8 @@
    "team": "Montana State Bobcats",
    "source": "The Analyst (Opta) / Craig Haley",
    "url": "https://theanalyst.com/articles/montana-state-vs-mercer-fcs-playoffs-quarterfinal-preview-prediction",
-   "note": "Predicts Montana State 35-17; Opta model gives MSU 80.9% to win"
+   "note": "Predicts Montana State 35-17; Opta model gives MSU 80.9% to win",
+   "result": "win"
   }
  ]
 }

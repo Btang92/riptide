@@ -1,0 +1,343 @@
+{
+ "at": "2026-12-12T15:56:12.880919+00:00",
+ "date": "2026-12-12",
+ "method": "Pulled 4,398 priced Kalshi legs for the next 36 hours and shortlisted those priced 30–85¢ with edge ≥ −2.5 and no flags, keeping one leg per game. Each leg was matched against today's 278 published expert picks and against Polymarket top-trader money. A leg was kept when at least two signals agreed (top-trader money, a published pick or model, concrete injury or matchup facts) and the expert consensus was not opposed by heavy top-trader money; a lone expert dissent against a 2:1 or better consensus is noted in the leg. Dropped conflicts today: Army-Navy Under (five outlets on the under, but top traders favour the over at 39.5, $4.2k vs $1.0k); Pavlovich over Pereira (traders for, experts split); Charles Johnson over Moreno (experts split); Rams-49ers (experts split on the side). The ladder opens with Saturday coin-flips, then moves to Sunday NFL and late Saturday games so later legs fill in once early games start.",
+ "honest": "Every leg costs slightly more than its de-vigged fair price (edge about −1.4 to −2.3¢ each), so the expected return is slightly negative and gets worse with every leg added.",
+ "ladder": [
+  {
+   "id": "KXNCAAFSPREAD-26DEC12NAVYARMY-NAVY2:yes",
+   "league": "College football",
+   "game": "Navy Midshipmen @ Army Black Knights",
+   "start": "2026-12-12T20:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Navy Midshipmen −1.5",
+   "ask": 56,
+   "cost": 57.7248,
+   "fair": 55.5,
+   "sharp": {
+    "for": 308,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Seven of eight published picks we read back Navy (Covers, Pickswise, WagerTalk/GoldSheet, The Rx at -2.5; numberFire gives Navy 70.1%). Navy has won three straight since the QB change to Jackson Gutierrez and is better against the run; the line flipped from Army -1.5 to Navy -2.5. Small top-trader money is on Navy; ClutchPoints dissents and picks Army.",
+   "sources": [
+    {
+     "name": "Covers / Rob Paul (Navy Midshipmen -2.5)",
+     "url": "https://www.covers.com/ncaaf/navy-vs-army-prediction-picks-dec-12-2026"
+    },
+    {
+     "name": "Doc's Sports / Tony Sink (Navy Midshipmen 1.5)",
+     "url": "https://www.docsports.com/free-picks/football/2026/navy-midshipmen-vs-army-black-knights-prediction-12-12-2026-college-football-picks-best-bets-odds.html"
+    },
+    {
+     "name": "WagerTalk / GoldSheet (Navy Midshipmen -2.5)",
+     "url": "https://www.wagertalk.com/news/college-football/navy-vs-army-predictions-picks-odds-december-12-2026/"
+    },
+    {
+     "name": "Pickswise / Chad Hartsock (Navy Midshipmen -2.5)",
+     "url": "https://www.pickswise.com/college-football/games/army-navy-college-football-2026-12-12-1500/picks/"
+    },
+    {
+     "name": "SportsBettingDime / Brady Trettenero (AI model) (Navy Midshipmen -3)",
+     "url": "https://www.sportsbettingdime.com/news/college-football/ai-picks-army-navy-fcs-playoffs-spread-total-predictions/"
+    },
+    {
+     "name": "FanDuel Research / numberFire (Data Skrive) (Navy Midshipmen ML)",
+     "url": "https://www.fanduel.com/research/navy-vs-army-college-football-odds-picks-best-bets-for-12-12-2026"
+    },
+    {
+     "name": "The Rx / Ryan Callahan (Navy Midshipmen -2.5)",
+     "url": "https://www.therx.com/college-football/navy-vs-army-prediction-college-football-picks-2026/56995/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-26DEC12GSWCLE-CLE:yes",
+   "league": "NBA",
+   "game": "Golden State Warriors @ Cleveland Cavaliers",
+   "start": "2026-12-13T01:00:00.000Z",
+   "mk": "ML",
+   "label": "Cleveland Cavaliers",
+   "ask": 57,
+   "cost": 58.7157,
+   "fair": 56.4,
+   "sharp": {
+    "for": 9037,
+    "against": 0,
+    "who": [
+     "nigiri99",
+     "VeryLucky888",
+     "hi774c",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Top-trader money is all on Cleveland ($9.0k for, $0 against). Dimers' model gives the Cavs 62.4%, and Sports Mole and Fantasy Alarm back them: Golden State is 3-8 on the road, and Cleveland has won five of the last six meetings. Predictem dissents, taking the Warriors +3.5.",
+   "sources": [
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Cleveland Cavaliers ML)",
+     "url": "https://www.sportsmole.co.uk/basketball/golden-state-warriors/preview/golden-state-warriors-vs-cleveland-cavaliers-player-props-injury-report-and-prediction--nba_610984.html"
+    },
+    {
+     "name": "Fantasy Alarm / Jonathan Impemba (Cleveland Cavaliers -3.5)",
+     "url": "https://www.fantasyalarm.com/articles/nba/best-bets/nba-best-bets-today-11-12-picks-predictions-player-props-saturday/199926"
+    },
+    {
+     "name": "Dimers / Ryan Leaver (Cleveland Cavaliers ML)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-12-2026-ac"
+    },
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Cleveland Cavaliers -3.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/miami-heat/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--12-december-2026_611065.html"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC12CHAWAS-CHA3:no",
+   "league": "NBA",
+   "game": "Charlotte Hornets @ Washington Wizards",
+   "start": "2026-12-13T00:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Washington Wizards +2.5",
+   "ask": 56,
+   "cost": 57.7248,
+   "fair": 55.5,
+   "sharp": {
+    "for": 0,
+    "against": 159,
+    "who": []
+   },
+   "why": "Four outlets back Washington at -1.5 or +1.5 (Dimers' top model edge of the day at 56.2%, Sports Mole, Fantasy Alarm, Sports Gambling Podcast). Charlotte is 1-9 on the road over its last 10 and is missing Kon Knueppel. Top-trader money is light ($159 against).",
+   "sources": [
+    {
+     "name": "Fantasy Alarm / Jonathan Impemba (Washington Wizards 1.5)",
+     "url": "https://www.fantasyalarm.com/articles/nba/best-bets/nba-best-bets-today-11-12-picks-predictions-player-props-saturday/199926"
+    },
+    {
+     "name": "Sports Gambling Podcast / Jeff Fox (Washington Wizards 1.5)",
+     "url": "https://www.sportsgamblingpodcast.com/2026/12/11/nba-picks-preview-predictions-for-saturday-dec-12th/"
+    },
+    {
+     "name": "Dimers / Ryan Leaver (Washington Wizards -1.5)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-12-2026-ac"
+    },
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Washington Wizards -1.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/miami-heat/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--12-december-2026_611065.html"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC12ORLPHI-PHI2:yes",
+   "league": "NBA",
+   "game": "Orlando Magic @ Philadelphia 76ers",
+   "start": "2026-12-13T00:30:00.000Z",
+   "mk": "SPREAD",
+   "label": "Philadelphia 76ers −1.5",
+   "ask": 55,
+   "cost": 56.7325,
+   "fair": 54.5,
+   "sharp": {
+    "for": 1678,
+    "against": 282,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Top traders lean Philadelphia ($1.7k for vs $282). Dimers' model has the 76ers at 63.1%, and two Sports Mole writers back them: Philly is 10-4 at home and beat Orlando 121-116 in November. Predictem dissents, taking Orlando +3.5.",
+   "sources": [
+    {
+     "name": "Dimers / Ryan Leaver (Philadelphia 76ers ML)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-12-2026-ac"
+    },
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Philadelphia 76ers -3.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/miami-heat/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--12-december-2026_611065.html"
+    },
+    {
+     "name": "Sports Mole / Vladimir Kovacevic (Philadelphia 76ers ML)",
+     "url": "https://www.sportsmole.co.uk/basketball/orlando-magic/preview/orlando-magic-vs-philadelphia-76ers-player-props-injury-report-and-prediction--nba_611030.html"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC12MILMEM-MEM9:no",
+   "league": "NBA",
+   "game": "Milwaukee Bucks @ Memphis Grizzlies",
+   "start": "2026-12-12T22:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Milwaukee Bucks +8.5",
+   "ask": 51,
+   "cost": 52.7493,
+   "fair": 50.6,
+   "sharp": {
+    "for": 2786,
+    "against": 198,
+    "who": [
+     "hi774c",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "BettingPros says Memphis is missing its two leading scorers and has scored 102 or fewer in five straight. Dimers' model gives the Bucks +8.5 a 53% cover chance, and top traders are on Milwaukee ($2.8k vs $198). Sports Mole dissents, citing Milwaukee's 1-10 road record.",
+   "sources": [
+    {
+     "name": "BettingPros / Phil Wood (Milwaukee Bucks 8.5)",
+     "url": "https://www.bettingpros.com/articles/nba-picks-predictions-saturday-12-12-2026/"
+    },
+    {
+     "name": "Dimers / Ryan Leaver (Milwaukee Bucks 8.5)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-12-2026-ac"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLSPREAD-26DEC13KCCIN-KC3:yes",
+   "league": "NFL",
+   "game": "Kansas City Chiefs @ Cincinnati Bengals",
+   "start": "2026-12-13T18:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Kansas City Chiefs −2.5",
+   "ask": 52,
+   "cost": 53.7472,
+   "fair": 51.9,
+   "sharp": {
+    "for": 12159,
+    "against": 3880,
+    "who": [
+     "Pwaddler",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Covers (Neil Parker) and ClutchPoints both take KC -2.5: the Bengals' offense is struggling after a bad loss to Cleveland, and the Chiefs' pass defense has allowed the lowest EPA per dropback over its last three games. Top traders are $12.2k for vs $3.9k against. Sports Gambling Podcast takes Cincinnati.",
+   "sources": [
+    {
+     "name": "Covers / Neil Parker (Kansas City Chiefs -2.5)",
+     "url": "https://www.covers.com/nfl/chiefs-vs-bengals-prediction-picks-odds-early-leans-week-14-2026"
+    },
+    {
+     "name": "ClutchPoints / Richard Pereira (Kansas City Chiefs -2.5)",
+     "url": "https://clutchpoints.com/betting/chiefs-vs-bengals-prediction-odds-pick-nfl-2026-week-14"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLSPREAD-26DEC13NOCAR-CAR7:no",
+   "league": "NFL",
+   "game": "New Orleans Saints @ Carolina Panthers",
+   "start": "2026-12-13T18:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "New Orleans Saints +6.5",
+   "ask": 54,
+   "cost": 55.7388,
+   "fair": 53.5,
+   "sharp": {
+    "for": 1226,
+    "against": 0,
+    "who": [
+     "VeryLucky888"
+    ]
+   },
+   "why": "SI (Peter Dewey) and FOX Sports (Will Hill) both take the Saints at +5.5, so +6.5 is a better number. Carolina is 1-4 ATS at home, the Saints are 4-1 ATS on the road, and the Panthers are weak against the run. Top-trader money is all on New Orleans ($1.2k).",
+   "sources": [
+    {
+     "name": "Sports Illustrated / Peter Dewey (New Orleans Saints 5.5)",
+     "url": "https://www.si.com/betting/saints-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+    },
+    {
+     "name": "FOX Sports / Will Hill (New Orleans Saints 5.5)",
+     "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-14-picks-best-bets-every-game-wills-wagers"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLSPREAD-26DEC13LACLV-LV4:yes",
+   "league": "NFL",
+   "game": "Los Angeles Chargers @ Las Vegas Raiders",
+   "start": "2026-12-13T21:05:00.000Z",
+   "mk": "SPREAD",
+   "label": "Las Vegas Raiders −3.5",
+   "ask": 46,
+   "cost": 47.7388,
+   "fair": 45.5,
+   "sharp": {
+    "for": 6120,
+    "against": 1836,
+    "who": [
+     "CUTJALENHURTS",
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Pickswise takes Las Vegas -3.5: the Chargers are 1-11 and shaken by coaching turmoil, while the Raiders are at home off a bye. FOX Sports also backs the Raiders, at -2.5. Top traders are $6.1k for vs $1.8k against.",
+   "sources": [
+    {
+     "name": "Pickswise / Ricky Dimon (Las Vegas Raiders -3.5)",
+     "url": "https://www.pickswise.com/nfl/games/las-vegas-raiders-los-angeles-chargers-nfl-2026-12-13-1605/picks/"
+    },
+    {
+     "name": "FOX Sports / Will Hill (Las Vegas Raiders -2.5)",
+     "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-14-picks-best-bets-every-game-wills-wagers"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFGAME-26DEC12SDAKTARL-TARL:yes",
+   "league": "College football",
+   "game": "South Dakota Coyotes @ Tarleton State Texans",
+   "start": "2026-12-13T00:45:00.000Z",
+   "mk": "ML",
+   "label": "Tarleton State Texans",
+   "ask": 69,
+   "cost": 70.4973,
+   "fair": 69.1,
+   "sharp": null,
+   "why": "Tarleton State is the only unbeaten FCS team (13-0) and has the top offense at 507 yards per game. Opta's model gives the Texans 66.6% (predicting 35-28), and Sports Gambling Podcast, CFN/Yahoo and SportsBettingDime all take them -7 to -7.5. There is no top-trader money on this game.",
+   "sources": [
+    {
+     "name": "Sports Gambling Podcast / Justin Mark (Tarleton State Texans -7.5)",
+     "url": "https://www.sportsgamblingpodcast.com/2026/12/09/fcs-playoffs-quarterfinals-picks-best-bets/"
+    },
+    {
+     "name": "College Football News (Yahoo) / Pete Fiutak (Tarleton State Texans -7.5)",
+     "url": "https://sports.yahoo.com/betting/articles/south-dakota-vs-tarleton-state-213950079.html"
+    },
+    {
+     "name": "SportsBettingDime / Brady Trettenero (AI model) (Tarleton State Texans -7)",
+     "url": "https://www.sportsbettingdime.com/news/college-football/ai-picks-army-navy-fcs-playoffs-spread-total-predictions/"
+    },
+    {
+     "name": "Opta Analyst / Craig Haley (Tarleton State Texans ML)",
+     "url": "https://theanalyst.com/articles/south-dakota-vs-tarleton-state-fcs-playoffs-quarterfinal-preview-prediction"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC12ATLPOR-POR2:yes",
+   "league": "NBA",
+   "game": "Atlanta Hawks @ Portland Trail Blazers",
+   "start": "2026-12-13T03:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Portland Trail Blazers −1.5",
+   "ask": 50,
+   "cost": 51.75,
+   "fair": 49.5,
+   "sharp": {
+    "for": 5103,
+    "against": 0,
+    "who": [
+     "nigiri99",
+     "hi774c",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Top-trader money is all on Portland ($5.1k for, $0 against), and Dimers' model gives the Blazers 58.7%. Both teams are short-handed: Sports Mole and Predictem note missing guards on both sides, and Predictem projects Portland to win 111-107.",
+   "sources": [
+    {
+     "name": "Dimers / Ryan Leaver (Portland Trail Blazers ML)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-12-2026-ac"
+    }
+   ]
+  }
+ ]
+}

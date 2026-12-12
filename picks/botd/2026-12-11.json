@@ -10,7 +10,7 @@
    "game": "Navy Midshipmen @ Army Black Knights",
    "start": "2026-12-12T20:00:00.000Z",
    "mk": "SPREAD",
-   "label": "Navy Midshipmen \u22121.5",
+   "label": "Navy Midshipmen −1.5",
    "ask": 56,
    "cost": 57.7248,
    "fair": 56,
@@ -41,7 +41,7 @@
    "game": "San Antonio Spurs @ Boston Celtics",
    "start": "2026-12-12T01:00:00.000Z",
    "mk": "SPREAD",
-   "label": "San Antonio Spurs \u22122.5",
+   "label": "San Antonio Spurs −2.5",
    "ask": 49,
    "cost": 50.7493,
    "fair": 49.3,
@@ -64,7 +64,8 @@
      "name": "CBS Sports staff (4 of 5 pick Spurs)",
      "url": "https://www.cbssports.com/nba/news/nbc-cup-final-predictions-expert-picks-spurs-celtics/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNHLSPREAD-26DEC11NYICAR-CAR2:yes",
@@ -72,7 +73,7 @@
    "game": "New York Islanders @ Carolina Hurricanes",
    "start": "2026-12-12T00:00:00.000Z",
    "mk": "SPREAD",
-   "label": "Carolina Hurricanes \u22121.5",
+   "label": "Carolina Hurricanes −1.5",
    "ask": 59,
    "cost": 60.6933,
    "fair": 58.9,
@@ -91,7 +92,8 @@
      "name": "Bettors Insider / Carmelo Roldan (CAR ML)",
      "url": "https://bettorsinsider.com/nhl/2026/12/11/islanders-vs-hurricanes-prediction-carolina-rolls-at-home/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXMLSTOTAL-26DEC12NECLT-3:yes",
