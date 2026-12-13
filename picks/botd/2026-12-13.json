@@ -1,0 +1,317 @@
+{
+ "at": "2026-12-13T16:10:14.079667+00:00",
+ "date": "2026-12-13",
+ "method": "Pulled 2,283 priced Kalshi legs for the next 36 hours and shortlisted those priced 30–85¢ with edge ≥ −2.5 and no flags, one leg per game, then checked each against today's 206 published expert picks and Polymarket top-trader money. A leg was kept only when at least two signals agreed (top-trader money, a published pick or model, concrete injury or matchup facts) and nothing strong disagreed; a single expert dissent against a 2:1 or better consensus is noted in the leg. Dropped today: Steelers-Jaguars Under 40.5 (three outlets on the under, but top traders on the over, $6.5k vs $3.0k) and Steelers +6.5 (experts split 4-3); Blues ML (four of five picks on St. Louis, but top traders $7.6k on Tampa); Spurs -6.5, Celtics -8.5 and Bengals +2.5 (flagged: top traders heavily on the other side); Raiders spread (trader money split across -2.5/-3.5); Bruins-Hurricanes Under 6.5 (edge −3.1); Maple Leafs ML (experts 2-1, Toronto on a back-to-back). Monday's slate had almost no published picks yet, so the ladder is all Sunday games (latest leg Pelicans-Kings, 02:00 UTC).",
+ "honest": "Every leg costs slightly more than its de-vigged fair price (edge about −1.2 to −2.4¢ each), so the expected return is slightly negative and gets worse with every leg added.",
+ "ladder": [
+  {
+   "id": "KXNFLSPREAD-26DEC13INDPHI-PHI3:yes",
+   "league": "NFL",
+   "game": "Indianapolis Colts @ Philadelphia Eagles",
+   "start": "2026-12-13T18:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Philadelphia Eagles −2.5",
+   "ask": 53,
+   "cost": 54.7437,
+   "fair": 53.5,
+   "sharp": {
+    "for": 23276,
+    "against": 6592,
+    "who": [
+     "0x16bb9951a36fce71e2ef57890b786145e0ba8492",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Pickswise and Doc's Sports both take the Eagles -3 at home; Pickswise points to Anthony Richardson having more turnovers than touchdowns. Top Polymarket traders hold $23k on Philadelphia -2.5 against $6.6k on the other side. ClutchPoints dissents and predicts a 16-14 Colts upset.",
+   "sources": [
+    {
+     "name": "Pickswise / Ricky Dimon (Eagles -3)",
+     "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-indianapolis-colts-nfl-2026-12-13-1300/picks/"
+    },
+    {
+     "name": "Doc's Sports / Josh Schonwald (Eagles -3)",
+     "url": "https://www.docsports.com/free-picks/nfl/2026/indianapolis-colts-vs-philadelphia-eagles-prediction-12-13-2026-nfl-picks-best-bets-odds-week-14.html"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLSPREAD-26DEC13NYGSEA-SEA8:no",
+   "league": "NFL",
+   "game": "New York Giants @ Seattle Seahawks",
+   "start": "2026-12-13T21:25:00.000Z",
+   "mk": "SPREAD",
+   "label": "New York Giants +7.5",
+   "ask": 46,
+   "cost": 47.7388,
+   "fair": 45.5,
+   "sharp": {
+    "for": 6056,
+    "against": 2496,
+    "who": [
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Every pick we read backs New York: VSiN's Zachary Cohen (Giants +7.5 and a moneyline sprinkle, citing Seattle's weak offensive line and run game), ClutchPoints (Giants 21-17) and SportsBettingDime (Giants upset). Top traders hold $6.1k on Giants +7.5 against $2.5k.",
+   "sources": [
+    {
+     "name": "VSiN / Zachary Cohen (Giants +7.5)",
+     "url": "https://vsin.com/nfl/expert-nfl-picks-week-14-best-bets-predictions-and-player-props-from-zachary-cohen/"
+    },
+    {
+     "name": "ClutchPoints / Tim Crean (Giants +7.5)",
+     "url": "https://clutchpoints.com/nfl/nfl-stories/nfl-picks-predictions-odds-week-14-2026"
+    },
+    {
+     "name": "SportsBettingDime / Sascha Paruk (Giants ML)",
+     "url": "https://www.sportsbettingdime.com/news/nfl/nfl-week-14-picks-and-predictions-best-bets-upset-alerts-and-polymarket-odds/"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLSPREAD-26DEC13NOCAR-CAR6:no",
+   "league": "NFL",
+   "game": "New Orleans Saints @ Carolina Panthers",
+   "start": "2026-12-13T18:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "New Orleans Saints +5.5",
+   "ask": 49,
+   "cost": 50.7493,
+   "fair": 49.1,
+   "sharp": {
+    "for": 55374,
+    "against": 45169,
+    "who": [
+     "VeryLucky888",
+     "bands1",
+     "hewhodoesit",
+     "0x16bb9951a36fce71e2ef57890b786145e0ba8492"
+    ]
+   },
+   "why": "SI's Peter Dewey notes Carolina is 1-4 ATS at home and the Saints 4-1 ATS on the road; FOX Sports and ClutchPoints also take New Orleans +5.5 (ClutchPoints predicts Panthers 17-16). Top traders lean Saints +5.5, $55k against $45k. CBS's SportsLine model dissents and picks Carolina -5.5.",
+   "sources": [
+    {
+     "name": "Sports Illustrated / Peter Dewey (Saints +5.5)",
+     "url": "https://www.si.com/betting/saints-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+    },
+    {
+     "name": "FOX Sports / Will Hill (Saints +5.5)",
+     "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-14-picks-best-bets-every-game-wills-wagers"
+    },
+    {
+     "name": "ClutchPoints / Tim Crean (Saints +5.5)",
+     "url": "https://clutchpoints.com/nfl/nfl-stories/nfl-picks-predictions-odds-week-14-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLSPREAD-26DEC13BUFGB-BUF3:no",
+   "league": "NFL",
+   "game": "Buffalo Bills @ Green Bay Packers",
+   "start": "2026-12-14T01:20:00.000Z",
+   "mk": "SPREAD",
+   "label": "Green Bay Packers +2.5",
+   "ask": 49,
+   "cost": 50.7493,
+   "fair": 48.4,
+   "sharp": {
+    "for": 2034,
+    "against": 0,
+    "who": [
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Covers' Jason Logan backs Green Bay as a rare Lambeau home underdog with a strong December home record; SI's Peter Dewey says Buffalo's defensive numbers are inflated by a soft QB schedule, and VSiN has the Packers moneyline. Top traders have $2.0k on Packers +2.5 and none against. ClutchPoints dissents (Bills 28-24).",
+   "sources": [
+    {
+     "name": "Covers / Jason Logan (Packers +2.5)",
+     "url": "https://www.covers.com/nfl/bills-vs-packers-prediction-picks-odds-early-leans-week-14-2026"
+    },
+    {
+     "name": "Sports Illustrated / Peter Dewey (Packers +2.5)",
+     "url": "https://www.si.com/betting/bills-vs-packers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+    },
+    {
+     "name": "VSiN / Zachary Cohen (Packers ML)",
+     "url": "https://vsin.com/nfl/expert-nfl-picks-week-14-best-bets-predictions-and-player-props-from-zachary-cohen/"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLTOTAL-26DEC13CHIMIA-41:no",
+   "league": "NFL",
+   "game": "Chicago Bears @ Miami Dolphins",
+   "start": "2026-12-13T18:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 40.5",
+   "ask": 53,
+   "cost": 54.7437,
+   "fair": 52.5,
+   "sharp": {
+    "for": 10975,
+    "against": 2608,
+    "who": [
+     "nigiri99",
+     "VeryLucky888",
+     "MadridTime",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Miami starts backup Kyle McCord with Malik Willis on IR, and Predictem's Joe Jensen takes the under (43.5) against a turnover-forcing Bears defense; the Dimers model gives Under 40.5 52.7%. Top traders hold $11k on Under 40.5 against $2.6k. TheRx dissents with Over 41.",
+   "sources": [
+    {
+     "name": "Predictem / Joe Jensen (Under 43.5)",
+     "url": "https://www.predictem.com/nfl/bears-at-dolphins-week-14-nfl-preview-odds-best-bet/"
+    },
+    {
+     "name": "Dimers model (Under 40.5)",
+     "url": "https://www.dimers.com/nfl/predictions/2026_14_mia_chi"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-26DEC13NOPSAC-NOP:yes",
+   "league": "NBA",
+   "game": "New Orleans Pelicans @ Sacramento Kings",
+   "start": "2026-12-14T02:00:00.000Z",
+   "mk": "ML",
+   "label": "New Orleans Pelicans",
+   "ask": 62,
+   "cost": 63.6492,
+   "fair": 61.5,
+   "sharp": {
+    "for": 15310,
+    "against": 0,
+    "who": [
+     "Flaznorp",
+     "BreakTheBank",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Sports Mole notes Sacramento is 2-12 at home and New Orleans won both meetings; Covers' Geoff Clark cites the Kings' poor interior defence. Predictem reports Zach LaVine out for Sacramento. Top traders hold $15k on New Orleans and nothing against. Dimers' model dissents (Kings +2.5).",
+   "sources": [
+    {
+     "name": "Sports Mole (Pelicans -4.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/brooklyn-nets/preview-index/best-bets-and-predictions-for-every-game--13-december-2026_611117.html"
+    },
+    {
+     "name": "Covers / Geoff Clark (Pelicans ML)",
+     "url": "https://covers.com/nba/moneyline-predictions-picks-dec-13-2026"
+    },
+    {
+     "name": "Predictem (injury report)",
+     "url": "https://www.predictem.com/nba/pelicans-vs-kings-prediction-nba-odds-best-bet-dec-13/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-26DEC13TOROKC-OKC:yes",
+   "league": "NBA",
+   "game": "Toronto Raptors @ Oklahoma City Thunder",
+   "start": "2026-12-13T20:30:00.000Z",
+   "mk": "ML",
+   "label": "Oklahoma City Thunder",
+   "ask": 64,
+   "cost": 65.61280000000001,
+   "fair": 63.6,
+   "sharp": {
+    "for": 6096,
+    "against": 664,
+    "who": [
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Sports Mole, Covers (Toronto 1-6 straight up as road underdogs) and the Dimers model (65.7%) all pick OKC to win; Toronto is without Kawhi Leonard. Top traders hold $6.1k on OKC against $0.7k. OKC is missing Jalen Williams and Chet Holmgren, and Predictem takes Toronto +4.5.",
+   "sources": [
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Thunder ML)",
+     "url": "https://www.sportsmole.co.uk/basketball/okc-thunder/preview/toronto-raptors-vs-oklahoma-city-thunder-player-props-injury-report-and-prediction--nba_611068.html"
+    },
+    {
+     "name": "Covers / Geoff Clark (Thunder ML)",
+     "url": "https://covers.com/nba/moneyline-predictions-picks-dec-13-2026"
+    },
+    {
+     "name": "Dimers model (Thunder ML)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-13-2026-ac"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-26DEC13HOUCHI-HOU:yes",
+   "league": "NBA",
+   "game": "Houston Rockets @ Chicago Bulls",
+   "start": "2026-12-13T23:00:00.000Z",
+   "mk": "ML",
+   "label": "Houston Rockets",
+   "ask": 79,
+   "cost": 80.1613,
+   "fair": 77.9,
+   "sharp": {
+    "for": 19117,
+    "against": 673,
+    "who": [
+     "nigiri99",
+     "VeryLucky888",
+     "hi774c",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Chicago is without Norman Powell and Caleb Wilson. Matt Moore, Predictem (projects 120-106) and Sports Gambling Podcast all lay -10.5 with Houston, and Covers picks the Rockets moneyline. Top traders hold $19k on Houston against $0.7k.",
+   "sources": [
+    {
+     "name": "Yahoo Sports / Matt Moore (Rockets -10.5)",
+     "url": "https://sports.yahoo.com/betting/articles/rockets-vs-bulls-prediction-pick-132603048.html"
+    },
+    {
+     "name": "Predictem (Rockets -10.5)",
+     "url": "https://www.predictem.com/nba/rockets-at-bulls-odds-pick-nba-sunday-evening-preview/"
+    },
+    {
+     "name": "Sports Gambling Podcast / Jeff Fox (Rockets -10.5)",
+     "url": "https://www.sportsgamblingpodcast.com/2026/12/12/nba-picks-preview-predictions-for-sunday-dec-13th/"
+    },
+    {
+     "name": "Covers / Geoff Clark (Rockets ML)",
+     "url": "https://covers.com/nba/moneyline-predictions-picks-dec-13-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC13BOSCAR-CAR:yes",
+   "league": "NHL",
+   "game": "Boston Bruins @ Carolina Hurricanes",
+   "start": "2026-12-13T18:00:00.000Z",
+   "mk": "ML",
+   "label": "Carolina Hurricanes",
+   "ask": 79,
+   "cost": 80.1613,
+   "fair": 78.6,
+   "sharp": {
+    "for": 775,
+    "against": 106,
+    "who": [
+     "chubbytoro",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Boston is on its fourth game in six days and missing Pastrnak, Lindholm and Zadorov (Bettors Insider). Covers, Bleacher Nation (Carolina 24-7 when favoured) and an iHeart model all pick Carolina, and no pick we read takes Boston to win. Top traders hold $775 on Carolina against $106.",
+   "sources": [
+    {
+     "name": "Covers / Luc LeBlanc (Hurricanes ML)",
+     "url": "https://www.covers.com/picks/nhl"
+    },
+    {
+     "name": "Bettors Insider / Nicholas Berault (Hurricanes -1.5)",
+     "url": "https://bettorsinsider.com/nhl/2026/12/13/bruins-vs-hurricanes-prediction-carolina-puck-line-pick/"
+    },
+    {
+     "name": "Bleacher Nation / Data Skrive (Hurricanes ML)",
+     "url": "https://www.bleachernation.com/picks/2026/12/13/hurricanes-vs-bruins-prediction-picks-live-odds-and-moneyline-sunday-december-13-2026/"
+    }
+   ]
+  }
+ ]
+}

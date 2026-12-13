@@ -403,7 +403,8 @@
    "line": null,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/golden-state-warriors/preview/golden-state-warriors-vs-cleveland-cavaliers-player-props-injury-report-and-prediction--nba_610984.html",
-   "note": "Better offense and home court; GSW outscored heavily on road (proj. 117-112)"
+   "note": "Better offense and home court; GSW outscored heavily on road (proj. 117-112)",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -415,7 +416,8 @@
    "side": "over",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/golden-state-warriors/preview/golden-state-warriors-vs-cleveland-cavaliers-player-props-injury-report-and-prediction--nba_610984.html",
-   "note": "Cavs home games avg 234.8 combined points"
+   "note": "Cavs home games avg 234.8 combined points",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -429,7 +431,8 @@
    "line": 24.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/golden-state-warriors/preview/golden-state-warriors-vs-cleveland-cavaliers-player-props-injury-report-and-prediction--nba_610984.html",
-   "note": "20+ points in each of last five games"
+   "note": "20+ points in each of last five games",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -443,7 +446,8 @@
    "line": 7.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/golden-state-warriors/preview/golden-state-warriors-vs-cleveland-cavaliers-player-props-injury-report-and-prediction--nba_610984.html",
-   "note": "Cleared the mark in most recent games"
+   "note": "Cleared the mark in most recent games",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -815,7 +819,8 @@
    "stat": "shots on goal",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nhl/player-props/nhl-parlay-picks-for-dec-11-game-player-parlays-for-tonight/",
-   "note": "Parlay leg: 3+ SOG (-118): 3+ shots in three of last six"
+   "note": "Parlay leg: 3+ SOG (-118): 3+ shots in three of last six",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -976,7 +981,8 @@
    "line": -2.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/navy-vs-army-prediction-picks-dec-12-2026",
-   "note": "Navy better vs run, offense improved under QB Jackson Gutierrez; Navy final game, Army headed to Military Bowl"
+   "note": "Navy better vs run, offense improved under QB Jackson Gutierrez; Navy final game, Army headed to Military Bowl",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -988,7 +994,8 @@
    "side": "under",
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/navy-vs-army-prediction-picks-dec-12-2026",
-   "note": "Rivalry trends under; both slow triple-option, Army last in seconds per play"
+   "note": "Rivalry trends under; both slow triple-option, Army last in seconds per play",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1000,7 +1007,8 @@
    "side": "under",
    "source": "CBS Sports / Austin Nivison",
    "url": "https://www.cbssports.com/college-football/news/army-navy-game-2026-prediction-picks-odds-spread-where-to-watch-live/",
-   "note": "Under 57-16-4 in service academy games since 2001; 5 of last 6 Army-Navy under 37.5"
+   "note": "Under 57-16-4 in service academy games since 2001; 5 of last 6 Army-Navy under 37.5",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1012,7 +1020,8 @@
    "line": 1.5,
    "source": "Doc's Sports / Tony Sink",
    "url": "https://www.docsports.com/free-picks/football/2026/navy-midshipmen-vs-army-black-knights-prediction-12-12-2026-college-football-picks-best-bets-odds.html",
-   "note": "Takes Navy as 1.5-pt dog (posted Dec 7 when Army -1.5); no written rationale"
+   "note": "Takes Navy as 1.5-pt dog (posted Dec 7 when Army -1.5); no written rationale",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1024,7 +1033,8 @@
    "side": "under",
    "source": "WagerTalk / GoldSheet",
    "url": "https://www.wagertalk.com/news/college-football/navy-vs-army-predictions-picks-odds-december-12-2026/",
-   "note": "Commander-in-Chief games under in 49 of 65; total fell 38.5 to 37.5 with ~87% money on under"
+   "note": "Commander-in-Chief games under in 49 of 65; total fell 38.5 to 37.5 with ~87% money on under",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1036,7 +1046,8 @@
    "line": -2.5,
    "source": "WagerTalk / GoldSheet",
    "url": "https://www.wagertalk.com/news/college-football/navy-vs-army-predictions-picks-odds-december-12-2026/",
-   "note": "Lean: line flipped Army -1.5 to Navy -2.5 despite ~70% money on Army; projects Navy 20-14"
+   "note": "Lean: line flipped Army -1.5 to Navy -2.5 despite ~70% money on Army; projects Navy 20-14",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1048,7 +1059,8 @@
    "line": -2.5,
    "source": "Pickswise / Chad Hartsock",
    "url": "https://www.pickswise.com/college-football/games/army-navy-college-football-2026-12-12-1500/picks/",
-   "note": "Navy 3 straight wins since QB change, slightly better vs run and more offensive options; Navy by ~FG"
+   "note": "Navy 3 straight wins since QB change, slightly better vs run and more offensive options; Navy by ~FG",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1060,7 +1072,8 @@
    "line": -3,
    "source": "SportsBettingDime / Brady Trettenero (AI model)",
    "url": "https://www.sportsbettingdime.com/news/college-football/ai-picks-army-navy-fcs-playoffs-spread-total-predictions/",
-   "note": "Navy ~300 rush ypg and 33+ min possession"
+   "note": "Navy ~300 rush ypg and 33+ min possession",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1072,7 +1085,8 @@
    "side": "under",
    "source": "SportsBettingDime / Brady Trettenero (AI model)",
    "url": "https://www.sportsbettingdime.com/news/college-football/ai-picks-army-navy-fcs-playoffs-spread-total-predictions/",
-   "note": "Long drives mean fewer possessions; last year 17-16"
+   "note": "Long drives mean fewer possessions; last year 17-16",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1084,7 +1098,8 @@
    "line": null,
    "source": "FanDuel Research / numberFire (Data Skrive)",
    "url": "https://www.fanduel.com/research/navy-vs-army-college-football-odds-picks-best-bets-for-12-12-2026",
-   "note": "numberFire gives Navy 70.1% win probability (Navy -137)"
+   "note": "numberFire gives Navy 70.1% win probability (Navy -137)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1161,7 +1176,8 @@
    "line": 9.5,
    "source": "Sports Gambling Podcast / Justin Mark",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/09/fcs-playoffs-quarterfinals-picks-best-bets/",
-   "note": "Dual-threat QB Beau Brungard; YSU stayed within a TD of SDSU earlier (also sprinkles +340 ML)"
+   "note": "Dual-threat QB Beau Brungard; YSU stayed within a TD of SDSU earlier (also sprinkles +340 ML)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1173,7 +1189,8 @@
    "line": 14.5,
    "source": "SI / Peter Dewey",
    "url": "https://www.si.com/betting/youngstown-state-vs-south-dakota-state-prediction-odds-key-player-for-cfb-fcs-championship-quarterfinals-2026",
-   "note": "YSU lost 27-20 at SDSU in regular season; 39.8 ppg offense; 2+ TDs too many"
+   "note": "YSU lost 27-20 at SDSU in regular season; 39.8 ppg offense; 2+ TDs too many",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1185,7 +1202,8 @@
    "line": 13.5,
    "source": "SportsBettingDime / Brady Trettenero (AI model)",
    "url": "https://www.sportsbettingdime.com/news/college-football/ai-picks-army-navy-fcs-playoffs-spread-total-predictions/",
-   "note": "First meeting 27-20; model keeps margin inside two TDs"
+   "note": "First meeting 27-20; model keeps margin inside two TDs",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1197,7 +1215,8 @@
    "side": "under",
    "source": "SportsBettingDime / Brady Trettenero (AI model)",
    "url": "https://www.sportsbettingdime.com/news/college-football/ai-picks-army-navy-fcs-playoffs-spread-total-predictions/",
-   "note": "First meeting produced only 47 points"
+   "note": "First meeting produced only 47 points",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1209,7 +1228,8 @@
    "line": null,
    "source": "Opta Analyst / Craig Haley",
    "url": "https://theanalyst.com/articles/youngstown-state-vs-south-dakota-state-fcs-playoffs-quarterfinal-preview-prediction",
-   "note": "Predicts SDSU 33-27; Opta model 72.6% SDSU"
+   "note": "Predicts SDSU 33-27; Opta model 72.6% SDSU",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1221,7 +1241,8 @@
    "line": 9.5,
    "source": "Sports Gambling Podcast / Justin Mark",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/09/fcs-playoffs-quarterfinals-picks-best-bets/",
-   "note": "Peay stays in games; dual-threat QB and perimeter athleticism make 9.5 big"
+   "note": "Peay stays in games; dual-threat QB and perimeter athleticism make 9.5 big",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1233,7 +1254,8 @@
    "line": -10,
    "source": "SportsBettingDime / Brady Trettenero (AI model)",
    "url": "https://www.sportsbettingdime.com/news/college-football/ai-picks-army-navy-fcs-playoffs-spread-total-predictions/",
-   "note": "SFA scores 43.2 and allows 13.3 ppg"
+   "note": "SFA scores 43.2 and allows 13.3 ppg",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1245,7 +1267,8 @@
    "side": "over",
    "source": "SportsBettingDime / Brady Trettenero (AI model)",
    "url": "https://www.sportsbettingdime.com/news/college-football/ai-picks-army-navy-fcs-playoffs-spread-total-predictions/",
-   "note": "Austin Peay topped 60 combined in both playoff wins"
+   "note": "Austin Peay topped 60 combined in both playoff wins",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1257,7 +1280,8 @@
    "line": null,
    "source": "Opta Analyst / Craig Haley",
    "url": "https://theanalyst.com/articles/austin-peay-vs-stephen-f-austin-fcs-playoff-quarterfinal-preview-prediction",
-   "note": "Predicts SFA 31-25; Opta model 82.5% SFA; SFA QB Gavin Rutherford back from injury"
+   "note": "Predicts SFA 31-25; Opta model 82.5% SFA; SFA QB Gavin Rutherford back from injury",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1269,7 +1293,8 @@
    "line": -7.5,
    "source": "Sports Gambling Podcast / Justin Mark",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/09/fcs-playoffs-quarterfinals-picks-best-bets/",
-   "note": "Only unbeaten FCS team, top offense at 507 ypg; expects home cover despite USD win last year"
+   "note": "Only unbeaten FCS team, top offense at 507 ypg; expects home cover despite USD win last year",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1281,7 +1306,8 @@
    "line": -7.5,
    "source": "College Football News (Yahoo) / Pete Fiutak",
    "url": "https://sports.yahoo.com/betting/articles/south-dakota-vs-tarleton-state-213950079.html",
-   "note": "Tarleton No. 1 offense pulls away late 3Q; predicts 34-26 (2/5 confidence)"
+   "note": "Tarleton No. 1 offense pulls away late 3Q; predicts 34-26 (2/5 confidence)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1293,7 +1319,8 @@
    "line": -7,
    "source": "SportsBettingDime / Brady Trettenero (AI model)",
    "url": "https://www.sportsbettingdime.com/news/college-football/ai-picks-army-navy-fcs-playoffs-spread-total-predictions/",
-   "note": "Tarleton 13-0 and strong at home"
+   "note": "Tarleton 13-0 and strong at home",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1305,7 +1332,8 @@
    "side": "over",
    "source": "SportsBettingDime / Brady Trettenero (AI model)",
    "url": "https://www.sportsbettingdime.com/news/college-football/ai-picks-army-navy-fcs-playoffs-spread-total-predictions/",
-   "note": "USD run game had four rushing TDs last win"
+   "note": "USD run game had four rushing TDs last win",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1317,7 +1345,8 @@
    "line": null,
    "source": "Opta Analyst / Craig Haley",
    "url": "https://theanalyst.com/articles/south-dakota-vs-tarleton-state-fcs-playoffs-quarterfinal-preview-prediction",
-   "note": "Predicts Tarleton 35-28; Opta model 66.6% Tarleton"
+   "note": "Predicts Tarleton 35-28; Opta model 66.6% Tarleton",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1329,7 +1358,8 @@
    "line": -7,
    "source": "SportsBettingDime / Brady Trettenero (AI model)",
    "url": "https://www.sportsbettingdime.com/news/college-football/ai-picks-army-navy-fcs-playoffs-spread-total-predictions/",
-   "note": "Celebration Bowl: SC State allows ~18 ppg; PVAMU had 4 turnovers in SWAC title game"
+   "note": "Celebration Bowl: SC State allows ~18 ppg; PVAMU had 4 turnovers in SWAC title game",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1341,7 +1371,8 @@
    "side": "under",
    "source": "SportsBettingDime / Brady Trettenero (AI model)",
    "url": "https://www.sportsbettingdime.com/news/college-football/ai-picks-army-navy-fcs-playoffs-spread-total-predictions/",
-   "note": "Celebration Bowl: model leans low-scoring"
+   "note": "Celebration Bowl: model leans low-scoring",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1591,7 +1622,8 @@
    "line": 0,
    "source": "Sports Gambling Podcast / Ryan Kramer",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/11/north-carolina-vs-georgetown-prediction-12-11-12-12-2026/",
-   "note": "Fading North Carolina all season (pick-em)"
+   "note": "Fading North Carolina all season (pick-em)",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1603,7 +1635,8 @@
    "line": 0,
    "source": "Sports Gambling Podcast / Sean Green",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/11/north-carolina-vs-georgetown-prediction-12-11-12-12-2026/",
-   "note": "UNC's first road game (pick-em)"
+   "note": "UNC's first road game (pick-em)",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1615,7 +1648,8 @@
    "line": 0,
    "source": "Sports Gambling Podcast / Colby Dant",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/11/north-carolina-vs-georgetown-prediction-12-11-12-12-2026/",
-   "note": "Revenge spot; Hoyas playing better (pick-em)"
+   "note": "Revenge spot; Hoyas playing better (pick-em)",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1627,7 +1661,8 @@
    "line": null,
    "source": "SB Nation (Yahoo) / Cameron Waddle",
    "url": "https://sports.yahoo.com/mens-college-basketball/articles/kentucky-vs-louisville-preview-viewing-022543307.html",
-   "note": "Predicts Kentucky 77-73 as 1.5-pt home dog; Louisville G Seth Trimble day-to-day"
+   "note": "Predicts Kentucky 77-73 as 1.5-pt home dog; Louisville G Seth Trimble day-to-day",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1639,7 +1674,8 @@
    "side": "under",
    "source": "Dimers (model)",
    "url": "https://www.dimers.com/cbb/predictions/2026_42_conn_ku",
-   "note": "Model lean 51.7% under; projects ~149 total"
+   "note": "Model lean 51.7% under; projects ~149 total",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1651,7 +1687,8 @@
    "line": null,
    "source": "Columbia Daily Tribune (Yahoo) / Calum McAndrew",
    "url": "https://sports.yahoo.com/mens-college-basketball/articles/mizzou-basketball-vs-nebraska-prediction-090202068.html",
-   "note": "Predicts Nebraska 83-68 (game in Kansas City)"
+   "note": "Predicts Nebraska 83-68 (game in Kansas City)",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1663,7 +1700,8 @@
    "line": null,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/soccer/premier-league-moneyline-picks-matchweek-15-2026",
-   "note": "Both sides have drawn 7 of 14; Brentford 1 win in 6 away (Kalshi draw 28%)"
+   "note": "Both sides have drawn 7 of 14; Brentford 1 win in 6 away (Kalshi draw 28%)",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1675,7 +1713,8 @@
    "line": null,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/soccer/premier-league-moneyline-picks-matchweek-15-2026",
-   "note": "Ipswich 1 pt from last 5; Newcastle won 3 of 6 away"
+   "note": "Ipswich 1 pt from last 5; Newcastle won 3 of 6 away",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1687,7 +1726,8 @@
    "line": null,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/soccer/premier-league-moneyline-picks-matchweek-15-2026",
-   "note": "Liverpool weakened by suspensions + midweek loss to Porto; Leeds won 4 of last 5"
+   "note": "Liverpool weakened by suspensions + midweek loss to Porto; Leeds won 4 of last 5",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1699,7 +1739,8 @@
    "line": null,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/soccer/premier-league-moneyline-picks-matchweek-15-2026",
-   "note": "City conceded 17 vs Chelsea's 24; won 5 of 7 at Etihad"
+   "note": "City conceded 17 vs Chelsea's 24; won 5 of 7 at Etihad",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1713,7 +1754,8 @@
    "stat": "team corners",
    "source": "Sporting Life",
    "url": "https://www.sportinglife.com/football/news/premier-league-tips-and-predictions-best-bets-for-3pm-games-on-saturday-december-12/235938",
-   "note": "Fulham avg 5.33 home corners; Brentford allow plenty of open-play crosses (7/5); predicts 1-1"
+   "note": "Fulham avg 5.33 home corners; Brentford allow plenty of open-play crosses (7/5); predicts 1-1",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1727,7 +1769,8 @@
    "stat": "shots",
    "source": "Sporting Life",
    "url": "https://www.sportinglife.com/football/news/premier-league-tips-and-predictions-best-bets-for-3pm-games-on-saturday-december-12/235938",
-   "note": "Leeds set-piece threat; Elvedi had a shot in 6 of 11 PL starts (13/10)"
+   "note": "Leeds set-piece threat; Elvedi had a shot in 6 of 11 PL starts (13/10)",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1739,7 +1782,8 @@
    "line": null,
    "source": "Sporting Life",
    "url": "https://www.sportinglife.com/football/news/premier-league-tips-and-predictions-best-bets-for-3pm-games-on-saturday-december-12/235938",
-   "note": "Doubts Jaissle's Newcastle after Sunderland loss; 27/10 implies 27% vs ~35% model; predicts 1-0"
+   "note": "Doubts Jaissle's Newcastle after Sunderland loss; 27/10 implies 27% vs ~35% model; predicts 1-0",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1751,7 +1795,8 @@
    "line": null,
    "source": "Sports Mole / Oliver Thomas",
    "url": "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-chelsea-prediction-team-news-lineups_610876.html",
-   "note": "Predicts 3-2 City: open game, City lost only 3 of last 26 PL home games"
+   "note": "Predicts 3-2 City: open game, City lost only 3 of last 26 PL home games",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1763,7 +1808,8 @@
    "line": null,
    "source": "Sports Mole / Anthony Nolan",
    "url": "https://www.sportsmole.co.uk/football/liverpool/top-four-race/preview/liverpool-vs-leeds-prediction-team-news-lineups_610957.html",
-   "note": "Predicts 2-1: Leeds in form but 1 win in last 7 away"
+   "note": "Predicts 2-1: Leeds in form but 1 win in last 7 away",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1775,7 +1821,8 @@
    "line": null,
    "source": "Sports Mole / Oliver Thomas",
    "url": "https://www.sportsmole.co.uk/football/ipswich-town/preview/ipswich-vs-newcastle-prediction-team-news-lineups_610880.html",
-   "note": "Predicts 1-2: Ipswich winless in 8, no clean sheet in 33 top-flight games"
+   "note": "Predicts 1-2: Ipswich winless in 8, no clean sheet in 33 top-flight games",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1787,7 +1834,8 @@
    "line": null,
    "source": "Sports Mole / Ben Knapton",
    "url": "https://www.sportsmole.co.uk/football/fulham/west-london-derby/preview/fulham-vs-brentford-prediction-team-news-lineups_610875.html",
-   "note": "Predicts 1-2: Fulham winless in 7, conceded in 7 straight, heavy absences"
+   "note": "Predicts 1-2: Fulham winless in 7, conceded in 7 straight, heavy absences",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1799,7 +1847,8 @@
    "line": null,
    "source": "Football365 / David Tindall",
    "url": "https://www.football365.com/match-preview/man-city-chelsea-prediction",
-   "note": "Score-draw lean (Draw 7/2; 1-1 9/1); City only 2 wins in last 11 but unbeaten in 10 vs Chelsea"
+   "note": "Score-draw lean (Draw 7/2; 1-1 9/1); City only 2 wins in last 11 but unbeaten in 10 vs Chelsea",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1813,7 +1862,8 @@
    "stat": "goals",
    "source": "Football365 / David Tindall",
    "url": "https://www.football365.com/match-preview/man-city-chelsea-prediction",
-   "note": "Main bet Haaland to score in a draw 8/1; scored in each of last 4 City games"
+   "note": "Main bet Haaland to score in a draw 8/1; scored in each of last 4 City games",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1825,7 +1875,8 @@
    "line": null,
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-leeds-12-12-26-premier-league/",
-   "note": "Signal model 43% Liverpool, predicts 1-0, Isak to score"
+   "note": "Signal model 43% Liverpool, predicts 1-0, Isak to score",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1839,7 +1890,8 @@
    "stat": "both teams to score",
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-leeds-12-12-26-premier-league/",
-   "note": "BTTS No: model 51% vs market 43%; Leeds expected to sit deep"
+   "note": "BTTS No: model 51% vs market 43%; Leeds expected to sit deep",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1851,7 +1903,8 @@
    "side": "under",
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-leeds-12-12-26-premier-league/",
-   "note": "Under 2.5 model 57% vs market 44% ('strong value')"
+   "note": "Under 2.5 model 57% vs market 44% ('strong value')",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1863,7 +1916,8 @@
    "line": null,
    "source": "Squawka / Tom Dutton",
    "url": "https://www.squawka.com/us/news/match-preview-ipswich-town-vs-newcastle-12-12-26-premier-league/",
-   "note": "Model Ipswich 39% vs market 26% (~13pt value); predicts 2-1"
+   "note": "Model Ipswich 39% vs market 26% (~13pt value); predicts 2-1",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1875,7 +1929,8 @@
    "line": null,
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/us/news/premier-league/match-preview-fulham-vs-brentford-12-12-26-premier-league/",
-   "note": "Model Brentford 45%; predicts 0-1, Fulham struggling to score"
+   "note": "Model Brentford 45%; predicts 0-1, Fulham struggling to score",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1887,7 +1942,8 @@
    "side": "under",
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/us/news/premier-league/match-preview-fulham-vs-brentford-12-12-26-premier-league/",
-   "note": "Under 2.5 model 55% vs market 45% ('strong value')"
+   "note": "Under 2.5 model 55% vs market 45% ('strong value')",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1899,7 +1955,8 @@
    "line": null,
    "source": "Squawka / Tom Dutton",
    "url": "https://www.squawka.com/us/news/match-preview-manchester-city-vs-chelsea-12-12-26-premier-league/",
-   "note": "Model predicts 2-1 City (60%, no edge vs market); Haaland 62% to score"
+   "note": "Model predicts 2-1 City (60%, no edge vs market); Haaland 62% to score",
+   "result": "loss"
   },
   {
    "league": "MLS",
@@ -1911,7 +1968,8 @@
    "line": null,
    "source": "Football Whispers / Byron David",
    "url": "https://footballwhispers.com/blog/vancouver-whitecaps-vs-st-louis-city-prediction-13-12-26/",
-   "note": "Won 6 straight, West top seed, 74 goals; predicts 3-1 (13/25)"
+   "note": "Won 6 straight, West top seed, 74 goals; predicts 3-1 (13/25)",
+   "result": "win"
   },
   {
    "league": "MLS",
@@ -1925,7 +1983,8 @@
    "stat": "both teams to score",
    "source": "Football Whispers / Byron David",
    "url": "https://footballwhispers.com/blog/vancouver-whitecaps-vs-st-louis-city-prediction-13-12-26/",
-   "note": "BTTS Yes 39/50: 4 of last 6 meetings BTTS; BC Place avg 3.53 goals"
+   "note": "BTTS Yes 39/50: 4 of last 6 meetings BTTS; BC Place avg 3.53 goals",
+   "result": "loss"
   },
   {
    "league": "MLS",
@@ -1937,7 +1996,8 @@
    "side": "over",
    "source": "Football Whispers / Byron David",
    "url": "https://footballwhispers.com/blog/vancouver-whitecaps-vs-st-louis-city-prediction-13-12-26/",
-   "note": "Over 3.5 at 32/25; high-scoring venue"
+   "note": "Over 3.5 at 32/25; high-scoring venue",
+   "result": "loss"
   },
   {
    "league": "MLS",
@@ -1951,7 +2011,8 @@
    "stat": "assists",
    "source": "Football Whispers / Byron David",
    "url": "https://footballwhispers.com/blog/vancouver-whitecaps-vs-st-louis-city-prediction-13-12-26/",
-   "note": "Hot tip 33/20; 3 assists last round, club MLS-era assist leader"
+   "note": "Hot tip 33/20; 3 assists last round, club MLS-era assist leader",
+   "result": "loss"
   },
   {
    "league": "MLS",
@@ -1963,7 +2024,8 @@
    "line": null,
    "source": "The Stats Zone / Trystan Pugh",
    "url": "https://www.thestatszone.com/vancouver-whitecaps-vs-st-louis-city-preview-prediction-2026-mls-playoffs-western-conference-final-249974",
-   "note": "Finished 10 pts clear of STL; superior firepower"
+   "note": "Finished 10 pts clear of STL; superior firepower",
+   "result": "win"
   },
   {
    "league": "MLS",
@@ -1975,7 +2037,8 @@
    "line": null,
    "source": "Covers / Jason Ence",
    "url": "https://www.covers.com/soccer/new-england-revolution-vs-charlotte-fc-prediction-picks-dec-12-2026",
-   "note": "Pick is NE to ADVANCE (Kalshi 61%), not 90-min win; Charlotte xG deficit, Gil/Harrison decisive"
+   "note": "Pick is NE to ADVANCE (Kalshi 61%), not 90-min win; Charlotte xG deficit, Gil/Harrison decisive",
+   "result": "win"
   },
   {
    "league": "MLS",
@@ -1987,7 +2050,8 @@
    "side": "over",
    "source": "Covers / Jason Ence",
    "url": "https://www.covers.com/soccer/new-england-revolution-vs-charlotte-fc-prediction-picks-dec-12-2026",
-   "note": "Charlotte no clean sheet in 4, 3+ goals in 13 of last 14 matches (Kalshi 56%)"
+   "note": "Charlotte no clean sheet in 4, 3+ goals in 13 of last 14 matches (Kalshi 56%)",
+   "result": "loss"
   },
   {
    "league": "MLS",
@@ -2001,7 +2065,8 @@
    "stat": "both teams to score",
    "source": "Football Whispers / Byron David",
    "url": "https://footballwhispers.com/blog/new-england-revolution-vs-charlotte-fc-prediction-12-12-26/",
-   "note": "BTTS Yes 3/5 top tip: Charlotte scored in last 10; Revs conceded in last 3"
+   "note": "BTTS Yes 3/5 top tip: Charlotte scored in last 10; Revs conceded in last 3",
+   "result": "loss"
   },
   {
    "league": "MLS",
@@ -2013,7 +2078,8 @@
    "line": null,
    "source": "Football Whispers / Byron David",
    "url": "https://footballwhispers.com/blog/new-england-revolution-vs-charlotte-fc-prediction-12-12-26/",
-   "note": "Predicts 2-1 Revs (1/1); won 6 of last 10 H2H, strong at home"
+   "note": "Predicts 2-1 Revs (1/1); won 6 of last 10 H2H, strong at home",
+   "result": "win"
   },
   {
    "league": "MLS",
@@ -2027,7 +2093,8 @@
    "stat": "goals",
    "source": "Football Whispers / Byron David",
    "url": "https://footballwhispers.com/blog/new-england-revolution-vs-charlotte-fc-prediction-12-12-26/",
-   "note": "Anytime 37/20; scored two late playoff winners"
+   "note": "Anytime 37/20; scored two late playoff winners",
+   "result": "loss"
   },
   {
    "league": "UFC",
@@ -2039,7 +2106,8 @@
    "line": null,
    "source": "VSiN / Lou Finocchiaro",
    "url": "https://vsin.com/mma/ufc-335-oliveira-vs-lopes-odds-picks-predictions-and-best-bets/",
-   "note": "Lean only (+125): Lopes' standing game is the threat; Oliveira's footwork/gets hit"
+   "note": "Lean only (+125): Lopes' standing game is the threat; Oliveira's footwork/gets hit",
+   "result": "win"
   },
   {
    "league": "UFC",
@@ -2075,7 +2143,8 @@
    "line": null,
    "source": "VSiN / Lou Finocchiaro",
    "url": "https://vsin.com/mma/ufc-335-oliveira-vs-lopes-odds-picks-predictions-and-best-bets/",
-   "note": "0.5u best bet at +245; wins over top-10 bantams, Ewing stepping up"
+   "note": "0.5u best bet at +245; wins over top-10 bantams, Ewing stepping up",
+   "result": "loss"
   },
   {
    "league": "UFC",
@@ -2087,7 +2156,8 @@
    "line": null,
    "source": "Bleacher Report / Staff consensus",
    "url": "https://bleacherreport.com/articles/25543291-br-staff-predictions-ufc-335-main-card",
-   "note": "3-0 staff for Oliveira (2 by decision, 1 sub R3)"
+   "note": "3-0 staff for Oliveira (2 by decision, 1 sub R3)",
+   "result": "loss"
   },
   {
    "league": "UFC",
@@ -2099,7 +2169,8 @@
    "line": null,
    "source": "Bleacher Report / Staff consensus",
    "url": "https://bleacherreport.com/articles/25543291-br-staff-predictions-ufc-335-main-card",
-   "note": "3-0 Pavlovich, all by stoppage (R1-R2)"
+   "note": "3-0 Pavlovich, all by stoppage (R1-R2)",
+   "result": "loss"
   },
   {
    "league": "UFC",
@@ -2111,7 +2182,8 @@
    "line": null,
    "source": "Bleacher Report / Staff consensus",
    "url": "https://bleacherreport.com/articles/25543291-br-staff-predictions-ufc-335-main-card",
-   "note": "2-1 for Johnson, both by decision"
+   "note": "2-1 for Johnson, both by decision",
+   "result": "loss"
   },
   {
    "league": "UFC",
@@ -2123,7 +2195,8 @@
    "line": null,
    "source": "Bleacher Report / Staff consensus",
    "url": "https://bleacherreport.com/articles/25543291-br-staff-predictions-ufc-335-main-card",
-   "note": "3-0 Green, 2 by TKO"
+   "note": "3-0 Green, 2 by TKO",
+   "result": "loss"
   },
   {
    "league": "UFC",
@@ -2135,7 +2208,8 @@
    "line": null,
    "source": "Bleacher Report / Staff consensus",
    "url": "https://bleacherreport.com/articles/25543291-br-staff-predictions-ufc-335-main-card",
-   "note": "3-0 Pinas by R1 stoppage vs short-notice Ewert"
+   "note": "3-0 Pinas by R1 stoppage vs short-notice Ewert",
+   "result": "win"
   },
   {
    "league": "UFC",
@@ -2147,7 +2221,8 @@
    "line": null,
    "source": "Yahoo Sports (Uncrowned) / Drake Riggs",
    "url": "https://sports.yahoo.com/mma/article/ufc-335-full-card-predictions-charles-oliveira-vs-diego-lopes-bmf-222326524.html",
-   "note": "Full-card pick, no method given"
+   "note": "Full-card pick, no method given",
+   "result": "loss"
   },
   {
    "league": "UFC",
@@ -2159,7 +2234,8 @@
    "line": null,
    "source": "Yahoo Sports (Uncrowned) / Drake Riggs",
    "url": "https://sports.yahoo.com/mma/article/ufc-335-full-card-predictions-charles-oliveira-vs-diego-lopes-bmf-222326524.html",
-   "note": "Full-card pick, no method given"
+   "note": "Full-card pick, no method given",
+   "result": "loss"
   },
   {
    "league": "UFC",
@@ -2171,7 +2247,8 @@
    "line": null,
    "source": "Yahoo Sports (Uncrowned) / Drake Riggs",
    "url": "https://sports.yahoo.com/mma/article/ufc-335-full-card-predictions-charles-oliveira-vs-diego-lopes-bmf-222326524.html",
-   "note": "Full-card pick, no method given"
+   "note": "Full-card pick, no method given",
+   "result": "win"
   },
   {
    "league": "UFC",
@@ -2183,7 +2260,8 @@
    "line": null,
    "source": "MightyTips / Klimentijs Konevs",
    "url": "https://www.mightytips.com/news/mma/charles-oliveira-vs-diego-lopes-prediction/",
-   "note": "2.40 value: Lopes never dropped in UFC; Oliveira 37 with a tested chin"
+   "note": "2.40 value: Lopes never dropped in UFC; Oliveira 37 with a tested chin",
+   "result": "win"
   },
   {
    "league": "UFC",
@@ -2195,7 +2273,8 @@
    "line": null,
    "source": "Sports Gambling Podcast / Jeff Fox",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/06/mma-main-card-pick-of-the-week-ufc-335/",
-   "note": "-170: Pereira's power hasn't carried to HW, KO'd last fight; Pavlovich bigger/longer"
+   "note": "-170: Pereira's power hasn't carried to HW, KO'd last fight; Pavlovich bigger/longer",
+   "result": "loss"
   },
   {
    "league": "NBA",
