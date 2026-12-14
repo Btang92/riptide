@@ -1,0 +1,257 @@
+{
+ "at": "2026-12-14T15:58:40.405942+00:00",
+ "date": "2026-12-14",
+ "method": "Pulled 2,617 priced Kalshi legs for the next 36 hours and shortlisted those priced 30–85¢ with edge ≥ −2.5 and no flags, one leg per game, then checked each against today's 210 published expert picks, Polymarket top-trader money and injury news. A leg was kept only when at least two signals agreed and nothing strong disagreed; a single expert dissent against a 3:1 or better consensus is noted in the leg. Dropped today: Panthers ML at Flyers (six outlets on Florida, but top traders $3.8k on Philadelphia) and Oilers ML (experts 4-1 on Edmonton, top traders $1.0k vs $0.8k the other way); Steelers +6.5 / Jaguars −6.5 (experts 9-5 on Pittsburgh, top traders $19.5k vs $9.7k on Jacksonville) and Under 40.5 (experts on the under, traders $6.4k on the over); 76ers −2.5 (traders $1.9k on Orlando +2.5, Covers on Orlando); Grizzlies ML and Pelicans-Lakers (experts split); Senators ML, Avalanche ML and Timberwolves spreads (edge worse than −2.5); Hull and Cal Baptist (flagged). Tuesday's slate had almost no published picks yet, so the ladder is all Monday games (latest leg Sharks, 03:00 UTC).",
+ "honest": "Every leg costs slightly more than its de-vigged fair price (edge about −0.7 to −2.2¢ each), so the expected return is slightly negative and gets worse with every leg added.",
+ "ladder": [
+  {
+   "id": "KXNBASPREAD-26DEC14NYKHOU-HOU5:yes",
+   "league": "NBA",
+   "game": "New York Knicks @ Houston Rockets",
+   "start": "2026-12-15T01:30:00.000Z",
+   "mk": "SPREAD",
+   "label": "Houston Rockets −4.5",
+   "ask": 48,
+   "cost": 49.7472,
+   "fair": 49,
+   "sharp": {
+    "for": 324,
+    "against": 112,
+    "who": [
+     "VeryLucky888",
+     "hi774c"
+    ]
+   },
+   "why": "Predictem, Pickswise and Bettors Insider all take Houston −4.5, and Covers, Dimers (65.9% model) and Squawka back the Rockets to win. Houston is 13-1 at home and the Knicks have lost 6 of 7, with Jalen Brunson questionable (wrist). Top Polymarket traders hold $324 on Houston −4.5 against $112.",
+   "sources": [
+    {
+     "name": "Predictem / Eric King (Rockets -4.5)",
+     "url": "https://www.predictem.com/nba/knicks-vs-rockets-prediction-monday-nba-best-bet-in-houston/"
+    },
+    {
+     "name": "Pickswise / Ricky Dimon (Rockets -4.5)",
+     "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-14-picks-predictions/"
+    },
+    {
+     "name": "Bettors Insider / Matt Brown (Rockets -4.5)",
+     "url": "https://bettorsinsider.com/nba/2026/12/14/knicks-vs-rockets-prediction-houston-home-edge-tonight/"
+    },
+    {
+     "name": "Covers / Jon Metler (Rockets ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-14-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-26DEC14TORCHA-TOR:yes",
+   "league": "NBA",
+   "game": "Toronto Raptors @ Charlotte Hornets",
+   "start": "2026-12-15T00:00:00.000Z",
+   "mk": "ML",
+   "label": "Toronto Raptors",
+   "ask": 51,
+   "cost": 52.7493,
+   "fair": 51.1,
+   "sharp": {
+    "for": 630,
+    "against": 272,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Covers, Dimers (58.4% model), the Pickswise model and two spread picks (Pickswise −1.5, Sports Gambling Podcast −0.5) back Toronto; Covers cites a Charlotte team lacking wing defenders, and RJ Barrett is expected back. Top traders hold $630 on Toronto against $272. TheSpread dissents (Hornets +1) because Toronto is on the second night of a back-to-back.",
+   "sources": [
+    {
+     "name": "Covers / Jon Metler (Raptors ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-14-2026"
+    },
+    {
+     "name": "Dimers / Mac Douglass (Raptors ML)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-14-2026-ac"
+    },
+    {
+     "name": "Pickswise / Ricky Dimon (Raptors -1.5)",
+     "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-14-picks-predictions/"
+    },
+    {
+     "name": "Sports Gambling Podcast / Jeff Fox (Raptors -0.5)",
+     "url": "https://www.sportsgamblingpodcast.com/2026/12/13/nba-picks-preview-predictions-for-monday-dec-14th/"
+    }
+   ]
+  },
+  {
+   "id": "KXEPLTOTAL-26DEC14HULTOT-3:no",
+   "league": "Premier League",
+   "game": "Tottenham Hotspur @ Hull City",
+   "start": "2026-12-14T20:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 2.5",
+   "ask": 51,
+   "cost": 52.7493,
+   "fair": 51.1,
+   "sharp": null,
+   "why": "Three previews take under 2.5 goals: MightyTips notes the under has landed in each of Tottenham's last 7 and in 6 of the last 8 meetings, SportyTrader has both sides in the bottom third for xG, and The Football Faithful predicts 1-0. Squawka dissents with over 2.5.",
+   "sources": [
+    {
+     "name": "MightyTips / Kate Richardson (Under 2.5)",
+     "url": "https://www.mightytips.com/football-predictions/hull-city-vs-tottenham-hotspur-prediction-14-12-2026/"
+    },
+    {
+     "name": "SportyTrader / Joseph King (Under 2.5)",
+     "url": "https://www.sportytrader.com/en/betting-tips/hull-tottenham-393959/"
+    },
+    {
+     "name": "The Football Faithful / James Michigan (Under 2.5)",
+     "url": "https://thefootballfaithful.com/hull-city-vs-tottenham-hotspur-prediction-odds-14-12-2026/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC14ATLPHX-PHX3:no",
+   "league": "NBA",
+   "game": "Atlanta Hawks @ Phoenix Suns",
+   "start": "2026-12-15T02:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Atlanta Hawks +2.5",
+   "ask": 52,
+   "cost": 53.7472,
+   "fair": 52,
+   "sharp": {
+    "for": 274,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Predictem and Sports Mole take Atlanta +2.5 and Covers picks the Hawks outright; Predictem notes Atlanta is 9-4 on the road and has won without Jalen Johnson while Phoenix has lost 7 of 8. Top traders have $274 on this side and nothing against. Dimers dissents with a Suns moneyline.",
+   "sources": [
+    {
+     "name": "Predictem / Dave (Hawks +2.5)",
+     "url": "https://www.predictem.com/nba/hawks-vs-suns-prediction-nba-monday-late-night-best-bet/"
+    },
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Hawks +2.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/philadelphia-76ers/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--tuesday-15-december-2026_611165.html"
+    },
+    {
+     "name": "Covers / Jon Metler (Hawks ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-14-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAMBGAME-26DEC14COFCBEL-BEL:yes",
+   "league": "College basketball",
+   "game": "Charleston Cougars @ Belmont Bruins",
+   "start": "2026-12-15T00:30:00.000Z",
+   "mk": "ML",
+   "label": "Belmont Bruins",
+   "ask": 50,
+   "cost": 51.75,
+   "fair": 50,
+   "sharp": null,
+   "why": "Bang The Book takes Belmont on the moneyline, noting the Bruins are 5-0 at home and allow about 65 points a game, and the Bleacher Nation model projects a 76-73 Belmont win. No published pick on Charleston found.",
+   "sources": [
+    {
+     "name": "Bang The Book (Belmont ML)",
+     "url": "https://bangthebook.com/charleston-cougars-vs-belmont-bruins-prediction-2026-12-14/"
+    },
+    {
+     "name": "Bleacher Nation / Data Skrive model (Belmont +1.5)",
+     "url": "https://www.bleachernation.com/picks/2026/12/14/caa-basketball-predictions-computer-picks-and-best-bets-december-15/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC14MILDAL-DAL6:yes",
+   "league": "NBA",
+   "game": "Milwaukee Bucks @ Dallas Mavericks",
+   "start": "2026-12-15T01:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Dallas Mavericks −5.5",
+   "ask": 58,
+   "cost": 59.7052,
+   "fair": 58,
+   "sharp": null,
+   "why": "Pickswise and Sports Gambling Podcast take Dallas −6.5 and Sports Mole −7.5, with Covers and numberFire (74.5%) on Dallas to win; Milwaukee is 1-11 on the road, on a 3-game skid and without Myles Turner. Top traders hold $1.5k on Dallas −6.5 against $291. Dimers dissents (Bucks +7.5), and Kyrie Irving is doubtful for Dallas.",
+   "sources": [
+    {
+     "name": "Pickswise / Ricky Dimon (Mavericks -6.5)",
+     "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-14-picks-predictions/"
+    },
+    {
+     "name": "Sports Gambling Podcast / Jeff Fox (Mavericks -6.5)",
+     "url": "https://www.sportsgamblingpodcast.com/2026/12/13/nba-picks-preview-predictions-for-monday-dec-14th/"
+    },
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Mavericks -7.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/philadelphia-76ers/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--tuesday-15-december-2026_611165.html"
+    },
+    {
+     "name": "FanDuel Research / numberFire (Mavericks ML)",
+     "url": "https://www.fanduel.com/research/mavericks-vs-bucks-prediction-nba-odds-spread-best-bets-for-12-14-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC14VANSJ-SJ:yes",
+   "league": "NHL",
+   "game": "Vancouver Canucks @ San Jose Sharks",
+   "start": "2026-12-15T03:00:00.000Z",
+   "mk": "ML",
+   "label": "San Jose Sharks",
+   "ask": 66,
+   "cost": 67.5708,
+   "fair": 65.6,
+   "sharp": null,
+   "why": "Bang The Book, Bleacher Nation and the iHeart computer model take San Jose, and Pickswise takes the Sharks −1.5, citing Vancouver allowing about 4.37 goals a game (worst in the league); Vancouver is 1-8-1 in its last 10 with five players on IR. Doc's Sports lists Vancouver with no reasoning.",
+   "sources": [
+    {
+     "name": "Pickswise / Jon Yaremko (Sharks -1.5)",
+     "url": "https://www.pickswise.com/nhl/games/san-jose-sharks-vancouver-canucks-nhl-2026-12-14-2200/picks/"
+    },
+    {
+     "name": "Bang The Book (Sharks ML)",
+     "url": "https://bangthebook.com/vancouver-canucks-vs-san-jose-sharks-prediction-2026-12-14/"
+    },
+    {
+     "name": "Bleacher Nation (Sharks ML)",
+     "url": "https://www.bleachernation.com/picks/2026/12/14/sharks-vs-canucks-nhl-best-bets-odds-prediction-and-pick-dec-14/"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLGAME-26DEC14PITJAC-JAC:yes",
+   "league": "NFL",
+   "game": "Pittsburgh Steelers @ Jacksonville Jaguars",
+   "start": "2026-12-15T01:15:00.000Z",
+   "mk": "ML",
+   "label": "Jacksonville Jaguars",
+   "ask": 71,
+   "cost": 72.4413,
+   "fair": 70.8,
+   "sharp": {
+    "for": 10575,
+    "against": 3385,
+    "who": [
+     "0x16bb9951a36fce71e2ef57890b786145e0ba8492"
+    ]
+   },
+   "why": "Top Polymarket traders hold $10.6k on Jacksonville to win against $3.4k. SportsBettingDime picks the Jaguars moneyline, and SI, Pickswise, Sports Gambling Podcast and TheLines all lay about 6 with Jacksonville; Mason Rudolph starts for Pittsburgh and heavy rain is forecast. Most writers still think the Steelers cover +6.5, and ClutchPoints predicts a 14-13 Pittsburgh upset.",
+   "sources": [
+    {
+     "name": "SportsBettingDime / Sascha Paruk (Jaguars ML)",
+     "url": "https://www.sportsbettingdime.com/news/nfl/nfl-week-14-picks-and-predictions-best-bets-upset-alerts-and-polymarket-odds/"
+    },
+    {
+     "name": "Pickswise / Chris Farley (Jaguars -6.5)",
+     "url": "https://www.pickswise.com/nfl/games/jacksonville-jaguars-pittsburgh-steelers-nfl-2026-12-14-2015/picks/"
+    },
+    {
+     "name": "Sports Illustrated / Peter Dewey (Jaguars -6.5)",
+     "url": "https://www.si.com/betting/steelers-vs-jaguars-opening-odds-for-monday-night-football-in-week-14-jacksonville-heavily-favored-at-home"
+    }
+   ]
+  }
+ ]
+}

@@ -32,7 +32,8 @@
      "name": "Doc's Sports / Josh Schonwald (Eagles -3)",
      "url": "https://www.docsports.com/free-picks/nfl/2026/indianapolis-colts-vs-philadelphia-eagles-prediction-12-13-2026-nfl-picks-best-bets-odds-week-14.html"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLSPREAD-26DEC13NYGSEA-SEA8:no",
@@ -66,7 +67,8 @@
      "name": "SportsBettingDime / Sascha Paruk (Giants ML)",
      "url": "https://www.sportsbettingdime.com/news/nfl/nfl-week-14-picks-and-predictions-best-bets-upset-alerts-and-polymarket-odds/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLSPREAD-26DEC13NOCAR-CAR6:no",
@@ -102,7 +104,8 @@
      "name": "ClutchPoints / Tim Crean (Saints +5.5)",
      "url": "https://clutchpoints.com/nfl/nfl-stories/nfl-picks-predictions-odds-week-14-2026"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLSPREAD-26DEC13BUFGB-BUF3:no",
@@ -136,7 +139,8 @@
      "name": "VSiN / Zachary Cohen (Packers ML)",
      "url": "https://vsin.com/nfl/expert-nfl-picks-week-14-best-bets-predictions-and-player-props-from-zachary-cohen/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLTOTAL-26DEC13CHIMIA-41:no",
@@ -168,7 +172,8 @@
      "name": "Dimers model (Under 40.5)",
      "url": "https://www.dimers.com/nfl/predictions/2026_14_mia_chi"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNBAGAME-26DEC13NOPSAC-NOP:yes",
@@ -203,7 +208,8 @@
      "name": "Predictem (injury report)",
      "url": "https://www.predictem.com/nba/pelicans-vs-kings-prediction-nba-odds-best-bet-dec-13/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBAGAME-26DEC13TOROKC-OKC:yes",
@@ -237,7 +243,8 @@
      "name": "Dimers model (Thunder ML)",
      "url": "https://www.dimers.com/nba/news/nba-best-bets-12-13-2026-ac"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBAGAME-26DEC13HOUCHI-HOU:yes",
@@ -277,7 +284,8 @@
      "name": "Covers / Geoff Clark (Rockets ML)",
      "url": "https://covers.com/nba/moneyline-predictions-picks-dec-13-2026"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNHLGAME-26DEC13BOSCAR-CAR:yes",
@@ -311,7 +319,8 @@
      "name": "Bleacher Nation / Data Skrive (Hurricanes ML)",
      "url": "https://www.bleachernation.com/picks/2026/12/13/hurricanes-vs-bruins-prediction-picks-live-odds-and-moneyline-sunday-december-13-2026/"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }
