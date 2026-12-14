@@ -1,0 +1,54 @@
+{
+ "at": "2026-12-14T13:10:00Z",
+ "date": "2026-12-14",
+ "note": "Futures are up only slightly this morning (S&P about +0.2-0.3%, Nasdaq flat). The Fed raised rates last week and the VIX fear gauge is around 23, so moves can reverse fast. It's a thin list today: only a few names over $10 have real news. Keep size small and wait for the opening range.",
+ "picks": [
+  {
+   "sym": "COHR",
+   "gap": 3.4,
+   "price": null,
+   "catalyst": "Gap up: Bank of America upgrade to Buy + higher margin target",
+   "why": "Bank of America upgraded Coherent (it makes lasers and optical parts for AI data centers) to Buy from Neutral, and the company raised its long-term gross margin target to above 45% from above 42%; a big-bank upgrade backed by better profit targets can bring steady buyers, so watch for it to hold above its opening-range high.",
+   "quality": "strong",
+   "sources": [
+    { "name": "Investing.com (premarket movers, Dec 14)", "url": "https://www.investing.com/news/stock-market-news/premarket-movers-coherent-marvell-rise-on-bofa-upgrades-anthropic-vanda-slide-5085097" }
+   ]
+  },
+  {
+   "sym": "RYTM",
+   "gap": 3.5,
+   "price": null,
+   "catalyst": "Gap up: reported takeover talks with AstraZeneca (deal not signed yet)",
+   "why": "The Wall Street Journal and Financial Times report AstraZeneca is close to buying Rhythm Pharmaceuticals (it makes an obesity drug) for about $130 a share in cash plus extra payments if milestones are hit, worth more than $10.5 billion; the deal isn't signed and talks could still fall apart, so the stock can jump if it's announced or drop if it isn't. That makes it a news-driven trade, so use small size and a tight stop.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Benzinga (stock market today, Dec 14)", "url": "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus" },
+    { "name": "Investing.com (premarket movers, Dec 14)", "url": "https://www.investing.com/news/stock-market-news/premarket-movers-coherent-marvell-rise-on-bofa-upgrades-anthropic-vanda-slide-5085097" },
+    { "name": "Yahoo Finance / Reuters (futures, Dec 14)", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html" }
+   ]
+  },
+  {
+   "sym": "ORCL",
+   "gap": 3.0,
+   "price": null,
+   "catalyst": "Gap up ahead of earnings after today's close",
+   "why": "Oracle is up about 3% before it reports quarterly results after the bell tonight (analysts expect $1.89 a share on $21.32 billion in sales); buyers sometimes push a stock up before earnings, but there's no new news behind this move, so it's only a day trade. Close it before 4 PM, because the stock can swing hard either way once results come out.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Benzinga (stock market today, Dec 14)", "url": "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus" }
+   ]
+  }
+ ],
+ "avoid": [
+  { "sym": "ANT", "why": "Post-IPO lockup ends Tuesday: about 303 million shares (~$35-37B) become free to sell, which is like a big supply overhang; down ~3% premarket" },
+  { "sym": "XPRO", "why": "Buying Baker Hughes' pressure-systems unit for ~$3.5B partly by issuing ~98.9M new shares (dilution); sources disagree on whether it is up or down premarket" },
+  { "sym": "HVT", "why": "Up ~16% premarket with no news found; small, thinly traded stock" },
+  { "sym": "JOUT", "why": "Down ~15% on Q4 sales falling ~24% and a loss (reported Dec 11); small and thinly traded, and the news is already a few days old" },
+  { "sym": "VNDA", "why": "Under $10; FDA rejected its drug (complete response letter) and it turned down a $7/share buyout offer" },
+  { "sym": "FFAI", "why": "Penny stock (~$0.14); exiting its car business" },
+  { "sym": "GNLN", "why": "Penny stock; tiny company exploring 'strategic alternatives'" },
+  { "sym": "KALA", "why": "Under $10, down ~40% with no stated reason" },
+  { "sym": "HPAI", "why": "Under $10; reverse stock split" },
+  { "sym": "NIVF", "why": "Penny stock; recent share-and-warrant offering at $0.19" }
+ ]
+}
