@@ -2546,7 +2546,8 @@
    "team": "Hull City",
    "source": "Squawka / Anthony Eadson",
    "url": "https://www.squawka.com/en/news/previews/hull-vs-tottenham-predictions-betting-tips-14-12-26/",
-   "note": "Hull sit above Spurs, unbeaten in four with strong home form (10/3); predicts 2-1."
+   "note": "Hull sit above Spurs, unbeaten in four with strong home form (10/3); predicts 2-1.",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -2558,7 +2559,8 @@
    "side": "over",
    "source": "Squawka / Anthony Eadson",
    "url": "https://www.squawka.com/en/news/previews/hull-vs-tottenham-predictions-betting-tips-14-12-26/",
-   "note": "Hull scored in 4 of last 5, neither defence secure (4/5)."
+   "note": "Hull scored in 4 of last 5, neither defence secure (4/5).",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -2569,7 +2571,8 @@
    "team": "Hull City",
    "source": "BettingOdds.com",
    "url": "https://www.bettingodds.com/news/hull-tottenham-hotspur-best-bets-betting-tips",
-   "note": "Hull won 3 of last 5 incl. 2-0 at Bournemouth, unbeaten in four (18/5)."
+   "note": "Hull won 3 of last 5 incl. 2-0 at Bournemouth, unbeaten in four (18/5).",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2580,7 +2583,8 @@
    "team": "Memphis Grizzlies",
    "source": "Pickswise (model)",
    "url": "https://www.pickswise.com/nba/games/memphis-grizzlies-golden-state-warriors-nba-2026-12-14-2000/",
-   "note": "Model gives Memphis 57.5%, a 10.1% edge at +111."
+   "note": "Model gives Memphis 57.5%, a 10.1% edge at +111.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2592,7 +2596,8 @@
    "line": 6.5,
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/steelers-vs-jaguars-prediction-picks-odds-early-leans-week-14-2026",
-   "note": "Rallying Pittsburgh defense can keep it within a touchdown."
+   "note": "Rallying Pittsburgh defense can keep it within a touchdown.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2604,7 +2609,8 @@
    "side": "under",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/steelers-vs-jaguars-prediction-picks-odds-early-leans-week-14-2026",
-   "note": "Two slow-paced offenses, defenses should dominate, possible rain."
+   "note": "Two slow-paced offenses, defenses should dominate, possible rain.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2616,7 +2622,8 @@
    "side": "under",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/steelers-vs-jaguars-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m9bvv8c34v",
-   "note": "Injury-hit Jaguars offense vs two top-10 defenses; no faith in Pittsburgh offense."
+   "note": "Injury-hit Jaguars offense vs two top-10 defenses; no faith in Pittsburgh offense.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2628,7 +2635,8 @@
    "side": "under",
    "source": "Squawka / Tom Dutton",
    "url": "https://www.squawka.com/us/nfl/nfl-news/steelers-vs-jaguars-prediction-picks-week-14/",
-   "note": "Pittsburgh league-worst 38.2% red-zone rate and allows just 18.0 ppg; projects Jaguars 23-17."
+   "note": "Pittsburgh league-worst 38.2% red-zone rate and allows just 18.0 ppg; projects Jaguars 23-17.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2640,7 +2648,8 @@
    "line": 6.5,
    "source": "BetMGM / Nick Hennion",
    "url": "https://sports.betmgm.com/en/blog/nfl/jaguars-vs-steelers-prediction-odds-picks-week-14-2026-bm16/",
-   "note": "Jacksonville O-line struggling and skill players thin; Pittsburgh keeps it close."
+   "note": "Jacksonville O-line struggling and skill players thin; Pittsburgh keeps it close.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2652,7 +2661,8 @@
    "line": 6.5,
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/nfl/steelers-at-jaguars-mnf-picks-nfl-week-14-monday-preview/",
-   "note": "Steelers defense keeps games close; Jaguars missing key offensive linemen."
+   "note": "Steelers defense keeps games close; Jaguars missing key offensive linemen.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2664,7 +2674,8 @@
    "line": -6.5,
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/steelers-vs-jaguars-opening-odds-for-monday-night-football-in-week-14-jacksonville-heavily-favored-at-home",
-   "note": "Early lean: Rudolph unreliable; Jaguars 6-3 ATS as favorites with +15.4 avg margin."
+   "note": "Early lean: Rudolph unreliable; Jaguars 6-3 ATS as favorites with +15.4 avg margin.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2676,7 +2687,8 @@
    "line": -6.5,
    "source": "SportsBettingDime / Zach Reger",
    "url": "https://www.sportsbettingdime.com/news/nfl/nfl-picks-against-the-spread-for-week-14-2026/",
-   "note": "ATS table pick; no written rationale."
+   "note": "ATS table pick; no written rationale.",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2688,7 +2700,8 @@
    "line": 6.5,
    "source": "ClutchPoints / Tim Crean",
    "url": "https://clutchpoints.com/nfl/nfl-stories/nfl-picks-predictions-odds-week-14-2026",
-   "note": "Predicts Steelers 14-13 upset; Jaguars shaky vs good teams, Pittsburgh defense strong."
+   "note": "Predicts Steelers 14-13 upset; Jaguars shaky vs good teams, Pittsburgh defense strong.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2700,7 +2713,8 @@
    "line": null,
    "source": "SportsBettingDime / Sascha Paruk",
    "url": "https://www.sportsbettingdime.com/news/nfl/nfl-week-14-picks-and-predictions-best-bets-upset-alerts-and-polymarket-odds/",
-   "note": "Moneyline table pick (Polymarket 73c); no written reason."
+   "note": "Moneyline table pick (Polymarket 73c); no written reason.",
+   "result": "win"
   }
  ]
 }
