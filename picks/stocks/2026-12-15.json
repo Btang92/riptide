@@ -1,0 +1,163 @@
+{
+ "at": "2026-12-15T12:58:36Z",
+ "date": "2026-12-15",
+ "note": "Futures are up about 0.5% (S&P and Nasdaq) after Monday's drop, helped by Oracle's results. This list was made before the 8:30 AM ET wholesale inflation report (PPI), which can flip the whole market, so recheck the gaps before the open. Fed speakers are due at 10:00 AM and 1:15 PM ET. The VIX fear gauge is still around 23-24, so keep size small and wait for the opening range. Gaps and prices are from between about 5:30 and 7:40 AM ET.",
+ "picks": [
+  {
+   "sym": "NET",
+   "gap": 6.2,
+   "price": 330.97,
+   "catalyst": "Gap up: $8.6 billion, seven-year AI contract",
+   "why": "Cloudflare signed a seven-year deal worth more than $8.6 billion with a large US AI company, which is huge next to its roughly $3 billion in yearly sales and can keep buyers coming in today; the money mostly starts in 2027 and Cloudflare must spend about $2.3 billion to deliver it, so watch that it holds above its opening range.",
+   "quality": "strong",
+   "sources": [
+    {
+     "name": "Cloudflare press release (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+    },
+    {
+     "name": "Benzinga (stock market today, Dec 15)",
+     "url": "https://www.benzinga.com/markets/equities/26/12/64150930/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-mulls-sending-american-crude-to-china-for-refinement-orcl-net-hei-in-focus"
+    },
+    {
+     "name": "StockMarketWatch (premarket prices, 7:39 AM ET)",
+     "url": "https://stockmarketwatch.com/movers/premarket"
+    }
+   ]
+  },
+  {
+   "sym": "ORCL",
+   "gap": 4.0,
+   "price": 102.59,
+   "catalyst": "Gap up: earnings beat, cloud sales up 80%",
+   "why": "Oracle earned $2.04 a share versus $1.89 expected on $22.09 billion in sales versus $21.32 billion expected, and it is by far the most heavily traded name on this list; it also burned $24.4 billion in cash building data centers and several analysts cut their price targets, so if the gap starts to fade, don't fight it.",
+   "quality": "strong",
+   "sources": [
+    {
+     "name": "Yahoo Finance / GuruFocus (Oracle earnings)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-jumps-earnings-beat-112232211.html"
+    },
+    {
+     "name": "Benzinga (stock market today, Dec 15)",
+     "url": "https://www.benzinga.com/markets/equities/26/12/64150930/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-mulls-sending-american-crude-to-china-for-refinement-orcl-net-hei-in-focus"
+    },
+    {
+     "name": "StockMarketWatch (premarket prices, 7:39 AM ET)",
+     "url": "https://stockmarketwatch.com/movers/premarket"
+    }
+   ]
+  },
+  {
+   "sym": "KOD",
+   "gap": 15.0,
+   "price": 136.5,
+   "catalyst": "Gap up: eye drug met its main goals in a Phase 3 trial",
+   "why": "Kodiak Sciences said its eye drug Keyzelody met the main goals of a late-stage trial with no safety problem reported, which is real news that can drive a big day; biotech stocks swing hard and often sell new shares after good news, so use small size and stay out if a stock offering is announced.",
+   "quality": "strong",
+   "sources": [
+    {
+     "name": "Kodiak press release (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/healthcare/articles/keyzelody-ksi-101-meets-primary-114200049.html"
+    },
+    {
+     "name": "Investing.com (Kodiak jumps 14%)",
+     "url": "https://ca.investing.com/news/stock-market-news/kodiak-sciences-jumps-14-after-keyzelody-meets-phase-3-trial-goals-5014122"
+    },
+    {
+     "name": "StockMarketWatch (premarket prices, 7:39 AM ET)",
+     "url": "https://stockmarketwatch.com/movers/premarket"
+    }
+   ]
+  },
+  {
+   "sym": "RLAY",
+   "gap": 7.8,
+   "price": 21.1,
+   "catalyst": "Gap up: positive mid-stage drug data + possible faster FDA path",
+   "why": "Relay Therapeutics reported that 75% of patients in one trial group responded to its drug for rare blood-vessel growths, and says the FDA confirmed it may qualify for a faster approval route; the data is early and the stock is close to its 52-week high of $21.27, so a clean break above that level is the thing to watch.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Benzinga (Relay Therapeutics)",
+     "url": "https://www.benzinga.com/news/fda/26/12/64154006/relay-therapeutics-outlines-accelerated-fda-approval-path-for-zovegalisib-in-rare-vascular-conditions"
+    },
+    {
+     "name": "Relay 8-K (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-20261214.htm"
+    }
+   ]
+  },
+  {
+   "sym": "KMTS",
+   "gap": -14.4,
+   "price": 24.48,
+   "catalyst": "Gap down after earnings, even though it raised its sales forecast",
+   "why": "Kestra Medical (it makes wearable heart defibrillators) fell after earnings even though sales grew 50% and it raised its full-year sales forecast to $143 million, so the drop could bounce; it still loses money ($36 million last quarter) and is a smaller stock, so only consider it if buyers clearly step in after the open.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Kestra press release (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/healthcare/articles/kestra-medical-technologies-reports-second-210100567.html"
+    },
+    {
+     "name": "Benzinga (20 stocks moving premarket, Dec 15)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64151246/why-dave-here-are-20-stocks-moving-premarket-2"
+    }
+   ]
+  }
+ ],
+ "avoid": [
+  {
+   "sym": "ANT",
+   "why": "First post-IPO lockup ends today: about 303 million shares become free to sell, which could weigh on the price; nearly flat premarket"
+  },
+  {
+   "sym": "KB",
+   "why": "Down ~7% with other Korean banks on recession worries in Korea; thin US premarket trading and the main move already happened overseas"
+  },
+  {
+   "sym": "SHG",
+   "why": "Same Korean bank sell-off, down ~6%; thin US premarket trading"
+  },
+  {
+   "sym": "WF",
+   "why": "Same Korean bank sell-off, down ~7%"
+  },
+  {
+   "sym": "SYM",
+   "why": "Up ~5% but no news found to explain it"
+  },
+  {
+   "sym": "ABVX",
+   "why": "Up ~5% but no fresh news found to explain it"
+  },
+  {
+   "sym": "TEX",
+   "why": "Up ~6% but no news found to explain it"
+  },
+  {
+   "sym": "AGXI",
+   "why": "Up ~15% with no news, just a bounce after falling 33% Monday"
+  },
+  {
+   "sym": "BNAI",
+   "why": "Down ~5%; very small company (~$106M) and no reason checked or confirmed"
+  },
+  {
+   "sym": "DGNX",
+   "why": "Under $10; 1-for-10 reverse stock split took effect Dec 14"
+  },
+  {
+   "sym": "SPWH",
+   "why": "Under $10; being bought for a fixed $3.05 a share in cash, so little movement left"
+  },
+  {
+   "sym": "PLAY",
+   "why": "Under $10; up ~15% on mixed results with a $1.46 per share loss"
+  },
+  {
+   "sym": "NIVF",
+   "why": "Penny stock; selling new shares and warrants (dilution)"
+  }
+ ]
+}
