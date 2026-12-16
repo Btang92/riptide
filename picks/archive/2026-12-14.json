@@ -2736,7 +2736,8 @@
    "line": -4.5,
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/cleveland-cavaliers/preview/san-antonio-spurs-vs-cleveland-cavaliers-player-props-injury-report-and-prediction--nba_611177.html",
-   "note": "Pick stated as 'Spurs to win by 5+'; Spurs net rating +10.6 vs Cleveland -2.8"
+   "note": "Pick stated as 'Spurs to win by 5+'; Spurs net rating +10.6 vs Cleveland -2.8",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2748,7 +2749,8 @@
    "side": "over",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/cleveland-cavaliers/preview/san-antonio-spurs-vs-cleveland-cavaliers-player-props-injury-report-and-prediction--nba_611177.html",
-   "note": "12 of Cleveland's 14 home games went over 220"
+   "note": "12 of Cleveland's 14 home games went over 220",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2762,7 +2764,8 @@
    "side": "over",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/cleveland-cavaliers/preview/san-antonio-spurs-vs-cleveland-cavaliers-player-props-injury-report-and-prediction--nba_611177.html",
-   "note": "Scored 46 last game; cleared 30 on season and over last five"
+   "note": "Scored 46 last game; cleared 30 on season and over last five",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2776,7 +2779,8 @@
    "side": "over",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/cleveland-cavaliers/preview/san-antonio-spurs-vs-cleveland-cavaliers-player-props-injury-report-and-prediction--nba_611177.html",
-   "note": "Averages 25.6 ppg in 33.8 minutes"
+   "note": "Averages 25.6 ppg in 33.8 minutes",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2787,7 +2791,8 @@
    "team": "Portland Trail Blazers",
    "source": "OG.com / George Karmpoulonis",
    "url": "https://og.com/learn/nuggets-at-trail-blazers-prediction-dec-15-2026",
-   "note": "Portland outscoring opponents by 3.8/game and won last meeting"
+   "note": "Portland outscoring opponents by 3.8/game and won last meeting",
+   "result": "loss"
   }
  ]
 }

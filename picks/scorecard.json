@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:56:17Z",
+ "updated": "2026-12-16T15:58:35Z",
  "graded_files": [
   "2026-10-31",
   "2026-11-01",
@@ -44,7 +44,8 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-14"
  ],
  "sources": {
   "Action Network (via Yahoo) / Alex Kolodziej": {
@@ -148,8 +149,8 @@
    "p": 0
   },
   "Covers / Chris Hatfield": {
-   "w": 9,
-   "l": 11,
+   "w": 10,
+   "l": 12,
    "p": 0
   },
   "Covers / Colby Marchio": {
@@ -168,8 +169,8 @@
    "p": 0
   },
   "Covers / JD Yonke": {
-   "w": 11,
-   "l": 13,
+   "w": 12,
+   "l": 14,
    "p": 0
   },
   "Covers / James Eastham": {
@@ -218,8 +219,8 @@
    "p": 0
   },
   "Covers / Rob Paul": {
-   "w": 55,
-   "l": 68,
+   "w": 56,
+   "l": 69,
    "p": 0
   },
   "Covers / Robert Criscola": {
@@ -243,8 +244,8 @@
    "p": 0
   },
   "Dimers (model)": {
-   "w": 112,
-   "l": 119,
+   "w": 116,
+   "l": 124,
    "p": 1
   },
   "Dimers / Best Bets": {
@@ -268,7 +269,7 @@
    "p": 0
   },
   "Dimers / Dimers Data": {
-   "w": 68,
+   "w": 70,
    "l": 61,
    "p": 0
   },
@@ -279,7 +280,7 @@
   },
   "Dimers / Jason Bevilacqua": {
    "w": 27,
-   "l": 37,
+   "l": 42,
    "p": 0
   },
   "Dimers / Mac Douglass": {
@@ -293,7 +294,7 @@
    "p": 0
   },
   "Dimers / Ryan Leaver": {
-   "w": 47,
+   "w": 48,
    "l": 44,
    "p": 0
   },
@@ -403,7 +404,7 @@
    "p": 0
   },
   "Pickswise / Napier Montgomery": {
-   "w": 11,
+   "w": 12,
    "l": 13,
    "p": 0
   },
@@ -478,8 +479,8 @@
    "p": 0
   },
   "TheLines / Jason Green": {
-   "w": 35,
-   "l": 27,
+   "w": 37,
+   "l": 29,
    "p": 0
   },
   "TheLines / Justin Bales": {
@@ -493,8 +494,8 @@
    "p": 0
   },
   "TheSpread / Alex Becker": {
-   "w": 24,
-   "l": 19,
+   "w": 26,
+   "l": 20,
    "p": 0
   },
   "TheSpread / Anthony Rome": {
@@ -509,7 +510,7 @@
   },
   "VSiN / Adam Burke": {
    "w": 28,
-   "l": 29,
+   "l": 32,
    "p": 0
   },
   "VSiN / Zachary Cohen": {
@@ -568,9 +569,9 @@
    "p": 0
   },
   "WagerTalk / GoldSheet": {
-   "w": 5,
-   "l": 13,
-   "p": 0
+   "w": 7,
+   "l": 16,
+   "p": 1
   },
   "SI / Iain MacMillan": {
    "w": 11,
@@ -613,8 +614,8 @@
    "p": 1
   },
   "Covers / Chris Vasile": {
-   "w": 47,
-   "l": 60,
+   "w": 48,
+   "l": 61,
    "p": 0
   },
   "Yahoo Sports / Matt Jacob": {
@@ -628,7 +629,7 @@
    "p": 2
   },
   "Sports Illustrated / Ryan Gilbert": {
-   "w": 40,
+   "w": 41,
    "l": 45,
    "p": 0
   },
@@ -953,8 +954,8 @@
    "p": 0
   },
   "TheRX / Jordan Harlow": {
-   "w": 11,
-   "l": 11,
+   "w": 13,
+   "l": 13,
    "p": 0
   },
   "Covers / Chris Faria": {
@@ -1003,8 +1004,8 @@
    "p": 0
   },
   "Lineups.com / Thom Cunningham": {
-   "w": 12,
-   "l": 11,
+   "w": 14,
+   "l": 12,
    "p": 1
   },
   "Bleacher Nation / Data Skrive (model)": {
@@ -1083,8 +1084,8 @@
    "p": 0
   },
   "Sports Mole / Vladimir Kovacevic": {
-   "w": 44,
-   "l": 44,
+   "w": 46,
+   "l": 46,
    "p": 1
   },
   "BetMGM / BetMGM model": {
@@ -1174,7 +1175,7 @@
   },
   "DraftKings Network / Hunter Skoczylas": {
    "w": 12,
-   "l": 7,
+   "l": 10,
    "p": 0
   },
   "Last Word On Sports / Levi Pike": {
@@ -1188,8 +1189,8 @@
    "p": 0
   },
   "Bang The Book": {
-   "w": 55,
-   "l": 47,
+   "w": 58,
+   "l": 52,
    "p": 0
   },
   "SI Betting / Ryan Gilbert": {
@@ -1384,12 +1385,12 @@
   },
   "Bettors Insider / Carmelo Roldan": {
    "w": 4,
-   "l": 5,
+   "l": 6,
    "p": 0
   },
   "Bettors Insider / Wade Reeser": {
    "w": 2,
-   "l": 2,
+   "l": 3,
    "p": 0
   },
   "Bettors Insider / Bill Christy": {
@@ -1709,7 +1710,7 @@
   },
   "Last Word On Hockey / Joe Rendace": {
    "w": 1,
-   "l": 0,
+   "l": 3,
    "p": 0
   },
   "TheRx / Jordan Harlow": {
@@ -1743,8 +1744,8 @@
    "p": 0
   },
   "BettingPros / Phil Wood": {
-   "w": 9,
-   "l": 7,
+   "w": 11,
+   "l": 8,
    "p": 0
   },
   "Bettors Insider / Mitchell Lebrun": {
@@ -1794,7 +1795,7 @@
   },
   "Doc's Sports / Tony Sink": {
    "w": 9,
-   "l": 11,
+   "l": 12,
    "p": 0
   },
   "Pro Football Network / Cam Miller & Oliver Hodgkinson": {
@@ -2229,7 +2230,7 @@
   },
   "Bleacher Nation / Data Skrive": {
    "w": 18,
-   "l": 12,
+   "l": 13,
    "p": 0
   },
   "Dimers (model best bet)": {
@@ -2819,7 +2820,7 @@
   },
   "OG.com / George Karmpoulonis": {
    "w": 1,
-   "l": 0,
+   "l": 1,
    "p": 0
   },
   "Statz.ai (model)": {
@@ -3444,7 +3445,7 @@
   },
   "VegasOdds / Tom McNeil": {
    "w": 2,
-   "l": 0,
+   "l": 1,
    "p": 0
   },
   "The Analyst (Opta) / Craig Haley": {
@@ -3498,8 +3499,8 @@
    "p": 0
   },
   "Sports Gambling Podcast / Colby Dant": {
-   "w": 2,
-   "l": 2,
+   "w": 10,
+   "l": 7,
    "p": 0
   },
   "Sports Gambling Podcast / Sean Green": {
@@ -3678,7 +3679,7 @@
    "p": 0
   },
   "Predictem / Dave": {
-   "w": 1,
+   "w": 2,
    "l": 4,
    "p": 0
   },
@@ -3699,7 +3700,7 @@
   },
   "Predictem / Dan Jamison": {
    "w": 1,
-   "l": 0,
+   "l": 1,
    "p": 0
   },
   "iHeart 95.7 WDAE (computer model)": {
@@ -3709,7 +3710,7 @@
   },
   "Bleacher Nation": {
    "w": 5,
-   "l": 4,
+   "l": 5,
    "p": 0
   },
   "The Football Faithful / James Michigan": {
@@ -3758,7 +3759,7 @@
    "p": 0
   },
   "Predictem / Rich Crew": {
-   "w": 0,
+   "w": 2,
    "l": 1,
    "p": 0
   },
@@ -3766,32 +3767,62 @@
    "w": 3,
    "l": 0,
    "p": 0
+  },
+  "BettingPros / Colton Pool": {
+   "w": 5,
+   "l": 2,
+   "p": 0
+  },
+  "Pick Dawgz / David Racey": {
+   "w": 0,
+   "l": 1,
+   "p": 0
+  },
+  "Action Network (via Yahoo) / Nick Martin": {
+   "w": 0,
+   "l": 1,
+   "p": 0
+  },
+  "TheRX / Ethan Caldwell": {
+   "w": 1,
+   "l": 2,
+   "p": 0
+  },
+  "Sports Gambling Podcast / Noah Bieniek": {
+   "w": 1,
+   "l": 1,
+   "p": 0
+  },
+  "Sports Gambling Podcast / Ryan McIntyre": {
+   "w": 1,
+   "l": 0,
+   "p": 0
   }
  },
  "Bet of the Day": {
   "1": {
-   "w": 20,
+   "w": 21,
    "l": 18
   },
   "2": {
    "w": 8,
-   "l": 30
+   "l": 31
   },
   "3": {
    "w": 2,
-   "l": 36
+   "l": 37
   },
   "4": {
    "w": 1,
-   "l": 36
+   "l": 37
   },
   "5": {
    "w": 0,
-   "l": 37
+   "l": 38
   },
   "6": {
    "w": 0,
-   "l": 34
+   "l": 35
   },
   "7": {
    "w": 0,
@@ -3815,7 +3846,7 @@
   }
  },
  "partial_files": {
-  "2026-12-14": "All Mon Dec 14 games graded (95-108 in file; 14 carry-overs from Dec 13 graded in file but counted once, under 2026-12-13, so scorecard adds 86-103 from this file); Tue Dec 15 games pending (Spurs @ Cavaliers, Nuggets @ Trail Blazers; these 5 picks carry into 2026-12-15, count once)"
+  "2026-12-15": "All Tue Dec 15 games graded; 5 carry-overs from Dec 14 graded in file but counted once, under 2026-12-14. South Alabama @ Fresno State (Dec 16) pending: these 8 picks carry into 2026-12-16, count once"
  },
  "botd_graded": [
   "2026-11-11",
@@ -3851,7 +3882,8 @@
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "ungradable": {
   "2026-11-12": "Van Jefferson anytime TD (no box-score line; likely inactive)",
@@ -3900,7 +3932,8 @@
   "2026-12-11": "all lengths settled (lost): leg 1 Navy -1.5 lost (Army won 27-24), so length 1 tallied loss this run; leg 2 Spurs -2.5 and leg 3 Hurricanes -1.5 lost (lengths 2-5 tallied Dec 12); leg 4 Charlotte @ New England Over 2.5 lost (0-2), leg 5 Pavlovich lost (KO'd by Pereira R2)",
   "2026-12-12": "all lengths settled (lost), lengths 1-10 tallied Dec 13; legs 6-8 graded Dec 14: Chiefs -2.5 lost (20-30 at Cincinnati), Saints +6.5 lost (35-52), Raiders -3.5 lost (18-41); no tally change",
   "2026-12-13": "all lengths settled (lost), lengths 1-9 tallied loss: leg 1 Eagles -2.5 lost (Colts won 27-0); legs 2-5 lost (Giants +7.5 10-38, Saints +5.5 35-52, Packers +2.5 lost 37-40, Bears-Dolphins Under 40.5 52 total); legs 6 Pelicans (122-110), 7 Thunder (116-110) and 9 Hurricanes (4-1) won, leg 8 Rockets lost (107-115)",
-  "2026-12-14": "all lengths settled (lost), lengths 1-8 tallied loss: leg 1 Rockets -4.5 (107-113), leg 2 Raptors ML (99-110) and leg 4 Hawks +2.5 (106-124) lost; legs 3 Under 2.5 (2-0), 5 Belmont (81-74), 6 Mavericks -5.5 (119-104), 7 Sharks (5-2) and 8 Jaguars (27-9) won"
+  "2026-12-14": "all lengths settled (lost), lengths 1-8 tallied loss: leg 1 Rockets -4.5 (107-113), leg 2 Raptors ML (99-110) and leg 4 Hawks +2.5 (106-124) lost; legs 3 Under 2.5 (2-0), 5 Belmont (81-74), 6 Mavericks -5.5 (119-104), 7 Sharks (5-2) and 8 Jaguars (27-9) won",
+  "2026-12-15": "all lengths settled: leg 1 Spurs -3.5 won (117-113), so length 1 won; leg 2 Flames @ Sabres Under 6.5 lost (3-4, 7 goals), so lengths 2-6 lost; legs 3 Under 238.5 (231), 4 St. Thomas (81-63), 5 Hurricanes (8-2) and 6 North Texas -1.5 (44-35) won"
  },
  "corrections": {
   "2026-11-19": "leg 2 Carolina ML re-graded win->loss (Montreal won 2-1 in OT per ESPN); length-2 tally moved from win to loss",
