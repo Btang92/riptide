@@ -1,163 +1,137 @@
 {
- "at": "2026-12-15T12:58:36Z",
- "date": "2026-12-15",
- "note": "Futures are up about 0.5% (S&P and Nasdaq) after Monday's drop, helped by Oracle's results. This list was made before the 8:30 AM ET wholesale inflation report (PPI), which can flip the whole market, so recheck the gaps before the open. Fed speakers are due at 10:00 AM and 1:15 PM ET. The VIX fear gauge is still around 23-24, so keep size small and wait for the opening range. Gaps and prices are from between about 5:30 and 7:40 AM ET.",
+ "at": "2026-12-16T13:00:29Z",
+ "date": "2026-12-16",
+ "note": "Futures are up (Nasdaq about 1%, S&P about 0.7%), led by a bounce in chip stocks after Tuesday's 1.3% drop in the S&P. This list was made before the 8:30 AM ET retail sales report, which can flip the market, so recheck the gaps before the open. A Fed speaker is due at 9:00 AM and business surveys (PMIs) at 9:45 AM, right in the opening range. The VIX fear gauge is around 24, so keep size small. Gaps and prices are from different times: WOR about 5:00 AM, STM 6:41 AM, JBL and HEI 7:45 AM ET. Only 4 picks today because no fifth name had both clear news and a confirmed price.",
  "picks": [
   {
-   "sym": "NET",
-   "gap": 6.2,
-   "price": 330.97,
-   "catalyst": "Gap up: $8.6 billion, seven-year AI contract",
-   "why": "Cloudflare signed a seven-year deal worth more than $8.6 billion with a large US AI company, which is huge next to its roughly $3 billion in yearly sales and can keep buyers coming in today; the money mostly starts in 2027 and Cloudflare must spend about $2.3 billion to deliver it, so watch that it holds above its opening range.",
+   "sym": "JBL",
+   "gap": 12.8,
+   "price": 268.03,
+   "catalyst": "Gap up: big earnings beat + much higher full-year forecast",
+   "why": "Jabil (it builds AI data center hardware) earned $4.96 a share versus $4.05 expected and raised its full-year sales forecast to $50.4 billion from $44.5 billion, which is the kind of news that can keep buyers coming all day; the gap grew quickly after the 7:30 AM release and its call is at 8:30 AM, so don't chase the open, wait for the opening range.",
    "quality": "strong",
    "sources": [
     {
-     "name": "Cloudflare press release (SEC filing)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+     "name": "Jabil press release (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm"
     },
     {
-     "name": "Benzinga (stock market today, Dec 15)",
-     "url": "https://www.benzinga.com/markets/equities/26/12/64150930/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-mulls-sending-american-crude-to-china-for-refinement-orcl-net-hei-in-focus"
+     "name": "Investing.com (Jabil surges)",
+     "url": "https://uk.investing.com/news/earnings/jabil-stock-surges-on-strong-q1-beat-raised-outlook-5039489"
     },
     {
-     "name": "StockMarketWatch (premarket prices, 7:39 AM ET)",
+     "name": "Unusual Whales (premarket brief, 7:45 AM ET)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-jabil-heico-nordson-2026-12-16"
+    }
+   ]
+  },
+  {
+   "sym": "STM",
+   "gap": 6.8,
+   "price": 42.69,
+   "catalyst": "Gap up: second multibillion-dollar Amazon AI deal",
+   "why": "STMicroelectronics signed a multiyear, multibillion-dollar deal to supply Amazon's cloud unit with lasers for AI data centers, and chip stocks are rising in general; Amazon also got the right to buy up to 13.6 million shares at about $40.80, and Europe already traded on this news overnight, so watch that it holds its gap.",
+   "quality": "strong",
+   "sources": [
+    {
+     "name": "Benzinga (STMicroelectronics)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64194306/stmicroelectronics-lands-another-multibillion-dollar-amazon-ai-deal"
+    },
+    {
+     "name": "Investing.com (STMicroelectronics)",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-stmicroelectronics-stock-surging-today-93CH-5089203"
+    },
+    {
+     "name": "StockMarketWatch (premarket prices, 6:41 AM ET)",
      "url": "https://stockmarketwatch.com/movers/premarket"
     }
    ]
   },
   {
-   "sym": "ORCL",
-   "gap": 4.0,
-   "price": 102.59,
-   "catalyst": "Gap up: earnings beat, cloud sales up 80%",
-   "why": "Oracle earned $2.04 a share versus $1.89 expected on $22.09 billion in sales versus $21.32 billion expected, and it is by far the most heavily traded name on this list; it also burned $24.4 billion in cash building data centers and several analysts cut their price targets, so if the gap starts to fade, don't fight it.",
-   "quality": "strong",
-   "sources": [
-    {
-     "name": "Yahoo Finance / GuruFocus (Oracle earnings)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-jumps-earnings-beat-112232211.html"
-    },
-    {
-     "name": "Benzinga (stock market today, Dec 15)",
-     "url": "https://www.benzinga.com/markets/equities/26/12/64150930/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-mulls-sending-american-crude-to-china-for-refinement-orcl-net-hei-in-focus"
-    },
-    {
-     "name": "StockMarketWatch (premarket prices, 7:39 AM ET)",
-     "url": "https://stockmarketwatch.com/movers/premarket"
-    }
-   ]
-  },
-  {
-   "sym": "KOD",
-   "gap": 15.0,
-   "price": 136.5,
-   "catalyst": "Gap up: eye drug met its main goals in a Phase 3 trial",
-   "why": "Kodiak Sciences said its eye drug Keyzelody met the main goals of a late-stage trial with no safety problem reported, which is real news that can drive a big day; biotech stocks swing hard and often sell new shares after good news, so use small size and stay out if a stock offering is announced.",
-   "quality": "strong",
-   "sources": [
-    {
-     "name": "Kodiak press release (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/healthcare/articles/keyzelody-ksi-101-meets-primary-114200049.html"
-    },
-    {
-     "name": "Investing.com (Kodiak jumps 14%)",
-     "url": "https://ca.investing.com/news/stock-market-news/kodiak-sciences-jumps-14-after-keyzelody-meets-phase-3-trial-goals-5014122"
-    },
-    {
-     "name": "StockMarketWatch (premarket prices, 7:39 AM ET)",
-     "url": "https://stockmarketwatch.com/movers/premarket"
-    }
-   ]
-  },
-  {
-   "sym": "RLAY",
-   "gap": 7.8,
-   "price": 21.1,
-   "catalyst": "Gap up: positive mid-stage drug data + possible faster FDA path",
-   "why": "Relay Therapeutics reported that 75% of patients in one trial group responded to its drug for rare blood-vessel growths, and says the FDA confirmed it may qualify for a faster approval route; the data is early and the stock is close to its 52-week high of $21.27, so a clean break above that level is the thing to watch.",
+   "sym": "HEI",
+   "gap": -4.9,
+   "price": 340.09,
+   "catalyst": "Gap down despite an earnings beat",
+   "why": "Heico (airplane parts) fell even though it earned $1.77 a share versus about $1.65 expected and sales grew 21%, because growth in its main parts business slowed and it gave no number for next year; the business is healthy, so it could bounce, but only consider it if buyers clearly step in, and note its call is at 9:00 AM.",
    "quality": "ok",
    "sources": [
     {
-     "name": "Benzinga (Relay Therapeutics)",
-     "url": "https://www.benzinga.com/news/fda/26/12/64154006/relay-therapeutics-outlines-accelerated-fda-approval-path-for-zovegalisib-in-rare-vascular-conditions"
+     "name": "Heico press release (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000046619/000004661926000023/a10312026ex991earningsrele.htm"
     },
     {
-     "name": "Relay 8-K (SEC filing)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-20261214.htm"
+     "name": "FinancialMarkets (Heico)",
+     "url": "https://www.financialmarkets.com/article/heico-grew-sales-21-and-beat-estimates-the-stock-fell-anyway"
+    },
+    {
+     "name": "Unusual Whales (premarket brief, 7:45 AM ET)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-jabil-heico-nordson-2026-12-16"
     }
    ]
   },
   {
-   "sym": "KMTS",
-   "gap": -14.4,
-   "price": 24.48,
-   "catalyst": "Gap down after earnings, even though it raised its sales forecast",
-   "why": "Kestra Medical (it makes wearable heart defibrillators) fell after earnings even though sales grew 50% and it raised its full-year sales forecast to $143 million, so the drop could bounce; it still loses money ($36 million last quarter) and is a smaller stock, so only consider it if buyers clearly step in after the open.",
+   "sym": "WOR",
+   "gap": 12.5,
+   "price": 61.1,
+   "catalyst": "Gap up: earnings beat, sales up 16%",
+   "why": "Worthington Enterprises (building and tool products) earned $0.90 a share versus $0.71 expected, with sales up 16%, which is real news behind the jump; it is a smaller stock and the price shown is from about 5 AM, so check that it is trading actively and keep size small.",
    "quality": "ok",
    "sources": [
     {
-     "name": "Kestra press release (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/healthcare/articles/kestra-medical-technologies-reports-second-210100567.html"
+     "name": "Yahoo Finance / Investing.com (Worthington surges)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/worthington-enterprises-surges-strong-q2-215410174.html"
     },
     {
-     "name": "Benzinga (20 stocks moving premarket, Dec 15)",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64151246/why-dave-here-are-20-stocks-moving-premarket-2"
+     "name": "Benzinga (20 stocks moving premarket, Dec 16)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64194276/why-worthington-enterprises-shares-are-trading-higher-by-over-12-here-are-20-stocks-moving-premarket"
+    },
+    {
+     "name": "Investing.com (premarket movers, Dec 16)",
+     "url": "https://www.investing.com/news/stock-market-news/premarket-movers-caterpillar-ciena-rise-on-analyst-upgrades-worthington-soars-5089824"
     }
    ]
   }
  ],
  "avoid": [
   {
-   "sym": "ANT",
-   "why": "First post-IPO lockup ends today: about 303 million shares become free to sell, which could weigh on the price; nearly flat premarket"
+   "sym": "PRAX",
+   "why": "Down ~15%: the FDA rejected its epilepsy drug application; next trial results not due until early 2027"
   },
   {
-   "sym": "KB",
-   "why": "Down ~7% with other Korean banks on recession worries in Korea; thin US premarket trading and the main move already happened overseas"
+   "sym": "ORKA",
+   "why": "Stock offering: selling 8 million new shares at $100 each ($800 million)"
   },
   {
-   "sym": "SHG",
-   "why": "Same Korean bank sell-off, down ~6%; thin US premarket trading"
+   "sym": "NHP",
+   "why": "Stock offering: 13 million shares; down ~4% premarket"
   },
   {
-   "sym": "WF",
-   "why": "Same Korean bank sell-off, down ~7%"
+   "sym": "GRAL",
+   "why": "Up ~8% but no fresh news found; looks like a bounce after Tuesday's ~11% drop, on thin premarket volume"
   },
   {
-   "sym": "SYM",
-   "why": "Up ~5% but no news found to explain it"
+   "sym": "TTD",
+   "why": "Down ~4%; reason not confirmed"
   },
   {
-   "sym": "ABVX",
-   "why": "Up ~5% but no fresh news found to explain it"
+   "sym": "AG",
+   "why": "Down ~6% as gold prices fall; no company news found"
   },
   {
-   "sym": "TEX",
-   "why": "Up ~6% but no news found to explain it"
+   "sym": "CIEN",
+   "why": "Up ~3% on one new Buy-type rating, but it missed profit estimates last week; premarket price not confirmed"
   },
   {
-   "sym": "AGXI",
-   "why": "Up ~15% with no news, just a bounce after falling 33% Monday"
+   "sym": "ICHR",
+   "why": "Up ~5% on an Oppenheimer upgrade; premarket price and volume not confirmed"
   },
   {
-   "sym": "BNAI",
-   "why": "Down ~5%; very small company (~$106M) and no reason checked or confirmed"
+   "sym": "LAES",
+   "why": "Under $10; down ~23%, reason not confirmed"
   },
   {
-   "sym": "DGNX",
-   "why": "Under $10; 1-for-10 reverse stock split took effect Dec 14"
-  },
-  {
-   "sym": "SPWH",
-   "why": "Under $10; being bought for a fixed $3.05 a share in cash, so little movement left"
-  },
-  {
-   "sym": "PLAY",
-   "why": "Under $10; up ~15% on mixed results with a $1.46 per share loss"
-  },
-  {
-   "sym": "NIVF",
-   "why": "Penny stock; selling new shares and warrants (dilution)"
+   "sym": "NXL",
+   "why": "Penny stock (~$2) up ~45%; too risky"
   }
  ]
 }
