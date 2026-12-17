@@ -710,7 +710,8 @@
    "line": -5.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/against-the-spread-picks-bowl-games-dec-15-to-20-2026",
-   "note": "More complete team; offense 33rd in available yards rate"
+   "note": "More complete team; offense 33rd in available yards rate",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -721,7 +722,8 @@
    "team": "Fresno State Bulldogs",
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-15-to-20-2026",
-   "note": "-182; sturdier defense"
+   "note": "-182; sturdier defense",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -732,7 +734,8 @@
    "team": "Fresno State Bulldogs",
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-15-to-20-2026",
-   "note": "-182; more well-rounded, South Alabama's defense ranks poorly in success rate"
+   "note": "-182; more well-rounded, South Alabama's defense ranks poorly in success rate",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -744,7 +747,8 @@
    "line": 3.5,
    "source": "VSiN / Adam Burke",
    "url": "https://vsin.com/college-football/fresno-state-vs-south-alabama-prediction-san-juan-bowl-december-16-2026/",
-   "note": "Fresno 2-5 after 4-1 start; QB Bishop Davenport's legs and accuracy"
+   "note": "Fresno 2-5 after 4-1 start; QB Bishop Davenport's legs and accuracy",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -755,7 +759,8 @@
    "team": "Fresno State Bulldogs",
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/07/fresno-state-vs-south-alabama-san-juan-bowl-prediction-odds-picks-best-bets-december-16-2026/",
-   "note": "-192; no written rationale"
+   "note": "-192; no written rationale",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -767,7 +772,8 @@
    "side": "over",
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/07/fresno-state-vs-south-alabama-san-juan-bowl-prediction-odds-picks-best-bets-december-16-2026/",
-   "note": "No written rationale"
+   "note": "No written rationale",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -779,7 +785,8 @@
    "line": -4,
    "source": "CBS Sports",
    "url": "https://www.cbssports.com/college-football/news/south-alabama-fresno-state-prediction-pick-odds-spread-where-to-watch-live-san-juan-bowl-2026/",
-   "note": "Fresno tends to win big and avoids turnovers and penalties"
+   "note": "Fresno tends to win big and avoids turnovers and penalties",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -791,7 +798,8 @@
    "line": 5.5,
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/college-football/south-alabama-vs-fresno-state-odds-best-bet-san-juan-bowl/",
-   "note": "Fresno lost its OC; would pass at +4.5"
+   "note": "Fresno lost its OC; would pass at +4.5",
+   "result": "loss"
   },
   {
    "league": "NHL",

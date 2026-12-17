@@ -1,332 +1,291 @@
 {
- "at": "2026-12-16T16:01:25.436054+00:00",
- "date": "2026-12-16",
- "method": "Pulled 2008 priced Kalshi legs for the next 36 hours and shortlisted those priced 30–85¢ with edge around −2.5 or better and no flags, one leg per game, then checked each by hand against today's 172 published picks, Polymarket top-trader money and injury news. A leg was kept only when at least two signals agreed; dissenting picks are named in the leg. Dropped today: Raptors ML (top traders $16.8k on Toronto, three outlets on the Spurs); Pacers (experts split, traders on both sides); Heat ML (traders $1.4k against); Wizards +10.5 and Thunder-Kings (experts split); Jazz-Bulls Over 236.5 (traders on the over, Sports Mole on the under); Heat-Grizzlies Over 230.5 (Predictem on the under); Golden Knights ML (traders $5.8k against Vegas -1.5); Alabama ML and Bellarmine ML (experts split); Miami (OH) ML and Ducks ML (price slipped to about −3). Nine legs are tonight; only 49ers @ Chargers is tomorrow, because Thursday's NBA and NHL games had no published picks read yet.",
- "honest": "Every leg costs slightly more than its de-vigged fair price (edge about −1.1 to −2.4¢ each), so the expected return is slightly negative and gets worse with every leg added.",
+ "at": "2026-12-17T15:53:41.784926+00:00",
+ "date": "2026-12-17",
+ "method": "Pulled 953 priced Kalshi legs for the next 36 hours and shortlisted those priced 30–85¢ with edge around −2.5 or better and no flags, one leg per game, then checked each by hand against today's 162 published picks, Polymarket top-trader money and injury news. A leg was kept only when at least two signals agreed; dissenting picks are named in the leg. Dropped today: UConn-Florida Atlantic (experts on FAU, top traders about $9k on UConn; rain and wind cloud the total); Pacers and Trail Blazers (experts split, traders on Indiana); Blue Jackets-Kraken (traders on both sides); Bruins ML (two outlets on Boston, traders on St. Louis); Capitals −1.5 (price about 3¢ worse than fair); Wagner-Manhattan and Green Bay-North Dakota (experts split); MLS Cup total (experts split). Six legs are tonight and two are Friday. The ladder stops at eight because no other game passed.",
+ "honest": "Every leg costs slightly more than its de-vigged fair price (edge about −0.8 to −2.2¢ each), so the expected return is slightly negative and gets worse with every leg added.",
  "ladder": [
   {
-   "id": "KXNBASPREAD-26DEC16DALBKN-DAL4:yes",
-   "league": "NBA",
-   "game": "Dallas Mavericks @ Brooklyn Nets",
-   "start": "2026-12-17T00:30:00.000Z",
-   "mk": "SPREAD",
-   "label": "Dallas Mavericks −3.5",
-   "ask": 51,
-   "cost": 52.7493,
-   "fair": 50.6,
-   "sharp": {
-    "for": 1453,
-    "against": 0,
-    "who": [
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Bleacher Nation's model and WagerTalk's Jimmy Adams both lay 3.5 with Dallas, and Dimers' model gives the Mavericks a 63% chance to win. Top traders hold about $1.5k on this exact line with nothing against, though $435 sits on Brooklyn to win. Covers dissents (Nets ML, 4-1 over the past two weeks), and Kyrie Irving is questionable with P.J. Washington doubtful.",
-   "sources": [
-    {
-     "name": "Bleacher Nation / Data Skrive (Mavericks -3.5)",
-     "url": "https://www.bleachernation.com/picks/2026/12/16/mavericks-vs-nets-prediction-expert-picks-odds-stats-and-best-bets-wednesday-december-16-2026/"
-    },
-    {
-     "name": "WagerTalk / Jimmy Adams (Mavericks -3.5)",
-     "url": "https://www.wagertalk.com/free-sports-picks"
-    },
-    {
-     "name": "Dimers model (Mavericks ML)",
-     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-16-2026-ac"
-    },
-    {
-     "name": "Covers / Geoff Clark (dissent: Nets ML)",
-     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-16-2026"
-    },
-    {
-     "name": "TalkBasket (NBA injury report, Dec 16)",
-     "url": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    }
-   ]
-  },
-  {
-   "id": "KXNBASPREAD-26DEC16PHXDET-DET7:no",
-   "league": "NBA",
-   "game": "Phoenix Suns @ Detroit Pistons",
-   "start": "2026-12-17T00:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Phoenix Suns +6.5",
-   "ask": 55,
-   "cost": 56.7325,
-   "fair": 54.5,
-   "sharp": {
-    "for": 400,
-    "against": 0,
-    "who": [
-     "VeryLucky888",
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Predictem takes Phoenix +4.5 and TheRX leans Phoenix +5, so this leg has 1.5 to 2 points of extra room. Cade Cunningham is out and Jalen Duren is questionable for Detroit. Top traders hold $400 here and about $1.5k on Suns +4.5 with nothing against either. Covers and Dimers pick Detroit to win, which this leg can survive; Phoenix is also short-handed (Collin Gillespie out, Luke Kennard doubtful).",
-   "sources": [
-    {
-     "name": "Predictem / Dave (Suns +4.5)",
-     "url": "https://www.predictem.com/nba/suns-vs-pistons-odds-nba-pick-prediction-dec-16-2026/"
-    },
-    {
-     "name": "TheRX / Jordan Harlow (Suns +5, lean)",
-     "url": "https://therx.com/nba/suns-vs-pistons-nba-picks-december-16-2026/57324"
-    },
-    {
-     "name": "TalkBasket (NBA injury report, Dec 16)",
-     "url": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    }
-   ]
-  },
-  {
-   "id": "KXNBATOTAL-26DEC16LACCHA-214:yes",
-   "league": "NBA",
-   "game": "LA Clippers @ Charlotte Hornets",
-   "start": "2026-12-17T00:00:00.000Z",
+   "id": "KXNCAAFTOTAL-26DEC18INDBYU-46:no",
+   "league": "College football",
+   "game": "Indiana Hoosiers @ BYU Cougars",
+   "start": "2026-12-19T01:00:00.000Z",
    "mk": "TOTAL",
-   "label": "Over 213.5",
-   "ask": 47,
-   "cost": 48.7437,
-   "fair": 46.5,
-   "sharp": {
-    "for": 3114,
-    "against": 192,
-    "who": [
-     "hi774c",
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Sports Mole takes over 213.5: Clippers road games average 220.6 combined points and Charlotte home games 217.5. Top traders hold about $3.1k on the over against $192. The risk is Charlotte missing Kon Knueppel and the Clippers missing Bradley Beal.",
-   "sources": [
-    {
-     "name": "Sports Mole / Adepoju Marvellous (Over 213.5)",
-     "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--16-december-2026_611279.html"
-    },
-    {
-     "name": "TalkBasket (NBA injury report, Dec 16)",
-     "url": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    }
-   ]
-  },
-  {
-   "id": "KXNBASPREAD-26DEC16CLEORL-ORL3:yes",
-   "league": "NBA",
-   "game": "Cleveland Cavaliers @ Orlando Magic",
-   "start": "2026-12-17T00:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Orlando Magic −2.5",
-   "ask": 56,
-   "cost": 57.7248,
-   "fair": 56,
-   "sharp": {
-    "for": 204,
-    "against": 0,
-    "who": [
-     "VeryLucky888",
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Pick Dawgz lays 2.5 with Orlando, the iHeart model lays 3.5 (projecting 117-109) and Covers takes the Magic to win. Cleveland has lost 8 of 9 and lost at home to San Antonio last night. Top traders hold about $200 here with nothing against, but $6.6k is on Cavaliers +4.5, so they expect it close. Paolo Banchero and Franz Wagner are both out for Orlando.",
-   "sources": [
-    {
-     "name": "Pick Dawgz / Peter Tran (Magic -2.5)",
-     "url": "https://pickdawgz.com/nba-picks/cavaliers-vs-magic-prediction-12-16-2026-nba-picks-today/"
-    },
-    {
-     "name": "iHeart computer model (Magic -3.5)",
-     "url": "https://969thegame.iheart.com/content/2026-12-16-cavaliers-vs-magic-predictions-odds-stats-dec-16/"
-    },
-    {
-     "name": "Covers / Geoff Clark (Magic ML)",
-     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-16-2026"
-    },
-    {
-     "name": "TalkBasket (NBA injury report, Dec 16)",
-     "url": "https://www.talkbasket.net/234480-nba-injury-report-doncic-irving-listed-on-wednesday-december-16"
-    }
-   ]
-  },
-  {
-   "id": "KXNHLTOTAL-26DEC16NYRPHI-7:no",
-   "league": "NHL",
-   "game": "New York Rangers @ Philadelphia Flyers",
-   "start": "2026-12-17T00:30:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 6.5",
+   "label": "Under 45.5",
    "ask": 58,
    "cost": 59.7052,
-   "fair": 57.5,
+   "fair": 58,
    "sharp": {
-    "for": 2178,
-    "against": 790,
-    "who": [
-     "chubbytoro"
-    ]
-   },
-   "why": "WagerTalk's Ben Burns takes under 6, half a goal tighter than this leg: five of the Flyers' last seven had five or fewer goals, and the Rangers are on a back-to-back. Top traders hold about $2.2k on the under against $790. Hockeynomics picks over 5.5 but marks it low confidence and says its best model likes the under.",
-   "sources": [
-    {
-     "name": "WagerTalk / Ben Burns (Under 6)",
-     "url": "https://www.wagertalk.com/free-sports-picks"
-    },
-    {
-     "name": "Hockeynomics (dissent: Over 5.5, low confidence)",
-     "url": "https://hockeconomics.substack.com/p/nhl-picks-today-wednesday-december"
-    }
-   ]
-  },
-  {
-   "id": "KXNCAAFSPREAD-26DEC16USAFRES-FRES7:no",
-   "league": "College football",
-   "game": "South Alabama Jaguars @ Fresno State Bulldogs",
-   "start": "2026-12-17T00:30:00.000Z",
-   "mk": "SPREAD",
-   "label": "South Alabama Jaguars +6.5",
-   "ask": 60,
-   "cost": 61.68,
-   "fair": 60,
-   "sharp": null,
-   "why": "Covers, VSiN, Predictem, TheRX, RotoBaller and all three Sports Gambling Podcast hosts take South Alabama at +3.5 to +5.5, so this leg has at least a point more room. Fresno State fired its offensive coordinator and has reported portal losses on the defensive line. Covers' Rob Paul (-5.5) and CBS Sports (-4) lay the points with Fresno State. No top-trader money is listed at this line.",
-   "sources": [
-    {
-     "name": "Covers / Chris Hatfield (South Alabama +4.5)",
-     "url": "https://www.covers.com/ncaaf/south-alabama-vs-fresno-state-picks-odds-dec-16-2026"
-    },
-    {
-     "name": "VSiN / Adam Burke (South Alabama +3.5)",
-     "url": "https://vsin.com/college-football/fresno-state-vs-south-alabama-prediction-san-juan-bowl-december-16-2026/"
-    },
-    {
-     "name": "Predictem / Joe Jensen (South Alabama +5.5)",
-     "url": "https://www.predictem.com/college-football/south-alabama-vs-fresno-state-odds-best-bet-san-juan-bowl/"
-    },
-    {
-     "name": "TheRX / Ryan Callahan (South Alabama +4)",
-     "url": "https://www.therx.com/college-football/south-alabama-fresno-state-prediction-san-juan-bowl-2026/57256/"
-    },
-    {
-     "name": "Covers / Rob Paul (dissent: Fresno State -5.5)",
-     "url": "https://www.covers.com/ncaaf/against-the-spread-picks-bowl-games-dec-15-to-20-2026"
-    }
-   ]
-  },
-  {
-   "id": "KXNHLSPREAD-26DEC16VANANA-ANA2:yes",
-   "league": "NHL",
-   "game": "Vancouver Canucks @ Anaheim Ducks",
-   "start": "2026-12-17T02:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Anaheim Ducks −1.5",
-   "ask": 50,
-   "cost": 51.75,
-   "fair": 50,
-   "sharp": null,
-   "why": "Bleacher Nation's computer projects a 5-2 Ducks win and Hockeynomics also backs Anaheim to win. Vancouver has lost 17 of its last 21, and its penalty kill ranks last at 57.8%. Top traders hold about $2.3k on the Ducks to win with nothing against; none are listed at -1.5. Doc's Sports dissents (Canucks at +215).",
-   "sources": [
-    {
-     "name": "Bleacher Nation / Data Skrive (Ducks ML, projected 5-2)",
-     "url": "https://www.bleachernation.com/picks/2026/12/16/ducks-vs-canucks-nhl-best-bets-odds-prediction-and-pick-dec-16/"
-    },
-    {
-     "name": "Hockeynomics (Ducks ML)",
-     "url": "https://hockeconomics.substack.com/p/nhl-picks-today-wednesday-december"
-    },
-    {
-     "name": "DraftKings Network / Hunter Skoczylas (penalty-kill note)",
-     "url": "https://dknetwork.draftkings.com/2026/12/16/best-nhl-player-prop-bets-today-for-wednesday-december-16/"
-    },
-    {
-     "name": "Doc's Sports / Josh Schonwald (dissent: Canucks ML)",
-     "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/vancouver-canucks-vs-anaheim-ducks-prediction-12-16-2026-nhl-picks-best-bets-odds.html"
-    }
-   ]
-  },
-  {
-   "id": "KXNBASPREAD-26DEC16NYKNOP-NYK8:no",
-   "league": "NBA",
-   "game": "New York Knicks @ New Orleans Pelicans",
-   "start": "2026-12-17T01:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "New Orleans Pelicans +7.5",
-   "ask": 55,
-   "cost": 56.7325,
-   "fair": 54.5,
-   "sharp": {
-    "for": 634,
+    "for": 1318,
     "against": 0,
     "who": [
-     "VeryLucky888",
      "HomeRunHazard"
     ]
    },
-   "why": "Pick Dawgz and Dimers' model both take New Orleans +6.5, a point tighter than this leg; Dimers predicts Knicks 113-108. The Pelicans have covered 6 of their last 8, and top traders hold $634 here with nothing against. Predictem dissents (Knicks -6.5, projecting a 9-point win), and several outlets pick New York to win outright.",
+   "why": "VSiN's Steve Makinen and WagerTalk take under 43.5 and ClutchPoints takes under 44.5, so this leg has one to two points of extra room. WagerTalk points to two strong defenses, a cold forecast in Provo and Indiana QB Josh Hoover's shoulder. Top traders hold $1,318 on this leg against $0.",
    "sources": [
     {
-     "name": "Pick Dawgz / Randy Chambers (Pelicans +6.5)",
-     "url": "https://pickdawgz.com/nba-picks/knicks-vs-pelicans-prediction-12-16-2026-nba-picks-today/"
+     "name": "VSiN / Steve Makinen (Under 43.5)",
+     "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/"
     },
     {
-     "name": "Dimers Data (Pelicans +6.5)",
-     "url": "https://www.dimers.com/nba/news/new-york-knicks-vs-new-orleans-pelicans-prediction-12-16-2026-ac"
+     "name": "WagerTalk / Kyle Kargel (Under 43.5)",
+     "url": "https://www.wagertalk.com/news/college-football/indiana-vs-byu-predictions-picks-odds-december-18-2026/"
     },
     {
-     "name": "Predictem / Eric King (dissent: Knicks -6.5)",
-     "url": "https://www.predictem.com/nba/knicks-vs-pelicans-prediction-nba-best-bet-tonight/"
+     "name": "ClutchPoints / Garrett Kerman (Under 44.5)",
+     "url": "https://clutchpoints.com/betting/indiana-vs-byu-prediction-odds-pick-for-college-football-playoff-first-round-2026"
     }
    ]
   },
   {
-   "id": "KXNFLSPREAD-26DEC17SFLAC-SF7:yes",
+   "id": "KXNHLGAME-26DEC17DALEDM-EDM:yes",
+   "league": "NHL",
+   "game": "Dallas Stars @ Edmonton Oilers",
+   "start": "2026-12-18T01:00:00.000Z",
+   "mk": "ML",
+   "label": "Edmonton Oilers",
+   "ask": 49,
+   "cost": 50.7493,
+   "fair": 49.3,
+   "sharp": {
+    "for": 1019,
+    "against": 0,
+    "who": [
+     "VeryLucky888"
+    ]
+   },
+   "why": "The iHeart computer model picks Edmonton (projecting 4-2) and Ultimate Capper also takes the Oilers. Edmonton won four of its last five, all on the road, and is 9-5-2 at home. Top traders hold $1,019 on this leg against $0, though $443 sits on Dallas -1.5. Dallas is 8-3-2 away, and Edmonton goalie Frederik Andersen is out.",
+   "sources": [
+    {
+     "name": "iHeart computer model (Oilers ML)",
+     "url": "https://am1300thezone.iheart.com/content/2026-12-16-stars-vs-oilers-prediction-picks-dec-17/"
+    },
+    {
+     "name": "Ultimate Capper / Jay Cooper (Oilers ML)",
+     "url": "https://ultimatecapper.com/thursdays-nhl-hockey-free-picks-predictions-12-17-26-237888/"
+    },
+    {
+     "name": "ATS.io / Jay Sanin (preview, no pick)",
+     "url": "https://ats.io/nhl/stars-vs-oilers-preview-expert-analysis-12-17-2026/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC17ATLDEN-DEN7:no",
+   "league": "NBA",
+   "game": "Atlanta Hawks @ Denver Nuggets",
+   "start": "2026-12-18T02:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Atlanta Hawks +6.5",
+   "ask": 57,
+   "cost": 58.7157,
+   "fair": 57.5,
+   "sharp": {
+    "for": 2363,
+    "against": 1849,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Picks and Parlays takes Atlanta +7.5, Dimers' model likes +4.5 and Covers takes the Hawks to win. Atlanta is top six in defensive efficiency and Denver is 10-14 against the spread. Top traders hold $2,363 on this leg against $1,849, and they lean Atlanta on the moneyline. The risk: Jalen Johnson and CJ McCollum are out, and two outlets pick Denver to win, which this leg can survive.",
+   "sources": [
+    {
+     "name": "Picks and Parlays / Eddie Kline (Hawks +7.5)",
+     "url": "https://picksandparlays.net/free-picks/nba/atlanta-hawks-vs-denver-nuggets-predictions-and-picks-for-thursday-december-17-2026"
+    },
+    {
+     "name": "Dimers model (Hawks +4.5; also Nuggets ML)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-17-2026-ac"
+    },
+    {
+     "name": "Covers / Geoff Clark (Hawks ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-17-2026"
+    },
+    {
+     "name": "Bang The Book (Nuggets ML)",
+     "url": "https://bangthebook.com/atlanta-hawks-vs-denver-nuggets-prediction-2026-12-17/"
+    },
+    {
+     "name": "TalkBasket (injury report)",
+     "url": "https://www.talkbasket.net/234746-nba-injury-report-jaylen-brown-listed-on-thursday-december-17"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLTOTAL-26DEC17CARUTA-7:yes",
+   "league": "NHL",
+   "game": "Carolina Hurricanes @ Utah Mammoth",
+   "start": "2026-12-18T02:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Over 6.5",
+   "ask": 49,
+   "cost": 50.7493,
+   "fair": 49.5,
+   "sharp": {
+    "for": 65,
+    "against": 0,
+    "who": [
+     "AnonymousUsername"
+    ]
+   },
+   "why": "Pickswise takes over 6.5: Carolina leads the league at 4.18 goals a game and Utah kills only 75.4% of penalties. FanDuel Research notes Utah's goalies have allowed 17.6 goals more than expected and the team is playing its third game in four nights. Top-trader money is tiny ($65 on this leg against $0), so this leg rests on the matchup.",
+   "sources": [
+    {
+     "name": "Pickswise / Jon Yaremko (Over 6.5)",
+     "url": "https://www.pickswise.com/nhl/news/nhl-best-bets-today-december-17-picks-predictions/"
+    },
+    {
+     "name": "FanDuel Research (Hurricanes -1.5; Utah goalie and schedule facts)",
+     "url": "https://www.fanduel.com/research/nhl-picks-predictions-props-thursday-dec-17"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC17DALPHI-PHI7:no",
+   "league": "NBA",
+   "game": "Dallas Mavericks @ Philadelphia 76ers",
+   "start": "2026-12-18T00:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Dallas Mavericks +6.5",
+   "ask": 45,
+   "cost": 46.7325,
+   "fair": 44.5,
+   "sharp": {
+    "for": 65,
+    "against": 0,
+    "who": [
+     "Flaznorp"
+    ]
+   },
+   "why": "Sports Illustrated, TheSpread, Predictem and Sports Mole take Dallas +7.5, and Predictem would play it down to this +6.5. Dimers' model likes +5.5. Philadelphia has lost four straight. Top-trader money is small here ($65 on this leg against $0) and close to even at 7.5 points. The risk: Dallas played last night, Kyrie Irving left that game with a sore knee, and P.J. Washington and Dereck Lively are out.",
+   "sources": [
+    {
+     "name": "Predictem / Eric King (Mavericks +7.5, plays to +6.5)",
+     "url": "https://www.predictem.com/nba/mavericks-vs-76ers-prediction-best-bet-nba-tv-thursday/"
+    },
+    {
+     "name": "Sports Illustrated / Peter Dewey (Mavericks +7.5)",
+     "url": "https://www.si.com/betting/mavericks-vs-76ers-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-17-2026"
+    },
+    {
+     "name": "TheSpread / Alex Becker (Mavericks +7.5)",
+     "url": "https://www.thespread.com/nba-articles/mavericks-vs-76ers-odds-preview-prediction-december-17-2026/"
+    },
+    {
+     "name": "Dimers model (Mavericks +5.5; also 76ers ML)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-17-2026-ac"
+    },
+    {
+     "name": "TalkBasket (injury report)",
+     "url": "https://www.talkbasket.net/234746-nba-injury-report-jaylen-brown-listed-on-thursday-december-17"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC17TORNJ-NJ:yes",
+   "league": "NHL",
+   "game": "Toronto Maple Leafs @ New Jersey Devils",
+   "start": "2026-12-18T00:30:00.000Z",
+   "mk": "ML",
+   "label": "New Jersey Devils",
+   "ask": 67,
+   "cost": 68.5477,
+   "fair": 66.7,
+   "sharp": {
+    "for": 1354,
+    "against": 0,
+    "who": [
+     "purplegatto"
+    ]
+   },
+   "why": "FanDuel Research lays 1.5 goals with New Jersey and Pickswise takes the Devils to win in regulation; this leg only needs a win of any kind. The Devils are 14-4-0 at home and Toronto is 12-17-6. Top traders hold $1,354 on this leg against $0. Ultimate Capper dissents (Leafs +183), citing Toronto's 9-1 run in the last 10 meetings in New Jersey.",
+   "sources": [
+    {
+     "name": "FanDuel Research (Devils -1.5)",
+     "url": "https://www.fanduel.com/research/nhl-picks-predictions-props-thursday-dec-17"
+    },
+    {
+     "name": "Pickswise / Jon Yaremko (Devils in regulation)",
+     "url": "https://www.pickswise.com/nhl/news/nhl-best-bets-today-december-17-picks-predictions/"
+    },
+    {
+     "name": "Ultimate Capper / Jay Cooper (dissent: Maple Leafs ML)",
+     "url": "https://ultimatecapper.com/thursdays-nhl-hockey-free-picks-predictions-12-17-26-237888/"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLSPREAD-26DEC17SFLAC-SF4:yes",
    "league": "NFL",
    "game": "San Francisco 49ers @ Los Angeles Chargers",
    "start": "2026-12-18T01:15:00.000Z",
    "mk": "SPREAD",
-   "label": "San Francisco 49ers −6.5",
-   "ask": 67,
-   "cost": 68.5477,
-   "fair": 67.5,
-   "sharp": null,
-   "why": "Sports Illustrated and VegasOdds lay 12.5 with the 49ers, Covers 11 and the Sports Gambling Podcast 10.5, all well beyond this leg. San Francisco averages 30.5 points to the Chargers' 17.8, and top traders hold $26.8k on a 49ers win against $2k. They also hold about $8k on Chargers +10.5, and Mike Evans and Deommodore Lenoir missed Monday's practice.",
+   "label": "San Francisco 49ers −3.5",
+   "ask": 76,
+   "cost": 77.2768,
+   "fair": 76.5,
+   "sharp": {
+    "for": 802,
+    "against": 274,
+    "who": [
+     "0xBc43c8bfBC4d77c2FC9011adaD38Ba43b88996d3-1765231687816"
+    ]
+   },
+   "why": "BettingPros, SportsBettingDime and Covers all lay at least 10 points with San Francisco, a touchdown more than this leg needs. The 49ers are an NFL-best 10-3 against the spread; the Chargers are 0-6 against it at home. Top traders hold $802 on this leg against $274. WagerTalk's two picks take the Chargers with 11 and 11.5 points, which can win alongside this leg.",
    "sources": [
     {
-     "name": "Sports Illustrated / Peter Dewey (49ers -12.5)",
-     "url": "https://www.si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026"
+     "name": "BettingPros / Andrew Erickson (49ers -10.5)",
+     "url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-betting-primer-49ers-versus-chargers/"
     },
     {
-     "name": "VegasOdds / Tom McNeil (49ers -12.5)",
-     "url": "https://www.vegasodds.com/nfl/picks/nfl-week-15-picks-against-the-spread/"
+     "name": "SportsBettingDime / Chris Amberley (49ers -10.5)",
+     "url": "https://www.sportsbettingdime.com/news/nfl/49ers-chargers-picks-expert-predictions-tnf-dec-17/"
     },
     {
-     "name": "Covers / Joe Osborne (49ers -11)",
-     "url": "https://www.covers.com/nfl/49ers-vs-chargers-prediction-picks-odds-early-leans-week-15-2026"
+     "name": "Covers / Joe Osborne (49ers -10.5)",
+     "url": "https://www.covers.com/nfl/49ers-vs-chargers-prediction-picks-odds-dec-17-2026"
     },
     {
-     "name": "Sports Gambling Podcast / Justin Mark (49ers -10.5)",
-     "url": "https://www.sportsgamblingpodcast.com/2026/12/15/2026-nfl-week-15-picks-bets-and-a-parlay-that-pays/"
-    },
-    {
-     "name": "Chargers.com (injury report)",
-     "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+     "name": "WagerTalk (Chargers +11 and +11.5)",
+     "url": "https://www.wagertalk.com/free-sports-picks"
     }
    ]
   },
   {
-   "id": "KXNHLGAME-26DEC16NYICOL-COL:yes",
-   "league": "NHL",
-   "game": "New York Islanders @ Colorado Avalanche",
-   "start": "2026-12-17T02:00:00.000Z",
+   "id": "KXNCAAFGAME-26DEC18CINALA-ALA:yes",
+   "league": "College football",
+   "game": "Cincinnati Bearcats @ Alabama Crimson Tide",
+   "start": "2026-12-18T19:30:00.000Z",
    "mk": "ML",
-   "label": "Colorado Avalanche",
-   "ask": 71,
-   "cost": 72.4413,
-   "fair": 70,
-   "sharp": null,
-   "why": "Hockeynomics backs Colorado to win: the Islanders played in Utah last night (a 3-2 win) and now travel to altitude for the second night of a back-to-back. Only one published pick on the side was found, and no top-trader money is listed on it.",
+   "label": "Alabama Crimson Tide",
+   "ask": 85,
+   "cost": 85.8925,
+   "fair": 84.3,
+   "sharp": {
+    "for": 7602,
+    "against": 178,
+    "who": [
+     "AnonymousUsername",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Seven published writers lay 13.5 to 16.5 points with Alabama; this leg only needs a win. Cincinnati fired its coach and allows 31.3 points a game. Top traders hold $7,602 on this leg against $178. Alabama is missing receiver Ryan Coleman-Williams and cornerback Zabien Brown, who opted out.",
    "sources": [
     {
-     "name": "Hockeynomics (Avalanche ML)",
-     "url": "https://hockeconomics.substack.com/p/nhl-picks-today-wednesday-december"
+     "name": "VSiN / Steve Makinen (Alabama -16.5)",
+     "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/"
+    },
+    {
+     "name": "VSiN / Zachary Cohen (Alabama -14.5)",
+     "url": "https://vsin.com/college-football/cincinnati-vs-alabama-prediction-gasparilla-bowl-december-18-2026/"
+    },
+    {
+     "name": "WagerTalk / GoldSheet (Alabama -16.5 and ML)",
+     "url": "https://www.wagertalk.com/news/college-football/cincinnati-vs-alabama-predictions-picks-odds-december-18-2026/"
+    },
+    {
+     "name": "Covers / Rob Paul (Alabama -13.5)",
+     "url": "https://www.covers.com/ncaaf/against-the-spread-picks-bowl-games-dec-15-to-20-2026"
     }
    ]
   }
