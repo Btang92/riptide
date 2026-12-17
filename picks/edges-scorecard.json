@@ -1,0 +1,17 @@
+{
+ "bets": [
+  {
+   "date": "2026-12-16",
+   "ticker": "KXEFTA2VETO-26",
+   "class": "B",
+   "side": "NO",
+   "price": 0.8,
+   "fair": 0.95,
+   "result": "loss",
+   "note": "Trump vetoed ~11:31 PM ET; CNN had reported at ~10:27 PM ET he was strongly considering it. Posted without a red-team news check."
+  }
+ ],
+ "won": 0,
+ "lost": 1,
+ "profit_per_contract": -0.8
+}
