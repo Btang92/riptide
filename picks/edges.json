@@ -1,27 +1,37 @@
 {
-  "at": "2026-12-16T22:20:00-05:00",
-  "date": "2026-12-16",
-  "method": "Each morning the research run scans every non-sports Kalshi market closing soon, reads the full settlement rules of the most-traded ones, checks the facts the rule depends on (official data, news, deadlines), compares the same question on Polymarket, and looks at what Polymarket's most profitable traders hold. A bet is posted only when the rule plus verified facts put the fair chance at least 5¢ above today's price after Kalshi's fee.",
-  "honest": "These are researched estimates, not certainties: a posted edge can still lose, and most days there may be none.",
-  "edges": [
+ "at": "2026-12-16T22:20:00-05:00",
+ "date": "2026-12-16",
+ "method": "Each morning the research run scans every non-sports Kalshi market closing soon, reads the full settlement rules of the most-traded ones, checks the facts the rule depends on (official data, news, deadlines), compares the same question on Polymarket, and looks at what Polymarket's most profitable traders hold. A bet is posted only when the rule plus verified facts put the fair chance at least 5\u00a2 above today's price after Kalshi's fee.",
+ "honest": "These are researched estimates, not certainties: a posted edge can still lose, and most days there may be none.",
+ "edges": [
+  {
+   "venue": "Kalshi",
+   "ticker": "KXEFTA2VETO-26",
+   "title": "Will Trump veto the Epstein Files Transparency Act II?",
+   "side": "NO",
+   "price": 0.8,
+   "fair": 0.95,
+   "closes": "2026-12-17T04:30:00Z",
+   "missed": "The bill reached Trump on Dec 4. He has 10 days, not counting Sundays, which ends at midnight tonight. Reporting says it becomes law at 12:01 AM without his signature, and Congress isn't adjourning, so a pocket veto can't happen. The market still prices a 20%+ chance of a veto with under two hours left. Polymarket's version ('by Dec 31') is also at 21%, but once the bill is law there is nothing left to veto.",
+   "rule": "Yes if Trump vetoes the bill after issuance and before Dec 17, 2026 (ET), confirmed by a source agency before the deadline. Signing \u2192 No. Pocket veto counts.",
+   "facts": "Presented Dec 4 (Massie, CNN); deadline Dec 16 at midnight; as of 7:49 PM ET reports say it becomes law at 12:01 AM without a signature; no veto reported.",
+   "sharp": "Polymarket's 'by Dec 31' market: no large positions on either side among its biggest holders (largest Yes holder about 1,800 shares).",
+   "risk": "It happened: CNN reported around 10:27 PM ET that Trump was strongly considering a veto, and he vetoed late Wednesday. Withdrawn; NO loses.",
+   "sources": [
     {
-      "venue": "Kalshi",
-      "ticker": "KXEFTA2VETO-26",
-      "title": "Will Trump veto the Epstein Files Transparency Act II?",
-      "side": "NO",
-      "price": 0.80,
-      "fair": 0.95,
-      "closes": "2026-12-17T04:59:00Z",
-      "missed": "The bill reached Trump on Dec 4. He has 10 days, not counting Sundays, which ends at midnight tonight. Reporting says it becomes law at 12:01 AM without his signature, and Congress isn't adjourning, so a pocket veto can't happen. The market still prices a 20%+ chance of a veto with under two hours left. Polymarket's version ('by Dec 31') is also at 21%, but once the bill is law there is nothing left to veto.",
-      "rule": "Yes if Trump vetoes the bill after issuance and before Dec 17, 2026 (ET), confirmed by a source agency before the deadline. Signing → No. Pocket veto counts.",
-      "facts": "Presented Dec 4 (Massie, CNN); deadline Dec 16 at midnight; as of 7:49 PM ET reports say it becomes law at 12:01 AM without a signature; no veto reported.",
-      "sharp": "Polymarket's 'by Dec 31' market: no large positions on either side among its biggest holders (largest Yes holder about 1,800 shares).",
-      "risk": "A surprise veto in the final hours, announced and reported before midnight.",
-      "sources": [
-        {"name": "NBC News (Dec 16)", "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910"},
-        {"name": "HNGN (7:49 PM ET)", "url": "https://www.hngn.com/articles/274147/20261216/epstein-files-law-set-take-effect-without-trumps-signature.htm"},
-        {"name": "CNN via WBAL", "url": "https://www.wbaltv.com/article/new-epstein-files-bill-trump-law/74723648"}
-      ]
+     "name": "NBC News (Dec 16)",
+     "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910"
+    },
+    {
+     "name": "HNGN (7:49 PM ET)",
+     "url": "https://www.hngn.com/articles/274147/20261216/epstein-files-law-set-take-effect-without-trumps-signature.htm"
+    },
+    {
+     "name": "CNN via WBAL",
+     "url": "https://www.wbaltv.com/article/new-epstein-files-bill-trump-law/74723648"
     }
-  ]
+   ],
+   "result": "withdrawn: Trump vetoed at about 11:31 PM ET"
+  }
+ ]
 }
