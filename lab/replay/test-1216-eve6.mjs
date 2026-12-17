@@ -1,0 +1,16 @@
+// Dec 16 evening (D4). Is the READ fresher than the Kalshi quote? For the live-rule bets: age of the recorded BTC spot (best match to real Coinbase trades,
+// demeaned for the venue gap) vs age of the recorded Kalshi ask (best match to real Kalshi trades), and the fill gap by quarter.
+import fs from 'fs';import {fee,ms,f,st} from './test-1215-eve.mjs';
+const W=JSON.parse(fs.readFileSync('lab/data/entry-trades.json')),C=JSON.parse(fs.readFileSync('lab/data/calls.json')).sort((a,b)=>a.start-b.start),sleep=t=>new Promise(r=>setTimeout(r,t));
+const A=C.filter(c=>W[c.start]?.length&&c.winner&&[[c.call,c.prob]].some(([s,p])=>{const k=s==='UP'?c.ya:c.na;return(k>=75&&k<=90&&p*100-k-fee(k)>=3)||(k>=91&&k<=93&&k>=Math.max(c.ya,c.na));}));
+const q=A.length;for(let i=0;i<4;i++){const X=A.slice(q*i/4|0,q*(i+1)/4|0).map(c=>{const up=c.call==='UP',k=up?c.ya:c.na,z=W[c.start].find(x=>x[0]>=1000&&x[2]===(up?1:0));return z?(up?z[1]:100-z[1])-k:null;}).filter(v=>v!=null);console.log(`quarter ${i+1} from ${new Date(A[q*i/4|0].start).toISOString().slice(0,10)}: ${X.length} bets, real − recorded ${f(ms(X).m,2)}±${ms(X).se.toFixed(2)}¢, paid 2¢+ more in ${(X.filter(v=>v>=2).length/X.length*100).toFixed(0)}%`);}
+// Coinbase trades by id bisection
+const H={headers:{'User-Agent':'riptide-lab'}},g=async u=>{for(let a=0;a<6;a++){try{const r=await fetch(u,H);if(!r.ok)throw 0;return await r.json();}catch{await sleep(700*(a+1));}}return null;};
+const B='https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=';const top=(await g('https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1'))[0].trade_id;
+const S=A.slice(-60),rows=[];let todo=0;
+async function find(c){let hi=top,lo=top-3e7,th=Date.now(),tl=Date.parse((await g(B+lo))[0].time),T=null;for(let k=0;k<30;k++){const fr=Math.min(.97,Math.max(.03,(c.ts-tl)/(th-tl))),mid=Math.floor(lo+(hi-lo)*(k%4===3?.5:fr)),d=await g(B+mid);if(!d?.length)return null;const t1=Date.parse(d[0].time),t0=Date.parse(d.at(-1).time);if(t0>c.ts){hi=d.at(-1).trade_id;th=t0;}else if(t1<c.ts){lo=d[0].trade_id;tl=t1;}else{T=d;break;}}
+ if(!T)return null;let z=T.at(-1);while(Date.parse(z.time)>c.ts-5e4){const e=await g(B+z.trade_id);if(!e?.length)break;T=T.concat(e);z=e.at(-1);}T=T.map(x=>[Date.parse(x.time)-c.ts,+x.price]).sort((a,b)=>a[0]-b[0]);const at=L=>{let p=null;for(const x of T){if(x[0]>-L*1e3)break;p=x[1];}return p;};return{c,s:[0,2,4,6,8,10,15,20,25,30,40].map(at)};}
+await Promise.all(Array.from({length:5},async()=>{while(todo<S.length){const r=await find(S[todo++]);if(r)rows.push(r);}}));
+console.log(`spot age: ${rows.length} bets with Coinbase trades`);const LG=[0,2,4,6,8,10,15,20,25,30,40];
+console.log('  mean abs (recorded spot − Coinbase L s earlier), $: '+LG.map((L,i)=>{const D=rows.map(r=>r.s[i]==null?null:r.c.spot-r.s[i]).filter(v=>v!=null).sort((a,b)=>a-b),md=D[D.length>>1],a=D.map(v=>Math.abs(v-md)).reduce((s,v)=>s+v,0)/D.length;return`${L}s ${a.toFixed(1)}`;}).join(' · '));
+console.log('  same bets, |recorded ask − Kalshi trade L s earlier|, ¢: '+LG.map(L=>{const D=rows.map(({c})=>{const up=c.call==='UP';let z=null;for(const x of W[c.start]){if(x[0]>-L*1e3)break;if(x[2]===(up?1:0))z=x;}return z?Math.abs((up?c.ya:c.na)-(up?z[1]:100-z[1])):null;}).filter(v=>v!=null);return`${L}s ${ms(D).m.toFixed(1)}`;}).join(' · '));
