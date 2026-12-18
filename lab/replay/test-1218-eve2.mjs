@@ -1,0 +1,12 @@
+// Dec 18 evening follow-up to test-1218-eve.mjs: HOLDOUT (server Kalshi history before the rebuilt rounds start, never used there), rules fixed beforehand.
+// (1) 4:00 favourite 75–93¢ falls to mid ≤ 40¢ by 8:00 → buy the new favourite (neighbours ≤50/≤30 shown for shape); checkpoints 5:00/6:00/7:00/8:00 exist in both sets.
+// (2) 10:00 91–97¢ with averaging-aware read ≥ ask + fee + 3 (stand-in for the 9:00 / 11:00 pocket; the server history has no 9:00 or 11:00).
+import fs from 'fs';import {pUp} from './lib.mjs';
+const J=p=>JSON.parse(fs.readFileSync(p)),C=J('lab/data/candles.json'),A=J('lab/data/khist.json'),S=J('lab/data/khist-server.json').sort((a,b)=>a.start-b.start),M=6e4,fee=a=>.07*a*(100-a)/100,f=(v,d=1)=>(v>=0?'+':'')+v.toFixed(d);
+const H=S.filter(o=>o.start<A[0].start);console.log('holdout',H.length,new Date(H[0].start).toISOString().slice(0,16),'→',new Date(H.at(-1).start).toISOString().slice(0,16));
+const sg=t=>{const v=[];for(let i=0;i<60;i++){const a=C[t-M-i*M],b=C[t-2*M-i*M];if(a&&b)v.push(Math.log(a[4]/b[4])**2);}return v.length<40?null:Math.sqrt(v.reduce((s,x)=>s+x,0)/v.length/60);};
+const ok=a=>a&&a.ya!=null&&a.na!=null&&a.ya<100&&a.na<100&&a.ya+a.na<=106;
+const col=T=>o=>{const a=o.cps[240];if(!ok(a))return null;const v=a.ya>=a.na?1:0,k=v?a.ya:a.na;if(k<75||k>93)return null;for(const s of[300,360,420,480]){const b=o.cps[s];if(!ok(b))continue;if((v?b.ya+100-b.na:b.na+100-b.ya)/2<=T)return{c:1-v,k:v?b.na:b.ya};}return null;};
+const late=m=>o=>{const b=o.cps[600],w=C[o.start+600e3-M],g=sg(o.start+600e3);if(!ok(b)||!w||!g)return null;const p=pUp(w[4],o.strike,260,g)*100;for(const c of[1,0]){const k=c?b.ya:b.na;if(k>=91&&k<=97&&(c?p:100-p)>=k+fee(k)+m)return{c,k};}return null;};
+const go=(D,r)=>{const L=D.map(o=>{const z=r(o);return z?{...z,w:z.c===(o.up?1:0)}:null;}).filter(Boolean),x=L.map(l=>(l.w?100-l.k:-l.k)-fee(l.k)),n=x.length;if(!n)return'0';const m=x.reduce((s,v)=>s+v,0)/n,se=Math.sqrt(x.reduce((s,v)=>s+(v-m)**2,0)/(n-1)/n);return`${n} bets at ${(L.reduce((s,l)=>s+l.k,0)/n).toFixed(1)}¢ won ${(L.filter(l=>l.w).length/n*100).toFixed(1)}% ${f(m)}±${se.toFixed(1)}¢/ct`;};
+for(const[k,r]of[['follow ≤50¢ by 8:00',col(50)],['follow ≤40¢ by 8:00 (the lead)',col(40)],['follow ≤30¢ by 8:00',col(30)],['10:00 91–97¢ read ≥ +3',late(3)],['10:00 91–97¢ read ≥ +0',late(0)]])console.log(k.padEnd(32),'| rebuilt',go(A,r),'| HOLDOUT',go(H,r),'| both',go([...H,...A],r));
