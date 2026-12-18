@@ -1,163 +1,145 @@
 {
- "at": "2026-12-17T13:01:14Z",
- "date": "2026-12-17",
- "note": "The market is pointing up (S&P 500 fund +1.3%, Nasdaq-100 fund +2.0% at 7:45 AM ET), led by chip stocks. This list was made before the 8:30 AM ET jobless claims and Philadelphia Fed reports, which can flip the market, so recheck the gaps before the open. Commerce Secretary Lutnick faces a Senate hearing this morning about alleged Nvidia chip smuggling. Micron and Nike report after the close. Gaps and prices are from different times: KMX about 6:05 AM, NVDA 6:43 AM, MRNA 7:15 AM, ACN and FDS 7:45 AM ET. No confirmed premarket price was found for KMX, so its price is left blank.",
+ "at": "2026-12-18T12:55:33Z",
+ "date": "2026-12-18",
+ "note": "The market is pointing slightly down (S&P 500 and Nasdaq-100 funds both -0.5% at 7:45 AM ET) after a huge Thursday (S&P 500 +3.2%, Nasdaq +4.1%). Today is quad witching, when many options and futures expire together, so expect heavy volume and odd swings, especially near the close. University of Michigan consumer sentiment is due at 10:00 AM ET. Good gaps are few today: only MU is rated strong. Prices are from different times: PRGS 4:24 AM, SNDK 7:19 AM, MU and DRI 7:45 AM ET, so recheck every gap before the open. No usable list of today's analyst upgrades and downgrades could be opened.",
  "picks": [
   {
-   "sym": "KMX",
-   "gap": 6.3,
-   "price": null,
-   "catalyst": "Gap up: big earnings beat + better profit-per-car outlook",
-   "why": "CarMax earned $0.76 a share (adjusted) versus about $0.42 expected, sales rose 15%, and it now expects a smaller drop in profit per used car than before, which is real news that can keep buyers coming; its call was set for 8:00 AM, so check that the gap held and look up the live price first.",
+   "sym": "MU",
+   "gap": -5.5,
+   "price": 812.4,
+   "catalyst": "Gap down: record earnings and a good forecast, but investors sold",
+   "why": "Micron beat on profit ($39.93 a share versus about $38.44 expected) and its sales forecast was slightly above expectations, yet it is falling on worries that memory-chip prices are near their peak and after a run of about 20% in five days; the business is healthy and it trades very heavily, so a bounce is possible, but wait for buyers to show up first.",
    "quality": "strong",
    "sources": [
     {
-     "name": "CarMax press release (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/carmax-reports-third-quarter-fiscal-105000832.html"
-    },
-    {
-     "name": "Investing.com (CarMax surges)",
-     "url": "https://www.investing.com/news/earnings/carmax-stock-surges-6-on-strong-q3-earnings-beat-93CH-5092087"
-    },
-    {
-     "name": "Investing.com (premarket movers, Dec 17)",
-     "url": "https://uk.investing.com/news/stock-market-news/premarket-movers-carmax-jumps-lennar-millerknoll-fall-5041780"
-    }
-   ]
-  },
-  {
-   "sym": "ACN",
-   "gap": 6.5,
-   "price": 235.22,
-   "catalyst": "Gap up: earnings beat, full-year sales forecast kept",
-   "why": "Accenture earned $4.06 a share versus $3.95 expected and new orders grew to $21.5 billion, a relief after the stock fell 3% on Wednesday; it did not raise its sales forecast and currency swings trimmed its profit forecast, so wait to see that buyers hold the gap after its 8:00 AM call.",
-   "quality": "ok",
-   "sources": [
-    {
-     "name": "Yahoo Finance / Investing.com (Accenture)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/accenture-tops-q1-estimates-shares-121415708.html"
-    },
-    {
-     "name": "Unusual Whales (Accenture results)",
-     "url": "https://unusualwhales.com/news/accenture-q1-fiscal-2027-earnings-revenue-guidance-stock-2026-12-17"
-    },
-    {
      "name": "Unusual Whales (premarket brief, 7:45 AM ET)",
-     "url": "https://unusualwhales.com/news/premarket-brief-stocks-accenture-lennar-2026-12-17"
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+    },
+    {
+     "name": "Yahoo Finance (Micron results)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-shares-slip-5-despite-214425369.html"
+    },
+    {
+     "name": "Benzinga (Micron guidance)",
+     "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64282019/micron-carnival-and-3-stocks-to-watch-heading-into-friday"
     }
    ]
   },
   {
-   "sym": "MRNA",
-   "gap": 29.6,
-   "price": 286.1,
-   "catalyst": "Gap up: early good news on bladder cancer vaccine with Merck",
-   "why": "Moderna and Merck said their cancer vaccine passed an early check in a mid-stage bladder cancer trial, so they will expand the program; but they gave no actual numbers, it was not a formal statistical test, and the stock already slipped from up about 40% to about 30%, so expect wild swings, don't chase the open and keep size very small.",
+   "sym": "SNDK",
+   "gap": -4.9,
+   "price": 91.84,
+   "catalyst": "Gap down: falling with Micron + price target cut",
+   "why": "Sandisk reported nothing itself; it is down because Micron's results raised worries about memory prices and Wells Fargo cut its price target to $100, so it will likely follow Micron: treat the two as one bet, not two.",
    "quality": "ok",
    "sources": [
     {
-     "name": "StockAnalysis (Moderna and Merck trial)",
-     "url": "https://stockanalysis.com/news/moderna-merck-cancer-vaccine-bladder-cancer-trial/"
+     "name": "Benzinga (why Sandisk is falling)",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64284405/why-is-sandisk-stock-falling-on-friday"
     },
     {
-     "name": "GuruFocus (Moderna, price at 7:15 AM ET)",
-     "url": "https://www.gurufocus.com/news/9261403/moderna-mrna-stock-jumps-296-premarket-bladder-cancer-vaccine-data"
-    },
-    {
-     "name": "Quartz (Moderna)",
-     "url": "https://qz.com/moderna-merck-mrna-cancer-vaccine-bladder-cancer-121726"
-    }
-   ]
-  },
-  {
-   "sym": "NVDA",
-   "gap": 5.0,
-   "price": 129.34,
-   "catalyst": "Gap up: hopes for more chip sales to China + AI financing report",
-   "why": "Nvidia is up with other chip stocks after China said President Trump is willing to allow more chip exports, plus a report that Anthropic may raise about $17 billion to buy Nvidia chips; it trades very heavily, but the White House has not confirmed the China part and this morning's Lutnick hearing could bring sudden headlines.",
-   "quality": "ok",
-   "sources": [
-    {
-     "name": "TipRanks (chip stocks, Dec 17)",
-     "url": "https://www.tipranks.com/news/chip-stocks-sandisk-micron-nvidia-and-amd-extend-rally-in-premarket-on-december-17-heres-why"
-    },
-    {
-     "name": "TLDR Daily News (chip stocks)",
-     "url": "https://tldrdailynews.com/news/business/market-news/chip-stocks-rise-premarket-on-trump-support-and-china-trade-optimism-6ikyede5nk"
-    },
-    {
-     "name": "StockMarketWatch (premarket prices, 6:43 AM ET)",
+     "name": "StockMarketWatch (premarket prices, 7:19 AM ET)",
      "url": "https://stockmarketwatch.com/movers/premarket"
     }
    ]
   },
   {
-   "sym": "FDS",
-   "gap": 6.0,
-   "price": 320.71,
-   "catalyst": "Gap up: earnings beat + $1 billion share buyback",
-   "why": "FactSet (financial data) earned $5.25 a share versus about $5.04 expected and approved a $1 billion plan to buy back its own stock; it only kept its full-year forecast the same, and its call is at 9:00 AM, so the gap can still change before the open.",
+   "sym": "PRGS",
+   "gap": -15.6,
+   "price": 31.45,
+   "catalyst": "Gap down: early sales numbers came in below its own forecast",
+   "why": "Progress Software said quarterly sales were about $288 million versus the $297-305 million it had forecast because deals slipped and customers took longer to buy; profit excluding one-time items still beat its forecast, so a bounce is possible, but the price is from 4:24 AM and no full report comes until January 19, so keep size small and wait for buyers.",
    "quality": "ok",
    "sources": [
     {
-     "name": "FactSet press release (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/factset-reports-results-first-quarter-120000288.html"
+     "name": "Progress press release (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/progress-software-announces-preliminary-fourth-210500345.html"
     },
     {
-     "name": "MLQ (FactSet buyback)",
-     "url": "https://mlq.ai/news/factset-q1-adjusted-eps-rises-16-to-525-adds-1-billion-buyback/"
+     "name": "Benzinga (premarket movers, 4:24 AM ET)",
+     "url": "https://benzinga.com/trading-ideas/movers/26/12/64282829/why-loop-industries-shares-are-trading-higher-by-around-7-here-are-20-stocks-moving-premarket"
+    }
+   ]
+  },
+  {
+   "sym": "DRI",
+   "gap": 3.2,
+   "price": 239.01,
+   "catalyst": "Gap up: sales beat + slightly better full-year profit outlook",
+   "why": "Darden (Olive Garden's owner) beat on sales and lifted the low end of its yearly profit forecast, but profit of $2.21 a share missed the $2.26 expected and the gap already shrank from about 5% to 3% on light trading; its call is at 8:30 AM, so skip it if the gap keeps fading.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Investing.com (Darden)",
+     "url": "https://uk.investing.com/news/earnings/darden-stock-climbs-as-annual-sales-outlook-tops-estimates-5044011"
+    },
+    {
+     "name": "MLQ (Darden outlook)",
+     "url": "https://mlq.ai/news/darden-raises-the-floor-of-its-eps-outlook-as-q2-sales-rise-6-to-329b/"
     },
     {
      "name": "Unusual Whales (premarket brief, 7:45 AM ET)",
-     "url": "https://unusualwhales.com/news/premarket-brief-stocks-accenture-lennar-2026-12-17"
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
     }
    ]
   }
  ],
  "avoid": [
   {
-   "sym": "LEN",
-   "why": "Down ~6%: profit fell 97%, new orders fell 20% and next quarter looks weaker; the problem is the business itself, and its 11:00 AM call can jolt the price"
+   "sym": "NKE",
+   "why": "Down ~3%: missed on sales and profit, sales fell in every region (China -29%); the problem is the business itself and the gap is small"
   },
   {
-   "sym": "MLKN",
-   "why": "Down ~16-20%: missed estimates and cut its full-year forecast; the drop was still getting deeper at 7:05 AM"
+   "sym": "CCL",
+   "why": "Reports earnings this morning; results were not out when this was written, so the price could jump either way"
   },
   {
-   "sym": "MU",
-   "why": "Up ~2-3%, but the big news (earnings) comes after today's close; don't hold it overnight by accident"
+   "sym": "WGO",
+   "why": "Down ~3-6%: missed on sales and profit and lost money; its 10:00 AM call can jolt the price"
   },
   {
-   "sym": "ARM",
-   "why": "Up ~6% with chip stocks; no company news of its own found"
+   "sym": "NBTX",
+   "why": "Down ~21%: update on its cancer drug trial timing, with key late-stage trial completion now estimated for late 2028"
   },
   {
-   "sym": "AMX",
-   "why": "Down ~10% in very early trading; no reason found, so the quote may not be reliable"
+   "sym": "GRAL",
+   "why": "Stock offering: selling about $350 million of new shares at $91, due to close today"
   },
   {
-   "sym": "RKLB",
-   "why": "Up ~3%, but its stock-funded Iridium purchase raises worries about new shares (dilution)"
+   "sym": "ELDN",
+   "why": "Stock offering: fell more than 22% after hours Thursday when it was announced"
   },
   {
-   "sym": "CTAS",
-   "why": "Up ~3% on earnings day, but its actual results could not be confirmed"
+   "sym": "SKHY",
+   "why": "Down ~5% with Micron; no company news of its own found, and it doubles up the same bet"
   },
   {
-   "sym": "TARA",
-   "why": "Under $10 and down ~19%: selling $75 million of new stock"
+   "sym": "MSTR",
+   "why": "Down ~5%: no company news found; bitcoin is also down about 2%"
   },
   {
-   "sym": "LVWR",
-   "why": "Penny stock: filed for bankruptcy and is being delisted, despite the huge % jump"
+   "sym": "CRCL",
+   "why": "Down ~4%: no company news found; crypto stocks are weak together"
   },
   {
-   "sym": "AMIX",
-   "why": "Penny stock (~$1.40) up ~30-40% on a patent; too risky"
+   "sym": "COIN",
+   "why": "Down ~3%: no company news found; crypto stocks are weak together"
   },
   {
-   "sym": "XPON",
-   "why": "Penny stock (~$1.20) with a company value near $1 million; too risky"
+   "sym": "BNAI",
+   "why": "Up ~4%: very small company with no reason found"
+  },
+  {
+   "sym": "DAKT",
+   "why": "Showed up ~9%, but on only 101 shares traded, so the price is not reliable"
+  },
+  {
+   "sym": "STLA",
+   "why": "Under $10 and down ~5% after a JPMorgan downgrade"
+  },
+  {
+   "sym": "BDRX",
+   "why": "Penny stock that roughly doubled around a share-ratio change; too risky"
   }
  ]
 }

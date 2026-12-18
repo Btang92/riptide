@@ -1,0 +1,145 @@
+{
+ "at": "2026-12-18T12:55:33Z",
+ "date": "2026-12-18",
+ "note": "The market is pointing slightly down (S&P 500 and Nasdaq-100 funds both -0.5% at 7:45 AM ET) after a huge Thursday (S&P 500 +3.2%, Nasdaq +4.1%). Today is quad witching, when many options and futures expire together, so expect heavy volume and odd swings, especially near the close. University of Michigan consumer sentiment is due at 10:00 AM ET. Good gaps are few today: only MU is rated strong. Prices are from different times: PRGS 4:24 AM, SNDK 7:19 AM, MU and DRI 7:45 AM ET, so recheck every gap before the open. No usable list of today's analyst upgrades and downgrades could be opened.",
+ "picks": [
+  {
+   "sym": "MU",
+   "gap": -5.5,
+   "price": 812.4,
+   "catalyst": "Gap down: record earnings and a good forecast, but investors sold",
+   "why": "Micron beat on profit ($39.93 a share versus about $38.44 expected) and its sales forecast was slightly above expectations, yet it is falling on worries that memory-chip prices are near their peak and after a run of about 20% in five days; the business is healthy and it trades very heavily, so a bounce is possible, but wait for buyers to show up first.",
+   "quality": "strong",
+   "sources": [
+    {
+     "name": "Unusual Whales (premarket brief, 7:45 AM ET)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+    },
+    {
+     "name": "Yahoo Finance (Micron results)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-shares-slip-5-despite-214425369.html"
+    },
+    {
+     "name": "Benzinga (Micron guidance)",
+     "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64282019/micron-carnival-and-3-stocks-to-watch-heading-into-friday"
+    }
+   ]
+  },
+  {
+   "sym": "SNDK",
+   "gap": -4.9,
+   "price": 91.84,
+   "catalyst": "Gap down: falling with Micron + price target cut",
+   "why": "Sandisk reported nothing itself; it is down because Micron's results raised worries about memory prices and Wells Fargo cut its price target to $100, so it will likely follow Micron: treat the two as one bet, not two.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Benzinga (why Sandisk is falling)",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64284405/why-is-sandisk-stock-falling-on-friday"
+    },
+    {
+     "name": "StockMarketWatch (premarket prices, 7:19 AM ET)",
+     "url": "https://stockmarketwatch.com/movers/premarket"
+    }
+   ]
+  },
+  {
+   "sym": "PRGS",
+   "gap": -15.6,
+   "price": 31.45,
+   "catalyst": "Gap down: early sales numbers came in below its own forecast",
+   "why": "Progress Software said quarterly sales were about $288 million versus the $297-305 million it had forecast because deals slipped and customers took longer to buy; profit excluding one-time items still beat its forecast, so a bounce is possible, but the price is from 4:24 AM and no full report comes until January 19, so keep size small and wait for buyers.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Progress press release (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/progress-software-announces-preliminary-fourth-210500345.html"
+    },
+    {
+     "name": "Benzinga (premarket movers, 4:24 AM ET)",
+     "url": "https://benzinga.com/trading-ideas/movers/26/12/64282829/why-loop-industries-shares-are-trading-higher-by-around-7-here-are-20-stocks-moving-premarket"
+    }
+   ]
+  },
+  {
+   "sym": "DRI",
+   "gap": 3.2,
+   "price": 239.01,
+   "catalyst": "Gap up: sales beat + slightly better full-year profit outlook",
+   "why": "Darden (Olive Garden's owner) beat on sales and lifted the low end of its yearly profit forecast, but profit of $2.21 a share missed the $2.26 expected and the gap already shrank from about 5% to 3% on light trading; its call is at 8:30 AM, so skip it if the gap keeps fading.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Investing.com (Darden)",
+     "url": "https://uk.investing.com/news/earnings/darden-stock-climbs-as-annual-sales-outlook-tops-estimates-5044011"
+    },
+    {
+     "name": "MLQ (Darden outlook)",
+     "url": "https://mlq.ai/news/darden-raises-the-floor-of-its-eps-outlook-as-q2-sales-rise-6-to-329b/"
+    },
+    {
+     "name": "Unusual Whales (premarket brief, 7:45 AM ET)",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+    }
+   ]
+  }
+ ],
+ "avoid": [
+  {
+   "sym": "NKE",
+   "why": "Down ~3%: missed on sales and profit, sales fell in every region (China -29%); the problem is the business itself and the gap is small"
+  },
+  {
+   "sym": "CCL",
+   "why": "Reports earnings this morning; results were not out when this was written, so the price could jump either way"
+  },
+  {
+   "sym": "WGO",
+   "why": "Down ~3-6%: missed on sales and profit and lost money; its 10:00 AM call can jolt the price"
+  },
+  {
+   "sym": "NBTX",
+   "why": "Down ~21%: update on its cancer drug trial timing, with key late-stage trial completion now estimated for late 2028"
+  },
+  {
+   "sym": "GRAL",
+   "why": "Stock offering: selling about $350 million of new shares at $91, due to close today"
+  },
+  {
+   "sym": "ELDN",
+   "why": "Stock offering: fell more than 22% after hours Thursday when it was announced"
+  },
+  {
+   "sym": "SKHY",
+   "why": "Down ~5% with Micron; no company news of its own found, and it doubles up the same bet"
+  },
+  {
+   "sym": "MSTR",
+   "why": "Down ~5%: no company news found; bitcoin is also down about 2%"
+  },
+  {
+   "sym": "CRCL",
+   "why": "Down ~4%: no company news found; crypto stocks are weak together"
+  },
+  {
+   "sym": "COIN",
+   "why": "Down ~3%: no company news found; crypto stocks are weak together"
+  },
+  {
+   "sym": "BNAI",
+   "why": "Up ~4%: very small company with no reason found"
+  },
+  {
+   "sym": "DAKT",
+   "why": "Showed up ~9%, but on only 101 shares traded, so the price is not reliable"
+  },
+  {
+   "sym": "STLA",
+   "why": "Under $10 and down ~5% after a JPMorgan downgrade"
+  },
+  {
+   "sym": "BDRX",
+   "why": "Penny stock that roughly doubled around a share-ratio change; too risky"
+  }
+ ]
+}
