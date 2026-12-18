@@ -11,7 +11,8 @@
    "line": -12.5,
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
-   "note": "49ers covered 10 of 13; Chargers only two covers all season"
+   "note": "49ers covered 10 of 13; Chargers only two covers all season",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -23,7 +24,8 @@
    "line": -12.5,
    "source": "VegasOdds / Tom McNeil",
    "url": "https://www.vegasodds.com/nfl/picks/nfl-week-15-picks-against-the-spread/",
-   "note": "Calls the Chargers' 41-point Week 14 win misleading"
+   "note": "Calls the Chargers' 41-point Week 14 win misleading",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -34,7 +36,8 @@
    "team": "San Francisco 49ers",
    "source": "NFL Spin Zone / Lou Scataglia",
    "url": "https://nflspinzone.com/2026-nfl-picks-score-predictions-for-every-game-in-week-15",
-   "note": "Predicts 49ers 33-17"
+   "note": "Predicts 49ers 33-17",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -46,7 +49,8 @@
    "line": 11.5,
    "source": "The Game Haus / Joe DiTullio",
    "url": "https://thegamehaus.com/nfl/nfl-week-15-picks-against-the-spread/2026/12/15/",
-   "note": "Herbert improved after the coordinator change"
+   "note": "Herbert improved after the coordinator change",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -58,7 +62,8 @@
    "side": "over",
    "source": "RG / Sergey Demidov",
    "url": "https://rg.org/news/football/49ers-vs-chargers-bears-vs-bills-nfl-week-15-odds-and-best-bets",
-   "note": "Stated as a small-stakes lean; 49ers average over 30 points"
+   "note": "Stated as a small-stakes lean; 49ers average over 30 points",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -70,7 +75,8 @@
    "line": -11,
    "source": "Covers / Joe Osborne",
    "url": "https://www.covers.com/nfl/49ers-vs-chargers-prediction-picks-odds-early-leans-week-15-2026",
-   "note": "49ers on a 6-0 run SU and ATS; 1st in net yards per play"
+   "note": "49ers on a 6-0 run SU and ATS; 1st in net yards per play",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -82,7 +88,8 @@
    "side": "under",
    "source": "Covers / Joe Osborne",
    "url": "https://www.covers.com/nfl/49ers-vs-chargers-prediction-picks-odds-early-leans-week-15-2026",
-   "note": "Only four Chargers games reached 50 points"
+   "note": "Only four Chargers games reached 50 points",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -94,7 +101,8 @@
    "line": -10.5,
    "source": "Sports Gambling Podcast / Justin Mark",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/2026-nfl-week-15-picks-bets-and-a-parlay-that-pays/",
-   "note": "Best bet; 49ers average 30.5, Chargers 17.8"
+   "note": "Best bet; 49ers average 30.5, Chargers 17.8",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -106,7 +114,8 @@
    "side": "under",
    "source": "Squawka / Tom Dutton",
    "url": "https://www.squawka.com/us/nfl/nfl-news/49ers-vs-chargers-prediction-picks-week-15/",
-   "note": "Low confidence (2/5); Chargers 31st in scoring"
+   "note": "Low confidence (2/5); Chargers 31st in scoring",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -118,7 +127,8 @@
    "line": 12.5,
    "source": "Doc's Sports / Joey House",
    "url": "https://www.docsports.com/2026/thursday-night-football-picks-san-francisco-49ers-los-angeles-chargers-best-bets.html",
-   "note": "49ers on a short week and the road"
+   "note": "49ers on a short week and the road",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -130,7 +140,8 @@
    "side": "under",
    "source": "Doc's Sports / Joey House",
    "url": "https://www.docsports.com/2026/thursday-night-football-picks-san-francisco-49ers-los-angeles-chargers-best-bets.html",
-   "note": "49ers run game chews clock"
+   "note": "49ers run game chews clock",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -144,7 +155,8 @@
    "side": "over",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/49ers-vs-chargers-predictions-week-15-thursday-night-football-odds-picks-and-player-props/",
-   "note": "54+ yards in 9 of last 12"
+   "note": "54+ yards in 9 of last 12",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -158,7 +170,8 @@
    "side": "over",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/49ers-vs-chargers-predictions-week-15-thursday-night-football-odds-picks-and-player-props/",
-   "note": "+135"
+   "note": "+135",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -172,7 +185,8 @@
    "side": "over",
    "source": "Sports Gambling Podcast / Ryan Kramer",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "+150; Chargers likely chasing"
+   "note": "+150; Chargers likely chasing",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -186,7 +200,8 @@
    "side": "over",
    "source": "Sports Gambling Podcast / Sean Green",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "A rush attempt every game"
+   "note": "A rush attempt every game",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -200,7 +215,8 @@
    "side": "under",
    "source": "Sports Gambling Podcast / Scott Reichel",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "Under 27 in four of last five losses"
+   "note": "Under 27 in four of last five losses",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -214,7 +230,8 @@
    "side": "over",
    "source": "Sports Gambling Podcast / Sean Green",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "Chargers allow 4th-most yards to tight ends"
+   "note": "Chargers allow 4th-most yards to tight ends",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -228,7 +245,8 @@
    "side": "over",
    "source": "Sports Gambling Podcast / Scott Reichel",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "Chargers allow 4th-most yards to tight ends"
+   "note": "Chargers allow 4th-most yards to tight ends",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -242,7 +260,8 @@
    "side": "over",
    "source": "Sports Gambling Podcast / Ryan Kramer",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "Usage rising since his return"
+   "note": "Usage rising since his return",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -256,7 +275,8 @@
    "side": "under",
    "source": "Sports Gambling Podcast / Sean Green",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "Cleared 61.5 only three times this season"
+   "note": "Cleared 61.5 only three times this season",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -270,7 +290,8 @@
    "side": "over",
    "source": "Sports Gambling Podcast / Ryan Kramer",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "13 carries in last two games"
+   "note": "13 carries in last two games",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -284,7 +305,8 @@
    "side": "under",
    "source": "Doc's Sports / Joey House",
    "url": "https://www.docsports.com/2026/thursday-night-football-picks-san-francisco-49ers-los-angeles-chargers-best-bets.html",
-   "note": "Chargers offensive line banged up"
+   "note": "Chargers offensive line banged up",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -298,7 +320,8 @@
    "side": "over",
    "source": "Forbes / Josh Shepardson",
    "url": "https://www.forbes.com/sites/joshshepardson/2026/12/15/nfl-week-15-thursday-night-football-best-player-props-chargers-vs-49ers/",
-   "note": "87 and 80 yards in last two games"
+   "note": "87 and 80 yards in last two games",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -312,7 +335,8 @@
    "side": "over",
    "source": "Forbes / Josh Shepardson",
    "url": "https://www.forbes.com/sites/joshshepardson/2026/12/15/nfl-week-15-thursday-night-football-best-player-props-chargers-vs-49ers/",
-   "note": "Over in 5 of 7 healthy games"
+   "note": "Over in 5 of 7 healthy games",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -324,7 +348,8 @@
    "line": 7.5,
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/mavericks-vs-76ers-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-17-2026",
-   "note": "Philly on a four-game skid and 20th in net rating"
+   "note": "Philly on a four-game skid and 20th in net rating",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -338,7 +363,8 @@
    "side": "over",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/mavericks-vs-76ers-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-17-2026",
-   "note": "16+ points in 14 of 16 games; questionable (hamstring)"
+   "note": "16+ points in 14 of 16 games; questionable (hamstring)",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -350,7 +376,8 @@
    "line": 7.5,
    "source": "TheSpread / Alex Becker",
    "url": "https://www.thespread.com/nba-articles/mavericks-vs-76ers-odds-preview-prediction-december-17-2026/",
-   "note": "Dallas has the better net rating; 5-3 ATS getting 7.5 or more"
+   "note": "Dallas has the better net rating; 5-3 ATS getting 7.5 or more",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -364,7 +391,8 @@
    "side": "over",
    "source": "TheSpread / Alex Becker",
    "url": "https://www.thespread.com/nba-articles/mavericks-vs-76ers-odds-preview-prediction-december-17-2026/",
-   "note": "Picked as 7+ rebounds (-125); 7+ in five straight, Washington and Lively out"
+   "note": "Picked as 7+ rebounds (-125); 7+ in five straight, Washington and Lively out",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -376,7 +404,8 @@
    "line": 7.5,
    "source": "Predictem / Eric King",
    "url": "https://www.predictem.com/nba/mavericks-vs-76ers-prediction-best-bet-nba-tv-thursday/",
-   "note": "76ers have a negative net rating and four straight losses; plays it to +6.5"
+   "note": "76ers have a negative net rating and four straight losses; plays it to +6.5",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -387,7 +416,8 @@
    "team": "Dallas Mavericks",
    "source": "Bang The Book",
    "url": "https://bangthebook.com/dallas-mavericks-vs-philadelphia-76ers-prediction-2026-12-17/",
-   "note": "+243; two straight Dallas wins vs four straight Philly losses"
+   "note": "+243; two straight Dallas wins vs four straight Philly losses",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -399,7 +429,8 @@
    "line": 5.5,
    "source": "Dimers / Ryan Leaver (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-17-2026-ac",
-   "note": "Model 58.7% (7.0% edge)"
+   "note": "Model 58.7% (7.0% edge)",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -410,7 +441,8 @@
    "team": "Philadelphia 76ers",
    "source": "Dimers / Ryan Leaver (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-17-2026-ac",
-   "note": "Model 72.4% (3.8% edge)"
+   "note": "Model 72.4% (3.8% edge)",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -421,7 +453,8 @@
    "team": "Portland Trail Blazers",
    "source": "Dimers / Ryan Leaver (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-17-2026-ac",
-   "note": "Model 56.4% (2.5% edge)"
+   "note": "Model 56.4% (2.5% edge)",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -432,7 +465,8 @@
    "team": "Denver Nuggets",
    "source": "Dimers / Ryan Leaver (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-17-2026-ac",
-   "note": "Model 69.5% (5.4% edge)"
+   "note": "Model 69.5% (5.4% edge)",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -444,7 +478,8 @@
    "line": 4.5,
    "source": "Dimers / Ryan Leaver (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-17-2026-ac",
-   "note": "Model 51.2% (2.1% edge)"
+   "note": "Model 51.2% (2.1% edge)",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -455,7 +490,8 @@
    "team": "Dallas Mavericks",
    "source": "Covers / Geoff Clark",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-17-2026",
-   "note": "Philly has lost four straight; Dallas leads the NBA in fastbreak points"
+   "note": "Philly has lost four straight; Dallas leads the NBA in fastbreak points",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -466,7 +502,8 @@
    "team": "Portland Trail Blazers",
    "source": "Covers / Geoff Clark",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-17-2026",
-   "note": "Indiana 0-6 on the second night of back-to-backs"
+   "note": "Indiana 0-6 on the second night of back-to-backs",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -477,7 +514,8 @@
    "team": "Atlanta Hawks",
    "source": "Covers / Geoff Clark",
    "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-17-2026",
-   "note": "Atlanta top 10 in rebounding rate; Denver rebounds poorly"
+   "note": "Atlanta top 10 in rebounding rate; Denver rebounds poorly",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -489,7 +527,8 @@
    "line": 1.5,
    "source": "Predictem / Eric King",
    "url": "https://www.predictem.com/nba/trail-blazers-at-pacers-odds-pick-nba-thursday-dec-17/",
-   "note": "Portland backcourt depleted: Lillard out, Holiday doubtful"
+   "note": "Portland backcourt depleted: Lillard out, Holiday doubtful",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -501,7 +540,8 @@
    "side": "under",
    "source": "Predictem / Dave",
    "url": "https://www.predictem.com/nba/hawks-vs-nuggets-pick-nba-odds-for-thursday-night/",
-   "note": "Hawks without Jalen Johnson and McCollum; tired, shorthanded legs"
+   "note": "Hawks without Jalen Johnson and McCollum; tired, shorthanded legs",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -512,7 +552,8 @@
    "team": "Indiana Pacers",
    "source": "Bang The Book",
    "url": "https://bangthebook.com/portland-trail-blazers-vs-indiana-pacers-prediction-2026-12-17/",
-   "note": "+112; Portland on a four-game losing streak"
+   "note": "+112; Portland on a four-game losing streak",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -523,7 +564,8 @@
    "team": "Denver Nuggets",
    "source": "Bang The Book",
    "url": "https://bangthebook.com/atlanta-hawks-vs-denver-nuggets-prediction-2026-12-17/",
-   "note": "-191; better shooting and two straight wins"
+   "note": "-191; better shooting and two straight wins",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -535,7 +577,8 @@
    "line": 7.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/atlanta-hawks/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--17-december-2026_611347.html",
-   "note": "Listed as the site pick for Mavericks-76ers"
+   "note": "Listed as the site pick for Mavericks-76ers",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -546,7 +589,8 @@
    "team": "Portland Trail Blazers",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/atlanta-hawks/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--17-december-2026_611347.html",
-   "note": "Indiana on a back-to-back while Portland rested"
+   "note": "Indiana on a back-to-back while Portland rested",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -558,7 +602,8 @@
    "side": "under",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/atlanta-hawks/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--17-december-2026_611347.html",
-   "note": "Hawks road games average 223.3 combined points; Johnson out"
+   "note": "Hawks road games average 223.3 combined points; Johnson out",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -569,7 +614,8 @@
    "team": "Portland Trail Blazers",
    "source": "iHeart Sports (computer model)",
    "url": "https://550thezone.iheart.com/content/2026-12-17-trail-blazers-vs-pacers-predictions-odds-stats-dec-17/",
-   "note": "Model projects 114-113 Portland"
+   "note": "Model projects 114-113 Portland",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -581,7 +627,8 @@
    "side": "under",
    "source": "iHeart Sports (computer model)",
    "url": "https://550thezone.iheart.com/content/2026-12-17-trail-blazers-vs-pacers-predictions-odds-stats-dec-17/",
-   "note": "Model projects 226.2 points"
+   "note": "Model projects 226.2 points",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -593,7 +640,8 @@
    "line": 1.5,
    "source": "iHeart Sports (computer model)",
    "url": "https://550thezone.iheart.com/content/2026-12-17-trail-blazers-vs-pacers-predictions-odds-stats-dec-17/",
-   "note": "Model projects a one-point game"
+   "note": "Model projects a one-point game",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -605,7 +653,8 @@
    "line": 7.5,
    "source": "Picks and Parlays / Eddie Kline",
    "url": "https://picksandparlays.net/free-picks/nba/atlanta-hawks-vs-denver-nuggets-predictions-and-picks-for-thursday-december-17-2026",
-   "note": "Atlanta top six in defensive efficiency; Denver 10-14 ATS"
+   "note": "Atlanta top six in defensive efficiency; Denver 10-14 ATS",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -617,7 +666,8 @@
    "side": "over",
    "source": "Picks and Parlays / Eddie Kline",
    "url": "https://picksandparlays.net/free-picks/nba/atlanta-hawks-vs-denver-nuggets-predictions-and-picks-for-thursday-december-17-2026",
-   "note": "Atlanta plays the league's fastest tempo"
+   "note": "Atlanta plays the league's fastest tempo",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -631,7 +681,8 @@
    "side": "over",
    "source": "Covers / Joe Osborne",
    "url": "https://www.covers.com/nfl/49ers-vs-chargers-prediction-picks-odds-dec-17-2026",
-   "note": "Parlay leg: 16 TDs; Chargers allowed 17 TDs to running backs"
+   "note": "Parlay leg: 16 TDs; Chargers allowed 17 TDs to running backs",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -645,7 +696,8 @@
    "side": "over",
    "source": "Covers / Joe Osborne",
    "url": "https://www.covers.com/nfl/49ers-vs-chargers-prediction-picks-odds-dec-17-2026",
-   "note": "Long shot; Chargers allowed four receiving TDs to backs"
+   "note": "Long shot; Chargers allowed four receiving TDs to backs",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -659,7 +711,8 @@
    "side": "over",
    "source": "Athlon Sports / Andrew Phelps",
    "url": "https://athlonsports.com/betting/2026-nfl-week15-tnf-prop-bets-san-francisco-49ers-los-angeles-chargers",
-   "note": "Picked as 27+ (-109); 38.5 rushing yards a game over his last four"
+   "note": "Picked as 27+ (-109); 38.5 rushing yards a game over his last four",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -673,7 +726,8 @@
    "side": "over",
    "source": "Athlon Sports / Andrew Phelps",
    "url": "https://athlonsports.com/betting/2026-nfl-week15-tnf-prop-bets-san-francisco-49ers-los-angeles-chargers",
-   "note": "Picked as 30+ (-123); averages 34.5, extra carries if SF leads"
+   "note": "Picked as 30+ (-123); averages 34.5, extra carries if SF leads",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -687,7 +741,8 @@
    "side": "over",
    "source": "Athlon Sports / Andrew Phelps",
    "url": "https://athlonsports.com/betting/2026-nfl-week15-tnf-prop-bets-san-francisco-49ers-los-angeles-chargers",
-   "note": "+105; five TDs in last four games"
+   "note": "+105; five TDs in last four games",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -701,7 +756,8 @@
    "side": "over",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/49ers-vs-chargers-best-nfl-prop-bets-for-thursday-night-football-in-week-15-bet-on-ladd-mcconkey-2026",
-   "note": "Two straight 80+ yard games; Chargers 24th in EPA per pass"
+   "note": "Two straight 80+ yard games; Chargers 24th in EPA per pass",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -715,7 +771,8 @@
    "side": "over",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/49ers-vs-chargers-best-nfl-prop-bets-for-thursday-night-football-in-week-15-bet-on-ladd-mcconkey-2026",
-   "note": "Six catches in each of his last two games"
+   "note": "Six catches in each of his last two games",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -729,7 +786,8 @@
    "side": "over",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/49ers-vs-chargers-best-nfl-prop-bets-for-thursday-night-football-in-week-15-bet-on-ladd-mcconkey-2026",
-   "note": "14 INTs in 12 starts; 49ers have the fourth-most picks"
+   "note": "14 INTs in 12 starts; 49ers have the fourth-most picks",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -741,7 +799,8 @@
    "line": -10.5,
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-betting-primer-49ers-versus-chargers/",
-   "note": "Chargers 0-6 ATS at home; discounts their Week 14 blowout win"
+   "note": "Chargers 0-6 ATS at home; discounts their Week 14 blowout win",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -755,7 +814,8 @@
    "side": "over",
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-betting-primer-49ers-versus-chargers/",
-   "note": "Revenge game against his former team"
+   "note": "Revenge game against his former team",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -769,7 +829,8 @@
    "side": "over",
    "source": "BettingPros / Andrew Erickson",
    "url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-betting-primer-49ers-versus-chargers/",
-   "note": "53+ in 9 of 13 games; Chargers allow the most yards per target to TEs"
+   "note": "53+ in 9 of 13 games; Chargers allow the most yards per target to TEs",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -781,7 +842,8 @@
    "line": -10.5,
    "source": "SportsBettingDime / Chris Amberley",
    "url": "https://www.sportsbettingdime.com/news/nfl/49ers-chargers-picks-expert-predictions-tnf-dec-17/",
-   "note": "49ers 10-3 ATS, Chargers 2-10-1 ATS"
+   "note": "49ers 10-3 ATS, Chargers 2-10-1 ATS",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -793,7 +855,8 @@
    "side": "under",
    "source": "SportsBettingDime / Chris Amberley",
    "url": "https://www.sportsbettingdime.com/news/nfl/49ers-chargers-picks-expert-predictions-tnf-dec-17/",
-   "note": "49ers defense; Chargers turnovers and an interim OC"
+   "note": "49ers defense; Chargers turnovers and an interim OC",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -807,7 +870,8 @@
    "side": "over",
    "source": "SportsBettingDime / Chris Amberley",
    "url": "https://www.sportsbettingdime.com/news/nfl/49ers-chargers-picks-expert-predictions-tnf-dec-17/",
-   "note": "95 and 69 yards in last two; Chargers allow 118.3 a game"
+   "note": "95 and 69 yards in last two; Chargers allow 118.3 a game",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -819,7 +883,8 @@
    "line": -10.5,
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nfl/player-props/tnf-week-15-parlay-picks-player-props-for-49ers-vs-chargers/",
-   "note": "Parlay leg; six-game win streak at 33.2 points a game"
+   "note": "Parlay leg; six-game win streak at 33.2 points a game",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -831,7 +896,8 @@
    "side": "over",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nfl/player-props/tnf-week-15-parlay-picks-player-props-for-49ers-vs-chargers/",
-   "note": "Parlay leg; Chargers coming off 41 points"
+   "note": "Parlay leg; Chargers coming off 41 points",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -845,7 +911,8 @@
    "side": "over",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nfl/player-props/tnf-week-15-parlay-picks-player-props-for-49ers-vs-chargers/",
-   "note": "Parlay leg; 2+ TDs in three of last four"
+   "note": "Parlay leg; 2+ TDs in three of last four",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -859,7 +926,8 @@
    "side": "over",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nfl/player-props/tnf-week-15-parlay-picks-player-props-for-49ers-vs-chargers/",
-   "note": "Parlay leg; 10 receiving TDs"
+   "note": "Parlay leg; 10 receiving TDs",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -873,7 +941,8 @@
    "side": "over",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nfl/player-props/tnf-week-15-parlay-picks-player-props-for-49ers-vs-chargers/",
-   "note": "+110; rushing TD in three of last five"
+   "note": "+110; rushing TD in three of last five",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -887,7 +956,8 @@
    "side": "over",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nfl/player-props/tnf-week-15-parlay-picks-player-props-for-49ers-vs-chargers/",
-   "note": "+100; season-best 272 yards last week"
+   "note": "+100; season-best 272 yards last week",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -901,7 +971,8 @@
    "side": "over",
    "source": "TheLines / Jason Green",
    "url": "https://www.thelines.com/nfl/player-props/tnf-week-15-parlay-picks-player-props-for-49ers-vs-chargers/",
-   "note": "-155; four INTs in last five games"
+   "note": "-155; four INTs in last five games",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -913,7 +984,8 @@
    "line": 11,
    "source": "WagerTalk / Jesse Schule",
    "url": "https://www.wagertalk.com/free-sports-picks",
-   "note": "49ers on a short week"
+   "note": "49ers on a short week",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -925,7 +997,8 @@
    "line": 11.5,
    "source": "WagerTalk / Kelly In Vegas",
    "url": "https://www.wagertalk.com/free-sports-picks",
-   "note": "49ers struggle in true road games; short week and injuries"
+   "note": "49ers struggle in true road games; short week and injuries",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -937,7 +1010,8 @@
    "line": -1.5,
    "source": "FanDuel Research / FanDuel Staff",
    "url": "https://www.fanduel.com/research/nhl-picks-predictions-props-thursday-dec-17",
-   "note": "Devils third in 5v5 expected-goals share (55.1%); Leafs 12-17-6"
+   "note": "Devils third in 5v5 expected-goals share (55.1%); Leafs 12-17-6",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -951,7 +1025,8 @@
    "side": "over",
    "source": "FanDuel Research / FanDuel Staff",
    "url": "https://www.fanduel.com/research/nhl-picks-predictions-props-thursday-dec-17",
-   "note": "0.9 assists a game over last 10"
+   "note": "0.9 assists a game over last 10",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -963,7 +1038,8 @@
    "line": -1.5,
    "source": "FanDuel Research / FanDuel Staff",
    "url": "https://www.fanduel.com/research/nhl-picks-predictions-props-thursday-dec-17",
-   "note": "Carolina 60.5% 5v5 xG share; Utah on third game in four nights"
+   "note": "Carolina 60.5% 5v5 xG share; Utah on third game in four nights",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -975,7 +1051,8 @@
    "line": -1.5,
    "source": "Pickswise / Jon Yaremko",
    "url": "https://www.pickswise.com/nhl/news/nhl-best-bets-today-december-17-picks-predictions/",
-   "note": "+125; Capitals won five straight, Detroit 3-5-2"
+   "note": "+125; Capitals won five straight, Detroit 3-5-2",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -987,7 +1064,8 @@
    "side": "over",
    "source": "Pickswise / Jon Yaremko",
    "url": "https://www.pickswise.com/nhl/news/nhl-best-bets-today-december-17-picks-predictions/",
-   "note": "Carolina leads the league at 4.18 goals a game; Utah PK 75.4%"
+   "note": "Carolina leads the league at 4.18 goals a game; Utah PK 75.4%",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1001,7 +1079,8 @@
    "side": "over",
    "source": "Sportsbook Review / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nhl/nhl-predictions-picks-best-bets-dec-17-2026/",
-   "note": "Six assists in last five games"
+   "note": "Six assists in last five games",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1015,7 +1094,8 @@
    "side": "over",
    "source": "Sportsbook Review / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nhl/nhl-predictions-picks-best-bets-dec-17-2026/",
-   "note": "Anytime goal +190; 11 goals in last 14"
+   "note": "Anytime goal +190; 11 goals in last 14",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1029,7 +1109,8 @@
    "side": "over",
    "source": "Sportsbook Review / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nhl/nhl-predictions-picks-best-bets-dec-17-2026/",
-   "note": "Flames allow third-most 5v5 shots"
+   "note": "Flames allow third-most 5v5 shots",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1041,7 +1122,8 @@
    "line": -1.5,
    "source": "Ultimate Capper / Jay Cooper",
    "url": "https://ultimatecapper.com/thursdays-nhl-hockey-free-picks-predictions-12-17-26-237888/",
-   "note": "+125; Capitals 5-0 last five"
+   "note": "+125; Capitals 5-0 last five",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1052,7 +1134,8 @@
    "team": "Seattle Kraken",
    "source": "Ultimate Capper / Jay Cooper",
    "url": "https://ultimatecapper.com/thursdays-nhl-hockey-free-picks-predictions-12-17-26-237888/",
-   "note": "+149; no written reason"
+   "note": "+149; no written reason",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1064,7 +1147,8 @@
    "line": -1.5,
    "source": "Ultimate Capper / Jay Cooper",
    "url": "https://ultimatecapper.com/thursdays-nhl-hockey-free-picks-predictions-12-17-26-237888/",
-   "note": "+115; trend-based"
+   "note": "+115; trend-based",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1075,7 +1159,8 @@
    "team": "Boston Bruins",
    "source": "Ultimate Capper / Jay Cooper",
    "url": "https://ultimatecapper.com/thursdays-nhl-hockey-free-picks-predictions-12-17-26-237888/",
-   "note": "-129; no written reason"
+   "note": "-129; no written reason",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1086,7 +1171,8 @@
    "team": "Pittsburgh Penguins",
    "source": "Ultimate Capper / Jay Cooper",
    "url": "https://ultimatecapper.com/thursdays-nhl-hockey-free-picks-predictions-12-17-26-237888/",
-   "note": "-120; no written reason"
+   "note": "-120; no written reason",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1097,7 +1183,8 @@
    "team": "Toronto Maple Leafs",
    "source": "Ultimate Capper / Jay Cooper",
    "url": "https://ultimatecapper.com/thursdays-nhl-hockey-free-picks-predictions-12-17-26-237888/",
-   "note": "+183; Leafs 9-1 in last 10 in New Jersey"
+   "note": "+183; Leafs 9-1 in last 10 in New Jersey",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1108,7 +1195,8 @@
    "team": "Edmonton Oilers",
    "source": "Ultimate Capper / Jay Cooper",
    "url": "https://ultimatecapper.com/thursdays-nhl-hockey-free-picks-predictions-12-17-26-237888/",
-   "note": "-111; no written reason"
+   "note": "-111; no written reason",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1120,7 +1208,8 @@
    "line": 1.5,
    "source": "Ultimate Capper / Jay Cooper",
    "url": "https://ultimatecapper.com/thursdays-nhl-hockey-free-picks-predictions-12-17-26-237888/",
-   "note": "-145; trend-based"
+   "note": "-145; trend-based",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1134,7 +1223,8 @@
    "side": "over",
    "source": "Dimers / Jason Bevilacqua (model)",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-17-2026-ac",
-   "note": "+370; model 30.2% vs 21.3% implied"
+   "note": "+370; model 30.2% vs 21.3% implied",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1148,7 +1238,8 @@
    "side": "over",
    "source": "Dimers / Jason Bevilacqua (model)",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-17-2026-ac",
-   "note": "Anytime goal +270; model-edge pick"
+   "note": "Anytime goal +270; model-edge pick",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1162,7 +1253,8 @@
    "side": "over",
    "source": "Dimers / Jason Bevilacqua (model)",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-17-2026-ac",
-   "note": "Anytime goal +235; model-edge pick"
+   "note": "Anytime goal +235; model-edge pick",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1176,7 +1268,8 @@
    "side": "over",
    "source": "Dimers / Jason Bevilacqua (model)",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-17-2026-ac",
-   "note": "Anytime goal +245; model-edge pick"
+   "note": "Anytime goal +245; model-edge pick",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1190,7 +1283,8 @@
    "side": "over",
    "source": "Dimers / Jason Bevilacqua (model)",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-17-2026-ac",
-   "note": "Anytime goal +1100; model-edge pick"
+   "note": "Anytime goal +1100; model-edge pick",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1201,7 +1295,8 @@
    "team": "Edmonton Oilers",
    "source": "iHeart Sports (computer model)",
    "url": "https://am1300thezone.iheart.com/content/2026-12-16-stars-vs-oilers-prediction-picks-dec-17/",
-   "note": "-113; model projects 4-2"
+   "note": "-113; model projects 4-2",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1213,7 +1308,8 @@
    "side": "over",
    "source": "iHeart Sports (computer model)",
    "url": "https://am1300thezone.iheart.com/content/2026-12-16-stars-vs-oilers-prediction-picks-dec-17/",
-   "note": "Model projects about 6.1 goals"
+   "note": "Model projects about 6.1 goals",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1225,7 +1321,8 @@
    "line": 1.5,
    "source": "iHeart Sports (computer model)",
    "url": "https://am1300thezone.iheart.com/content/2026-12-16-stars-vs-oilers-prediction-picks-dec-17/",
-   "note": "Model spread pick"
+   "note": "Model spread pick",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1236,7 +1333,8 @@
    "team": "Boston Bruins",
    "source": "Pick Dawgz / Nick Lagouretos",
    "url": "https://pickdawgz.com/nhl-picks/blues-vs-bruins-prediction-12-17-2026-todays-nhl-picks/",
-   "note": "Bruins better at home; Blues on a four-game losing streak"
+   "note": "Bruins better at home; Blues on a four-game losing streak",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1638,7 +1736,8 @@
    "line": 9,
    "source": "VSiN / Adam Burke",
    "url": "https://vsin.com/college-basketball/illinois-state-vs-murray-state-basketball-prediction-thursday-december-17-2026/",
-   "note": "Better ball security and defensive glass"
+   "note": "Better ball security and defensive glass",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1650,7 +1749,8 @@
    "line": 8.5,
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/17/murray-state-vs-illinois-state-prediction-expert-picks-odds-stats-and-best-bets-thursday-december-17-2026/",
-   "note": "Projects 80-73 Murray State"
+   "note": "Projects 80-73 Murray State",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1662,7 +1762,8 @@
    "side": "over",
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/17/murray-state-vs-illinois-state-prediction-expert-picks-odds-stats-and-best-bets-thursday-december-17-2026/",
-   "note": "No written reason"
+   "note": "No written reason",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1674,7 +1775,8 @@
    "line": 9.5,
    "source": "Predictem / Rich Crew",
    "url": "https://www.predictem.com/college-basketball/illinois-state-at-murray-state-picks-prediction/",
-   "note": "Redbirds won five straight in the series; plays it to +8.5"
+   "note": "Redbirds won five straight in the series; plays it to +8.5",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1686,7 +1788,8 @@
    "line": -34.5,
    "source": "Sports Gambling Podcast / Justin Mark",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/16/college-basketball-parlay-picks-of-the-day-december-17th/",
-   "note": "Parlay leg: size and athleticism gap"
+   "note": "Parlay leg: size and athleticism gap",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1698,7 +1801,8 @@
    "line": -33.5,
    "source": "Sports Gambling Podcast / Justin Mark",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/16/college-basketball-parlay-picks-of-the-day-december-17th/",
-   "note": "Parlay leg: Nebraska scores over 86 a game"
+   "note": "Parlay leg: Nebraska scores over 86 a game",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1709,7 +1813,8 @@
    "team": "Middle Tennessee Blue Raiders",
    "source": "Sports Gambling Podcast / Justin Mark",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/16/college-basketball-parlay-picks-of-the-day-december-17th/",
-   "note": "Parlay leg, +168: balanced offense; UAB off a loss"
+   "note": "Parlay leg, +168: balanced offense; UAB off a loss",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1721,7 +1826,8 @@
    "line": 9.5,
    "source": "Sports Gambling Podcast / College Experience (all hosts)",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/17/college-basketball-picks-for-december-17th-ncaa-basketball-banter-best-bets-ep-1327/",
-   "note": "Double lock; Murray State back from a West Coast trip"
+   "note": "Double lock; Murray State back from a West Coast trip",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1733,7 +1839,8 @@
    "line": 34.5,
    "source": "Sports Gambling Podcast / College Experience (all hosts)",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/17/college-basketball-picks-for-december-17th-ncaa-basketball-banter-best-bets-ep-1327/",
-   "note": "Nebraska has Michigan State next"
+   "note": "Nebraska has Michigan State next",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1745,7 +1852,8 @@
    "line": -20.5,
    "source": "Sports Gambling Podcast / College Experience (all hosts)",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/17/college-basketball-picks-for-december-17th-ncaa-basketball-banter-best-bets-ep-1327/",
-   "note": "Lock; Coppin State on a tough travel stretch"
+   "note": "Lock; Coppin State on a tough travel stretch",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1757,7 +1865,8 @@
    "line": 1.5,
    "source": "Sports Gambling Podcast / College Experience (all hosts)",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/17/college-basketball-picks-for-december-17th-ncaa-basketball-banter-best-bets-ep-1327/",
-   "note": "Double lock; revenge spot"
+   "note": "Double lock; revenge spot",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1769,7 +1878,8 @@
    "line": -34.5,
    "source": "Sports Gambling Podcast / College Experience (all hosts)",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/17/college-basketball-picks-for-december-17th-ncaa-basketball-banter-best-bets-ep-1327/",
-   "note": "Lock"
+   "note": "Lock",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1781,7 +1891,8 @@
    "line": -7.5,
    "source": "Sports Gambling Podcast / College Experience (all hosts)",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/17/college-basketball-picks-for-december-17th-ncaa-basketball-banter-best-bets-ep-1327/",
-   "note": "Both 0-2 in league play; home side desperate"
+   "note": "Both 0-2 in league play; home side desperate",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1792,7 +1903,8 @@
    "team": "North Carolina A&T Aggies",
    "source": "Sports Gambling Podcast / Ryan McIntyre",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/17/college-basketball-picks-for-december-17th-ncaa-basketball-banter-best-bets-ep-1327/",
-   "note": "+220; takes the dog in HBCU rivalry games"
+   "note": "+220; takes the dog in HBCU rivalry games",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1804,7 +1916,8 @@
    "line": -8.5,
    "source": "Dimers / Dave Garofolo (model)",
    "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-17-2026-ac",
-   "note": "Model 59.5% (4.9% edge)"
+   "note": "Model 59.5% (4.9% edge)",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1815,7 +1928,8 @@
    "team": "Murray State Racers",
    "source": "Dimers / Dave Garofolo (model)",
    "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-17-2026-ac",
-   "note": "Model 82.6% (2.3% edge)"
+   "note": "Model 82.6% (2.3% edge)",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1827,7 +1941,8 @@
    "side": "over",
    "source": "Dimers / Dave Garofolo (model)",
    "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-17-2026-ac",
-   "note": "Model 54.2%"
+   "note": "Model 54.2%",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1839,7 +1954,8 @@
    "side": "over",
    "source": "Dimers / Dave Garofolo (model)",
    "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-17-2026-ac",
-   "note": "Model 54.9%"
+   "note": "Model 54.9%",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1850,7 +1966,8 @@
    "team": "Manhattan Jaspers",
    "source": "Dimers / Dave Garofolo (model)",
    "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-17-2026-ac",
-   "note": "Model 51.6% at +105"
+   "note": "Model 51.6% at +105",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1862,7 +1979,8 @@
    "line": 34.5,
    "source": "Dimers / Dave Garofolo (model)",
    "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-17-2026-ac",
-   "note": "Model 55%"
+   "note": "Model 55%",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1874,7 +1992,8 @@
    "side": "over",
    "source": "Dimers / Dave Garofolo (model)",
    "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-17-2026-ac",
-   "note": "Model 56%"
+   "note": "Model 56%",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1886,7 +2005,8 @@
    "side": "under",
    "source": "Dimers / Dave Garofolo (model)",
    "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-17-2026-ac",
-   "note": "Model 53.9%"
+   "note": "Model 53.9%",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1898,7 +2018,8 @@
    "line": 21.5,
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/17/liberty-vs-coppin-state-prediction-expert-picks-odds-stats-and-best-bets-thursday-december-17-2026/",
-   "note": "Projects 80-64 Liberty"
+   "note": "Projects 80-64 Liberty",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1910,7 +2031,8 @@
    "side": "over",
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/17/liberty-vs-coppin-state-prediction-expert-picks-odds-stats-and-best-bets-thursday-december-17-2026/",
-   "note": "No written reason"
+   "note": "No written reason",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1921,7 +2043,8 @@
    "team": "Murray State Racers",
    "source": "YouWager / Greg Williams",
    "url": "https://blog.youwager.lv/2026/12/16/college-basketball-predictions-december-17-2026/",
-   "note": "Projects 80-74"
+   "note": "Projects 80-74",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1932,7 +2055,8 @@
    "team": "Houston Christian Huskies",
    "source": "YouWager / Greg Williams",
    "url": "https://blog.youwager.lv/2026/12/16/college-basketball-predictions-december-17-2026/",
-   "note": "Projects 81-68"
+   "note": "Projects 81-68",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1943,7 +2067,8 @@
    "team": "North Carolina A&T Aggies",
    "source": "YouWager / Greg Williams",
    "url": "https://blog.youwager.lv/2026/12/16/college-basketball-predictions-december-17-2026/",
-   "note": "Projects 73-71"
+   "note": "Projects 73-71",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1954,7 +2079,8 @@
    "team": "UAB Blazers",
    "source": "YouWager / Greg Williams",
    "url": "https://blog.youwager.lv/2026/12/16/college-basketball-predictions-december-17-2026/",
-   "note": "Projects 78-75"
+   "note": "Projects 78-75",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1965,7 +2091,8 @@
    "team": "North Dakota Fighting Hawks",
    "source": "YouWager / Greg Williams",
    "url": "https://blog.youwager.lv/2026/12/16/college-basketball-predictions-december-17-2026/",
-   "note": "Projects 76-73"
+   "note": "Projects 76-73",
+   "result": "win"
   },
   {
    "league": "NCAAB",
@@ -1976,7 +2103,8 @@
    "team": "Wagner Seahawks",
    "source": "YouWager / Greg Williams",
    "url": "https://blog.youwager.lv/2026/12/16/college-basketball-predictions-december-17-2026/",
-   "note": "Projects 70-69"
+   "note": "Projects 70-69",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
@@ -1987,7 +2115,8 @@
    "team": "UC Davis Aggies",
    "source": "YouWager / Greg Williams",
    "url": "https://blog.youwager.lv/2026/12/16/college-basketball-predictions-december-17-2026/",
-   "note": "Projects 78-71"
+   "note": "Projects 78-71",
+   "result": "win"
   }
  ]
 }

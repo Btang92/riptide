@@ -1406,7 +1406,8 @@
    "line": -12.5,
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
-   "note": "49ers covered 10 of 13; Chargers only two covers all season"
+   "note": "49ers covered 10 of 13; Chargers only two covers all season",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1418,7 +1419,8 @@
    "line": -12.5,
    "source": "VegasOdds / Tom McNeil",
    "url": "https://www.vegasodds.com/nfl/picks/nfl-week-15-picks-against-the-spread/",
-   "note": "Calls the Chargers' 41-point Week 14 win misleading"
+   "note": "Calls the Chargers' 41-point Week 14 win misleading",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1429,7 +1431,8 @@
    "team": "San Francisco 49ers",
    "source": "NFL Spin Zone / Lou Scataglia",
    "url": "https://nflspinzone.com/2026-nfl-picks-score-predictions-for-every-game-in-week-15",
-   "note": "Predicts 49ers 33-17"
+   "note": "Predicts 49ers 33-17",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1441,7 +1444,8 @@
    "line": 11.5,
    "source": "The Game Haus / Joe DiTullio",
    "url": "https://thegamehaus.com/nfl/nfl-week-15-picks-against-the-spread/2026/12/15/",
-   "note": "Herbert improved after the coordinator change"
+   "note": "Herbert improved after the coordinator change",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1453,7 +1457,8 @@
    "side": "over",
    "source": "RG / Sergey Demidov",
    "url": "https://rg.org/news/football/49ers-vs-chargers-bears-vs-bills-nfl-week-15-odds-and-best-bets",
-   "note": "Stated as a small-stakes lean; 49ers average over 30 points"
+   "note": "Stated as a small-stakes lean; 49ers average over 30 points",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1465,7 +1470,8 @@
    "line": -11,
    "source": "Covers / Joe Osborne",
    "url": "https://www.covers.com/nfl/49ers-vs-chargers-prediction-picks-odds-early-leans-week-15-2026",
-   "note": "49ers on a 6-0 run SU and ATS; 1st in net yards per play"
+   "note": "49ers on a 6-0 run SU and ATS; 1st in net yards per play",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1477,7 +1483,8 @@
    "side": "under",
    "source": "Covers / Joe Osborne",
    "url": "https://www.covers.com/nfl/49ers-vs-chargers-prediction-picks-odds-early-leans-week-15-2026",
-   "note": "Only four Chargers games reached 50 points"
+   "note": "Only four Chargers games reached 50 points",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1489,7 +1496,8 @@
    "line": -10.5,
    "source": "Sports Gambling Podcast / Justin Mark",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/2026-nfl-week-15-picks-bets-and-a-parlay-that-pays/",
-   "note": "Best bet; 49ers average 30.5, Chargers 17.8"
+   "note": "Best bet; 49ers average 30.5, Chargers 17.8",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1501,7 +1509,8 @@
    "side": "under",
    "source": "Squawka / Tom Dutton",
    "url": "https://www.squawka.com/us/nfl/nfl-news/49ers-vs-chargers-prediction-picks-week-15/",
-   "note": "Low confidence (2/5); Chargers 31st in scoring"
+   "note": "Low confidence (2/5); Chargers 31st in scoring",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1513,7 +1522,8 @@
    "line": 12.5,
    "source": "Doc's Sports / Joey House",
    "url": "https://www.docsports.com/2026/thursday-night-football-picks-san-francisco-49ers-los-angeles-chargers-best-bets.html",
-   "note": "49ers on a short week and the road"
+   "note": "49ers on a short week and the road",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1525,7 +1535,8 @@
    "side": "under",
    "source": "Doc's Sports / Joey House",
    "url": "https://www.docsports.com/2026/thursday-night-football-picks-san-francisco-49ers-los-angeles-chargers-best-bets.html",
-   "note": "49ers run game chews clock"
+   "note": "49ers run game chews clock",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1539,7 +1550,8 @@
    "side": "over",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/49ers-vs-chargers-predictions-week-15-thursday-night-football-odds-picks-and-player-props/",
-   "note": "54+ yards in 9 of last 12"
+   "note": "54+ yards in 9 of last 12",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1553,7 +1565,8 @@
    "side": "over",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/49ers-vs-chargers-predictions-week-15-thursday-night-football-odds-picks-and-player-props/",
-   "note": "+135"
+   "note": "+135",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1567,7 +1580,8 @@
    "side": "over",
    "source": "Sports Gambling Podcast / Ryan Kramer",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "+150; Chargers likely chasing"
+   "note": "+150; Chargers likely chasing",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1581,7 +1595,8 @@
    "side": "over",
    "source": "Sports Gambling Podcast / Sean Green",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "A rush attempt every game"
+   "note": "A rush attempt every game",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1595,7 +1610,8 @@
    "side": "under",
    "source": "Sports Gambling Podcast / Scott Reichel",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "Under 27 in four of last five losses"
+   "note": "Under 27 in four of last five losses",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1609,7 +1625,8 @@
    "side": "over",
    "source": "Sports Gambling Podcast / Sean Green",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "Chargers allow 4th-most yards to tight ends"
+   "note": "Chargers allow 4th-most yards to tight ends",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1623,7 +1640,8 @@
    "side": "over",
    "source": "Sports Gambling Podcast / Scott Reichel",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "Chargers allow 4th-most yards to tight ends"
+   "note": "Chargers allow 4th-most yards to tight ends",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1637,7 +1655,8 @@
    "side": "over",
    "source": "Sports Gambling Podcast / Ryan Kramer",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "Usage rising since his return"
+   "note": "Usage rising since his return",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1651,7 +1670,8 @@
    "side": "under",
    "source": "Sports Gambling Podcast / Sean Green",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "Cleared 61.5 only three times this season"
+   "note": "Cleared 61.5 only three times this season",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1665,7 +1685,8 @@
    "side": "over",
    "source": "Sports Gambling Podcast / Ryan Kramer",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/15/thursday-night-football-week-15-prop-bets-ep-2757/",
-   "note": "13 carries in last two games"
+   "note": "13 carries in last two games",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1679,7 +1700,8 @@
    "side": "under",
    "source": "Doc's Sports / Joey House",
    "url": "https://www.docsports.com/2026/thursday-night-football-picks-san-francisco-49ers-los-angeles-chargers-best-bets.html",
-   "note": "Chargers offensive line banged up"
+   "note": "Chargers offensive line banged up",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1693,7 +1715,8 @@
    "side": "over",
    "source": "Forbes / Josh Shepardson",
    "url": "https://www.forbes.com/sites/joshshepardson/2026/12/15/nfl-week-15-thursday-night-football-best-player-props-chargers-vs-49ers/",
-   "note": "87 and 80 yards in last two games"
+   "note": "87 and 80 yards in last two games",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1707,7 +1730,8 @@
    "side": "over",
    "source": "Forbes / Josh Shepardson",
    "url": "https://www.forbes.com/sites/joshshepardson/2026/12/15/nfl-week-15-thursday-night-football-best-player-props-chargers-vs-49ers/",
-   "note": "Over in 5 of 7 healthy games"
+   "note": "Over in 5 of 7 healthy games",
+   "result": "loss"
   },
   {
    "league": "NCAAB",
