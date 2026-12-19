@@ -1346,7 +1346,8 @@
    "line": -13.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/against-the-spread-picks-bowl-games-dec-15-to-20-2026",
-   "note": "Keelon Russell a top-10 QB by QBR"
+   "note": "Keelon Russell a top-10 QB by QBR",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1358,7 +1359,8 @@
    "line": 2.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/against-the-spread-picks-bowl-games-dec-15-to-20-2026",
-   "note": "Indiana has the No. 2 SP+ defense; Bachmeier turnover-prone"
+   "note": "Indiana has the No. 2 SP+ defense; Bachmeier turnover-prone",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1370,7 +1372,8 @@
    "line": -14.5,
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/college-football/cincinnati-vs-alabama-prediction-gasparilla-bowl-december-18-2026/",
-   "note": "Cincinnati weak against run and pass; Satterfield fired"
+   "note": "Cincinnati weak against run and pass; Satterfield fired",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1382,7 +1385,8 @@
    "line": -16.5,
    "source": "WagerTalk / GoldSheet",
    "url": "https://www.wagertalk.com/news/college-football/cincinnati-vs-alabama-predictions-picks-odds-december-18-2026/",
-   "note": "Best bet; Cincinnati collapsed late, Russell plays, few Alabama opt-outs"
+   "note": "Best bet; Cincinnati collapsed late, Russell plays, few Alabama opt-outs",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1394,7 +1398,8 @@
    "side": "over",
    "source": "WagerTalk / GoldSheet",
    "url": "https://www.wagertalk.com/news/college-football/cincinnati-vs-alabama-predictions-picks-odds-december-18-2026/",
-   "note": "Projects 41-17"
+   "note": "Projects 41-17",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1405,7 +1410,8 @@
    "team": "Alabama Crimson Tide",
    "source": "WagerTalk / GoldSheet",
    "url": "https://www.wagertalk.com/news/college-football/cincinnati-vs-alabama-predictions-picks-odds-december-18-2026/",
-   "note": "Moneyline pick, no price given"
+   "note": "Moneyline pick, no price given",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1417,7 +1423,8 @@
    "line": -14.5,
    "source": "Doc's Sports / Josh Schonwald",
    "url": "https://www.docsports.com/free-picks/football/2026/cincinnati-bearcats-vs-alabama-crimson-tide-prediction-12-18-2026-college-football-picks-best-bets-odds.html",
-   "note": "Cincinnati allows 31.3 points a game (122nd)"
+   "note": "Cincinnati allows 31.3 points a game (122nd)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1429,7 +1436,8 @@
    "line": -16.5,
    "source": "Pick Dawgz / John Ryan",
    "url": "https://pickdawgz.com/college-football-picks/cincinnati-vs-alabama-prediction-12-18-2026-todays-college-football-picks/",
-   "note": "Table line (headline says 14); Cincinnati coaching change, 31.3 points allowed"
+   "note": "Table line (headline says 14); Cincinnati coaching change, 31.3 points allowed",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1441,7 +1449,8 @@
    "line": -16.5,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
-   "note": "Power ratings make the line over 20"
+   "note": "Power ratings make the line over 20",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1453,7 +1462,8 @@
    "side": "under",
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
-   "note": "Projects 19-20 points for BYU; 94-57 under trend"
+   "note": "Projects 19-20 points for BYU; 94-57 under trend",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1465,7 +1475,8 @@
    "line": -13.5,
    "source": "SB Nation (via Yahoo Sports) / Charles Post",
    "url": "https://sports.yahoo.com/betting/articles/picking-every-single-bowl-game-130000494.html",
-   "note": "Alabama rolls if Keelon Russell plays"
+   "note": "Alabama rolls if Keelon Russell plays",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1477,7 +1488,8 @@
    "line": 2.5,
    "source": "SB Nation (via Yahoo Sports) / Charles Post",
    "url": "https://sports.yahoo.com/betting/articles/picking-every-single-bowl-game-130000494.html",
-   "note": "Owls gain from playing at home"
+   "note": "Owls gain from playing at home",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1489,7 +1501,8 @@
    "line": 1.5,
    "source": "SB Nation (via Yahoo Sports) / Charles Post",
    "url": "https://sports.yahoo.com/betting/articles/picking-every-single-bowl-game-130000494.html",
-   "note": "Expects Indiana to win outright"
+   "note": "Expects Indiana to win outright",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1501,7 +1514,8 @@
    "line": 2.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/uconn-vs-fau-picks-odds-dec-18-2026",
-   "note": "FAU top 10 in pass success rate; UConn's pass defense is weak"
+   "note": "FAU top 10 in pass success rate; UConn's pass defense is weak",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1513,7 +1527,8 @@
    "side": "over",
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/uconn-vs-fau-picks-odds-dec-18-2026",
-   "note": "FAU 8-4 to the over"
+   "note": "FAU 8-4 to the over",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1525,7 +1540,8 @@
    "side": "over",
    "source": "VSiN / Adam Burke",
    "url": "https://vsin.com/college-football/uconn-vs-fau-prediction-boca-raton-bowl-december-18-2026/",
-   "note": "Expects a shootout; warns of rain and 20-25 mph gusts"
+   "note": "Expects a shootout; warns of rain and 20-25 mph gusts",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1536,7 +1552,8 @@
    "team": "Florida Atlantic Owls",
    "source": "VegasOdds / Tom McNeil",
    "url": "https://www.vegasodds.com/ncaaf/picks/boca-raton-bowl-prediction/",
-   "note": "+120, playable to +110; home game against UConn's 125th-ranked pass defense"
+   "note": "+120, playable to +110; home game against UConn's 125th-ranked pass defense",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1547,7 +1564,8 @@
    "team": "Florida Atlantic Owls",
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/07/uconn-vs-florida-atlantic-boca-raton-bowl-prediction-odds-picks-best-bets-december-18-2026/",
-   "note": "+110; no detailed reason"
+   "note": "+110; no detailed reason",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1559,7 +1577,8 @@
    "side": "under",
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/07/uconn-vs-florida-atlantic-boca-raton-bowl-prediction-odds-picks-best-bets-december-18-2026/",
-   "note": "Based on season stats"
+   "note": "Based on season stats",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1570,7 +1589,8 @@
    "team": "BYU Cougars",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/college-football/indiana-vs-byu-prediction-college-football-playoff-december-18-2026/",
-   "note": "-117 on Dec 9; rest edge, home field and offensive line"
+   "note": "-117 on Dec 9; rest edge, home field and offensive line",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1581,7 +1601,8 @@
    "team": "Indiana Hoosiers",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/indiana-vs-byu-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-01m9tkbgmzz9",
-   "note": "+106; BYU's run defense ranks poorly"
+   "note": "+106; BYU's run defense ranks poorly",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1595,7 +1616,8 @@
    "side": "over",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/indiana-vs-byu-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-01m9tkbgmzz9",
-   "note": "Past 50 yards in nine games; 88 in the Big Ten title game"
+   "note": "Past 50 yards in nine games; 88 in the Big Ten title game",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1607,7 +1629,8 @@
    "line": -1.5,
    "source": "Heartland College Sports / Pete Mundo",
    "url": "https://www.heartlandcollegesports.com/2026/12/13/byu-vs-indiana-prediction-odds-injury-report-college-football-playoff-2026/",
-   "note": "Indiana 3-10 ATS, BYU 5-1 ATS at home; LJ Martin healthy"
+   "note": "Indiana 3-10 ATS, BYU 5-1 ATS at home; LJ Martin healthy",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1619,7 +1642,8 @@
    "line": 1.5,
    "source": "ClutchPoints / Garrett Kerman",
    "url": "https://clutchpoints.com/betting/indiana-vs-byu-prediction-odds-pick-for-college-football-playoff-first-round-2026",
-   "note": "Indiana's sixth-ranked scoring defense"
+   "note": "Indiana's sixth-ranked scoring defense",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1631,7 +1655,8 @@
    "side": "under",
    "source": "ClutchPoints / Garrett Kerman",
    "url": "https://clutchpoints.com/betting/indiana-vs-byu-prediction-odds-pick-for-college-football-playoff-first-round-2026",
-   "note": "Two strong defenses; projects 23-20"
+   "note": "Two strong defenses; projects 23-20",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1643,7 +1668,8 @@
    "line": 1.5,
    "source": "WagerTalk / Kyle Kargel",
    "url": "https://www.wagertalk.com/news/college-football/indiana-vs-byu-predictions-picks-odds-december-18-2026/",
-   "note": "Best bet; Hoover's shoulder, BYU 14-game home streak"
+   "note": "Best bet; Hoover's shoulder, BYU 14-game home streak",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1654,7 +1680,8 @@
    "team": "BYU Cougars",
    "source": "WagerTalk / Kyle Kargel",
    "url": "https://www.wagertalk.com/news/college-football/indiana-vs-byu-predictions-picks-odds-december-18-2026/",
-   "note": "Moneyline pick, no price given"
+   "note": "Moneyline pick, no price given",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1666,7 +1693,8 @@
    "side": "under",
    "source": "WagerTalk / Kyle Kargel",
    "url": "https://www.wagertalk.com/news/college-football/indiana-vs-byu-predictions-picks-odds-december-18-2026/",
-   "note": "Both defenses strong; cold forecast"
+   "note": "Both defenses strong; cold forecast",
+   "result": "loss"
   },
   {
    "league": "MLS",
@@ -1677,7 +1705,8 @@
    "team": "Vancouver Whitecaps",
    "source": "RG / Sergey Demidov",
    "url": "https://rg.org/en-ca/news/soccer/whitecaps-vs-revolution-mls-cup-2026-odds-picks-best-bets",
-   "note": "90 minutes, 1.57; better attack and defence at home"
+   "note": "90 minutes, 1.57; better attack and defence at home",
+   "result": "win"
   },
   {
    "league": "MLS",
@@ -1689,7 +1718,8 @@
    "side": "over",
    "source": "RG / Sergey Demidov",
    "url": "https://rg.org/en-ca/news/soccer/whitecaps-vs-revolution-mls-cup-2026-odds-picks-best-bets",
-   "note": "90 minutes, 2.05; smaller bet"
+   "note": "90 minutes, 2.05; smaller bet",
+   "result": "loss"
   },
   {
    "league": "MLS",
@@ -1701,7 +1731,8 @@
    "line": -1,
    "source": "The Sports Geek / Finn Archer",
    "url": "https://www.thesportsgeek.com/blog/mls-cup-odds-betting-predictions/",
-   "note": "90 minutes, -112; home edge and early goals"
+   "note": "90 minutes, -112; home edge and early goals",
+   "result": "push"
   },
   {
    "league": "MLS",
@@ -1713,7 +1744,8 @@
    "side": "under",
    "source": "The Sports Geek / Finn Archer",
    "url": "https://www.thesportsgeek.com/blog/mls-cup-odds-betting-predictions/",
-   "note": "+102; both kept clean sheets in their conference finals"
+   "note": "+102; both kept clean sheets in their conference finals",
+   "result": "win"
   },
   {
    "league": "MLS",
@@ -1724,7 +1756,8 @@
    "team": "Vancouver Whitecaps",
    "source": "Doc's Sports / Josh Schonwald",
    "url": "https://www.docsports.com/free-picks/soccer/2026/vancouver-whitecaps-vs-new-england-revolution-prediction-12-18-2026-soccer-pick-tips-and-odds.html",
-   "note": "-190; team statistics only"
+   "note": "-190; team statistics only",
+   "result": "win"
   },
   {
    "league": "NCAAB",
