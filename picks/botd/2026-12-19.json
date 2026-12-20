@@ -70,7 +70,8 @@
      "name": "Statz model (Over 38.5, disagrees)",
      "url": "https://statz.ai/nfl/news/seahawks-vs-eagles-prediction-picks-odds-december-19-2026"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLSPREAD-26DEC20CINCAR-CIN4:yes",
@@ -149,7 +150,8 @@
      "name": "Doc's Sports / Josh Schonwald (Mammoth, disagrees)",
      "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/utah-mammoth-vs-edmonton-oilers-prediction-12-19-2026-nhl-picks-best-bets-odds.html"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBASPREAD-26DEC19CHIDAL-DAL7:yes",
@@ -188,7 +190,8 @@
      "name": "Covers / Geoff Clark (Bulls ML, disagrees)",
      "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-19-2026"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBATOTAL-26DEC19LALDEN-234:no",
@@ -218,7 +221,8 @@
      "name": "VegasOdds / Nikola Velickovic (back-to-back at altitude)",
      "url": "https://www.vegasodds.com/nba/picks/lakers-vs-nuggets/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXEPLGAME-26DEC19LFCTOT-LFC:yes",
@@ -258,7 +262,8 @@
      "name": "FanDuel Research / Austan Kas (Draw, disagrees)",
      "url": "https://www.fanduel.com/research/premier-league-predictions-epl-picks-matchweek-16-dec-19"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNFLSPREAD-26DEC20ATLWAS-WAS3:yes",
@@ -316,7 +321,8 @@
      "name": "Bleacher Nation / Data Skrive (Kansas ML)",
      "url": "https://www.bleachernation.com/picks/2026/12/19/top-25-college-basketball-picks-and-best-bets-december-19-2/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNFLSPREAD-26DEC20MIAGB-GB7:yes",
@@ -374,7 +380,8 @@
      "name": "FanDuel Research / Austan Kas (Over 2.5 goals)",
      "url": "https://www.fanduel.com/research/premier-league-predictions-epl-picks-matchweek-16-dec-19"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }

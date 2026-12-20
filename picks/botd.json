@@ -1,378 +1,263 @@
 {
- "at": "2026-12-19T15:57:58.707089+00:00",
- "date": "2026-12-19",
- "method": "Pulled 2,110 priced Kalshi legs for the next 36 hours and shortlisted those priced 30–85¢ with edge around −2.5 or better and no flags, one leg per game, then checked each by hand against today's 307 published picks, Polymarket top-trader money and injury news. A leg needed at least two signals in agreement, and was dropped when experts and top traders pointed opposite ways. Five legs (2, 3, 4, 5 and 7) carry one dissenting pick against a clear expert majority with top-trader money on our side; each dissent is named in the leg. Where experts laid a bigger spread, the leg uses a shorter one. Dropped today: Iowa-Tennessee (experts mostly on the under, traders on the over); Boise State-Texas and Texas Tech-Miami (experts split); Bears-Bills over (yesterday's leg, now with traders on the under); Blazers-Hornets and Magic-Hawks (experts one way, traders the other); Browns +4.5 (experts on Cleveland, $8,844 of trader money on the Giants to win); Ravens-Steelers (experts on Pittsburgh, traders on Baltimore); Broncos-Raiders (same conflict); Jaguars-Texans, Cowboys-Rams, Colts-Titans and Saints-Buccaneers (experts split); Flames-Panthers and Lightning-Maple Leafs (experts split); and Stars-Jets over 5.5 (its apparent edge came from Sunday's rematch being priced off Saturday's odds). 6 legs are today and 5 are Sunday.",
- "honest": "Every leg costs slightly more than its de-vigged fair price (edge about −0.9 to −2.5¢ each), so the expected return is slightly negative and gets worse with every leg added.",
+ "at": "2026-12-20T15:56:03.416519+00:00",
+ "date": "2026-12-20",
+ "method": "Pulled 3,494 priced Kalshi legs for the next 36 hours and shortlisted those priced 30–85¢ with edge around −2.5 or better and no flags, one leg per game, then checked them by hand against today's 237 published picks, Polymarket top-trader money and injury news. A leg needed at least two signals in agreement, and was dropped when they pointed opposite ways. Where experts split on a spread but not on the winner (Rams, Buccaneers), the leg is the moneyline. The Devils leg has no trader money behind it, and the Heat leg has no published pick laying the points. Dropped today: Lions-Vikings Under 46.5 (yesterday's single; traders are now on Over 44.5); Chiefs −10.5 (two experts for it, but traders also hold $3,750 on the Patriots +9.5); Giants (traders on New York, most experts on Cleveland); Ravens-Steelers (experts on Pittsburgh, traders split, and a published over against trader money on the under); Broncos-Raiders (experts on Denver, traders on Las Vegas); Bengals-Panthers (traders split); Jaguars-Texans, Colts-Titans, Falcons-Commanders and Dolphins-Packers (experts split); Celtics-Pistons, Thunder-Hawks, Jazz-Cavaliers and Warriors-Bucks (conflicting signals); Lightning-Red Wings (one pick on Tampa Bay, but a model has Detroit winning and Vasilevskiy is out); and Chelsea-Aston Villa (experts on Chelsea, traders against). 8 legs are today and 1 is Monday.",
+ "honest": "Every leg costs slightly more than its de-vigged fair price (edge about −1.2 to −2.2¢ each), so the expected return is slightly negative and gets worse with every leg added.",
  "ladder": [
   {
-   "id": "KXNFLTOTAL-26DEC20DETMIN-47:no",
-   "league": "NFL",
-   "game": "Detroit Lions @ Minnesota Vikings",
-   "start": "2026-12-21T01:20:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 46.5",
-   "ask": 55,
-   "cost": 56.7325,
-   "fair": 55.5,
+   "id": "KXNBASPREAD-26DEC20SASNOP-SAS8:yes",
+   "league": "NBA",
+   "game": "San Antonio Spurs @ New Orleans Pelicans",
+   "start": "2026-12-21T00:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "San Antonio Spurs −7.5",
+   "ask": 60,
+   "cost": 61.68,
+   "fair": 59.5,
    "sharp": {
-    "for": 5305,
+    "for": 1070,
     "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "San Antonio is 23-6 and New Orleans 8-21 (4-12 at home). Two published picks lay the bigger −10.5, a third takes the Spurs to win, and tracked top-trader money is all on San Antonio. Both teams played last night (the Spurs lost 111-107 to Chicago) and De'Aaron Fox is out.",
+   "sources": [
+    {
+     "name": "Sports Mole (Spurs −10.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--20-december-2026_611556.html"
+    },
+    {
+     "name": "Sports Gambling Podcast (Spurs −10.5)",
+     "url": "https://www.sportsgamblingpodcast.com/2026/12/19/nba-picks-preview-predictions-for-sunday-dec-20th/"
+    },
+    {
+     "name": "Covers (Spurs ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-20-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC20PHXMEM-MEM6:no",
+   "league": "NBA",
+   "game": "Phoenix Suns @ Memphis Grizzlies",
+   "start": "2026-12-20T21:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Phoenix Suns +5.5",
+   "ask": 52,
+   "cost": 53.7472,
+   "fair": 51.6,
+   "sharp": {
+    "for": 1992,
+    "against": 458,
     "who": [
      "VeryLucky888",
      "HomeRunHazard"
     ]
    },
-   "why": "ClutchPoints takes under 45.5 and WagerTalk under 44.5, both lower numbers than this leg, and no pick we read takes the over. The first meeting finished 19-15, and ClutchPoints notes the under hit in five straight Vikings games. Top traders hold $5,305 on this leg against $0. Detroit left tackle Penei Sewell is out; running back Jahmyr Gibbs may return, which is the main risk.",
+   "why": "Phoenix has won three straight, including at Detroit and at Milwaukee, and Covers picks them to win outright. Memphis lost 131-104 to Houston last night and is missing Cameron Boozer and Ty Jerome. Top-trader money on this line is about 4 to 1 for the Suns. Phoenix also played last night and has its own absences, Mark Williams among them.",
    "sources": [
     {
-     "name": "ClutchPoints / Garrett Kerman (Under 45.5)",
-     "url": "https://clutchpoints.com/betting/lions-vs-vikings-prediction-odds-pick-for-week-15-sunday-night-football-2026"
-    },
-    {
-     "name": "WagerTalk / Kyle Kargel (Under 44.5)",
-     "url": "https://www.wagertalk.com/news/nfl/lions-vs-vikings-predictions-picks-and-odds-december-20-2026/"
+     "name": "Covers (Suns ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-20-2026"
     }
    ]
   },
   {
-   "id": "KXNFLTOTAL-26DEC19SEAPHI-39:no",
-   "league": "NFL",
-   "game": "Seattle Seahawks @ Philadelphia Eagles",
-   "start": "2026-12-19T22:00:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 38.5",
-   "ask": 47,
-   "cost": 48.7437,
-   "fair": 47.5,
-   "sharp": {
-    "for": 16288,
-    "against": 0,
-    "who": [
-     "bands1",
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Covers, Sportsbook Review and RG take under 39.5, Squawka under 41.5 and Pick Dawgz under 38.5. Philadelphia was shut out 27-0 last week and ranks 31st in offensive DVOA, per Covers. Top traders hold $16,288 on this leg against $0. Against it, the Statz model leans over 38.5, and most of the under picks were made one point higher than this leg.",
-   "sources": [
-    {
-     "name": "Covers / Neil Parker (Under 39.5)",
-     "url": "https://www.covers.com/nfl/seahawks-vs-eagles-prediction-picks-odds-early-leans-week-15-2026"
-    },
-    {
-     "name": "Sportsbook Review / Liam Fox (Under 39.5)",
-     "url": "https://www.sportsbookreview.com/picks/nfl/seahawks-vs-eagles-prediction-odds-picks-week-15-2026/"
-    },
-    {
-     "name": "Pick Dawgz / John Ryan (Under 38.5)",
-     "url": "https://pickdawgz.com/nfl-picks/seahawks-vs-eagles-prediction-12-19-2026-todays-nfl-picks/"
-    },
-    {
-     "name": "Statz model (Over 38.5, disagrees)",
-     "url": "https://statz.ai/nfl/news/seahawks-vs-eagles-prediction-picks-odds-december-19-2026"
-    }
-   ]
-  },
-  {
-   "id": "KXNFLSPREAD-26DEC20CINCAR-CIN4:yes",
-   "league": "NFL",
-   "game": "Cincinnati Bengals @ Carolina Panthers",
-   "start": "2026-12-20T18:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Cincinnati Bengals −3.5",
-   "ask": 48,
-   "cost": 49.7472,
-   "fair": 48.5,
-   "sharp": {
-    "for": 1522,
-    "against": 0,
-    "who": [
-     "VeryLucky888"
-    ]
-   },
-   "why": "All four Athlon experts, five of seven Bleacher Report writers, SportsBettingDime and CBS Sports lay 3.5 with Cincinnati. Carolina just allowed 327 passing yards to Spencer Rattler, per ESPN. Top traders hold $1,522 on this leg against $0. Against it, Covers takes Carolina +3.5 after the Panthers scored 52 last week.",
-   "sources": [
-    {
-     "name": "Athlon Sports (Bengals -3.5, 4 of 4)",
-     "url": "https://athlonsports.com/nfl/week-15-nfl-picks-expert-picks-against-the-spread-every-game-2026"
-    },
-    {
-     "name": "Bleacher Report (Bengals -3.5, 5 of 7)",
-     "url": "https://bleacherreport.com/articles/25545803-bleacher-reports-expert-week-15-2026-nfl-picks"
-    },
-    {
-     "name": "CBS Sports / Tyler Sullivan (Bengals -3.5)",
-     "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-predictions-best-bets-cowboys-rams-2026/"
-    },
-    {
-     "name": "Covers / Chris Vasile (Panthers +3.5, disagrees)",
-     "url": "https://www.covers.com/nfl/picks-against-the-spread-week-15-2026"
-    },
-    {
-     "name": "ESPN / Matt Bowen (Panthers pass defense)",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games"
-    }
-   ]
-  },
-  {
-   "id": "KXNHLGAME-26DEC19UTAEDM-EDM:yes",
+   "id": "KXNHLGAME-26DEC20PHIBOS-BOS:yes",
    "league": "NHL",
-   "game": "Utah Mammoth @ Edmonton Oilers",
-   "start": "2026-12-19T20:30:00.000Z",
+   "game": "Philadelphia Flyers @ Boston Bruins",
+   "start": "2026-12-20T18:00:00.000Z",
    "mk": "ML",
-   "label": "Edmonton Oilers",
-   "ask": 53,
-   "cost": 54.7437,
-   "fair": 52.3,
-   "sharp": {
-    "for": 15863,
-    "against": 0,
-    "who": [
-     "keeptheblueflagflyinghigh",
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Action Network, Squawka and Ultimate Capper all take Edmonton. The Oilers are 8-2 in their last 10 and allowed 1.9 goals a game in that stretch, and Utah's penalty kill ranks 24th. Top traders hold $15,863 on this leg against $0. Against it, Doc's Sports takes Utah without giving a reason, and neither starting goalie was confirmed.",
-   "sources": [
-    {
-     "name": "Action Network via Yahoo / Greg Liodice (Oilers ML)",
-     "url": "https://sports.yahoo.com/betting/articles/nhl-predictions-tonight-expert-picks-075034684.html"
-    },
-    {
-     "name": "Squawka / Anthony Colwell (Oilers ML)",
-     "url": "https://www.squawka.com/ca/news/nhl/oilers-vs-mammoth-prediction-team-news-19-december/"
-    },
-    {
-     "name": "Ultimate Capper / Jay Cooper (Oilers ML)",
-     "url": "https://ultimatecapper.com/saturdays-nhl-hockey-free-picks-predictions-12-19-26-238038/"
-    },
-    {
-     "name": "Doc's Sports / Josh Schonwald (Mammoth, disagrees)",
-     "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/utah-mammoth-vs-edmonton-oilers-prediction-12-19-2026-nhl-picks-best-bets-odds.html"
-    }
-   ]
-  },
-  {
-   "id": "KXNBASPREAD-26DEC19CHIDAL-DAL7:yes",
-   "league": "NBA",
-   "game": "Chicago Bulls @ Dallas Mavericks",
-   "start": "2026-12-20T01:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Dallas Mavericks −6.5",
+   "label": "Boston Bruins",
    "ask": 49,
    "cost": 50.7493,
-   "fair": 48.7,
-   "sharp": {
-    "for": 4633,
-    "against": 68,
-    "who": [
-     "LightParadox",
-     "hi774c",
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Sports Mole and Sports Gambling Podcast lay 6.5 with Dallas, and the Dimers model gives the Mavericks a 71.9% chance to win. Chicago played last night and is outscored by 7.8 a game on the road; Dallas is 9-5 at home. Top traders hold $4,633 on this leg against $68. Against it, Covers takes the Bulls to win, and Kyrie Irving is out.",
-   "sources": [
-    {
-     "name": "Sports Mole / Adepoju Marvellous (Mavericks -6.5)",
-     "url": "https://www.sportsmole.co.uk/basketball/preview-index/best-bets-and-predictions-for-every-game--19-december-2026_611512.html"
-    },
-    {
-     "name": "Sports Gambling Podcast / Jeff Fox (Mavericks -6.5)",
-     "url": "https://www.sportsgamblingpodcast.com/2026/12/18/nba-picks-preview-predictions-for-saturday-dec-19th/"
-    },
-    {
-     "name": "Dimers model / Ryan Leaver (Mavericks ML)",
-     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-19-2026-ac"
-    },
-    {
-     "name": "Covers / Geoff Clark (Bulls ML, disagrees)",
-     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-19-2026"
-    }
-   ]
-  },
-  {
-   "id": "KXNBATOTAL-26DEC19LALDEN-234:no",
-   "league": "NBA",
-   "game": "Los Angeles Lakers @ Denver Nuggets",
-   "start": "2026-12-20T02:00:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 233.5",
-   "ask": 50,
-   "cost": 51.75,
    "fair": 49.3,
    "sharp": {
-    "for": 3104,
-    "against": 674,
+    "for": 2135,
+    "against": 315,
+    "who": [
+     "keeptheblueflagflyinghigh",
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Top-trader money is about 7 to 1 on Boston. Pick Dawgz takes the Bruins in this price range, arguing Philadelphia's four straight wins came against soft opposition at home; the Flyers are now on the road. Boston has lost four of its last five, and both teams played last night.",
+   "sources": [
+    {
+     "name": "Pick Dawgz (Bruins ML)",
+     "url": "https://pickdawgz.com/nhl-picks/flyers-vs-bruins-prediction-12-20-2026-todays-nhl-picks/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC20NSHNJ-NJ:yes",
+   "league": "NHL",
+   "game": "Nashville Predators @ New Jersey Devils",
+   "start": "2026-12-21T00:00:00.000Z",
+   "mk": "ML",
+   "label": "New Jersey Devils",
+   "ask": 59,
+   "cost": 60.6933,
+   "fair": 58.9,
+   "sharp": null,
+   "why": "New Jersey is 27-9 and 16-4 at home, with Connor Hellebuyck (16-2, 2.24 goals-against) the expected starter. Pick Dawgz takes the Devils and Bleacher Nation's model has them winning 4-2. Both teams won last night.",
+   "sources": [
+    {
+     "name": "Pick Dawgz (Devils ML)",
+     "url": "https://pickdawgz.com/nhl-picks/predators-vs-devils-prediction-12-20-2026-todays-nhl-picks/"
+    },
+    {
+     "name": "Bleacher Nation (Devils 4-2)",
+     "url": "https://www.bleachernation.com/picks/2026/12/20/devils-vs-predators-nhl-best-bets-odds-prediction-and-pick-dec-20/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC20SACMIA-MIA11:yes",
+   "league": "NBA",
+   "game": "Sacramento Kings @ Miami Heat",
+   "start": "2026-12-20T23:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Miami Heat −10.5",
+   "ask": 61,
+   "cost": 62.6653,
+   "fair": 60.5,
+   "sharp": {
+    "for": 971,
+    "against": 72,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Miami is 18-9 and 11-3 at home; Sacramento is 4-22, 2-13 on the road, and without Keegan Murray. Top-trader money on this line is heavily on the Heat. Covers likes Miami to win but only as part of a combo, and no published pick we read lays the points.",
+   "sources": [
+    {
+     "name": "Covers (Heat to win, combo leg)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-20-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLGAME-26DEC20DALLAR-LAR:yes",
+   "league": "NFL",
+   "game": "Dallas Cowboys @ Los Angeles Rams",
+   "start": "2026-12-20T21:25:00.000Z",
+   "mk": "ML",
+   "label": "Los Angeles Rams",
+   "ask": 66,
+   "cost": 67.5708,
+   "fair": 65.6,
+   "sharp": {
+    "for": 4689,
+    "against": 1812,
+    "who": [
+     "0xBc43c8bfBC4d77c2FC9011adaD38Ba43b88996d3-1765231687816"
+    ]
+   },
+   "why": "Experts split on the 3.5-point spread, so this leg only needs a Rams win. RotoWire picks them outright, and DraftKings Network, which takes Dallas plus the points, still projects Rams 27-24. CBS's Larry Hartstein lays the 3.5, noting Dallas allows the most rushing yards in the NFL. Top traders lean to the Rams.",
+   "sources": [
+    {
+     "name": "RotoWire (Rams ML)",
+     "url": "https://www.rotowire.com/football/article/nfl-week-15-picks-against-the-spread-predictions-152034"
+    },
+    {
+     "name": "CBS Sports (Rams −3.5)",
+     "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-15-2026-expert-ats-picks-best-bets-predictions-player-props-for-dec-20/"
+    },
+    {
+     "name": "DraftKings Network (Cowboys +3.5, projects Rams 27-24)",
+     "url": "https://dknetwork.draftkings.com/2026/12/20/the-sunday-slip-nfl-best-bets-picks-predictions-for-12-20-26/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLSPREAD-26DEC20DALWPG-DAL2:no",
+   "league": "NHL",
+   "game": "Dallas Stars @ Winnipeg Jets",
+   "start": "2026-12-20T22:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Winnipeg Jets +1.5",
+   "ask": 70,
+   "cost": 71.47,
+   "fair": 69.3,
+   "sharp": {
+    "for": 566,
+    "against": 0,
+    "who": [
+     "chubbytoro"
+    ]
+   },
+   "why": "Winnipeg beat Dallas 4-2 last night in the first of back-to-back home games, and RG picks the Jets to win this one outright. Dallas has lost three straight and Mikko Rantanen is day-to-day. The small top-trader money on this line is on the Jets.",
+   "sources": [
+    {
+     "name": "RG (Jets ML)",
+     "url": "https://rg.org/en-ca/news/gambling-industry/best-bets-today-oilers-ducks-jets-stars-december-20-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLGAME-26DEC20NOTB-TB:yes",
+   "league": "NFL",
+   "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+   "start": "2026-12-20T18:00:00.000Z",
+   "mk": "ML",
+   "label": "Tampa Bay Buccaneers",
+   "ask": 73,
+   "cost": 74.3797,
+   "fair": 73.2,
+   "sharp": {
+    "for": 24841,
+    "against": 414,
+    "who": [
+     "keeptheblueflagflyinghigh",
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Experts split on 6.5 points, so this leg only needs a Buccaneers win. Top-trader money is overwhelmingly on Tampa Bay, and DraftKings Network projects 27-20. New Orleans is 3-10 and has lost at least five straight. Tampa Bay is without Bucky Irving and Antoine Winfield Jr.",
+   "sources": [
+    {
+     "name": "Covers (Buccaneers −6.5)",
+     "url": "https://www.covers.com/nfl/picks-against-the-spread-week-15-2026"
+    },
+    {
+     "name": "DraftKings Network (projects Buccaneers 27-20)",
+     "url": "https://dknetwork.draftkings.com/2026/12/20/the-sunday-slip-nfl-best-bets-picks-predictions-for-12-20-26/"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFGAME-26DEC21WMUTXST-TXST:yes",
+   "league": "College football",
+   "game": "Western Michigan Broncos @ Texas State Bobcats",
+   "start": "2026-12-21T19:30:00.000Z",
+   "mk": "ML",
+   "label": "Texas State Bobcats",
+   "ask": 81,
+   "cost": 82.0773,
+   "fair": 80.7,
+   "sharp": {
+    "for": 3285,
+    "against": 0,
     "who": [
      "VeryLucky888",
      "HomeRunHazard"
     ]
    },
-   "why": "The Dimers model takes under 231.5, two points lower than this leg, and no pick we read takes the over. Top traders hold $3,104 on this leg against $674. The Lakers played last night and now play at altitude. The model's edge is thin (52%), and Luka Doncic's calf is worth checking before tip-off because reports on his status conflict.",
+   "why": "ESPN, ClutchPoints and Bleacher Report all predict a Texas State win by 11 or more. Western Michigan's coach has left for Maryland and players are entering the portal. All tracked top-trader money is on Texas State.",
    "sources": [
     {
-     "name": "Dimers model / Ryan Leaver (Under 231.5)",
-     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-19-2026-ac"
+     "name": "ESPN (Texas State 35-24)",
+     "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions"
     },
     {
-     "name": "VegasOdds / Nikola Velickovic (back-to-back at altitude)",
-     "url": "https://www.vegasodds.com/nba/picks/lakers-vs-nuggets/"
-    }
-   ]
-  },
-  {
-   "id": "KXEPLGAME-26DEC19LFCTOT-LFC:yes",
-   "league": "Premier League",
-   "game": "Tottenham Hotspur @ Liverpool",
-   "start": "2026-12-19T17:30:00.000Z",
-   "mk": "ML",
-   "label": "Liverpool",
-   "ask": 51,
-   "cost": 52.7493,
-   "fair": 50.5,
-   "sharp": {
-    "for": 9542,
-    "against": 3446,
-    "who": [
-     "GoalLineGhost",
-     "VeryLucky888",
-     "Belisarius2",
-     "0x99F0d31fdced5B3A0e5Ee2867730A6644a6C9495-1779037126382"
-    ]
-   },
-   "why": "Sports Illustrated, Squawka, BettingOdds.com and Football Today all take Liverpool. Spurs have not won at Anfield since 2011, per Sports Illustrated. Top traders hold $9,542 on this leg against $3,446. Against it, FanDuel takes the draw, noting Liverpool failed to score in four home league games.",
-   "sources": [
-    {
-     "name": "Sports Illustrated / James Cormack (Liverpool 2-1)",
-     "url": "https://www.si.com/soccer/premier-league-predictions-gameweek-16-2026-27"
+     "name": "ClutchPoints (Texas State 35-18)",
+     "url": "https://clutchpoints.com/ncaa-football/picks-predictions-odds-for-every-2026-college-football-bowl-game"
     },
     {
-     "name": "Squawka / Richard Parry (Liverpool)",
-     "url": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/"
-    },
-    {
-     "name": "BettingOdds.com (Liverpool)",
-     "url": "https://www.bettingodds.com/news/liverpool-tottenham-best-bets-betting-tips"
-    },
-    {
-     "name": "FanDuel Research / Austan Kas (Draw, disagrees)",
-     "url": "https://www.fanduel.com/research/premier-league-predictions-epl-picks-matchweek-16-dec-19"
-    }
-   ]
-  },
-  {
-   "id": "KXNFLSPREAD-26DEC20ATLWAS-WAS3:yes",
-   "league": "NFL",
-   "game": "Atlanta Falcons @ Washington Commanders",
-   "start": "2026-12-20T18:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Washington Commanders −2.5",
-   "ask": 65,
-   "cost": 66.5925,
-   "fair": 64.5,
-   "sharp": null,
-   "why": "VSiN, CBS Sports, all four Athlon experts and four of seven Bleacher Report writers lay 5.5 with Washington, so this leg is easier than their pick. Atlanta has lost six straight by about 15 a game, and Washington won four of its last five. There is no top-trader money on this leg. Covers, SportsBettingDime and RotoWire take Atlanta +5.5, so a Washington win by 3 to 5 suits both sides.",
-   "sources": [
-    {
-     "name": "VSiN / Steve Makinen (Commanders -5.5)",
-     "url": "https://vsin.com/nfl/steve-makinen-nfl-week-15-best-bets-and-predictions/"
-    },
-    {
-     "name": "Athlon Sports (Commanders -5.5, 4 of 4)",
-     "url": "https://athlonsports.com/nfl/week-15-nfl-picks-expert-picks-against-the-spread-every-game-2026"
-    },
-    {
-     "name": "CBS Sports / Tyler Sullivan (Commanders -5.5)",
-     "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-predictions-best-bets-cowboys-rams-2026/"
-    },
-    {
-     "name": "Covers / Chris Vasile (Falcons +5.5)",
-     "url": "https://www.covers.com/nfl/picks-against-the-spread-week-15-2026"
-    }
-   ]
-  },
-  {
-   "id": "KXNCAAMBGAME-26DEC19KUOSU-KU:yes",
-   "league": "College basketball",
-   "game": "Kansas Jayhawks @ Ohio State Buckeyes",
-   "start": "2026-12-19T17:00:00.000Z",
-   "mk": "ML",
-   "label": "Kansas Jayhawks",
-   "ask": 70,
-   "cost": 71.47,
-   "fair": 70.6,
-   "sharp": null,
-   "why": "Hoops HQ and CBS Sports' Cameron Salerno lay 7.5 with Kansas, and Bleacher Nation and YouWager pick Kansas to win. Kansas ranks eighth in adjusted defense, and Ohio State shoots 31.9% from three, 231st nationally. There is no top-trader money on this leg. Kansas point guard Melvin Council Jr. is still out.",
-   "sources": [
-    {
-     "name": "Hoops HQ / Seth Davis (Kansas -7.5)",
-     "url": "https://www.hoopshq.com/betting-picks/seth-davis-picks-against-the-spread-kentucky-north-carolina-dec-18-2026"
-    },
-    {
-     "name": "CBS Sports / Cameron Salerno (Kansas -7.5)",
-     "url": "https://www.cbssports.com/college-basketball/news/ncaa-picks-schedule-predictions-cbs-sports-classic-arkansas-arizona-top-25-games/"
-    },
-    {
-     "name": "Bleacher Nation / Data Skrive (Kansas ML)",
-     "url": "https://www.bleachernation.com/picks/2026/12/19/top-25-college-basketball-picks-and-best-bets-december-19-2/"
-    }
-   ]
-  },
-  {
-   "id": "KXNFLSPREAD-26DEC20MIAGB-GB7:yes",
-   "league": "NFL",
-   "game": "Miami Dolphins @ Green Bay Packers",
-   "start": "2026-12-20T18:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Green Bay Packers −6.5",
-   "ask": 72,
-   "cost": 73.4112,
-   "fair": 72.5,
-   "sharp": null,
-   "why": "Sports Illustrated, CBS Sports and six of seven Bleacher Report writers lay 13.5 with Green Bay, and ESPN uses the Packers at -7 in a teaser. Miami is 1-12, and Green Bay is 7-6 and needs the win. There is no top-trader money on this leg. Covers, SportsBettingDime and Predictem take Miami +13.5, so a Packers win by 7 to 13 suits both sides.",
-   "sources": [
-    {
-     "name": "Sports Illustrated / Iain MacMillan (Packers -13.5)",
-     "url": "https://www.si.com/betting/dolphins-vs-packers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026"
-    },
-    {
-     "name": "Bleacher Report (Packers -13.5, 6 of 7)",
-     "url": "https://bleacherreport.com/articles/25545803-bleacher-reports-expert-week-15-2026-nfl-picks"
-    },
-    {
-     "name": "ESPN / Matt Bowen (Packers -7, teaser leg)",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games"
-    },
-    {
-     "name": "Predictem / Joe Jensen (Dolphins +13.5)",
-     "url": "https://www.predictem.com/nfl/dolphins-at-packers-odds-prediction-nfl-week-15-pick-dec-20/"
-    }
-   ]
-  },
-  {
-   "id": "KXEPLGAME-26DEC20BRIIPS-BRI:yes",
-   "league": "Premier League",
-   "game": "Ipswich Town @ Brighton & Hove Albion",
-   "start": "2026-12-20T14:00:00.000Z",
-   "mk": "ML",
-   "label": "Brighton & Hove Albion",
-   "ask": 74,
-   "cost": 75.3468,
-   "fair": 73.6,
-   "sharp": null,
-   "why": "Sports Illustrated predicts Brighton 1-0 and Sporting Life predicts 3-0. Ipswich have not won in the league since October 10 and have conceded the second-most expected goals, per FanDuel. There is no top-trader money on this leg. Sporting Life notes a long Brighton injury list.",
-   "sources": [
-    {
-     "name": "Sports Illustrated / James Cormack (Brighton 1-0)",
-     "url": "https://www.si.com/soccer/premier-league-predictions-gameweek-16-2026-27"
-    },
-    {
-     "name": "Sporting Life (Brighton 3-0)",
-     "url": "https://www.sportinglife.com/football/news/sunday-premier-league-tips-predictions-and-best-bets-for-december-20/236088"
-    },
-    {
-     "name": "FanDuel Research / Austan Kas (Over 2.5 goals)",
-     "url": "https://www.fanduel.com/research/premier-league-predictions-epl-picks-matchweek-16-dec-19"
+     "name": "Bleacher Report (Texas State 36-24)",
+     "url": "https://bleacherreport.com/articles/25542761-2026-non-playoff-college-football-bowl-predictions"
     }
    ]
   }

@@ -1700,7 +1700,8 @@
    "team": "AFC Bournemouth",
    "source": "Football Today / michaeljblack",
    "url": "https://footballtoday.com/2026/12/18/premier-league-2026-27-matchday-16-predictions-man-united-bid-to-upset-the-odds-at-arsenal/",
-   "note": "Coventry have one road win this season"
+   "note": "Coventry have one road win this season",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1711,7 +1712,8 @@
    "team": "Leeds United",
    "source": "Football Today / michaeljblack",
    "url": "https://footballtoday.com/2026/12/18/premier-league-2026-27-matchday-16-predictions-man-united-bid-to-upset-the-odds-at-arsenal/",
-   "note": "Unbeaten at Elland Road"
+   "note": "Unbeaten at Elland Road",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1722,7 +1724,8 @@
    "team": "Manchester City",
    "source": "Football Today / michaeljblack",
    "url": "https://footballtoday.com/2026/12/18/premier-league-2026-27-matchday-16-predictions-man-united-bid-to-upset-the-odds-at-arsenal/",
-   "note": "Home win expected despite poor form"
+   "note": "Home win expected despite poor form",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1733,7 +1736,8 @@
    "team": "Tennessee Volunteers",
    "source": "Bleacher Report / David Kenyon",
    "url": "https://bleacherreport.com/articles/25545261-2026-college-football-playoff-first-round-picks-every-game",
-   "note": "Projects 17-16; home field edge"
+   "note": "Projects 17-16; home field edge",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1744,7 +1748,8 @@
    "team": "Tennessee Volunteers",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/college-football-straight-up-picks-for-every-game-in-college-football-playoff-first-round-bet-miami-to-advance",
-   "note": "-215; more complete team"
+   "note": "-215; more complete team",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1756,7 +1761,8 @@
    "line": -4.5,
    "source": "FanSided / Chris Landers",
    "url": "https://fansided.com/college-football/college-football-bowl-picks-and-predictions-straight-up-and-ats-cfp-first-round-and-bowl-games-this-week",
-   "note": "Pass rush and home playoff debut"
+   "note": "Pass rush and home playoff debut",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1768,7 +1774,8 @@
    "line": -4.5,
    "source": "SportsBettingDime / Ryan Potts",
    "url": "https://www.sportsbettingdime.com/news/college-football/early-cfp-predictions-first-round-playoff-picks/",
-   "note": "Pass rush with 51 sacks"
+   "note": "Pass rush with 51 sacks",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1780,7 +1787,8 @@
    "side": "under",
    "source": "SportsBettingDime / Ryan Potts",
    "url": "https://www.sportsbettingdime.com/news/college-football/early-cfp-predictions-first-round-playoff-picks/",
-   "note": "Paired with the spread pick"
+   "note": "Paired with the spread pick",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1792,7 +1800,8 @@
    "line": -4.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/iowa-vs-tennessee-prediction-picks-odds-early-leans-cfp-first-round-2026",
-   "note": "Leads the country with 51 sacks; loud home crowd"
+   "note": "Leads the country with 51 sacks; loud home crowd",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1804,7 +1813,8 @@
    "line": 4.5,
    "source": "ClutchPoints / Garrett Kerman",
    "url": "https://clutchpoints.com/betting/iowa-vs-tennessee-prediction-odds-pick-for-college-football-playoff-first-round-2026",
-   "note": "Projects Tennessee 17-14; Iowa allows 11.8 a game"
+   "note": "Projects Tennessee 17-14; Iowa allows 11.8 a game",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1816,7 +1826,8 @@
    "side": "under",
    "source": "ClutchPoints / Garrett Kerman",
    "url": "https://clutchpoints.com/betting/iowa-vs-tennessee-prediction-odds-pick-for-college-football-playoff-first-round-2026",
-   "note": "+100; projects 31 points"
+   "note": "+100; projects 31 points",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1828,7 +1839,8 @@
    "line": -4.5,
    "source": "VSiN / Adam Burke",
    "url": "https://vsin.com/college-football/iowa-vs-tennessee-prediction-cfp-first-round-game-december-19-2026/",
-   "note": "Second in opponent-adjusted defensive efficiency"
+   "note": "Second in opponent-adjusted defensive efficiency",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1840,7 +1852,8 @@
    "side": "under",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/iowa-vs-tennessee-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-01m9tkz885vv",
-   "note": "Both defenses suit the other team's offense"
+   "note": "Both defenses suit the other team's offense",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1854,7 +1867,8 @@
    "stat": "rushing yards",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/iowa-vs-tennessee-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-01m9tkz885vv",
-   "note": "-114; Iowa allows 2.6 yards a carry"
+   "note": "-114; Iowa allows 2.6 yards a carry",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1865,7 +1879,8 @@
    "team": "Liverpool",
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
-   "note": "Model 51%"
+   "note": "Model 51%",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1877,7 +1892,8 @@
    "side": "under",
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
-   "note": "Expects few clear chances"
+   "note": "Expects few clear chances",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1891,7 +1907,8 @@
    "stat": "goals",
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
-   "note": "Anytime scorer; seven league goals"
+   "note": "Anytime scorer; seven league goals",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1902,7 +1919,8 @@
    "team": "Liverpool",
    "source": "BettingOdds.com",
    "url": "https://www.bettingodds.com/news/liverpool-tottenham-best-bets-betting-tips",
-   "note": "10/11; one loss in five league games"
+   "note": "10/11; one loss in five league games",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1913,7 +1931,8 @@
    "team": "Liverpool",
    "source": "Football Today / michaeljblack",
    "url": "https://footballtoday.com/2026/12/18/premier-league-2026-27-matchday-16-predictions-man-united-bid-to-upset-the-odds-at-arsenal/",
-   "note": "Spurs have two wins in seven road games"
+   "note": "Spurs have two wins in seven road games",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1924,7 +1943,8 @@
    "team": "Texas Longhorns",
    "source": "Bleacher Report / David Kenyon",
    "url": "https://bleacherreport.com/articles/25545261-2026-college-football-playoff-first-round-picks-every-game",
-   "note": "Projects 34-17"
+   "note": "Projects 34-17",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1935,7 +1955,8 @@
    "team": "Texas Longhorns",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/college-football-straight-up-picks-for-every-game-in-college-football-playoff-first-round-bet-miami-to-advance",
-   "note": "-1700; Boise's defense is among the worst"
+   "note": "-1700; Boise's defense is among the worst",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1947,7 +1968,8 @@
    "line": -18.5,
    "source": "FanSided / Cody Williams",
    "url": "https://fansided.com/college-football/college-football-bowl-picks-and-predictions-straight-up-and-ats-cfp-first-round-and-bowl-games-this-week",
-   "note": "Boise's defense and offensive line don't match up"
+   "note": "Boise's defense and offensive line don't match up",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1959,7 +1981,8 @@
    "line": -18.5,
    "source": "SportsBettingDime / Ryan Potts",
    "url": "https://www.sportsbettingdime.com/news/college-football/early-cfp-predictions-first-round-playoff-picks/",
-   "note": "Needs a win by 19 or more"
+   "note": "Needs a win by 19 or more",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1971,7 +1994,8 @@
    "side": "over",
    "source": "SportsBettingDime / Ryan Potts",
    "url": "https://www.sportsbettingdime.com/news/college-football/early-cfp-predictions-first-round-playoff-picks/",
-   "note": "Paired with the spread pick"
+   "note": "Paired with the spread pick",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1983,7 +2007,8 @@
    "line": -20.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/boise-state-vs-texas-prediction-picks-odds-early-leans-cfp-first-round-2026",
-   "note": "Texas fourth in defensive success rate"
+   "note": "Texas fourth in defensive success rate",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1995,7 +2020,8 @@
    "line": -19,
    "source": "VSiN / Adam Burke",
    "url": "https://vsin.com/college-football/boise-state-vs-texas-prediction-cfp-first-round-game-december-19-2026/",
-   "note": "Boise 124th in yards per play allowed"
+   "note": "Boise 124th in yards per play allowed",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2007,7 +2033,8 @@
    "line": 18.5,
    "source": "Predictem / Rich Crew",
    "url": "https://www.predictem.com/college-football/boise-state-at-texas-prediction-cfp-first-round-college-football-best-bet/",
-   "note": "Projects 33-20; Texas runs for 3.5 a carry"
+   "note": "Projects 33-20; Texas runs for 3.5 a carry",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2019,7 +2046,8 @@
    "side": "under",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://si.com/betting/boise-state-vs-texas-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-2026",
-   "note": "-112; only three Texas games went over 51.5"
+   "note": "-112; only three Texas games went over 51.5",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2033,7 +2061,8 @@
    "stat": "passing attempts",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://si.com/betting/boise-state-vs-texas-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-2026",
-   "note": "28 or more, -149; 30+ attempts in eight of 13 games"
+   "note": "28 or more, -149; 30+ attempts in eight of 13 games",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2045,7 +2074,8 @@
    "line": -18.5,
    "source": "Sports Gambling Podcast / Ryan Kramer",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/16/boise-state-vs-texas-prediction-bowl-games-2026/",
-   "note": "Blowout potential"
+   "note": "Blowout potential",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2057,7 +2087,8 @@
    "line": 18.5,
    "source": "Sports Gambling Podcast / Sean Green",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/16/boise-state-vs-texas-prediction-bowl-games-2026/",
-   "note": "Boise hung with Oregon"
+   "note": "Boise hung with Oregon",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2069,7 +2100,8 @@
    "line": 18.5,
    "source": "Sports Gambling Podcast / Colby Dant",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/16/boise-state-vs-texas-prediction-bowl-games-2026/",
-   "note": "Rarely blown out by Power 5 teams"
+   "note": "Rarely blown out by Power 5 teams",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2081,7 +2113,8 @@
    "line": -10.5,
    "source": "Covers / Neil Parker",
    "url": "https://www.covers.com/nfl/seahawks-vs-eagles-prediction-picks-odds-early-leans-week-15-2026",
-   "note": "Seattle first in DVOA; Eagles allowed 34.6 a game over three weeks"
+   "note": "Seattle first in DVOA; Eagles allowed 34.6 a game over three weeks",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2093,7 +2126,8 @@
    "side": "under",
    "source": "Covers / Neil Parker",
    "url": "https://www.covers.com/nfl/seahawks-vs-eagles-prediction-picks-odds-early-leans-week-15-2026",
-   "note": "Eagles 31st in offensive DVOA"
+   "note": "Eagles 31st in offensive DVOA",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2105,7 +2139,8 @@
    "side": "under",
    "source": "Squawka / Tom Dutton",
    "url": "https://www.squawka.com/us/nfl/nfl-news/seahawks-vs-eagles-prediction-picks-week-15/",
-   "note": "Eagles were shut out last week"
+   "note": "Eagles were shut out last week",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2117,7 +2152,8 @@
    "line": -6.5,
    "source": "Squawka / Tom Dutton",
    "url": "https://www.squawka.com/us/nfl/nfl-news/seahawks-vs-eagles-prediction-picks-week-15/",
-   "note": "Picked to win by 7 or more"
+   "note": "Picked to win by 7 or more",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2129,7 +2165,8 @@
    "line": -11.5,
    "source": "Sportsbook Review / Liam Fox",
    "url": "https://www.sportsbookreview.com/picks/nfl/seahawks-vs-eagles-prediction-odds-picks-week-15-2026/",
-   "note": "Projects 26-10; top total defense against the worst total offense"
+   "note": "Projects 26-10; top total defense against the worst total offense",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2141,7 +2178,8 @@
    "side": "under",
    "source": "Sportsbook Review / Liam Fox",
    "url": "https://www.sportsbookreview.com/picks/nfl/seahawks-vs-eagles-prediction-odds-picks-week-15-2026/",
-   "note": "Under in four of Seattle's last five"
+   "note": "Under in four of Seattle's last five",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2153,7 +2191,8 @@
    "line": 10.5,
    "source": "Doc's Sports / Guy Bruhn",
    "url": "https://www.docsports.com/free-picks/nfl/2026/seattle-seahawks-vs-philadelphia-eagles-prediction-12-19-2026-nfl-picks-best-bets-odds-week-15.html",
-   "note": "Team statistics only"
+   "note": "Team statistics only",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2165,7 +2204,8 @@
    "line": 11.5,
    "source": "Statz (model)",
    "url": "https://statz.ai/nfl/news/seahawks-vs-eagles-prediction-picks-odds-december-19-2026",
-   "note": "Model lean; makes Seattle -8.9"
+   "note": "Model lean; makes Seattle -8.9",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2177,7 +2217,8 @@
    "side": "over",
    "source": "Statz (model)",
    "url": "https://statz.ai/nfl/news/seahawks-vs-eagles-prediction-picks-odds-december-19-2026",
-   "note": "Model lean; projects 40.6"
+   "note": "Model lean; projects 40.6",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2189,7 +2230,8 @@
    "line": 11.5,
    "source": "Pick Dawgz / John Ryan",
    "url": "https://pickdawgz.com/nfl-picks/seahawks-vs-eagles-prediction-12-19-2026-todays-nfl-picks/",
-   "note": "Cites a trend system"
+   "note": "Cites a trend system",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2201,7 +2243,8 @@
    "side": "under",
    "source": "Pick Dawgz / John Ryan",
    "url": "https://pickdawgz.com/nfl-picks/seahawks-vs-eagles-prediction-12-19-2026-todays-nfl-picks/",
-   "note": "Small bet; line taken from the page's odds table"
+   "note": "Small bet; line taken from the page's odds table",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2212,7 +2255,8 @@
    "team": "Miami Hurricanes",
    "source": "Bleacher Report / David Kenyon",
    "url": "https://bleacherreport.com/articles/25545261-2026-college-football-playoff-first-round-picks-every-game",
-   "note": "Projects 38-34"
+   "note": "Projects 38-34",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2223,7 +2267,8 @@
    "team": "Miami Hurricanes",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/college-football-straight-up-picks-for-every-game-in-college-football-playoff-first-round-bet-miami-to-advance",
-   "note": "-410; Tech's quarterback eligibility problem"
+   "note": "-410; Tech's quarterback eligibility problem",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2235,7 +2280,8 @@
    "line": 7.5,
    "source": "FanSided",
    "url": "https://fansided.com/college-football/college-football-bowl-picks-and-predictions-straight-up-and-ats-cfp-first-round-and-bowl-games-this-week",
-   "note": "Covers with explosive plays; Miami picked to win"
+   "note": "Covers with explosive plays; Miami picked to win",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2247,7 +2293,8 @@
    "line": 7,
    "source": "SportsBettingDime / Ryan Potts",
    "url": "https://www.sportsbettingdime.com/news/college-football/early-cfp-predictions-first-round-playoff-picks/",
-   "note": "Disruptive defense"
+   "note": "Disruptive defense",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2259,7 +2306,8 @@
    "side": "under",
    "source": "SportsBettingDime / Ryan Potts",
    "url": "https://www.sportsbettingdime.com/news/college-football/early-cfp-predictions-first-round-playoff-picks/",
-   "note": "Paired with the spread pick"
+   "note": "Paired with the spread pick",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2271,7 +2319,8 @@
    "line": 7,
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/texas-tech-vs-miami-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-2026",
-   "note": "-108; article does not mention Castellanos' eligibility ruling"
+   "note": "-108; article does not mention Castellanos' eligibility ruling",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2285,7 +2334,8 @@
    "stat": "receptions",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/texas-tech-vs-miami-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-2026",
-   "note": "-129; 11 or more catches in five of nine games"
+   "note": "-129; 11 or more catches in five of nine games",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2297,7 +2347,8 @@
    "line": 7.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/texas-tech-vs-miami-prediction-picks-odds-early-leans-cfp-first-round-2026",
-   "note": "About 40 points a game with Castellanos starting; his eligibility is disputed"
+   "note": "About 40 points a game with Castellanos starting; his eligibility is disputed",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2309,7 +2360,8 @@
    "line": 7.5,
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/college-football/texas-tech-vs-miami-prediction-college-football-playoff-december-19-2026/",
-   "note": "Only if Castellanos plays"
+   "note": "Only if Castellanos plays",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2320,7 +2372,8 @@
    "team": "Texas Tech Red Raiders",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/college-football/texas-tech-vs-miami-prediction-college-football-playoff-december-19-2026/",
-   "note": "+250, half unit; only if Castellanos plays"
+   "note": "+250, half unit; only if Castellanos plays",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2332,7 +2385,8 @@
    "line": -7.5,
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/college-football/texas-tech-vs-miami-prediction-best-bet-cfp-first-round-football-odds/",
-   "note": "Projects 34-23; Castellanos ruled ineligible, Hammond would start"
+   "note": "Projects 34-23; Castellanos ruled ineligible, Hammond would start",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2344,7 +2398,8 @@
    "line": 2.5,
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/bears-vs-bills-prediction-picks-odds-early-leans-week-15-2026",
-   "note": "Early lean; Bears' offense is a challenge for Buffalo's defense"
+   "note": "Early lean; Bears' offense is a challenge for Buffalo's defense",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2356,7 +2411,8 @@
    "side": "over",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/bears-vs-bills-prediction-picks-odds-early-leans-week-15-2026",
-   "note": "Buffalo allowed 781 yards and 63 points over two games"
+   "note": "Buffalo allowed 781 yards and 63 points over two games",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2368,7 +2424,8 @@
    "line": -2.5,
    "source": "ClutchPoints / Garrett Kerman",
    "url": "https://clutchpoints.com/betting/bears-vs-bills-prediction-odds-pick-for-nfl-week-15-2026",
-   "note": "Projects 31-27; second-ranked rushing attack"
+   "note": "Projects 31-27; second-ranked rushing attack",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2380,7 +2437,8 @@
    "side": "over",
    "source": "ClutchPoints / Garrett Kerman",
    "url": "https://clutchpoints.com/betting/bears-vs-bills-prediction-odds-pick-for-nfl-week-15-2026",
-   "note": "Best bet; Chicago over in six of eight (final line of the page says 52)"
+   "note": "Best bet; Chicago over in six of eight (final line of the page says 52)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2392,7 +2450,8 @@
    "side": "over",
    "source": "Squawka / Tom Dutton",
    "url": "https://www.squawka.com/us/nfl/nfl-news/bears-vs-bills-prediction-picks-week-15/",
-   "note": "Buffalo scores 30.0 and Chicago 27.5 a game"
+   "note": "Buffalo scores 30.0 and Chicago 27.5 a game",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2404,7 +2463,8 @@
    "line": 2.5,
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/bears-vs-bills-prediction-odds-spread-injuries-trends-for-nfl-week-15-01m9ty2axyp0",
-   "note": "Buffalo's defense 26th in success rate; Dee Alford out"
+   "note": "Buffalo's defense 26th in success rate; Dee Alford out",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2416,7 +2476,8 @@
    "line": 2.5,
    "source": "Doc's Sports / Joey House",
    "url": "https://www.docsports.com/2026/saturday-night-football-picks-chicago-bears-buffalo-bills-best-bets.html",
-   "note": "Pick paired with the over"
+   "note": "Pick paired with the over",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2428,7 +2489,8 @@
    "side": "over",
    "source": "Doc's Sports / Joey House",
    "url": "https://www.docsports.com/2026/saturday-night-football-picks-chicago-bears-buffalo-bills-best-bets.html",
-   "note": "Pick paired with the Bears"
+   "note": "Pick paired with the Bears",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2442,7 +2504,8 @@
    "stat": "passing touchdowns",
    "source": "Doc's Sports / Joey House",
    "url": "https://www.docsports.com/2026/saturday-night-football-picks-chicago-bears-buffalo-bills-best-bets.html",
-   "note": "-115; held under two scores in several recent games"
+   "note": "-115; held under two scores in several recent games",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2454,7 +2517,8 @@
    "line": -2.5,
    "source": "Pickswise / Ricky Dimon",
    "url": "https://www.pickswise.com/nfl/games/buffalo-bills-chicago-bears-nfl-2026-12-19-2020/picks/",
-   "note": "Allen and Cook offset a weak defense; Loveland and Bush out for Chicago"
+   "note": "Allen and Cook offset a weak defense; Loveland and Bush out for Chicago",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2466,7 +2530,8 @@
    "side": "over",
    "source": "Pickswise / Ricky Dimon",
    "url": "https://www.pickswise.com/nfl/games/buffalo-bills-chicago-bears-nfl-2026-12-19-2020/picks/",
-   "note": "Both offenses top five in yards and top seven in points"
+   "note": "Both offenses top five in yards and top seven in points",
+   "result": "win"
   }
  ]
 }

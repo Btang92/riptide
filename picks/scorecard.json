@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:54:40Z",
+ "updated": "2026-12-20T15:57:40Z",
  "graded_files": [
   "2026-10-31",
   "2026-11-01",
@@ -48,7 +48,8 @@
   "2026-12-14",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "sources": {
   "Action Network (via Yahoo) / Alex Kolodziej": {
@@ -127,9 +128,9 @@
    "p": 0
   },
   "CBS Sports / Cameron Salerno": {
-   "w": 12,
-   "l": 9,
-   "p": 0
+   "w": 13,
+   "l": 10,
+   "p": 1
   },
   "CBS Sports / Daniel Kohn": {
    "w": 1,
@@ -142,8 +143,8 @@
    "p": 0
   },
   "CBS Sports / Isaac Trotter": {
-   "w": 11,
-   "l": 7,
+   "w": 12,
+   "l": 8,
    "p": 0
   },
   "ClutchPoints (via Yahoo Sports) / Garrett Kerman": {
@@ -167,8 +168,8 @@
    "p": 0
   },
   "Covers / Geoff Clark": {
-   "w": 53,
-   "l": 57,
+   "w": 56,
+   "l": 58,
    "p": 0
   },
   "Covers / JD Yonke": {
@@ -187,8 +188,8 @@
    "p": 0
   },
   "Covers / Jason Logan": {
-   "w": 57,
-   "l": 67,
+   "w": 58,
+   "l": 68,
    "p": 0
   },
   "Covers / Joe Osborne": {
@@ -208,7 +209,7 @@
   },
   "Covers / Neil Parker": {
    "w": 41,
-   "l": 50,
+   "l": 52,
    "p": 0
   },
   "Covers / Nick Galaida": {
@@ -222,8 +223,8 @@
    "p": 0
   },
   "Covers / Rob Paul": {
-   "w": 58,
-   "l": 73,
+   "w": 60,
+   "l": 74,
    "p": 0
   },
   "Covers / Robert Criscola": {
@@ -277,7 +278,7 @@
    "p": 0
   },
   "Dimers / Dimers Data (model)": {
-   "w": 14,
+   "w": 15,
    "l": 14,
    "p": 0
   },
@@ -302,8 +303,8 @@
    "p": 0
   },
   "Dimers / Ryan Leaver (model)": {
-   "w": 19,
-   "l": 13,
+   "w": 23,
+   "l": 15,
    "p": 0
   },
   "FanDuel Research / Data Skrive (numberFire model)": {
@@ -417,7 +418,7 @@
    "p": 0
   },
   "Pickswise / Ricky Dimon": {
-   "w": 16,
+   "w": 18,
    "l": 21,
    "p": 0
   },
@@ -467,7 +468,7 @@
    "p": 0
   },
   "Sports Betting Dime / Michael Harrison": {
-   "w": 11,
+   "w": 14,
    "l": 11,
    "p": 0
   },
@@ -508,17 +509,17 @@
   },
   "TheSpread / Paul Elliot": {
    "w": 29,
-   "l": 18,
+   "l": 20,
    "p": 2
   },
   "VSiN / Adam Burke": {
-   "w": 28,
-   "l": 35,
+   "w": 29,
+   "l": 36,
    "p": 0
   },
   "VSiN / Zachary Cohen": {
-   "w": 28,
-   "l": 35,
+   "w": 29,
+   "l": 36,
    "p": 0
   },
   "WagerTalk / Kyle Kargel": {
@@ -558,7 +559,7 @@
   },
   "Predictem / Joe Jensen": {
    "w": 64,
-   "l": 72,
+   "l": 73,
    "p": 0
   },
   "Pickswise / Robby Nardini": {
@@ -617,7 +618,7 @@
    "p": 1
   },
   "Covers / Chris Vasile": {
-   "w": 49,
+   "w": 51,
    "l": 61,
    "p": 0
   },
@@ -627,8 +628,8 @@
    "p": 0
   },
   "Sports Illustrated / Iain MacMillan": {
-   "w": 86,
-   "l": 87,
+   "w": 89,
+   "l": 90,
    "p": 2
   },
   "Sports Illustrated / Ryan Gilbert": {
@@ -637,8 +638,8 @@
    "p": 0
   },
   "Sports Illustrated / Peter Dewey": {
-   "w": 49,
-   "l": 58,
+   "w": 52,
+   "l": 59,
    "p": 1
   },
   "CBS Sports / Ross Kelly (SportsLine model)": {
@@ -687,7 +688,7 @@
    "p": 0
   },
   "VSiN / Steve Makinen": {
-   "w": 25,
+   "w": 26,
    "l": 23,
    "p": 0
   },
@@ -722,8 +723,8 @@
    "p": 0
   },
   "RG / Sergey Demidov": {
-   "w": 3,
-   "l": 1,
+   "w": 5,
+   "l": 4,
    "p": 0
   },
   "SportsBettingDime / Brady Trettenero": {
@@ -898,7 +899,7 @@
   },
   "CBS Sports / Tyler Sullivan": {
    "w": 8,
-   "l": 9,
+   "l": 11,
    "p": 1
   },
   "NBC Sports / Vaughn Dalzell": {
@@ -942,12 +943,12 @@
    "p": 0
   },
   "ClutchPoints / Garrett Kerman": {
-   "w": 0,
-   "l": 5,
+   "w": 3,
+   "l": 6,
    "p": 0
   },
   "Sports Mole / Adepoju Marvellous": {
-   "w": 85,
+   "w": 89,
    "l": 96,
    "p": 1
   },
@@ -1002,7 +1003,7 @@
    "p": 0
   },
   "Hoops HQ / Seth Davis": {
-   "w": 1,
+   "w": 6,
    "l": 2,
    "p": 0
   },
@@ -1157,7 +1158,7 @@
    "p": 0
   },
   "Action Network (via Yahoo) / Greg Liodice": {
-   "w": 4,
+   "w": 6,
    "l": 1,
    "p": 0
   },
@@ -1597,8 +1598,8 @@
    "p": 0
   },
   "SportsBettingDime / Eric Rosales": {
-   "w": 7,
-   "l": 11,
+   "w": 9,
+   "l": 12,
    "p": 0
   },
   "Action Network (Yahoo) / Sam Farley": {
@@ -1748,7 +1749,7 @@
   },
   "BettingPros / Phil Wood": {
    "w": 11,
-   "l": 9,
+   "l": 10,
    "p": 0
   },
   "Bettors Insider / Mitchell Lebrun": {
@@ -1818,7 +1819,7 @@
   },
   "Doc's Sports / Josh Schonwald": {
    "w": 14,
-   "l": 18,
+   "l": 19,
    "p": 0
   },
   "Doc's Sports / Parlays Pundit": {
@@ -1827,7 +1828,7 @@
    "p": 0
   },
   "Doc's Sports / Guy Bruhn": {
-   "w": 11,
+   "w": 12,
    "l": 15,
    "p": 0
   },
@@ -1962,7 +1963,7 @@
    "p": 0
   },
   "FanSided / Cody Williams": {
-   "w": 2,
+   "w": 3,
    "l": 1,
    "p": 0
   },
@@ -2232,8 +2233,8 @@
    "p": 0
   },
   "Bleacher Nation / Data Skrive": {
-   "w": 33,
-   "l": 23,
+   "w": 40,
+   "l": 26,
    "p": 0
   },
   "Dimers (model best bet)": {
@@ -2312,8 +2313,8 @@
    "p": 0
   },
   "SportsBettingDime / Ryan Potts": {
-   "w": 2,
-   "l": 1,
+   "w": 5,
+   "l": 4,
    "p": 0
   },
   "CBS Sports / Chip Patterson": {
@@ -2322,8 +2323,8 @@
    "p": 0
   },
   "ESPN / Pamela Maldonado": {
-   "w": 4,
-   "l": 7,
+   "w": 5,
+   "l": 9,
    "p": 0
   },
   "Covers / staff": {
@@ -2482,7 +2483,7 @@
    "p": 0
   },
   "SportsBettingDime / Zach Reger": {
-   "w": 9,
+   "w": 11,
    "l": 6,
    "p": 3
   },
@@ -2623,7 +2624,7 @@
   },
   "Sportsbook Review / Liam Fox": {
    "w": 0,
-   "l": 4,
+   "l": 6,
    "p": 0
   },
   "Pro Football Talk / Mike Florio": {
@@ -2747,8 +2748,8 @@
    "p": 0
   },
   "Pick Dawgz / John Ryan": {
-   "w": 1,
-   "l": 1,
+   "w": 2,
+   "l": 3,
    "p": 0
   },
   "CBS Sports (SportsLine model) / Daniel Lewis": {
@@ -2782,7 +2783,7 @@
    "p": 0
   },
   "BettingOdds.com": {
-   "w": 2,
+   "w": 3,
    "l": 4,
    "p": 0
   },
@@ -2813,7 +2814,7 @@
   },
   "VegasOdds / Nikola Velickovic": {
    "w": 8,
-   "l": 4,
+   "l": 5,
    "p": 0
   },
   "Fantasy Alarm / Jonathan Impemba": {
@@ -2897,8 +2898,8 @@
    "p": 0
   },
   "FanDuel Research / Austan Kas": {
-   "w": 15,
-   "l": 13,
+   "w": 22,
+   "l": 17,
    "p": 0
   },
   "iHeart Sports (computer model)": {
@@ -2957,8 +2958,8 @@
    "p": 0
   },
   "YouWager / Greg Williams": {
-   "w": 21,
-   "l": 7,
+   "w": 34,
+   "l": 15,
    "p": 0
   },
   "Pickswise": {
@@ -3212,7 +3213,7 @@
    "p": 0
   },
   "Statz (model)": {
-   "w": 2,
+   "w": 4,
    "l": 0,
    "p": 0
   },
@@ -3412,8 +3413,8 @@
    "p": 0
   },
   "Doc's Sports / Joey House": {
-   "w": 5,
-   "l": 4,
+   "w": 6,
+   "l": 6,
    "p": 0
   },
   "ESPN / Moody": {
@@ -3437,7 +3438,7 @@
    "p": 0
   },
   "Squawka / Anthony Colwell": {
-   "w": 3,
+   "w": 4,
    "l": 3,
    "p": 0
   },
@@ -3497,18 +3498,18 @@
    "p": 0
   },
   "Sports Gambling Podcast / Ryan Kramer": {
-   "w": 5,
+   "w": 6,
    "l": 4,
    "p": 0
   },
   "Sports Gambling Podcast / Colby Dant": {
    "w": 10,
-   "l": 8,
+   "l": 9,
    "p": 0
   },
   "Sports Gambling Podcast / Sean Green": {
    "w": 3,
-   "l": 5,
+   "l": 6,
    "p": 0
   },
   "San Diego State On SI (Yahoo) / Bernie Wilson": {
@@ -3527,8 +3528,8 @@
    "p": 0
   },
   "Sporting Life": {
-   "w": 1,
-   "l": 2,
+   "w": 2,
+   "l": 3,
    "p": 0
   },
   "Football365 / David Tindall": {
@@ -3537,13 +3538,13 @@
    "p": 0
   },
   "Squawka / Richard Parry": {
-   "w": 7,
-   "l": 4,
+   "w": 8,
+   "l": 6,
    "p": 0
   },
   "Squawka / Tom Dutton": {
-   "w": 2,
-   "l": 4,
+   "w": 4,
+   "l": 5,
    "p": 0
   },
   "Football Whispers / Byron David": {
@@ -3567,7 +3568,7 @@
    "p": 0
   },
   "Sports Gambling Podcast / Jeff Fox": {
-   "w": 2,
+   "w": 4,
    "l": 5,
    "p": 0
   },
@@ -3682,7 +3683,7 @@
    "p": 0
   },
   "Predictem / Dave": {
-   "w": 4,
+   "w": 5,
    "l": 6,
    "p": 0
   },
@@ -3763,7 +3764,7 @@
   },
   "Predictem / Rich Crew": {
    "w": 2,
-   "l": 2,
+   "l": 3,
    "p": 0
   },
   "FOX Sports AM 1280 (iHeart) computer model": {
@@ -3812,7 +3813,7 @@
    "p": 0
   },
   "Pick Dawgz / Randy Chambers": {
-   "w": 1,
+   "w": 2,
    "l": 0,
    "p": 0
   },
@@ -3902,8 +3903,8 @@
    "p": 0
   },
   "Ultimate Capper / Jay Cooper": {
-   "w": 10,
-   "l": 16,
+   "w": 15,
+   "l": 20,
    "p": 2
   },
   "SB Nation (via Yahoo Sports) / Charles Post": {
@@ -3917,7 +3918,7 @@
    "p": 1
   },
   "FanSided": {
-   "w": 1,
+   "w": 2,
    "l": 1,
    "p": 0
   },
@@ -3937,16 +3938,51 @@
    "p": 0
   },
   "Bleacher Report / David Kenyon": {
-   "w": 1,
-   "l": 0,
+   "w": 3,
+   "l": 1,
    "p": 0
   },
   "FanSided / Chris Landers": {
    "w": 1,
-   "l": 0,
+   "l": 1,
    "p": 0
   },
   "Football Today / michaeljblack": {
+   "w": 3,
+   "l": 2,
+   "p": 0
+  },
+  "The Big Lead (via Yahoo Sports) / Matt De Lima": {
+   "w": 4,
+   "l": 2,
+   "p": 0
+  },
+  "Athlon / Steven Lassan": {
+   "w": 3,
+   "l": 0,
+   "p": 0
+  },
+  "Athlon / Kyle Wood": {
+   "w": 0,
+   "l": 3,
+   "p": 0
+  },
+  "Sports Illustrated / James Cormack": {
+   "w": 2,
+   "l": 1,
+   "p": 0
+  },
+  "Bleacher Report (writer consensus)": {
+   "w": 0,
+   "l": 2,
+   "p": 0
+  },
+  "Athlon Sports (expert majority)": {
+   "w": 0,
+   "l": 2,
+   "p": 0
+  },
+  "RotoWire / Nick Whalen": {
    "w": 0,
    "l": 1,
    "p": 0
@@ -3958,48 +3994,48 @@
    "l": 19
   },
   "2": {
-   "w": 9,
-   "l": 32
+   "w": 10,
+   "l": 33
   },
   "3": {
-   "w": 2,
-   "l": 39
+   "w": 3,
+   "l": 40
   },
   "4": {
    "w": 1,
-   "l": 39
+   "l": 41
   },
   "5": {
    "w": 0,
-   "l": 41
+   "l": 42
   },
   "6": {
    "w": 0,
-   "l": 38
+   "l": 39
   },
   "7": {
    "w": 0,
-   "l": 35
+   "l": 36
   },
   "8": {
    "w": 0,
-   "l": 32
+   "l": 33
   },
   "9": {
    "w": 0,
-   "l": 23
+   "l": 24
   },
   "10": {
    "w": 0,
-   "l": 15
+   "l": 16
   },
   "11": {
    "w": 0,
-   "l": 3
+   "l": 4
   }
  },
  "partial_files": {
-  "2026-12-18": "All Fri Dec 18 games graded; 65 picks on Dec 19 games pending. Those repeated in 2026-12-19 count once, under 2026-12-18"
+  "2026-12-19": "All Sat Dec 19 games plus Brighton and Sunderland EPL games graded (Luka Doncic prop void, did not play); 3 Everton at Nottingham Forest picks and 109 picks on later Dec 20 games pending. Those repeated in 2026-12-20 count once, under 2026-12-19"
  },
  "botd_graded": [
   "2026-11-11",

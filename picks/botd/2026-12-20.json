@@ -1,0 +1,265 @@
+{
+ "at": "2026-12-20T15:56:03.416519+00:00",
+ "date": "2026-12-20",
+ "method": "Pulled 3,494 priced Kalshi legs for the next 36 hours and shortlisted those priced 30–85¢ with edge around −2.5 or better and no flags, one leg per game, then checked them by hand against today's 237 published picks, Polymarket top-trader money and injury news. A leg needed at least two signals in agreement, and was dropped when they pointed opposite ways. Where experts split on a spread but not on the winner (Rams, Buccaneers), the leg is the moneyline. The Devils leg has no trader money behind it, and the Heat leg has no published pick laying the points. Dropped today: Lions-Vikings Under 46.5 (yesterday's single; traders are now on Over 44.5); Chiefs −10.5 (two experts for it, but traders also hold $3,750 on the Patriots +9.5); Giants (traders on New York, most experts on Cleveland); Ravens-Steelers (experts on Pittsburgh, traders split, and a published over against trader money on the under); Broncos-Raiders (experts on Denver, traders on Las Vegas); Bengals-Panthers (traders split); Jaguars-Texans, Colts-Titans, Falcons-Commanders and Dolphins-Packers (experts split); Celtics-Pistons, Thunder-Hawks, Jazz-Cavaliers and Warriors-Bucks (conflicting signals); Lightning-Red Wings (one pick on Tampa Bay, but a model has Detroit winning and Vasilevskiy is out); and Chelsea-Aston Villa (experts on Chelsea, traders against). 8 legs are today and 1 is Monday.",
+ "honest": "Every leg costs slightly more than its de-vigged fair price (edge about −1.2 to −2.2¢ each), so the expected return is slightly negative and gets worse with every leg added.",
+ "ladder": [
+  {
+   "id": "KXNBASPREAD-26DEC20SASNOP-SAS8:yes",
+   "league": "NBA",
+   "game": "San Antonio Spurs @ New Orleans Pelicans",
+   "start": "2026-12-21T00:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "San Antonio Spurs −7.5",
+   "ask": 60,
+   "cost": 61.68,
+   "fair": 59.5,
+   "sharp": {
+    "for": 1070,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "San Antonio is 23-6 and New Orleans 8-21 (4-12 at home). Two published picks lay the bigger −10.5, a third takes the Spurs to win, and tracked top-trader money is all on San Antonio. Both teams played last night (the Spurs lost 111-107 to Chicago) and De'Aaron Fox is out.",
+   "sources": [
+    {
+     "name": "Sports Mole (Spurs −10.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--20-december-2026_611556.html"
+    },
+    {
+     "name": "Sports Gambling Podcast (Spurs −10.5)",
+     "url": "https://www.sportsgamblingpodcast.com/2026/12/19/nba-picks-preview-predictions-for-sunday-dec-20th/"
+    },
+    {
+     "name": "Covers (Spurs ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-20-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC20PHXMEM-MEM6:no",
+   "league": "NBA",
+   "game": "Phoenix Suns @ Memphis Grizzlies",
+   "start": "2026-12-20T21:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Phoenix Suns +5.5",
+   "ask": 52,
+   "cost": 53.7472,
+   "fair": 51.6,
+   "sharp": {
+    "for": 1992,
+    "against": 458,
+    "who": [
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Phoenix has won three straight, including at Detroit and at Milwaukee, and Covers picks them to win outright. Memphis lost 131-104 to Houston last night and is missing Cameron Boozer and Ty Jerome. Top-trader money on this line is about 4 to 1 for the Suns. Phoenix also played last night and has its own absences, Mark Williams among them.",
+   "sources": [
+    {
+     "name": "Covers (Suns ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-20-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC20PHIBOS-BOS:yes",
+   "league": "NHL",
+   "game": "Philadelphia Flyers @ Boston Bruins",
+   "start": "2026-12-20T18:00:00.000Z",
+   "mk": "ML",
+   "label": "Boston Bruins",
+   "ask": 49,
+   "cost": 50.7493,
+   "fair": 49.3,
+   "sharp": {
+    "for": 2135,
+    "against": 315,
+    "who": [
+     "keeptheblueflagflyinghigh",
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Top-trader money is about 7 to 1 on Boston. Pick Dawgz takes the Bruins in this price range, arguing Philadelphia's four straight wins came against soft opposition at home; the Flyers are now on the road. Boston has lost four of its last five, and both teams played last night.",
+   "sources": [
+    {
+     "name": "Pick Dawgz (Bruins ML)",
+     "url": "https://pickdawgz.com/nhl-picks/flyers-vs-bruins-prediction-12-20-2026-todays-nhl-picks/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC20NSHNJ-NJ:yes",
+   "league": "NHL",
+   "game": "Nashville Predators @ New Jersey Devils",
+   "start": "2026-12-21T00:00:00.000Z",
+   "mk": "ML",
+   "label": "New Jersey Devils",
+   "ask": 59,
+   "cost": 60.6933,
+   "fair": 58.9,
+   "sharp": null,
+   "why": "New Jersey is 27-9 and 16-4 at home, with Connor Hellebuyck (16-2, 2.24 goals-against) the expected starter. Pick Dawgz takes the Devils and Bleacher Nation's model has them winning 4-2. Both teams won last night.",
+   "sources": [
+    {
+     "name": "Pick Dawgz (Devils ML)",
+     "url": "https://pickdawgz.com/nhl-picks/predators-vs-devils-prediction-12-20-2026-todays-nhl-picks/"
+    },
+    {
+     "name": "Bleacher Nation (Devils 4-2)",
+     "url": "https://www.bleachernation.com/picks/2026/12/20/devils-vs-predators-nhl-best-bets-odds-prediction-and-pick-dec-20/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC20SACMIA-MIA11:yes",
+   "league": "NBA",
+   "game": "Sacramento Kings @ Miami Heat",
+   "start": "2026-12-20T23:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Miami Heat −10.5",
+   "ask": 61,
+   "cost": 62.6653,
+   "fair": 60.5,
+   "sharp": {
+    "for": 971,
+    "against": 72,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Miami is 18-9 and 11-3 at home; Sacramento is 4-22, 2-13 on the road, and without Keegan Murray. Top-trader money on this line is heavily on the Heat. Covers likes Miami to win but only as part of a combo, and no published pick we read lays the points.",
+   "sources": [
+    {
+     "name": "Covers (Heat to win, combo leg)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-20-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLGAME-26DEC20DALLAR-LAR:yes",
+   "league": "NFL",
+   "game": "Dallas Cowboys @ Los Angeles Rams",
+   "start": "2026-12-20T21:25:00.000Z",
+   "mk": "ML",
+   "label": "Los Angeles Rams",
+   "ask": 66,
+   "cost": 67.5708,
+   "fair": 65.6,
+   "sharp": {
+    "for": 4689,
+    "against": 1812,
+    "who": [
+     "0xBc43c8bfBC4d77c2FC9011adaD38Ba43b88996d3-1765231687816"
+    ]
+   },
+   "why": "Experts split on the 3.5-point spread, so this leg only needs a Rams win. RotoWire picks them outright, and DraftKings Network, which takes Dallas plus the points, still projects Rams 27-24. CBS's Larry Hartstein lays the 3.5, noting Dallas allows the most rushing yards in the NFL. Top traders lean to the Rams.",
+   "sources": [
+    {
+     "name": "RotoWire (Rams ML)",
+     "url": "https://www.rotowire.com/football/article/nfl-week-15-picks-against-the-spread-predictions-152034"
+    },
+    {
+     "name": "CBS Sports (Rams −3.5)",
+     "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-15-2026-expert-ats-picks-best-bets-predictions-player-props-for-dec-20/"
+    },
+    {
+     "name": "DraftKings Network (Cowboys +3.5, projects Rams 27-24)",
+     "url": "https://dknetwork.draftkings.com/2026/12/20/the-sunday-slip-nfl-best-bets-picks-predictions-for-12-20-26/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLSPREAD-26DEC20DALWPG-DAL2:no",
+   "league": "NHL",
+   "game": "Dallas Stars @ Winnipeg Jets",
+   "start": "2026-12-20T22:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Winnipeg Jets +1.5",
+   "ask": 70,
+   "cost": 71.47,
+   "fair": 69.3,
+   "sharp": {
+    "for": 566,
+    "against": 0,
+    "who": [
+     "chubbytoro"
+    ]
+   },
+   "why": "Winnipeg beat Dallas 4-2 last night in the first of back-to-back home games, and RG picks the Jets to win this one outright. Dallas has lost three straight and Mikko Rantanen is day-to-day. The small top-trader money on this line is on the Jets.",
+   "sources": [
+    {
+     "name": "RG (Jets ML)",
+     "url": "https://rg.org/en-ca/news/gambling-industry/best-bets-today-oilers-ducks-jets-stars-december-20-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLGAME-26DEC20NOTB-TB:yes",
+   "league": "NFL",
+   "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+   "start": "2026-12-20T18:00:00.000Z",
+   "mk": "ML",
+   "label": "Tampa Bay Buccaneers",
+   "ask": 73,
+   "cost": 74.3797,
+   "fair": 73.2,
+   "sharp": {
+    "for": 24841,
+    "against": 414,
+    "who": [
+     "keeptheblueflagflyinghigh",
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Experts split on 6.5 points, so this leg only needs a Buccaneers win. Top-trader money is overwhelmingly on Tampa Bay, and DraftKings Network projects 27-20. New Orleans is 3-10 and has lost at least five straight. Tampa Bay is without Bucky Irving and Antoine Winfield Jr.",
+   "sources": [
+    {
+     "name": "Covers (Buccaneers −6.5)",
+     "url": "https://www.covers.com/nfl/picks-against-the-spread-week-15-2026"
+    },
+    {
+     "name": "DraftKings Network (projects Buccaneers 27-20)",
+     "url": "https://dknetwork.draftkings.com/2026/12/20/the-sunday-slip-nfl-best-bets-picks-predictions-for-12-20-26/"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFGAME-26DEC21WMUTXST-TXST:yes",
+   "league": "College football",
+   "game": "Western Michigan Broncos @ Texas State Bobcats",
+   "start": "2026-12-21T19:30:00.000Z",
+   "mk": "ML",
+   "label": "Texas State Bobcats",
+   "ask": 81,
+   "cost": 82.0773,
+   "fair": 80.7,
+   "sharp": {
+    "for": 3285,
+    "against": 0,
+    "who": [
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "ESPN, ClutchPoints and Bleacher Report all predict a Texas State win by 11 or more. Western Michigan's coach has left for Maryland and players are entering the portal. All tracked top-trader money is on Texas State.",
+   "sources": [
+    {
+     "name": "ESPN (Texas State 35-24)",
+     "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions"
+    },
+    {
+     "name": "ClutchPoints (Texas State 35-18)",
+     "url": "https://clutchpoints.com/ncaa-football/picks-predictions-odds-for-every-2026-college-football-bowl-game"
+    },
+    {
+     "name": "Bleacher Report (Texas State 36-24)",
+     "url": "https://bleacherreport.com/articles/25542761-2026-non-playoff-college-football-bowl-predictions"
+    }
+   ]
+  }
+ ]
+}
