@@ -1,0 +1,153 @@
+{
+ "at": "2026-12-21T13:01:29Z",
+ "date": "2026-12-21",
+ "note": "The market is pointing up (around 7 AM ET, S&P 500 futures about +0.4% to +0.6% and Nasdaq-100 futures about +0.6% to +0.7%). It is a short holiday week, so trading may be thin: stocks close early Thursday (1:00 PM ET) and are shut Friday. The House is expected to take up a bill today that tightens limits on AI chip exports, which could jolt chip stocks. Prices were gathered between about 6:00 and 7:55 AM ET from articles, not a live feed, and sources disagree on several gaps, so recheck every one before the open. No usable list of today's analyst upgrades and downgrades could be opened.",
+ "picks": [
+  {
+   "sym": "VST",
+   "gap": 5.9,
+   "price": null,
+   "catalyst": "Gap up: signed 20-year power deal with Amazon",
+   "why": "Vistra signed a 20-year deal to sell Amazon about 1,900 megawatts from its existing Beaver Valley nuclear plant, which is real long-term business from a huge customer; reports put the gap anywhere from about 3% to 7% and none gave a clear pre-market price, so check the live price first.",
+   "quality": "strong",
+   "sources": [
+    {
+     "name": "Investing.com (Vistra and X-Energy jump)",
+     "url": "https://ca.investing.com/news/stock-market-news/vistra-xenergy-shares-surge-on-amazon-nuclear-energy-deal-at-beaver-valley-93CH-5023555"
+    },
+    {
+     "name": "Blockonomi (Vistra gap, 7:55 AM ET)",
+     "url": "https://blockonomi.com/amazon-rents-the-whole-plant-vistra-vst-stock-jumps-on-beaver-valley-deal/"
+    },
+    {
+     "name": "Wiseek (summary of Vistra's filing)",
+     "url": "https://wiseek.ai/ticker/vst/vistra-signs-20-year-amazon-nuclear-supply-deal-and-x-energy-smr-development-agreements-000114036126048913/"
+    }
+   ]
+  },
+  {
+   "sym": "GOOGL",
+   "gap": 3.7,
+   "price": 293.0,
+   "catalyst": "Gap up: new AI model + bigger US Army cloud contract",
+   "why": "Alphabet is rising after launching its Gemini Helium AI model on Friday and disclosing a $395.9 million Army cloud contract extension; it trades very heavily, but the launch is already a few days old and part of the move is just big tech rising together, so skip it if the gap fades.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Global Eye 24 (Alphabet, updated 7:45 AM ET)",
+     "url": "https://globaleye24.com/news/alphabet-jumps-after-gemini-helium-release-6395"
+    },
+    {
+     "name": "Oninvest (morning overview)",
+     "url": "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority"
+    }
+   ]
+  },
+  {
+   "sym": "MLYS",
+   "gap": 19.1,
+   "price": 15.05,
+   "catalyst": "Gap up: FDA approved its blood pressure drug",
+   "why": "Mineralys won US approval for its blood pressure pill Lohypto, with sales expected to start in early January; but Reuters put the gain at only about 7% while Benzinga showed about 19%, so the price is jumping around, and drug stocks often fall back after good news: keep size small and wait for the open to settle.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Reuters via Yahoo Finance (approval, 7:41 AM ET)",
+     "url": "https://finance.yahoo.com/healthcare/articles/mineralys-blood-pressure-drug-wins-124153268.html"
+    },
+    {
+     "name": "Investing.com (approval details)",
+     "url": "https://ca.investing.com/news/stock-market-news/fda-approves-mineralys-hypertension-drug-lohypto-93CH-5023768"
+    },
+    {
+     "name": "Benzinga (health care movers, 7:05 AM ET)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64331683/12-health-care-stocks-moving-monday-s-pre-market-session"
+    }
+   ]
+  },
+  {
+   "sym": "XE",
+   "gap": 16.1,
+   "price": 11.04,
+   "catalyst": "Gap up: reactor project with Vistra, funded early on by Amazon",
+   "why": "X-Energy will work with Vistra on a possible 12-reactor nuclear plant with Amazon paying for early development, but nothing is approved or built yet and the price is close to the $10 minimum; it is moving on the same news as VST, so treat the two as one bet, not two.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Stocktwits via Yahoo Finance (X-Energy, 7:06 AM ET)",
+     "url": "https://finance.yahoo.com/energy/articles/xe-stock-rockets-x-energy-120648072.html"
+    },
+    {
+     "name": "Benzinga (industrial movers, 7:05 AM ET)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64331681/12-industrials-stocks-moving-monday-s-pre-market-session"
+    },
+    {
+     "name": "Investing.com (why X-Energy is up)",
+     "url": "https://uk.investing.com/news/stock-market-news/why-is-x-energy-stock-surging-today-93CH-5046696"
+    }
+   ]
+  }
+ ],
+ "avoid": [
+  {
+   "sym": "VKTX",
+   "why": "Down ~15% to $32.88 at 7:42 AM ET with no reason found; a drug stock falling this hard could have bad news behind it"
+  },
+  {
+   "sym": "ACEL",
+   "why": "Down ~15% to $11.26 with no reason found"
+  },
+  {
+   "sym": "NVDA",
+   "why": "Up ~3%: the House is expected to take up a bill today that tightens AI chip exports, so a headline could swing it either way"
+  },
+  {
+   "sym": "ANT",
+   "why": "Down ~2-3%: giving back part of Friday's 12.8% jump on its first day in the Nasdaq-100; no real company news"
+  },
+  {
+   "sym": "CARS",
+   "why": "Possible buyout: Capital One is reported near a $993 million deal, but it is not signed, and a set buyout price leaves little room to move"
+  },
+  {
+   "sym": "KNOP",
+   "why": "Up ~17% to about $11.71 on a $12.50 cash buyout offer: the offer price caps the move"
+  },
+  {
+   "sym": "CSBR",
+   "why": "Up ~84% to $12.42 on a licensing deal: tiny company that was at $9.51 two hours earlier, too wild"
+  },
+  {
+   "sym": "MAAS",
+   "why": "Down ~6% to $19.00 with no reason found"
+  },
+  {
+   "sym": "GSHR",
+   "why": "Down ~15% to $12.76 after a 40% jump Friday; no reason found"
+  },
+  {
+   "sym": "DH",
+   "why": "Under $10: agreed to be bought by Advent and down ~15%"
+  },
+  {
+   "sym": "DXLG",
+   "why": "Penny stock up on an offer to buy shares at a fixed $0.85"
+  },
+  {
+   "sym": "RCAT",
+   "why": "Under $10: up ~6% on its Steyr Motors takeover progress"
+  },
+  {
+   "sym": "HEPS",
+   "why": "Under $10 and down ~55% with no reason found"
+  },
+  {
+   "sym": "JUNS",
+   "why": "Penny stock down ~45% after losing a drug license"
+  },
+  {
+   "sym": "BDRX",
+   "why": "Penny stock still swinging after a share-ratio change; too risky"
+  }
+ ]
+}
