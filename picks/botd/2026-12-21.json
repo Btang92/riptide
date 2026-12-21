@@ -1,0 +1,255 @@
+{
+ "at": "2026-12-21T16:07:57.771187+00:00",
+ "date": "2026-12-21",
+ "method": "Pulled 3,301 priced Kalshi legs for the next 36 hours and shortlisted those priced 30–85¢ with edge around −2.5 or better and no flags, one leg per game, then checked them against today's 165 published picks, Polymarket top-trader money and injury news. The standard pull returned no trader money today, so positions were fetched separately, page by page, and run through the same matching. A leg needed at least two signals in agreement and was dropped when experts or traders disagreed about that side. Three legs (Delaware-Miami over, Nuggets, Magic) have no trader money on their own market. Where experts split only on the spread, the leg is the moneyline (Chiefs, Nuggets, Washington, Magic). Dropped today: Heat (experts split on the spread, and the moneyline was flagged for moving against); 76ers-Hornets (experts and traders both split); Knicks-Cavaliers (split); Grizzlies-Pelicans (most experts on Memphis, traders on New Orleans); Trail Blazers (Covers takes Brooklyn); Capitals-Maple Leafs (most experts on Washington, traders split, a model on Toronto); Blue Jackets-Flyers (experts on Philadelphia, traders on Columbus); Texas State, yesterday's last leg (two outlets have Western Michigan winning); Georgia Southern (traders on it, ESPN on Toledo); Toledo-Georgia Southern Under 53.5 (three experts agree, but the price was too far above fair); and Chelsea (price too far above fair). 6 legs are today and 2 are Tuesday.",
+ "honest": "Every leg costs slightly more than its de-vigged fair price (edge about −0.7 to −2.5¢ each), so the expected return is slightly negative and gets worse with every leg added.",
+ "ladder": [
+  {
+   "id": "KXNBASPREAD-26DEC21PHXMIN-MIN9:no",
+   "league": "NBA",
+   "game": "Phoenix Suns @ Minnesota Timberwolves",
+   "start": "2026-12-22T01:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Phoenix Suns +8.5",
+   "ask": 49,
+   "cost": 50.7493,
+   "fair": 50,
+   "sharp": {
+    "for": 3323,
+    "against": 139,
+    "who": [
+     "LightParadox",
+     "MadridTime",
+     "Flaznorp"
+    ]
+   },
+   "why": "Predictem and Pick Dawgz both take the Suns at the slightly bigger +9.5, and Squawka's lean and 115-108 score point the same way. Top-trader money on this exact line is $3,323 to $139 for Phoenix. The Suns have won four straight and are 4-0 on second nights of back-to-backs, while Minnesota is without Anthony Edwards and Donte DiVincenzo. Phoenix also played last night and is missing Mark Williams and Collin Gillespie, with Dillon Brooks doubtful or out.",
+   "sources": [
+    {
+     "name": "Predictem (Suns +9.5)",
+     "url": "https://www.predictem.com/nba/suns-vs-timberwolves-prediction-nba-preview-dec-21-2026/"
+    },
+    {
+     "name": "Pick Dawgz (Suns +9.5)",
+     "url": "https://pickdawgz.com/nba-picks/suns-vs-timberwolves-prediction-12-21-2026-nba-picks-today/"
+    },
+    {
+     "name": "Squawka (leans Suns +9.5, Wolves to win 115-108)",
+     "url": "https://www.squawka.com/ca/news/nba/suns-vs-timberwolves-prediction-team-news/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC21STLFLA-FLA:yes",
+   "league": "NHL",
+   "game": "St. Louis Blues @ Florida Panthers",
+   "start": "2026-12-22T00:00:00.000Z",
+   "mk": "ML",
+   "label": "Florida Panthers",
+   "ask": 65,
+   "cost": 66.5925,
+   "fair": 64.1,
+   "sharp": {
+    "for": 1290,
+    "against": 0,
+    "who": [
+     "VeryLucky888"
+    ]
+   },
+   "why": "Covers, Pick Dawgz and Bang The Book all take Florida, and the $1,290 of top-trader money on the game's winner is all on the Panthers. Florida is 10-4-0 at home and Jacob Markstrom is the confirmed starter; St. Louis is 7-8-2 on the road. At 65¢ this is priced the furthest above fair of any leg here (2.5¢).",
+   "sources": [
+    {
+     "name": "Covers (Panthers ML)",
+     "url": "https://www.covers.com/nhl/moneyline-picks-monday-dec-21-2026"
+    },
+    {
+     "name": "Pick Dawgz (Panthers ML)",
+     "url": "https://pickdawgz.com/nhl-picks/blues-vs-panthers-prediction-12-21-2026-todays-nhl-picks/"
+    },
+    {
+     "name": "Bang The Book (Panthers ML)",
+     "url": "https://bangthebook.com/st-louis-blues-vs-florida-panthers-prediction-2026-12-21/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLTOTAL-26DEC21CARVGK-7:no",
+   "league": "NHL",
+   "game": "Carolina Hurricanes @ Vegas Golden Knights",
+   "start": "2026-12-22T03:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 6.5",
+   "ask": 53,
+   "cost": 54.7437,
+   "fair": 52.6,
+   "sharp": {
+    "for": 75,
+    "against": 0,
+    "who": [
+     "AnonymousUsername"
+    ]
+   },
+   "why": "Covers and Bleacher Nation's model both take Under 6.5, with the model projecting 6.3 goals. Carolina has gone under in seven of its last 10, and Pyotr Kochetkov (1.81 goals-against) is the expected starter. Trader money is on the under but tiny ($75), so this leg rests on the picks and the goalie.",
+   "sources": [
+    {
+     "name": "Covers (Under 6.5)",
+     "url": "https://www.covers.com/picks/nhl"
+    },
+    {
+     "name": "Bleacher Nation (Under 6.5)",
+     "url": "https://www.bleachernation.com/picks/2026/12/21/hurricanes-vs-golden-knights-nhl-best-bets-odds-prediction-and-pick-dec-21/"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFTOTAL-26DEC22DELMOH-56:yes",
+   "league": "College football",
+   "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
+   "start": "2026-12-22T18:30:00.000Z",
+   "mk": "TOTAL",
+   "label": "Over 55.5",
+   "ask": 50,
+   "cost": 51.75,
+   "fair": 50.2,
+   "sharp": null,
+   "why": "VSiN and WagerTalk both take Over 55.5. Miami's top tackler Malcolm McCain is in the transfer portal, and VSiN also expects pass rusher Roosevelt Andrews III (7.5 sacks) to miss the game. Delaware topped 40 points three times in the second half of its season. No top-trader money is on this line.",
+   "sources": [
+    {
+     "name": "VSiN (Over 55.5)",
+     "url": "https://vsin.com/college-football/delaware-vs-miami-oh-prediction-puerto-rico-bowl-december-22-2026-2/"
+    },
+    {
+     "name": "WagerTalk (Over 55.5)",
+     "url": "https://www.wagertalk.com/news/college-football/delaware-vs-miami-oh-predictions-picks-odds-december-22-2026/"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFGAME-26DEC22ASUWASH-WASH:yes",
+   "league": "College football",
+   "game": "Arizona State Sun Devils @ Washington Huskies",
+   "start": "2026-12-23T01:30:00.000Z",
+   "mk": "ML",
+   "label": "Washington Huskies",
+   "ask": 75,
+   "cost": 76.3125,
+   "fair": 75.1,
+   "sharp": {
+    "for": 154,
+    "against": 0,
+    "who": [
+     "VeryLucky888",
+     "AnonymousUsername"
+    ]
+   },
+   "why": "ESPN has Washington winning 31-20 and Oddspedia takes the Huskies to win 27-20; experts split only on the spread. The small amount of top-trader money ($154) is all on Washington. Arizona State fired its offensive coordinator, per the Sports Gambling Podcast. Washington quarterback Demond Williams Jr. has re-signed for 2027, but no page read confirms he plays in the bowl.",
+   "sources": [
+    {
+     "name": "ESPN (Washington 31-20)",
+     "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions"
+    },
+    {
+     "name": "Oddspedia (Washington ML)",
+     "url": "https://oddspedia.com/insights/college-football/independence-bowl-odds"
+    },
+    {
+     "name": "Sports Gambling Podcast (split on the spread)",
+     "url": "https://www.sportsgamblingpodcast.com/2026/12/16/arizona-state-vs-washington-prediction-bowl-games-2026/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-26DEC21DENLAC-DEN:yes",
+   "league": "NBA",
+   "game": "Denver Nuggets @ LA Clippers",
+   "start": "2026-12-22T03:30:00.000Z",
+   "mk": "ML",
+   "label": "Denver Nuggets",
+   "ask": 78,
+   "cost": 79.2012,
+   "fair": 76.8,
+   "sharp": null,
+   "why": "Covers and Squawka pick Denver to win and Dailysports lays the points. The Clippers are 5-22, lost to Indiana last night and are missing Bradley Beal and Aaron Gordon; Denver was off Sunday. Sports Mole takes the Clippers, but only with 8.5 points. No top-trader money is on the winner market.",
+   "sources": [
+    {
+     "name": "Covers (Nuggets ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-21-2026"
+    },
+    {
+     "name": "Squawka (Nuggets ML)",
+     "url": "https://www.squawka.com/ca/news/nba/nba-picks-today-21-december-2026/"
+    },
+    {
+     "name": "Dailysports (Nuggets −4.5)",
+     "url": "https://dailysports.net/predictions/can-jokic-deepen-the-clippers-crisis-los-angeles-clippers-vs-denver-nuggets-prediction-22122026"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLGAME-26DEC21NEKC-KC:yes",
+   "league": "NFL",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "start": "2026-12-22T01:15:00.000Z",
+   "mk": "ML",
+   "label": "Kansas City Chiefs",
+   "ask": 84,
+   "cost": 84.9408,
+   "fair": 83.6,
+   "sharp": {
+    "for": 5209,
+    "against": 1014,
+    "who": [
+     "VirIntrepidus",
+     "VeryLucky888",
+     "AnonymousUsername"
+    ]
+   },
+   "why": "Covers and ClutchPoints lay 10.5 with Kansas City, which is 5-0 at home; the experts on New England only take the points. Top-trader money on the winner is about 5 to 1 for the Chiefs. Drake Maye is out and Tommy DeVito is questionable but expected to start, while Patrick Mahomes practiced in full after a hamstring strain.",
+   "sources": [
+    {
+     "name": "Covers (Chiefs −10.5)",
+     "url": "https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-dec-21-2026"
+    },
+    {
+     "name": "ClutchPoints (Chiefs −10.5)",
+     "url": "https://clutchpoints.com/betting/patriots-vs-chiefs-prediction-odds-pick-2026-week-15-monday-night-football"
+    },
+    {
+     "name": "TheSpread (leans Patriots +10.5)",
+     "url": "https://www.thespread.com/nfl-articles/patriots-vs-chiefs-odds-preview-december-21-2026/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-26DEC21SACORL-ORL:yes",
+   "league": "NBA",
+   "game": "Sacramento Kings @ Orlando Magic",
+   "start": "2026-12-22T00:00:00.000Z",
+   "mk": "ML",
+   "label": "Orlando Magic",
+   "ask": 82,
+   "cost": 83.0332,
+   "fair": 81.3,
+   "sharp": null,
+   "why": "Covers and Squawka pick Orlando to win and BettingPros lays 10.5. Sacramento is 4-23 and played last night in Miami. It is last on the ladder for a reason: Orlando is only 2-8 at home and is without Paolo Banchero and Franz Wagner, and Predictem takes the Kings with the points while still projecting a Magic win.",
+   "sources": [
+    {
+     "name": "Covers (Magic ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-21-2026"
+    },
+    {
+     "name": "Squawka (Magic ML)",
+     "url": "https://www.squawka.com/ca/news/nba/nba-picks-today-21-december-2026/"
+    },
+    {
+     "name": "BettingPros (Magic −10.5)",
+     "url": "https://www.bettingpros.com/articles/nba-picks-predictions-monday-12-21-2026/"
+    },
+    {
+     "name": "Predictem (Kings +10.5, projects Magic 111-104)",
+     "url": "https://www.predictem.com/nba/kings-vs-magic-prediction-nba-preview-dec-21-2026/"
+    }
+   ]
+  }
+ ]
+}
