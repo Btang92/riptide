@@ -2933,7 +2933,8 @@
    "line": 7,
    "source": "Covers / Nick Galaida",
    "url": "https://www.covers.com/ncaaf/app-state-vs-middle-tennessee-prediction-picks-odds-dec-21-2026",
-   "note": "App State missing WR Pickett and two linemen"
+   "note": "App State missing WR Pickett and two linemen",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2945,7 +2946,8 @@
    "side": "under",
    "source": "Covers / Nick Galaida",
    "url": "https://www.covers.com/ncaaf/app-state-vs-middle-tennessee-prediction-picks-odds-dec-21-2026",
-   "note": "App State held opponents to 20 or fewer in 4 of 5; MTSU QB out"
+   "note": "App State held opponents to 20 or fewer in 4 of 5; MTSU QB out",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2956,7 +2958,8 @@
    "team": "App State Mountaineers",
    "source": "ESPN / Adam Rittenberg",
    "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-   "note": "Predicts 20-17"
+   "note": "Predicts 20-17",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2967,7 +2970,8 @@
    "team": "App State Mountaineers",
    "source": "ClutchPoints / Bryan Logan",
    "url": "https://clutchpoints.com/ncaa-football/picks-predictions-odds-for-every-2026-college-football-bowl-game",
-   "note": "Predicts 24-20"
+   "note": "Predicts 24-20",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2978,7 +2982,8 @@
    "team": "App State Mountaineers",
    "source": "Bleacher Report / David Kenyon",
    "url": "https://bleacherreport.com/articles/25542761-2026-non-playoff-college-football-bowl-predictions",
-   "note": "Predicts 26-23"
+   "note": "Predicts 26-23",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2989,7 +2994,8 @@
    "team": "Texas State Bobcats",
    "source": "ESPN / Adam Rittenberg",
    "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-   "note": "Predicts 35-24; Western Michigan coach left for Maryland"
+   "note": "Predicts 35-24; Western Michigan coach left for Maryland",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -3000,7 +3006,8 @@
    "team": "Texas State Bobcats",
    "source": "ClutchPoints / Bryan Logan",
    "url": "https://clutchpoints.com/ncaa-football/picks-predictions-odds-for-every-2026-college-football-bowl-game",
-   "note": "Predicts 35-18; Western Michigan hit by portal exits"
+   "note": "Predicts 35-18; Western Michigan hit by portal exits",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -3011,7 +3018,8 @@
    "team": "Texas State Bobcats",
    "source": "Bleacher Report / David Kenyon",
    "url": "https://bleacherreport.com/articles/25542761-2026-non-playoff-college-football-bowl-predictions",
-   "note": "Predicts 36-24"
+   "note": "Predicts 36-24",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -3022,7 +3030,8 @@
    "team": "Chelsea",
    "source": "Squawka / Anthony Eadson",
    "url": "https://www.squawka.com/en/news/previews/chelsea-vs-aston-villa-predictions-betting-tips-21-12-26/",
-   "note": "30 goals, joint-most in the division"
+   "note": "30 goals, joint-most in the division",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -3034,7 +3043,8 @@
    "side": "over",
    "source": "Squawka / Anthony Eadson",
    "url": "https://www.squawka.com/en/news/previews/chelsea-vs-aston-villa-predictions-betting-tips-21-12-26/",
-   "note": "Chelsea games averaging well over three goals lately"
+   "note": "Chelsea games averaging well over three goals lately",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -3045,7 +3055,8 @@
    "team": "Chelsea",
    "source": "BettingOdds.com",
    "url": "https://www.bettingodds.com/news/chelsea-aston-villa-best-bets-betting-tips",
-   "note": "Chelsea have scored in their last five league games"
+   "note": "Chelsea have scored in their last five league games",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -3057,7 +3068,8 @@
    "line": -10.5,
    "source": "Covers / Josh Inglis",
    "url": "https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-dec-21-2026",
-   "note": "DeVito (ribs) did not throw Thursday; Morton could start"
+   "note": "DeVito (ribs) did not throw Thursday; Morton could start",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -3071,7 +3083,8 @@
    "stat": "touchdowns",
    "source": "Covers / Josh Inglis",
    "url": "https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-dec-21-2026",
-   "note": "4 TDs in 6 games"
+   "note": "4 TDs in 6 games",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -3083,7 +3096,8 @@
    "side": "under",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/patriots-vs-chiefs-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
-   "note": "Chiefs defense 3rd in opponent EPA per play"
+   "note": "Chiefs defense 3rd in opponent EPA per play",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -3095,7 +3109,8 @@
    "line": -10.5,
    "source": "Predictem / Loot Levinson",
    "url": "https://www.predictem.com/nfl/patriots-at-chiefs-odds-nfl-pick-for-mnf-week-15/",
-   "note": "Chiefs 5-0 at home; projects 24-10"
+   "note": "Chiefs 5-0 at home; projects 24-10",
+   "result": "loss"
   }
  ]
 }

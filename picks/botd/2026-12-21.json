@@ -1,8 +1,8 @@
 {
  "at": "2026-12-21T16:07:57.771187+00:00",
  "date": "2026-12-21",
- "method": "Pulled 3,301 priced Kalshi legs for the next 36 hours and shortlisted those priced 30–85¢ with edge around −2.5 or better and no flags, one leg per game, then checked them against today's 165 published picks, Polymarket top-trader money and injury news. The standard pull returned no trader money today, so positions were fetched separately, page by page, and run through the same matching. A leg needed at least two signals in agreement and was dropped when experts or traders disagreed about that side. Three legs (Delaware-Miami over, Nuggets, Magic) have no trader money on their own market. Where experts split only on the spread, the leg is the moneyline (Chiefs, Nuggets, Washington, Magic). Dropped today: Heat (experts split on the spread, and the moneyline was flagged for moving against); 76ers-Hornets (experts and traders both split); Knicks-Cavaliers (split); Grizzlies-Pelicans (most experts on Memphis, traders on New Orleans); Trail Blazers (Covers takes Brooklyn); Capitals-Maple Leafs (most experts on Washington, traders split, a model on Toronto); Blue Jackets-Flyers (experts on Philadelphia, traders on Columbus); Texas State, yesterday's last leg (two outlets have Western Michigan winning); Georgia Southern (traders on it, ESPN on Toledo); Toledo-Georgia Southern Under 53.5 (three experts agree, but the price was too far above fair); and Chelsea (price too far above fair). 6 legs are today and 2 are Tuesday.",
- "honest": "Every leg costs slightly more than its de-vigged fair price (edge about −0.7 to −2.5¢ each), so the expected return is slightly negative and gets worse with every leg added.",
+ "method": "Pulled 3,301 priced Kalshi legs for the next 36 hours and shortlisted those priced 30\u201385\u00a2 with edge around \u22122.5 or better and no flags, one leg per game, then checked them against today's 165 published picks, Polymarket top-trader money and injury news. The standard pull returned no trader money today, so positions were fetched separately, page by page, and run through the same matching. A leg needed at least two signals in agreement and was dropped when experts or traders disagreed about that side. Three legs (Delaware-Miami over, Nuggets, Magic) have no trader money on their own market. Where experts split only on the spread, the leg is the moneyline (Chiefs, Nuggets, Washington, Magic). Dropped today: Heat (experts split on the spread, and the moneyline was flagged for moving against); 76ers-Hornets (experts and traders both split); Knicks-Cavaliers (split); Grizzlies-Pelicans (most experts on Memphis, traders on New Orleans); Trail Blazers (Covers takes Brooklyn); Capitals-Maple Leafs (most experts on Washington, traders split, a model on Toronto); Blue Jackets-Flyers (experts on Philadelphia, traders on Columbus); Texas State, yesterday's last leg (two outlets have Western Michigan winning); Georgia Southern (traders on it, ESPN on Toledo); Toledo-Georgia Southern Under 53.5 (three experts agree, but the price was too far above fair); and Chelsea (price too far above fair). 6 legs are today and 2 are Tuesday.",
+ "honest": "Every leg costs slightly more than its de-vigged fair price (edge about \u22120.7 to \u22122.5\u00a2 each), so the expected return is slightly negative and gets worse with every leg added.",
  "ladder": [
   {
    "id": "KXNBASPREAD-26DEC21PHXMIN-MIN9:no",
@@ -37,7 +37,8 @@
      "name": "Squawka (leans Suns +9.5, Wolves to win 115-108)",
      "url": "https://www.squawka.com/ca/news/nba/suns-vs-timberwolves-prediction-team-news/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNHLGAME-26DEC21STLFLA-FLA:yes",
@@ -56,7 +57,7 @@
      "VeryLucky888"
     ]
    },
-   "why": "Covers, Pick Dawgz and Bang The Book all take Florida, and the $1,290 of top-trader money on the game's winner is all on the Panthers. Florida is 10-4-0 at home and Jacob Markstrom is the confirmed starter; St. Louis is 7-8-2 on the road. At 65¢ this is priced the furthest above fair of any leg here (2.5¢).",
+   "why": "Covers, Pick Dawgz and Bang The Book all take Florida, and the $1,290 of top-trader money on the game's winner is all on the Panthers. Florida is 10-4-0 at home and Jacob Markstrom is the confirmed starter; St. Louis is 7-8-2 on the road. At 65\u00a2 this is priced the furthest above fair of any leg here (2.5\u00a2).",
    "sources": [
     {
      "name": "Covers (Panthers ML)",
@@ -70,7 +71,8 @@
      "name": "Bang The Book (Panthers ML)",
      "url": "https://bangthebook.com/st-louis-blues-vs-florida-panthers-prediction-2026-12-21/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNHLTOTAL-26DEC21CARVGK-7:no",
@@ -99,7 +101,8 @@
      "name": "Bleacher Nation (Under 6.5)",
      "url": "https://www.bleachernation.com/picks/2026/12/21/hurricanes-vs-golden-knights-nhl-best-bets-odds-prediction-and-pick-dec-21/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNCAAFTOTAL-26DEC22DELMOH-56:yes",
@@ -180,10 +183,11 @@
      "url": "https://www.squawka.com/ca/news/nba/nba-picks-today-21-december-2026/"
     },
     {
-     "name": "Dailysports (Nuggets −4.5)",
+     "name": "Dailysports (Nuggets \u22124.5)",
      "url": "https://dailysports.net/predictions/can-jokic-deepen-the-clippers-crisis-los-angeles-clippers-vs-denver-nuggets-prediction-22122026"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNFLGAME-26DEC21NEKC-KC:yes",
@@ -207,18 +211,19 @@
    "why": "Covers and ClutchPoints lay 10.5 with Kansas City, which is 5-0 at home; the experts on New England only take the points. Top-trader money on the winner is about 5 to 1 for the Chiefs. Drake Maye is out and Tommy DeVito is questionable but expected to start, while Patrick Mahomes practiced in full after a hamstring strain.",
    "sources": [
     {
-     "name": "Covers (Chiefs −10.5)",
+     "name": "Covers (Chiefs \u221210.5)",
      "url": "https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-dec-21-2026"
     },
     {
-     "name": "ClutchPoints (Chiefs −10.5)",
+     "name": "ClutchPoints (Chiefs \u221210.5)",
      "url": "https://clutchpoints.com/betting/patriots-vs-chiefs-prediction-odds-pick-2026-week-15-monday-night-football"
     },
     {
      "name": "TheSpread (leans Patriots +10.5)",
      "url": "https://www.thespread.com/nfl-articles/patriots-vs-chiefs-odds-preview-december-21-2026/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNBAGAME-26DEC21SACORL-ORL:yes",
@@ -242,14 +247,15 @@
      "url": "https://www.squawka.com/ca/news/nba/nba-picks-today-21-december-2026/"
     },
     {
-     "name": "BettingPros (Magic −10.5)",
+     "name": "BettingPros (Magic \u221210.5)",
      "url": "https://www.bettingpros.com/articles/nba-picks-predictions-monday-12-21-2026/"
     },
     {
      "name": "Predictem (Kings +10.5, projects Magic 111-104)",
      "url": "https://www.predictem.com/nba/kings-vs-magic-prediction-nba-preview-dec-21-2026/"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }

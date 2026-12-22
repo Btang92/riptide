@@ -1,0 +1,254 @@
+{
+ "at": "2026-12-22T15:56:43.857294+00:00",
+ "date": "2026-12-22",
+ "method": "Pulled 1,600 priced Kalshi legs for the next 36 hours and shortlisted those priced 30\u201385\u00a2 with edge around \u22122.5 or better and no flags, one leg per game. I then checked them by hand against today's 192 published picks, Polymarket top-trader money and injury and coaching news. A leg needed at least two signals in agreement and was dropped when they pointed opposite ways. Dropped today: Maple Leafs (traders on Toronto, but Last Word On Sports picks Detroit); Kings-Wild (four experts on Minnesota, traders on LA); Pistons-Thunder (most experts on OKC, $3,154 of trader money on Detroit +2.5); Raptors-Wizards and Mavericks-Warriors (trader money on both sides, experts split); Stanford-Oregon State (experts on Oregon State, traders on Stanford); Arizona State +9.5 (traders and VSiN on ASU, but ESPN projects Washington by 11); Toledo-Georgia Southern (experts split on the spread, unanimous on the under but traders on the over); Delaware-Miami (OH) (the line flipped since the picks were published); Devils-Rangers and Sabres-Penguins (experts split); Creighton-Xavier and other college basketball (experts only, no second signal). Montreal's edge (\u22122.75\u00a2) is a little past the usual cutoff and the Jets-Predators under rests partly on an automated pick. 5 legs are tonight (Tuesday NHL) and 3 are Wednesday bowl games (Louisiana 2pm ET, Air Force 5:30pm ET, Liberty 9pm ET).",
+ "honest": "Every leg costs slightly more than its de-vigged fair price (edge about \u22120.8 to \u22122.8\u00a2 each), so the expected return is slightly negative and gets worse with every leg added.",
+ "ladder": [
+  {
+   "id": "KXNHLGAME-26DEC22SJSEA-SEA:yes",
+   "league": "NHL",
+   "game": "San Jose Sharks @ Seattle Kraken",
+   "start": "2026-12-23T02:40:00.000Z",
+   "mk": "ML",
+   "label": "Seattle Kraken",
+   "ask": 46,
+   "cost": 47.7388,
+   "fair": 46.9,
+   "sharp": {
+    "for": 337,
+    "against": 0,
+    "who": [
+     "chubbytoro"
+    ]
+   },
+   "why": "Seattle is a slight home underdog. Sportsbettingdime predicts a 4-3 Kraken win, and Squawka also takes Seattle (+105), noting Seattle scores 3.43 goals a game and San Jose's Yaroslav Askarov is out (hand, IR), so Alex Nedeljkovic is projected. Tracked top-trader money is on Seattle, with none against.",
+   "sources": [
+    {
+     "name": "Sportsbettingdime / Chris Amberley (Kraken ML)",
+     "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-tuesday-predictions-best-bets-dec-22/"
+    },
+    {
+     "name": "Squawka / Anthony Colwell (Kraken ML)",
+     "url": "https://www.squawka.com/ca/news/nhl/kraken-vs-sharks-prediction-team-news-22-december/"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFGAME-26DEC23ULLJVST-ULL:yes",
+   "league": "College football",
+   "game": "Louisiana Ragin' Cajuns @ Jacksonville State Gamecocks",
+   "start": "2026-12-23T19:00:00.000Z",
+   "mk": "ML",
+   "label": "Louisiana Ragin' Cajuns",
+   "ask": 59,
+   "cost": 60.6933,
+   "fair": 58.9,
+   "sharp": null,
+   "why": "Three published picks back Louisiana in the New Orleans Bowl: VSiN's Makinen and Oddspedia both lay \u22122.5, and the Sun-Times has the Cajuns straight up. Oddspedia cites Louisiana's ~205 rushing yards a game, and Jacksonville State QB Caden Creel has entered the transfer portal. No tracked trader money on this game.",
+   "sources": [
+    {
+     "name": "VSiN / Steve Makinen (Louisiana \u22122.5)",
+     "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/"
+    },
+    {
+     "name": "Oddspedia / Chris Roberts (Louisiana \u22122.5)",
+     "url": "https://oddspedia.com/insights/college-football/new-orleans-bowl-odds"
+    },
+    {
+     "name": "Chicago Sun-Times / Steve Greenberg (Louisiana)",
+     "url": "https://chicago.suntimes.com/college-sports/2026/12/10/college-football-bowls-confidence-texas-tennessee-miami-indiana-playoff-cfp"
+    },
+    {
+     "name": "SBR opt-out tracker (Jacksonville State QB in portal)",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC22MTLCBJ-MTL:yes",
+   "league": "NHL",
+   "game": "Montreal Canadiens @ Columbus Blue Jackets",
+   "start": "2026-12-23T00:00:00.000Z",
+   "mk": "ML",
+   "label": "Montreal Canadiens",
+   "ask": 61,
+   "cost": 62.6653,
+   "fair": 59.9,
+   "sharp": null,
+   "why": "Five outlets take Montreal (SI, Sportsbettingdime, Last Word On Sports, Pickswise, RG.org). Columbus is on the second night of a back-to-back after Monday's 4-3 overtime win in Philadelphia, Montreal is 11-4-3 on the road and beat Columbus 5-2 ten days ago, and LWOS gives Fowler (.909) the goalie edge over Greaves (.888). No trader money tracked, and the price is a bit dearer than other legs (edge about \u22122.8\u00a2).",
+   "sources": [
+    {
+     "name": "Sports Illustrated / Ryan Gilbert (Canadiens ML)",
+     "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-canadiens-blue-jackets-sabres-penguins-sharks-kraken-01maecn07m0g"
+    },
+    {
+     "name": "Last Word On Sports / Lori Bennett (Canadiens ML)",
+     "url": "https://lastwordonsports.com/hockey/2026/12/22/nhl-predictions-habs-cbj-2/"
+    },
+    {
+     "name": "Pickswise / Mark Lammey (Canadiens regulation ML)",
+     "url": "https://www.pickswise.com/nhl/news/nhl-best-bets-today-december-22-picks-predictions-including-kings-vs-wild/"
+    },
+    {
+     "name": "Sportsbettingdime / Chris Amberley (Canadiens ML)",
+     "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-tuesday-predictions-best-bets-dec-22/"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFGAME-26DEC23LIBUNM-LIB:yes",
+   "league": "College football",
+   "game": "Liberty Flames @ New Mexico Lobos",
+   "start": "2026-12-24T02:00:00.000Z",
+   "mk": "ML",
+   "label": "Liberty Flames",
+   "ask": 60,
+   "cost": 61.68,
+   "fair": 60.4,
+   "sharp": {
+    "for": 439,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "VSiN's Makinen lays \u22123 with Liberty (New Mexico is 2-7 straight up in its last nine bowls) and the Sun-Times picks Liberty to win. New Mexico's head coach Jason Eck left for TCU, starting QB Toa Fa'avae is in the portal and RB Scottre Humphrey is out. Top-trader money is on Liberty (moneyline and \u22123.5), with none against. Oddspedia takes New Mexico +3.5, which still allows a narrow Liberty win.",
+   "sources": [
+    {
+     "name": "VSiN / Steve Makinen (Liberty \u22123)",
+     "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/"
+    },
+    {
+     "name": "Chicago Sun-Times / Steve Greenberg (Liberty)",
+     "url": "https://chicago.suntimes.com/college-sports/2026/12/10/college-football-bowls-confidence-texas-tennessee-miami-indiana-playoff-cfp"
+    },
+    {
+     "name": "Albuquerque Journal (New Mexico coach/QB departures)",
+     "url": "https://www.abqjournal.com/sports/everything-you-need-to-know-about-new-mexicos-frisco-bowl-matchup-against-liberty/3184371"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLTOTAL-26DEC22WPGNSH-7:no",
+   "league": "NHL",
+   "game": "Winnipeg Jets @ Nashville Predators",
+   "start": "2026-12-23T01:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 6.5",
+   "ask": 55,
+   "cost": 56.7325,
+   "fair": 54.8,
+   "sharp": {
+    "for": 408,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Tracked top-trader money is on the under, with none against. Bleacher Nation's computer pick is Under 6.5, and Pick Dawgz cites Nashville's better penalty kill and goaltending (Saros). Winnipeg's Kyle Connor is day-to-day and Nick Bjugstad is out. Bleacher Nation's pick is automated, so this is a weaker leg.",
+   "sources": [
+    {
+     "name": "Bleacher Nation / Data Skrive (Under 6.5)",
+     "url": "https://www.bleachernation.com/picks/2026/12/22/predators-vs-jets-prediction-picks-live-odds-and-moneyline-tuesday-december-22-2026/"
+    },
+    {
+     "name": "Pick Dawgz / Nick Lagouretos (Predators ML)",
+     "url": "https://pickdawgz.com/nhl-picks/jets-vs-predators-prediction-12-22-2026-todays-nhl-picks/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC22STLTB-TB:yes",
+   "league": "NHL",
+   "game": "St. Louis Blues @ Tampa Bay Lightning",
+   "start": "2026-12-23T00:00:00.000Z",
+   "mk": "ML",
+   "label": "Tampa Bay Lightning",
+   "ask": 68,
+   "cost": 69.5232,
+   "fair": 68.3,
+   "sharp": {
+    "for": 248,
+    "against": 0,
+    "who": [
+     "chubbytoro",
+     "purplegatto"
+    ]
+   },
+   "why": "Sportsbettingdime picks Tampa Bay 4-2, and tracked trader money is on the Lightning with none against. No outlet picks St. Louis to win; Sportsgambler takes the Blues +1.5, which still allows a one-goal Tampa win. Joel Hofer starts for St. Louis, and Tampa's goalie (Vasilevskiy or Hildeby) is unconfirmed.",
+   "sources": [
+    {
+     "name": "Sportsbettingdime / Chris Amberley (Lightning ML)",
+     "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-tuesday-predictions-best-bets-dec-22/"
+    },
+    {
+     "name": "Covers / Todd Cordell (Under 6.5; goalie news)",
+     "url": "https://www.covers.com/picks/nhl"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLSPREAD-26DEC22VGKANA-ANA2:no",
+   "league": "NHL",
+   "game": "Vegas Golden Knights @ Anaheim Ducks",
+   "start": "2026-12-23T02:30:00.000Z",
+   "mk": "SPREAD",
+   "label": "Vegas Golden Knights +1.5",
+   "ask": 72,
+   "cost": 73.4112,
+   "fair": 71.5,
+   "sharp": {
+    "for": 1356,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "$1,356 of tracked top-trader money is on Vegas +1.5, with none against, and Sportsbettingdime picks Vegas to win 4-3. Anaheim is without Troy Terry. Vegas is on a back-to-back after beating Carolina 4-1 on Monday, which is why this is the puck line rather than the moneyline.",
+   "sources": [
+    {
+     "name": "Sportsbettingdime / Chris Amberley (Golden Knights ML)",
+     "url": "https://www.sportsbettingdime.com/news/nhl/picks-today-tuesday-predictions-best-bets-dec-22/"
+    },
+    {
+     "name": "Inside the Rink (lineups/injuries)",
+     "url": "https://insidetherink.com/nhl-game-preview-vegas-golden-knights-at-anaheim-ducks-with-line-combinations-12-22-2026/"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFGAME-26DEC23UTSAAFA-AFA:yes",
+   "league": "College football",
+   "game": "UTSA Roadrunners @ Air Force Falcons",
+   "start": "2026-12-23T22:30:00.000Z",
+   "mk": "ML",
+   "label": "Air Force Falcons",
+   "ask": 75,
+   "cost": 76.3125,
+   "fair": 74.6,
+   "sharp": {
+    "for": 414,
+    "against": 0,
+    "who": [
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Four published picks back Air Force in the Armed Forces Bowl: VSiN's Makinen and Oddspedia lay \u22128.5, and the Sun-Times and The Game Haus pick the Falcons. UTSA head coach Jeff Traylor left for Baylor, so an interim staff has to prepare for the option, and Air Force runs for about 336 yards a game. Air Force QB Liam Szarka is out, with Evan Medders starting. Top-trader money is on Air Force, with none against.",
+   "sources": [
+    {
+     "name": "VSiN / Steve Makinen (Air Force \u22128.5)",
+     "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/"
+    },
+    {
+     "name": "Oddspedia / Chris Roberts (Air Force \u22128.5)",
+     "url": "https://oddspedia.com/insights/college-football/armed-forces-bowl-odds"
+    },
+    {
+     "name": "The Game Haus / Joe DiTullio (Air Force)",
+     "url": "https://thegamehaus.com/college-football/2026-lockheed-martin-armed-forces-bowl-preview/2026/12/12/"
+    }
+   ]
+  }
+ ]
+}

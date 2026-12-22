@@ -1,8 +1,8 @@
 {
  "at": "2026-12-20T15:56:03.416519+00:00",
  "date": "2026-12-20",
- "method": "Pulled 3,494 priced Kalshi legs for the next 36 hours and shortlisted those priced 30–85¢ with edge around −2.5 or better and no flags, one leg per game, then checked them by hand against today's 237 published picks, Polymarket top-trader money and injury news. A leg needed at least two signals in agreement, and was dropped when they pointed opposite ways. Where experts split on a spread but not on the winner (Rams, Buccaneers), the leg is the moneyline. The Devils leg has no trader money behind it, and the Heat leg has no published pick laying the points. Dropped today: Lions-Vikings Under 46.5 (yesterday's single; traders are now on Over 44.5); Chiefs −10.5 (two experts for it, but traders also hold $3,750 on the Patriots +9.5); Giants (traders on New York, most experts on Cleveland); Ravens-Steelers (experts on Pittsburgh, traders split, and a published over against trader money on the under); Broncos-Raiders (experts on Denver, traders on Las Vegas); Bengals-Panthers (traders split); Jaguars-Texans, Colts-Titans, Falcons-Commanders and Dolphins-Packers (experts split); Celtics-Pistons, Thunder-Hawks, Jazz-Cavaliers and Warriors-Bucks (conflicting signals); Lightning-Red Wings (one pick on Tampa Bay, but a model has Detroit winning and Vasilevskiy is out); and Chelsea-Aston Villa (experts on Chelsea, traders against). 8 legs are today and 1 is Monday.",
- "honest": "Every leg costs slightly more than its de-vigged fair price (edge about −1.2 to −2.2¢ each), so the expected return is slightly negative and gets worse with every leg added.",
+ "method": "Pulled 3,494 priced Kalshi legs for the next 36 hours and shortlisted those priced 30\u201385\u00a2 with edge around \u22122.5 or better and no flags, one leg per game, then checked them by hand against today's 237 published picks, Polymarket top-trader money and injury news. A leg needed at least two signals in agreement, and was dropped when they pointed opposite ways. Where experts split on a spread but not on the winner (Rams, Buccaneers), the leg is the moneyline. The Devils leg has no trader money behind it, and the Heat leg has no published pick laying the points. Dropped today: Lions-Vikings Under 46.5 (yesterday's single; traders are now on Over 44.5); Chiefs \u221210.5 (two experts for it, but traders also hold $3,750 on the Patriots +9.5); Giants (traders on New York, most experts on Cleveland); Ravens-Steelers (experts on Pittsburgh, traders split, and a published over against trader money on the under); Broncos-Raiders (experts on Denver, traders on Las Vegas); Bengals-Panthers (traders split); Jaguars-Texans, Colts-Titans, Falcons-Commanders and Dolphins-Packers (experts split); Celtics-Pistons, Thunder-Hawks, Jazz-Cavaliers and Warriors-Bucks (conflicting signals); Lightning-Red Wings (one pick on Tampa Bay, but a model has Detroit winning and Vasilevskiy is out); and Chelsea-Aston Villa (experts on Chelsea, traders against). 8 legs are today and 1 is Monday.",
+ "honest": "Every leg costs slightly more than its de-vigged fair price (edge about \u22121.2 to \u22122.2\u00a2 each), so the expected return is slightly negative and gets worse with every leg added.",
  "ladder": [
   {
    "id": "KXNBASPREAD-26DEC20SASNOP-SAS8:yes",
@@ -10,7 +10,7 @@
    "game": "San Antonio Spurs @ New Orleans Pelicans",
    "start": "2026-12-21T00:00:00.000Z",
    "mk": "SPREAD",
-   "label": "San Antonio Spurs −7.5",
+   "label": "San Antonio Spurs \u22127.5",
    "ask": 60,
    "cost": 61.68,
    "fair": 59.5,
@@ -21,14 +21,14 @@
      "HomeRunHazard"
     ]
    },
-   "why": "San Antonio is 23-6 and New Orleans 8-21 (4-12 at home). Two published picks lay the bigger −10.5, a third takes the Spurs to win, and tracked top-trader money is all on San Antonio. Both teams played last night (the Spurs lost 111-107 to Chicago) and De'Aaron Fox is out.",
+   "why": "San Antonio is 23-6 and New Orleans 8-21 (4-12 at home). Two published picks lay the bigger \u221210.5, a third takes the Spurs to win, and tracked top-trader money is all on San Antonio. Both teams played last night (the Spurs lost 111-107 to Chicago) and De'Aaron Fox is out.",
    "sources": [
     {
-     "name": "Sports Mole (Spurs −10.5)",
+     "name": "Sports Mole (Spurs \u221210.5)",
      "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--20-december-2026_611556.html"
     },
     {
-     "name": "Sports Gambling Podcast (Spurs −10.5)",
+     "name": "Sports Gambling Podcast (Spurs \u221210.5)",
      "url": "https://www.sportsgamblingpodcast.com/2026/12/19/nba-picks-preview-predictions-for-sunday-dec-20th/"
     },
     {
@@ -123,7 +123,7 @@
    "game": "Sacramento Kings @ Miami Heat",
    "start": "2026-12-20T23:00:00.000Z",
    "mk": "SPREAD",
-   "label": "Miami Heat −10.5",
+   "label": "Miami Heat \u221210.5",
    "ask": 61,
    "cost": 62.6653,
    "fair": 60.5,
@@ -167,7 +167,7 @@
      "url": "https://www.rotowire.com/football/article/nfl-week-15-picks-against-the-spread-predictions-152034"
     },
     {
-     "name": "CBS Sports (Rams −3.5)",
+     "name": "CBS Sports (Rams \u22123.5)",
      "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-15-2026-expert-ats-picks-best-bets-predictions-player-props-for-dec-20/"
     },
     {
@@ -225,7 +225,7 @@
    "why": "Experts split on 6.5 points, so this leg only needs a Buccaneers win. Top-trader money is overwhelmingly on Tampa Bay, and DraftKings Network projects 27-20. New Orleans is 3-10 and has lost at least five straight. Tampa Bay is without Bucky Irving and Antoine Winfield Jr.",
    "sources": [
     {
-     "name": "Covers (Buccaneers −6.5)",
+     "name": "Covers (Buccaneers \u22126.5)",
      "url": "https://www.covers.com/nfl/picks-against-the-spread-week-15-2026"
     },
     {
@@ -267,7 +267,8 @@
      "name": "Bleacher Report (Texas State 36-24)",
      "url": "https://bleacherreport.com/articles/25542761-2026-non-playoff-college-football-bowl-predictions"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }
