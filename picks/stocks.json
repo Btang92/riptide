@@ -1,153 +1,131 @@
 {
- "at": "2026-12-21T13:01:29Z",
- "date": "2026-12-21",
- "note": "The market is pointing up (around 7 AM ET, S&P 500 futures about +0.4% to +0.6% and Nasdaq-100 futures about +0.6% to +0.7%). It is a short holiday week, so trading may be thin: stocks close early Thursday (1:00 PM ET) and are shut Friday. The House is expected to take up a bill today that tightens limits on AI chip exports, which could jolt chip stocks. Prices were gathered between about 6:00 and 7:55 AM ET from articles, not a live feed, and sources disagree on several gaps, so recheck every one before the open. No usable list of today's analyst upgrades and downgrades could be opened.",
+ "at": "2026-12-22T12:58:33Z",
+ "date": "2026-12-22",
+ "note": "Market is mixed before the open: Nasdaq futures about -1% to -1.2%, S&P 500 futures about -0.25% to -0.35%, Dow futures slightly up (around 7 AM ET). The big story is chips: Congress passed (House 331-0 on Monday, Senate earlier) a bill tightening AI chip and chip-equipment exports to China; it still needs the President's signature, and China threatened to retaliate. Money is rotating from chips into oil and defensive stocks. Short holiday week: early 1:00 PM ET close Thursday, closed Friday, so volume may be thin. Paychex was due to report before the open but no results article was found by about 8:10 AM ET - check it live. Prices come from articles between about 4:20 and 7:35 AM ET, not a live feed; recheck every gap before trading. No list of today's analyst upgrades/downgrades could be found.",
  "picks": [
   {
-   "sym": "VST",
-   "gap": 5.9,
-   "price": null,
-   "catalyst": "Gap up: signed 20-year power deal with Amazon",
-   "why": "Vistra signed a 20-year deal to sell Amazon about 1,900 megawatts from its existing Beaver Valley nuclear plant, which is real long-term business from a huge customer; reports put the gap anywhere from about 3% to 7% and none gave a clear pre-market price, so check the live price first.",
+   "sym": "AMRZ",
+   "gap": 4.8,
+   "price": 45.42,
+   "catalyst": "Gap up: activist investor Elliott takes a stake",
+   "why": "Elliott, a famous activist fund that pushes companies to make changes that lift the share price, disclosed a stake of just over 3% in building-materials maker Amrize; this is fresh company-specific news on a day most stocks are weak (a later report had it up about 5.6% near $45.77).",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Benzinga (Amrize + 20 stocks moving premarket, 4:23 AM ET)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64366168/why-amrize-shares-are-trading-higher-by-around-5-here-are-20-stocks-moving-premarket"
+    },
+    {
+     "name": "Aktiencheck (US stocks pre-market Dec 22, ~7 AM ET)",
+     "url": "https://aktiencheck.de/en/artikel/us-aktien-vorboerslich-22-12-2026"
+    }
+   ]
+  },
+  {
+   "sym": "NVDA",
+   "gap": -5.0,
+   "price": 134.39,
+   "catalyst": "Gap down: chip export bill passed Congress (sector sell-off)",
+   "why": "Nvidia is falling about 4-5% because Congress passed limits on selling top AI chips to China; this hurts sentiment but not Nvidia's survival, and heavily traded giants often bounce after a news-driven drop - but wait for it to stop falling before buying, since the bill could keep pressure on all day.",
    "quality": "strong",
    "sources": [
     {
-     "name": "Investing.com (Vistra and X-Energy jump)",
-     "url": "https://ca.investing.com/news/stock-market-news/vistra-xenergy-shares-surge-on-amazon-nuclear-energy-deal-at-beaver-valley-93CH-5023555"
+     "name": "Yahoo Finance (stock market today, Dec 22)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
     },
     {
-     "name": "Blockonomi (Vistra gap, 7:55 AM ET)",
-     "url": "https://blockonomi.com/amazon-rents-the-whole-plant-vistra-vst-stock-jumps-on-beaver-valley-deal/"
-    },
-    {
-     "name": "Wiseek (summary of Vistra's filing)",
-     "url": "https://wiseek.ai/ticker/vst/vistra-signs-20-year-amazon-nuclear-supply-deal-and-x-energy-smr-development-agreements-000114036126048913/"
+     "name": "Aktiencheck (US stocks pre-market Dec 22, ~7 AM ET)",
+     "url": "https://aktiencheck.de/en/artikel/us-aktien-vorboerslich-22-12-2026"
     }
    ]
   },
   {
-   "sym": "GOOGL",
-   "gap": 3.7,
-   "price": 293.0,
-   "catalyst": "Gap up: new AI model + bigger US Army cloud contract",
-   "why": "Alphabet is rising after launching its Gemini Helium AI model on Friday and disclosing a $395.9 million Army cloud contract extension; it trades very heavily, but the launch is already a few days old and part of the move is just big tech rising together, so skip it if the gap fades.",
+   "sym": "AMD",
+   "gap": -4.9,
+   "price": 480.29,
+   "catalyst": "Gap down: chip export bill passed Congress (sector sell-off)",
+   "why": "AMD is down about 5% (from $504.94 Monday) for the same China chip-export reason as Nvidia; it is a sector-wide drop, not bad news about AMD's own business, so it is a candidate for a rebound if buyers step in after the open.",
    "quality": "ok",
    "sources": [
     {
-     "name": "Global Eye 24 (Alphabet, updated 7:45 AM ET)",
-     "url": "https://globaleye24.com/news/alphabet-jumps-after-gemini-helium-release-6395"
+     "name": "Unusual Whales (AMD falls premarket on chip export bill, 6:09 AM ET)",
+     "url": "https://unusualwhales.com/news/amd-stock-falls-premarket-house-chip-export-bill-2026-12-22"
     },
     {
-     "name": "Oninvest (morning overview)",
-     "url": "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority"
+     "name": "Aktiencheck (US stocks pre-market Dec 22, ~7 AM ET)",
+     "url": "https://aktiencheck.de/en/artikel/us-aktien-vorboerslich-22-12-2026"
     }
    ]
   },
   {
-   "sym": "MLYS",
-   "gap": 19.1,
-   "price": 15.05,
-   "catalyst": "Gap up: FDA approved its blood pressure drug",
-   "why": "Mineralys won US approval for its blood pressure pill Lohypto, with sales expected to start in early January; but Reuters put the gain at only about 7% while Benzinga showed about 19%, so the price is jumping around, and drug stocks often fall back after good news: keep size small and wait for the open to settle.",
+   "sym": "ASML",
+   "gap": -4.3,
+   "price": 1347.77,
+   "catalyst": "Gap down: export bill could hurt China servicing",
+   "why": "ASML, which makes the machines that print chips, is down about 4% because the bill could limit its work in China (about 20% of sales), but the company itself said the vote does not change its operations yet and it still plans to grow capacity in 2027 - the kind of fear-driven drop that can reverse.",
    "quality": "ok",
    "sources": [
     {
-     "name": "Reuters via Yahoo Finance (approval, 7:41 AM ET)",
-     "url": "https://finance.yahoo.com/healthcare/articles/mineralys-blood-pressure-drug-wins-124153268.html"
-    },
-    {
-     "name": "Investing.com (approval details)",
-     "url": "https://ca.investing.com/news/stock-market-news/fda-approves-mineralys-hypertension-drug-lohypto-93CH-5023768"
-    },
-    {
-     "name": "Benzinga (health care movers, 7:05 AM ET)",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64331683/12-health-care-stocks-moving-monday-s-pre-market-session"
+     "name": "Benzinga (Why is ASML falling Tuesday, 5:24 AM ET)",
+     "url": "https://benzinga.com/trading-ideas/movers/26/12/64366690/asml-warns-us-chip-restrictions-could-accelerate-chinas-push-for-alternatives"
     }
    ]
   },
   {
-   "sym": "XE",
-   "gap": 16.1,
-   "price": 11.04,
-   "catalyst": "Gap up: reactor project with Vistra, funded early on by Amazon",
-   "why": "X-Energy will work with Vistra on a possible 12-reactor nuclear plant with Amazon paying for early development, but nothing is approved or built yet and the price is close to the $10 minimum; it is moving on the same news as VST, so treat the two as one bet, not two.",
+   "sym": "VOYG",
+   "gap": 6.1,
+   "price": 25.14,
+   "catalyst": "Gap up: NASA moon-base contract work",
+   "why": "Voyager Technologies won a contract to help build the communications link for a lunar habitat in NASA's moon-base program; it is real new business, but the stock is smaller and the contract size wasn't given, so trade it small and only if volume is strong.",
    "quality": "ok",
    "sources": [
     {
-     "name": "Stocktwits via Yahoo Finance (X-Energy, 7:06 AM ET)",
-     "url": "https://finance.yahoo.com/energy/articles/xe-stock-rockets-x-energy-120648072.html"
-    },
-    {
-     "name": "Benzinga (industrial movers, 7:05 AM ET)",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64331681/12-industrials-stocks-moving-monday-s-pre-market-session"
-    },
-    {
-     "name": "Investing.com (why X-Energy is up)",
-     "url": "https://uk.investing.com/news/stock-market-news/why-is-x-energy-stock-surging-today-93CH-5046696"
+     "name": "Benzinga (Amrize + 20 stocks moving premarket, 4:23 AM ET)",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64366168/why-amrize-shares-are-trading-higher-by-around-5-here-are-20-stocks-moving-premarket"
     }
    ]
   }
  ],
  "avoid": [
   {
+   "sym": "LITE",
+   "why": "Being bought by Marvell for stock; price follows the deal and Marvell, not its own news (down ~6.9%)"
+  },
+  {
+   "sym": "LRCX",
+   "why": "Chip-equipment rules hit its China sales directly (down ~6-7%); more of a real business hit than a sentiment drop"
+  },
+  {
    "sym": "VKTX",
-   "why": "Down ~15% to $32.88 at 7:42 AM ET with no reason found; a drug stock falling this hard could have bad news behind it"
+   "why": "Already crashed 28% Monday when AbbVie licensed a rival obesity drug, ending buyout hopes; no fresh news today"
   },
   {
-   "sym": "ACEL",
-   "why": "Down ~15% to $11.26 with no reason found"
+   "sym": "OMSW",
+   "why": "Stock offering (dilution), under $1"
   },
   {
-   "sym": "NVDA",
-   "why": "Up ~3%: the House is expected to take up a bill today that tightens AI chip exports, so a headline could swing it either way"
+   "sym": "HCAI",
+   "why": "Stock offering just closed, under $1"
   },
   {
-   "sym": "ANT",
-   "why": "Down ~2-3%: giving back part of Friday's 12.8% jump on its first day in the Nasdaq-100; no real company news"
+   "sym": "FLD",
+   "why": "1-for-25 reverse split, under $1"
   },
   {
-   "sym": "CARS",
-   "why": "Possible buyout: Capital One is reported near a $993 million deal, but it is not signed, and a set buyout price leaves little room to move"
+   "sym": "CGEM",
+   "why": "Small biotech jumping 17% on a trial-data webcast with unclear timing; very jumpy"
   },
   {
-   "sym": "KNOP",
-   "why": "Up ~17% to about $11.71 on a $12.50 cash buyout offer: the offer price caps the move"
+   "sym": "DGNX",
+   "why": "Under $10, swinging wildly (+67% Monday, -19% today) with no news"
   },
   {
-   "sym": "CSBR",
-   "why": "Up ~84% to $12.42 on a licensing deal: tiny company that was at $9.51 two hours earlier, too wild"
+   "sym": "RFIL",
+   "why": "Under $10; lower margins after earnings"
   },
   {
-   "sym": "MAAS",
-   "why": "Down ~6% to $19.00 with no reason found"
-  },
-  {
-   "sym": "GSHR",
-   "why": "Down ~15% to $12.76 after a 40% jump Friday; no reason found"
-  },
-  {
-   "sym": "DH",
-   "why": "Under $10: agreed to be bought by Advent and down ~15%"
-  },
-  {
-   "sym": "DXLG",
-   "why": "Penny stock up on an offer to buy shares at a fixed $0.85"
-  },
-  {
-   "sym": "RCAT",
-   "why": "Under $10: up ~6% on its Steyr Motors takeover progress"
-  },
-  {
-   "sym": "HEPS",
-   "why": "Under $10 and down ~55% with no reason found"
-  },
-  {
-   "sym": "JUNS",
-   "why": "Penny stock down ~45% after losing a drug license"
-  },
-  {
-   "sym": "BDRX",
-   "why": "Penny stock still swinging after a share-ratio change; too risky"
+   "sym": "AIOT",
+   "why": "Under $10; CEO leaving"
   }
  ]
 }
