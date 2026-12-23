@@ -1,0 +1,73 @@
+{
+ "at": "2026-12-23T12:59:38Z",
+ "date": "2026-12-23",
+ "note": "Quiet pre-holiday session: futures roughly flat to slightly up around 5:30-6:30 AM ET (Dow about +0.2-0.3%, S&P about +0.1%, Nasdaq flat). Big data drop this morning: November PCE inflation (the Fed's favorite gauge; core expected about 3.3-3.4% a year) plus GDP and new-home sales - expect a jolt around the release. Chips stay weak while the China chip-export bill waits for President Trump's signature; oil is down, which is helping airlines and cruise lines. Early close 1:00 PM ET Thursday, closed Friday, so volume may be thin. Very few stocks over $10 are moving 3% or more today; most big % movers are penny stocks. Prices come from articles between about 4:30 and 7:15 AM ET, not a live feed - recheck every gap before trading. No list of today's analyst upgrades/downgrades could be read.",
+ "picks": [
+  {
+   "sym": "MP",
+   "gap": 5.7,
+   "price": 43.15,
+   "catalyst": "Gap up: Pentagon ban on China-made magnets starts Jan 1 + China export worries",
+   "why": "MP Materials is the main US rare-earth miner and magnet maker; a Pentagon rule starting January 1 bars defense contractors from using magnets with Chinese (or Russian, Iranian, North Korean) materials, and a media report says China may stop rare-earth exports, so buyers expect more demand for MP - it is fresh news with a clear story on a slow day.",
+   "quality": "strong",
+   "sources": [
+    {
+     "name": "Benzinga (Why is MP Materials stock trading higher Wednesday, 7:14 AM ET)",
+     "url": "https://benzinga.com/trading-ideas/movers/26/12/64399114/why-is-mp-materials-stock-trading-higher-on-wednesday"
+    },
+    {
+     "name": "Aktiencheck (US stocks pre-market Dec 23, ~6:30 AM ET)",
+     "url": "https://aktiencheck.de/en/artikel/us-aktien-vorboerslich"
+    }
+   ]
+  },
+  {
+   "sym": "KBH",
+   "gap": -3.1,
+   "price": 37.5,
+   "catalyst": "Gap down: earnings miss, full-year outlook pushed to March",
+   "why": "Homebuilder KB Home earned $1.07 a share last quarter versus about $1.20 expected, new orders fell 24%, and it delayed giving a 2027 forecast until March; this is real bad news about housing demand (not a survival problem), so it may keep sliding or bounce - only trade it after the first 15-30 minutes show which way buyers lean, and keep it small.",
+   "quality": "ok",
+   "sources": [
+    {
+     "name": "Benzinga (Why is KB Home stock falling Wednesday, 5:15 AM ET)",
+     "url": "https://benzinga.com/trading-ideas/movers/26/12/64397535/kb-home-sounds-alarm-on-housing-demand-defers-full-year-outlook"
+    },
+    {
+     "name": "Aktiencheck (US stocks pre-market Dec 23, ~6:30 AM ET)",
+     "url": "https://aktiencheck.de/en/artikel/us-aktien-vorboerslich"
+    }
+   ]
+  }
+ ],
+ "avoid": [
+  {
+   "sym": "AIIO",
+   "why": "Under $10 (about $9.28, +15%) on a contract with no dollar size given; tiny stock, very jumpy"
+  },
+  {
+   "sym": "USAR",
+   "why": "Under $10 (about $5.89, +5.6%); riding MP's news with no news of its own"
+  },
+  {
+   "sym": "HTCR",
+   "why": "Penny stock (about $2.12) up 92% on a non-exclusive distributor deal - hype spike"
+  },
+  {
+   "sym": "RETO",
+   "why": "Reverse split (1-for-50) and a penny stock"
+  },
+  {
+   "sym": "BOXL",
+   "why": "Reverse split (1-for-12) and a penny stock"
+  },
+  {
+   "sym": "XRX",
+   "why": "Under $10 (about $1.41), up 13% with no reason given"
+  },
+  {
+   "sym": "LGHL",
+   "why": "Penny stock (about $0.77) moving on a restructuring vote"
+  }
+ ]
+}

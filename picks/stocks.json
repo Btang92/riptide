@@ -1,131 +1,73 @@
 {
- "at": "2026-12-22T12:58:33Z",
- "date": "2026-12-22",
- "note": "Market is mixed before the open: Nasdaq futures about -1% to -1.2%, S&P 500 futures about -0.25% to -0.35%, Dow futures slightly up (around 7 AM ET). The big story is chips: Congress passed (House 331-0 on Monday, Senate earlier) a bill tightening AI chip and chip-equipment exports to China; it still needs the President's signature, and China threatened to retaliate. Money is rotating from chips into oil and defensive stocks. Short holiday week: early 1:00 PM ET close Thursday, closed Friday, so volume may be thin. Paychex was due to report before the open but no results article was found by about 8:10 AM ET - check it live. Prices come from articles between about 4:20 and 7:35 AM ET, not a live feed; recheck every gap before trading. No list of today's analyst upgrades/downgrades could be found.",
+ "at": "2026-12-23T12:59:38Z",
+ "date": "2026-12-23",
+ "note": "Quiet pre-holiday session: futures roughly flat to slightly up around 5:30-6:30 AM ET (Dow about +0.2-0.3%, S&P about +0.1%, Nasdaq flat). Big data drop this morning: November PCE inflation (the Fed's favorite gauge; core expected about 3.3-3.4% a year) plus GDP and new-home sales - expect a jolt around the release. Chips stay weak while the China chip-export bill waits for President Trump's signature; oil is down, which is helping airlines and cruise lines. Early close 1:00 PM ET Thursday, closed Friday, so volume may be thin. Very few stocks over $10 are moving 3% or more today; most big % movers are penny stocks. Prices come from articles between about 4:30 and 7:15 AM ET, not a live feed - recheck every gap before trading. No list of today's analyst upgrades/downgrades could be read.",
  "picks": [
   {
-   "sym": "AMRZ",
-   "gap": 4.8,
-   "price": 45.42,
-   "catalyst": "Gap up: activist investor Elliott takes a stake",
-   "why": "Elliott, a famous activist fund that pushes companies to make changes that lift the share price, disclosed a stake of just over 3% in building-materials maker Amrize; this is fresh company-specific news on a day most stocks are weak (a later report had it up about 5.6% near $45.77).",
-   "quality": "ok",
-   "sources": [
-    {
-     "name": "Benzinga (Amrize + 20 stocks moving premarket, 4:23 AM ET)",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64366168/why-amrize-shares-are-trading-higher-by-around-5-here-are-20-stocks-moving-premarket"
-    },
-    {
-     "name": "Aktiencheck (US stocks pre-market Dec 22, ~7 AM ET)",
-     "url": "https://aktiencheck.de/en/artikel/us-aktien-vorboerslich-22-12-2026"
-    }
-   ]
-  },
-  {
-   "sym": "NVDA",
-   "gap": -5.0,
-   "price": 134.39,
-   "catalyst": "Gap down: chip export bill passed Congress (sector sell-off)",
-   "why": "Nvidia is falling about 4-5% because Congress passed limits on selling top AI chips to China; this hurts sentiment but not Nvidia's survival, and heavily traded giants often bounce after a news-driven drop - but wait for it to stop falling before buying, since the bill could keep pressure on all day.",
+   "sym": "MP",
+   "gap": 5.7,
+   "price": 43.15,
+   "catalyst": "Gap up: Pentagon ban on China-made magnets starts Jan 1 + China export worries",
+   "why": "MP Materials is the main US rare-earth miner and magnet maker; a Pentagon rule starting January 1 bars defense contractors from using magnets with Chinese (or Russian, Iranian, North Korean) materials, and a media report says China may stop rare-earth exports, so buyers expect more demand for MP - it is fresh news with a clear story on a slow day.",
    "quality": "strong",
    "sources": [
     {
-     "name": "Yahoo Finance (stock market today, Dec 22)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+     "name": "Benzinga (Why is MP Materials stock trading higher Wednesday, 7:14 AM ET)",
+     "url": "https://benzinga.com/trading-ideas/movers/26/12/64399114/why-is-mp-materials-stock-trading-higher-on-wednesday"
     },
     {
-     "name": "Aktiencheck (US stocks pre-market Dec 22, ~7 AM ET)",
-     "url": "https://aktiencheck.de/en/artikel/us-aktien-vorboerslich-22-12-2026"
+     "name": "Aktiencheck (US stocks pre-market Dec 23, ~6:30 AM ET)",
+     "url": "https://aktiencheck.de/en/artikel/us-aktien-vorboerslich"
     }
    ]
   },
   {
-   "sym": "AMD",
-   "gap": -4.9,
-   "price": 480.29,
-   "catalyst": "Gap down: chip export bill passed Congress (sector sell-off)",
-   "why": "AMD is down about 5% (from $504.94 Monday) for the same China chip-export reason as Nvidia; it is a sector-wide drop, not bad news about AMD's own business, so it is a candidate for a rebound if buyers step in after the open.",
+   "sym": "KBH",
+   "gap": -3.1,
+   "price": 37.5,
+   "catalyst": "Gap down: earnings miss, full-year outlook pushed to March",
+   "why": "Homebuilder KB Home earned $1.07 a share last quarter versus about $1.20 expected, new orders fell 24%, and it delayed giving a 2027 forecast until March; this is real bad news about housing demand (not a survival problem), so it may keep sliding or bounce - only trade it after the first 15-30 minutes show which way buyers lean, and keep it small.",
    "quality": "ok",
    "sources": [
     {
-     "name": "Unusual Whales (AMD falls premarket on chip export bill, 6:09 AM ET)",
-     "url": "https://unusualwhales.com/news/amd-stock-falls-premarket-house-chip-export-bill-2026-12-22"
+     "name": "Benzinga (Why is KB Home stock falling Wednesday, 5:15 AM ET)",
+     "url": "https://benzinga.com/trading-ideas/movers/26/12/64397535/kb-home-sounds-alarm-on-housing-demand-defers-full-year-outlook"
     },
     {
-     "name": "Aktiencheck (US stocks pre-market Dec 22, ~7 AM ET)",
-     "url": "https://aktiencheck.de/en/artikel/us-aktien-vorboerslich-22-12-2026"
-    }
-   ]
-  },
-  {
-   "sym": "ASML",
-   "gap": -4.3,
-   "price": 1347.77,
-   "catalyst": "Gap down: export bill could hurt China servicing",
-   "why": "ASML, which makes the machines that print chips, is down about 4% because the bill could limit its work in China (about 20% of sales), but the company itself said the vote does not change its operations yet and it still plans to grow capacity in 2027 - the kind of fear-driven drop that can reverse.",
-   "quality": "ok",
-   "sources": [
-    {
-     "name": "Benzinga (Why is ASML falling Tuesday, 5:24 AM ET)",
-     "url": "https://benzinga.com/trading-ideas/movers/26/12/64366690/asml-warns-us-chip-restrictions-could-accelerate-chinas-push-for-alternatives"
-    }
-   ]
-  },
-  {
-   "sym": "VOYG",
-   "gap": 6.1,
-   "price": 25.14,
-   "catalyst": "Gap up: NASA moon-base contract work",
-   "why": "Voyager Technologies won a contract to help build the communications link for a lunar habitat in NASA's moon-base program; it is real new business, but the stock is smaller and the contract size wasn't given, so trade it small and only if volume is strong.",
-   "quality": "ok",
-   "sources": [
-    {
-     "name": "Benzinga (Amrize + 20 stocks moving premarket, 4:23 AM ET)",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64366168/why-amrize-shares-are-trading-higher-by-around-5-here-are-20-stocks-moving-premarket"
+     "name": "Aktiencheck (US stocks pre-market Dec 23, ~6:30 AM ET)",
+     "url": "https://aktiencheck.de/en/artikel/us-aktien-vorboerslich"
     }
    ]
   }
  ],
  "avoid": [
   {
-   "sym": "LITE",
-   "why": "Being bought by Marvell for stock; price follows the deal and Marvell, not its own news (down ~6.9%)"
+   "sym": "AIIO",
+   "why": "Under $10 (about $9.28, +15%) on a contract with no dollar size given; tiny stock, very jumpy"
   },
   {
-   "sym": "LRCX",
-   "why": "Chip-equipment rules hit its China sales directly (down ~6-7%); more of a real business hit than a sentiment drop"
+   "sym": "USAR",
+   "why": "Under $10 (about $5.89, +5.6%); riding MP's news with no news of its own"
   },
   {
-   "sym": "VKTX",
-   "why": "Already crashed 28% Monday when AbbVie licensed a rival obesity drug, ending buyout hopes; no fresh news today"
+   "sym": "HTCR",
+   "why": "Penny stock (about $2.12) up 92% on a non-exclusive distributor deal - hype spike"
   },
   {
-   "sym": "OMSW",
-   "why": "Stock offering (dilution), under $1"
+   "sym": "RETO",
+   "why": "Reverse split (1-for-50) and a penny stock"
   },
   {
-   "sym": "HCAI",
-   "why": "Stock offering just closed, under $1"
+   "sym": "BOXL",
+   "why": "Reverse split (1-for-12) and a penny stock"
   },
   {
-   "sym": "FLD",
-   "why": "1-for-25 reverse split, under $1"
+   "sym": "XRX",
+   "why": "Under $10 (about $1.41), up 13% with no reason given"
   },
   {
-   "sym": "CGEM",
-   "why": "Small biotech jumping 17% on a trial-data webcast with unclear timing; very jumpy"
-  },
-  {
-   "sym": "DGNX",
-   "why": "Under $10, swinging wildly (+67% Monday, -19% today) with no news"
-  },
-  {
-   "sym": "RFIL",
-   "why": "Under $10; lower margins after earnings"
-  },
-  {
-   "sym": "AIOT",
-   "why": "Under $10; CEO leaving"
+   "sym": "LGHL",
+   "why": "Penny stock (about $0.77) moving on a restructuring vote"
   }
  ]
 }
