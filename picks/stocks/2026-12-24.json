@@ -1,0 +1,32 @@
+{
+ "at": "2026-12-24T12:53:00Z",
+ "date": "2026-12-24",
+ "note": "Christmas Eve half day: the market closes early at 1:00 PM ET and is shut Friday, so volume will be thin and moves can fade fast. Futures are slightly up (about +0.2-0.4% around 5-7 AM ET) after the US unveiled a six-month extension of its China trade truce; that same news is knocking down the rare-earth stocks that jumped earlier in the week. Almost every big % mover this morning is a penny stock or has bad news (reverse splits, offerings, a fixed-price buyout), so there is only one pick. Gaps come from articles between about 4:30 and 7:20 AM ET, not a live feed, and no pre-market price for MP could be read - recheck every gap and price before trading. No list of today's analyst upgrades/downgrades could be read.",
+ "picks": [
+  {
+   "sym": "MP",
+   "gap": -5.2,
+   "price": null,
+   "catalyst": "Gap down: US-China trade truce extended six months, easing rare-earth supply fears (sector sell-off)",
+   "why": "MP Materials, the main US rare-earth miner, jumped earlier this week on fears China would cut off rare-earth exports; this morning the US announced a six-month extension of its trade truce with China, so those fears eased and traders are taking profits - the company's business did not change (the Pentagon's Jan 1 ban on Chinese magnets still stands), so this kind of sector sell-off can bounce, but wait 15-30 minutes to see if buyers step in, and keep it small on a thin half day.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Reuters via Yahoo Finance (US stock futures edge higher as US-China trade truce lifts sentiment, 5:42 AM ET)", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html" },
+    { "name": "Investing.com (Premarket movers: Rare earth stocks fall on U.S.-China trade truce, Dec 24)", "url": "https://ca.investing.com/news/stock-market-news/premarket-movers-rare-earth-stocks-fall-on-uschina-trade-truce-5028957" },
+    { "name": "Zhitong via Longbridge (U.S. Stocks Outlook, Dec 24)", "url": "https://longbridge.com/en/news/309683737" }
+   ]
+  }
+ ],
+ "avoid": [
+  { "sym": "CMRC", "why": "Being bought for a fixed $4.15 a share in cash (up ~26% to about $4.09) - almost no room left to move, and under $10" },
+  { "sym": "USAR", "why": "Down ~8-9% with the rare-earth group, but it is under $10 (about $5.89 yesterday) and has no news of its own" },
+  { "sym": "CRML", "why": "Down ~4.5-7% with the rare-earth group; no news of its own and no price could be confirmed" },
+  { "sym": "WYFI", "why": "Down ~12% to about $8.11: cut its cloud revenue outlook and filed a $500M shelf to sell more stock (dilution); under $10" },
+  { "sym": "SXTC", "why": "Down ~30% to about $0.44 after a 1-for-25 reverse split; penny stock" },
+  { "sym": "MIRA", "why": "Down ~22% after a 1-for-60 reverse split; penny stock" },
+  { "sym": "AIDX", "why": "Down ~18% after a 1-for-20 reverse split; penny stock" },
+  { "sym": "BLIN", "why": "Down ~26% to about $0.44 on weak results; penny stock" },
+  { "sym": "FLD", "why": "Down ~15% to about $6.53 giving back Wednesday's jump, no news found; under $10" },
+  { "sym": "RGP", "why": "Up ~24% to about $2.50 on selling a business unit; under $10" }
+ ]
+}
