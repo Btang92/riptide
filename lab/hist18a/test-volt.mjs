@@ -31,3 +31,17 @@ for(const[k,nm]of[[0,'low third'],[1,'middle'],[2,'high third']]){const b=bets.f
  console.log(`  ${nm.padEnd(11)} ${s.n} bets ${Math.round(b.filter(o=>o.won).length/s.n*100)}% ${f(s.m)}±${s.se.toFixed(1)}¢/ct`);}
 for(const k of['both','skipHi']){const d=ms(out.map(o=>o[k]-o.base));console.log(`${k==='both'?'PRIMARY both  ':'SECONDARY skipHi'} Δ vs 18a ${f(d.m,3)}±${d.se.toFixed(3)} ¢/round (${(d.m/d.se).toFixed(2)} SE)`);}
 const half=Math.floor(out.length/2);for(const[a,b,nm]of[[0,half,'older half'],[half,out.length,'newer half']]){const d=ms(out.slice(a,b).map(o=>o.both-o.base));console.log(`  both ${nm}: ${f(d.m,3)}±${d.se.toFixed(3)}`);}
+// ---- (B) PRE-REGISTERED, same pass mark: σ-WINDOW CONSENSUS 2× (Dec 2 lead; forward went against it). Exactly test-1202-eve.mjs:
+// σw = sd of the last w 1-min log returns ending with the 4:00 minute (w = 15/30/60/120/240); rescaled read Φ(Φ⁻¹(read)·σ60/σw);
+// a 18a BAND bet is "consensus" if the 75–90¢ m=3 rule still clears on the same side for every w in 15/30/120/240. Stake 2× there.
+const H=J('lab/data/hist18a.json');
+const Phi=x=>{const t=1/(1+.2316419*Math.abs(x)),d=.3989423*Math.exp(-x*x/2),p=d*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return x>0?1-p:p;};
+const iPhi=p=>{p=Math.min(.9999,Math.max(.0001,p));let lo=-6,hi=6;for(let k=0;k<60;k++){const m=(lo+hi)/2;if(Phi(m)<p)lo=m;else hi=m;}return(lo+hi)/2;};
+const lr1=t=>{const c=C[t],p=C[t-M];return c&&p&&c[4]&&p[4]?L(c[4]/p[4]):null;};
+const sw=(t,w)=>{const e=t+3*M,v=[];for(let k=0;k<w;k++){const r=lr1(e-k*M);if(r!=null)v.push(r);}if(v.length<w*.7)return null;const m=v.reduce((s,x)=>s+x,0)/v.length;return Math.sqrt(v.reduce((s,x)=>s+(x-m)**2,0)/(v.length-1));};
+const band=(pu,ya,na)=>{const c=pu>=.5?1:0,k=c?ya:na;return k>=75&&k<=90&&Math.max(pu,1-pu)*100-k-feeP(k)>=3?c:null;};
+const cons=rows.map(r=>{if(!r.cal||r.cal.part!=='band')return false;const q=(H.cd[r.t]||[]).find(x=>x[0]===240),ya=q[2]*100,na=100-q[1]*100;
+ const s60=sw(r.t,60);if(!s60)return false;for(const w of[15,30,120,240]){const s=sw(r.t,w);if(!s)continue;if(band(Phi(iPhi(r.pc)*s60/s),ya,na)!==r.cal.c)return false;}return true;});
+{const cb=rows.filter((r,i)=>cons[i]).map(r=>r.cal),nb=rows.filter((r,i)=>r.cal&&r.cal.part==='band'&&!cons[i]).map(r=>r.cal);
+ const s1=ms(cb.map(x=>x.pnl)),s2=ms(nb.map(x=>x.pnl));console.log(`\n(B) consensus band bets ${s1.n} ${f(s1.m)}±${s1.se.toFixed(1)}¢/ct | other band bets ${s2.n} ${f(s2.m)}±${s2.se.toFixed(1)}`);
+ const d=ms(rows.map((r,i)=>cons[i]?r.cal.pnl:0));console.log(`(B) 2× on consensus Δ vs 18a ${f(d.m,3)}±${d.se.toFixed(3)} ¢/round (${(d.m/d.se).toFixed(2)} SE)`);}
