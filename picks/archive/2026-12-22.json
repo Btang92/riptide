@@ -1322,7 +1322,8 @@
    "line": -2.5,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
-   "note": "Louisiana 6-1 ATS in this bowl since 2012; regional edge"
+   "note": "Louisiana 6-1 ATS in this bowl since 2012; regional edge",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1334,7 +1335,8 @@
    "line": -8.5,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
-   "note": "Calhoun bowl record; UTSA interim staff; hard to prep for option"
+   "note": "Calhoun bowl record; UTSA interim staff; hard to prep for option",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1346,7 +1348,8 @@
    "line": -2.5,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
-   "note": "Ratings make Oregon State a bigger favorite"
+   "note": "Ratings make Oregon State a bigger favorite",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1358,7 +1361,8 @@
    "side": "over",
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
-   "note": "Both offenses wide open"
+   "note": "Both offenses wide open",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1370,7 +1374,8 @@
    "line": -3,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
-   "note": "New Mexico 2-7 SU last nine bowls; fade first-time bowl coaches in close games"
+   "note": "New Mexico 2-7 SU last nine bowls; fade first-time bowl coaches in close games",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1642,7 +1647,8 @@
    "line": -2.5,
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/new-orleans-bowl-odds",
-   "note": "Best bet; Louisiana ~205 rush ypg controls pace; revenge for 2023 OT loss"
+   "note": "Best bet; Louisiana ~205 rush ypg controls pace; revenge for 2023 OT loss",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1654,7 +1660,8 @@
    "side": "under",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/new-orleans-bowl-odds",
-   "note": "Run-heavy game script"
+   "note": "Run-heavy game script",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1666,7 +1673,8 @@
    "line": -8.5,
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/armed-forces-bowl-odds",
-   "note": "Best bet; FBS-leading AF rush attack (~336 ypg); projects AF 31-20"
+   "note": "Best bet; FBS-leading AF rush attack (~336 ypg); projects AF 31-20",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1678,7 +1686,8 @@
    "side": "under",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/armed-forces-bowl-odds",
-   "note": "AF ground game shortens the game"
+   "note": "AF ground game shortens the game",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1690,7 +1699,8 @@
    "line": -2.5,
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/poinsettia-bowl-odds",
-   "note": "OSU offense 37.7 PPG vs Stanford D allowing 444.5 ypg; projects OSU 38-31"
+   "note": "OSU offense 37.7 PPG vs Stanford D allowing 444.5 ypg; projects OSU 38-31",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1702,7 +1712,8 @@
    "side": "over",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/poinsettia-bowl-odds",
-   "note": "Best bet; OSU 355 pass ypg vs porous Stanford D"
+   "note": "Best bet; OSU 355 pass ypg vs porous Stanford D",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1714,7 +1725,8 @@
    "line": 3.5,
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/frisco-bowl-odds",
-   "note": "Best bet; UNM D allows ~14 PPG and 87 rush ypg vs Liberty's 224"
+   "note": "Best bet; UNM D allows ~14 PPG and 87 rush ypg vs Liberty's 224",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1726,7 +1738,8 @@
    "side": "under",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/frisco-bowl-odds",
-   "note": "Expects close, low-scoring one-possession game"
+   "note": "Expects close, low-scoring one-possession game",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1773,7 +1786,8 @@
    "team": "Louisiana Ragin' Cajuns",
    "source": "Chicago Sun-Times / Steve Greenberg",
    "url": "https://chicago.suntimes.com/college-sports/2026/12/10/college-football-bowls-confidence-texas-tennessee-miami-indiana-playoff-cfp",
-   "note": "Straight-up bowl confidence pick (12 points; dated Dec 10)"
+   "note": "Straight-up bowl confidence pick (12 points; dated Dec 10)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1784,7 +1798,8 @@
    "team": "Air Force Falcons",
    "source": "Chicago Sun-Times / Steve Greenberg",
    "url": "https://chicago.suntimes.com/college-sports/2026/12/10/college-football-bowls-confidence-texas-tennessee-miami-indiana-playoff-cfp",
-   "note": "Straight-up bowl confidence pick (24 points; dated Dec 10)"
+   "note": "Straight-up bowl confidence pick (24 points; dated Dec 10)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -1795,7 +1810,8 @@
    "team": "Oregon State Beavers",
    "source": "Chicago Sun-Times / Steve Greenberg",
    "url": "https://chicago.suntimes.com/college-sports/2026/12/10/college-football-bowls-confidence-texas-tennessee-miami-indiana-playoff-cfp",
-   "note": "Straight-up bowl confidence pick (17 points; dated Dec 10)"
+   "note": "Straight-up bowl confidence pick (17 points; dated Dec 10)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1806,7 +1822,8 @@
    "team": "Liberty Flames",
    "source": "Chicago Sun-Times / Steve Greenberg",
    "url": "https://chicago.suntimes.com/college-sports/2026/12/10/college-football-bowls-confidence-texas-tennessee-miami-indiana-playoff-cfp",
-   "note": "Straight-up bowl confidence pick (3 points; dated Dec 10)"
+   "note": "Straight-up bowl confidence pick (3 points; dated Dec 10)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -1817,7 +1834,8 @@
    "team": "Air Force Falcons",
    "source": "The Game Haus / Joe DiTullio",
    "url": "https://thegamehaus.com/college-football/2026-lockheed-martin-armed-forces-bowl-preview/2026/12/12/",
-   "note": "Predicts Air Force 28-23; rushing attack controls game"
+   "note": "Predicts Air Force 28-23; rushing attack controls game",
+   "result": "win"
   },
   {
    "league": "NCAAB",

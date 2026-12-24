@@ -1,0 +1,246 @@
+{
+ "at": "2026-12-24T15:58:56Z",
+ "date": "2026-12-24",
+ "method": "From 776 priced Kalshi legs (next 36h) I kept legs priced 30-85¢ with edge ≥ −2.5, no flags, one per game, then compared them with the 164 expert picks collected today, tracked Polymarket top-trader money and injury/opt-out news read on the preview pages. Kept legs where at least two of those agree and the expert majority is on the same side. Dropped today: Spurs @ Knicks (experts Spurs −3.5 / Spurs ML, top traders ~$3.9k on Knicks +4.5), 76ers @ Lakers (experts Lakers −3.5 to −7.5, top traders ~$2.7k on 76ers +3.5), Rams @ Seahawks (experts mostly Seattle −3.5, top traders ~$2.9k on Rams +4.5; total split), Nuggets @ Warriors (experts split, and two previews contradict each other on the season series), and SDSU +2.5 (top traders on SDSU, most experts UNLV −2.5). Only 7 legs qualified, below the usual 8-12, because so many Christmas games had experts and top traders on opposite sides.",
+ "honest": "Every leg costs slightly more than its de-vigged fair price (Kalshi fee), so expected return is slightly negative and gets worse with each leg added.",
+ "ladder": [
+  {
+   "id": "KXNCAAFTOTAL-26DEC24WYOTULN-46:no",
+   "league": "College football",
+   "game": "Wyoming Cowboys @ Tulane Green Wave",
+   "start": "2026-12-24T19:30:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 45.5",
+   "ask": 49,
+   "cost": 50.7493,
+   "fair": 48.5,
+   "sharp": {
+    "for": 4405,
+    "against": 0,
+    "who": [
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "New Mexico Bowl. Oddspedia (both teams average under 22 points a game) and The Rx (poor red-zone touchdown rates, run-heavy game) both take Under 45.5. Wyoming coach Jay Sawvel says the 15 players entering the portal won't play, including RB Samuel Harris and sack leader Esaia Bogar, and Tulane starts true freshman QB Trace Johnson (9 TD, 10 INT). Tracked top-trader money is on the Under, none against.",
+   "sources": [
+    {
+     "name": "Oddspedia / Chris Roberts (Under 45.5)",
+     "url": "https://oddspedia.com/insights/college-football/new-mexico-bowl-odds"
+    },
+    {
+     "name": "The Rx / Ryan Callahan (Under 45.5)",
+     "url": "https://www.therx.com/college-football/wyoming-tulane-new-mexico-bowl-picks-2026/58090/"
+    },
+    {
+     "name": "Albuquerque Journal (portal opt-outs)",
+     "url": "https://www.abqjournal.com/sports/portal-activity-seems-to-favor-tulane/3184155"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLTOTAL-26DEC25GBCHI-49:yes",
+   "league": "NFL",
+   "game": "Green Bay Packers @ Chicago Bears",
+   "start": "2026-12-25T18:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Over 48.5",
+   "ask": 49,
+   "cost": 50.7493,
+   "fair": 48.4,
+   "sharp": {
+    "for": 1181,
+    "against": 257,
+    "who": [
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Every published total pick we found is Over: SI (Green Bay 7th in EPA per pass against a Bears secondary missing corners), Covers (four Bears DBs missed Tuesday practice) and WagerTalk (Caleb Williams back from his hamstring and coming off a 391-yard game). SI lists Bears CBs Kyler Gordon and Elijah Hicks doubtful. Top-trader money leans Over (about $1.2k for, $0.3k against).",
+   "sources": [
+    {
+     "name": "Sports Illustrated / Peter Dewey (Over 48.5)",
+     "url": "https://www.si.com/betting/packers-vs-bears-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
+    },
+    {
+     "name": "Covers / Neil Parker (Over 48)",
+     "url": "https://www.covers.com/nfl/packers-vs-bears-prediction-picks-odds-dec-25-2026"
+    },
+    {
+     "name": "WagerTalk / GoldSheet (Over 48.5)",
+     "url": "https://www.wagertalk.com/news/nfl/packers-vs-bears-predictions-picks-and-odds-december-25-2026/"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLTOTAL-26DEC24HOUPHI-39:no",
+   "league": "NFL",
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "start": "2026-12-25T01:15:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 38.5",
+   "ask": 60,
+   "cost": 61.68,
+   "fair": 59.5,
+   "sharp": {
+    "for": 315,
+    "against": 91,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Tanner McKee starts for Philadelphia (Hurts on IR, Joe Milton III with a high ankle sprain) and Saquon Barkley is questionable with a shoulder stinger. Covers' Jason Logan notes rain is likely and the Eagles averaged 15 points in McKee's three starts; SportsBettingDime and Doc's Sports also take the Under at 37.5, a point and a half below this line. Two outlets (SBR, RG.org) lean Over 37-37.5; top-trader money is modestly on the Under.",
+   "sources": [
+    {
+     "name": "Covers / Jason Logan (Under 37)",
+     "url": "https://www.covers.com/nfl/texans-vs-eagles-prediction-picks-odds-early-leans-week-16-2026"
+    },
+    {
+     "name": "SportsBettingDime / Michael Harrison (Under 37.5)",
+     "url": "https://www.sportsbettingdime.com/news/nfl/early-picks-weather-forecast-texans-vs-eagles/"
+    },
+    {
+     "name": "Doc's Sports / Joey House (Under 37.5)",
+     "url": "https://www.docsports.com/2026/thursday-night-football-picks-houston-texans-philadelphia-eagles-best-bets.html"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFTOTAL-26DEC24SDSUUNLV-50:no",
+   "league": "College football",
+   "game": "San Diego State Aztecs @ UNLV Rebels",
+   "start": "2026-12-25T00:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 49.5",
+   "ask": 47,
+   "cost": 48.7437,
+   "fair": 46.5,
+   "sharp": {
+    "for": 439,
+    "against": 0,
+    "who": [
+     "Venusian",
+     "Limousin"
+    ]
+   },
+   "why": "Hawai'i Bowl. The Rx notes none of San Diego State's last five games topped 46 points and takes Under 51; SBG Global's best bet is UNLV and the Under. SDSU is without WRs Jaylon Hawkins, Jordan Napier and Bert Emanuel Jr. and TE Jackson Ford (Predictem). Oddspedia's lean is the Over, so this sits mid-ladder; tracked top-trader money is on the Under, none against.",
+   "sources": [
+    {
+     "name": "The Rx / Ryan Callahan (Under 51)",
+     "url": "https://www.therx.com/college-football/san-diego-state-unlv-hawaii-bowl-picks-2026/58092/"
+    },
+    {
+     "name": "SBG Global / Patrick Jones (Under 51.5)",
+     "url": "https://www.sbgglobal.eu/ncaa-college-football-betting/hawaii-bowl-unlv-vs-san-diego-state-aztecs-betting-analysis/"
+    },
+    {
+     "name": "Predictem (SDSU absences)",
+     "url": "https://www.predictem.com/college-football/san-diego-state-vs-unlv-hawaii-bowl-preview-christmas-eve/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC25MIABOS-BOS6:yes",
+   "league": "NBA",
+   "game": "Miami Heat @ Boston Celtics",
+   "start": "2026-12-25T19:30:00.000Z",
+   "mk": "SPREAD",
+   "label": "Boston Celtics −5.5",
+   "ask": 53,
+   "cost": 54.7437,
+   "fair": 53.5,
+   "sharp": {
+    "for": 1615,
+    "against": 214,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Four outlets take Boston −6.5, a point worse than this: ESPN's Eric Moody (Boston has won eight straight; Miami scores 9.1 fewer on the road), TheRX (Celtics 11-2 at home), ClutchPoints and Bleacher Nation's model. RG.org takes Miami +6.5, the one dissent. Top-trader money is on Boston (about $1.6k for, $0.2k against).",
+   "sources": [
+    {
+     "name": "ESPN / Eric Moody (Celtics −6.5)",
+     "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
+    },
+    {
+     "name": "TheRX / Jordan Harlow (Celtics −6.5)",
+     "url": "https://www.therx.com/nba/heat-celtics-prediction-december-25-2026/58230/"
+    },
+    {
+     "name": "ClutchPoints / Richard Pereira (Celtics −6.5)",
+     "url": "https://clutchpoints.com/betting/heat-vs-celtics-prediction-odds-pick-2026-nba-christmas-day-showdown"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLSPREAD-26DEC25BUFDEN-DEN2:no",
+   "league": "NFL",
+   "game": "Buffalo Bills @ Denver Broncos",
+   "start": "2026-12-25T21:30:00.000Z",
+   "mk": "SPREAD",
+   "label": "Buffalo Bills +1.5",
+   "ask": 64,
+   "cost": 65.61280000000001,
+   "fair": 64,
+   "sharp": {
+    "for": 185,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "This leg wins if Buffalo wins or loses by one. Seven outlets lay −3 or −3.5 with Buffalo, including SI (Bills covered 10 of 14, chasing the AFC No. 1 seed), Covers' Neil Parker (Buffalo 2nd in offensive DVOA) and VSiN. Covers' Chris Vasile and RG.org take Denver +3 (unbeaten at home), so it sits late as a short favourite; top-trader money is small but on Buffalo.",
+   "sources": [
+    {
+     "name": "Sports Illustrated / Peter Dewey (Bills −3.5)",
+     "url": "https://www.si.com/betting/bills-vs-broncos-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026"
+    },
+    {
+     "name": "Covers / Neil Parker (Bills −3.5)",
+     "url": "https://www.covers.com/nfl/bills-vs-broncos-prediction-picks-odds-dec-25-2026"
+    },
+    {
+     "name": "VSiN / Zachary Cohen (Bills −3)",
+     "url": "https://vsin.com/nfl/bills-vs-broncos-predictions-week-16-christmas-day-odds-picks-and-player-props/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC25OKCMIN-MIN2:yes",
+   "league": "NBA",
+   "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
+   "start": "2026-12-26T01:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Minnesota Timberwolves −1.5",
+   "ask": 64,
+   "cost": 65.61280000000001,
+   "fair": 63.5,
+   "sharp": {
+    "for": 133,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Oklahoma City is without Jalen Williams, Chet Holmgren, Cason Wallace and Ajay Mitchell (Sports Mole); Minnesota is missing Anthony Edwards. ESPN's Zach Kram and Ben Golliver both pick Minnesota to win, Pickswise and TheRX take −3.5 (OKC on its third game in four nights; Wolves won the first meeting by seven) and Sports Mole −4.5. RG.org takes OKC +4.5; small top-trader money is on Minnesota.",
+   "sources": [
+    {
+     "name": "Pickswise / Filip Tomic (Wolves −3.5)",
+     "url": "https://www.pickswise.com/nba/news/nba-christmas-day-best-bets-picks-and-predictions-for-2026/"
+    },
+    {
+     "name": "TheRX / Jordan Harlow (Wolves −3.5)",
+     "url": "https://www.therx.com/nba/thunder-timberwolves-prediction-december-25-2026/58243/"
+    },
+    {
+     "name": "ESPN / Kram & Golliver (Wolves to win)",
+     "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
+    },
+    {
+     "name": "Sports Mole / Vladimir Kovacevic (Wolves −4.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/okc-thunder/preview/oklahoma-city-thunder-vs-minnesota-timberwolves-player-props-injury-report-and-prediction--nba_611739.html"
+    }
+   ]
+  }
+ ]
+}

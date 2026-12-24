@@ -1,8 +1,8 @@
 {
  "at": "2026-12-22T15:56:43.857294+00:00",
  "date": "2026-12-22",
- "method": "Pulled 1,600 priced Kalshi legs for the next 36 hours and shortlisted those priced 30\u201385\u00a2 with edge around \u22122.5 or better and no flags, one leg per game. I then checked them by hand against today's 192 published picks, Polymarket top-trader money and injury and coaching news. A leg needed at least two signals in agreement and was dropped when they pointed opposite ways. Dropped today: Maple Leafs (traders on Toronto, but Last Word On Sports picks Detroit); Kings-Wild (four experts on Minnesota, traders on LA); Pistons-Thunder (most experts on OKC, $3,154 of trader money on Detroit +2.5); Raptors-Wizards and Mavericks-Warriors (trader money on both sides, experts split); Stanford-Oregon State (experts on Oregon State, traders on Stanford); Arizona State +9.5 (traders and VSiN on ASU, but ESPN projects Washington by 11); Toledo-Georgia Southern (experts split on the spread, unanimous on the under but traders on the over); Delaware-Miami (OH) (the line flipped since the picks were published); Devils-Rangers and Sabres-Penguins (experts split); Creighton-Xavier and other college basketball (experts only, no second signal). Montreal's edge (\u22122.75\u00a2) is a little past the usual cutoff and the Jets-Predators under rests partly on an automated pick. 5 legs are tonight (Tuesday NHL) and 3 are Wednesday bowl games (Louisiana 2pm ET, Air Force 5:30pm ET, Liberty 9pm ET).",
- "honest": "Every leg costs slightly more than its de-vigged fair price (edge about \u22120.8 to \u22122.8\u00a2 each), so the expected return is slightly negative and gets worse with every leg added.",
+ "method": "Pulled 1,600 priced Kalshi legs for the next 36 hours and shortlisted those priced 30–85¢ with edge around −2.5 or better and no flags, one leg per game. I then checked them by hand against today's 192 published picks, Polymarket top-trader money and injury and coaching news. A leg needed at least two signals in agreement and was dropped when they pointed opposite ways. Dropped today: Maple Leafs (traders on Toronto, but Last Word On Sports picks Detroit); Kings-Wild (four experts on Minnesota, traders on LA); Pistons-Thunder (most experts on OKC, $3,154 of trader money on Detroit +2.5); Raptors-Wizards and Mavericks-Warriors (trader money on both sides, experts split); Stanford-Oregon State (experts on Oregon State, traders on Stanford); Arizona State +9.5 (traders and VSiN on ASU, but ESPN projects Washington by 11); Toledo-Georgia Southern (experts split on the spread, unanimous on the under but traders on the over); Delaware-Miami (OH) (the line flipped since the picks were published); Devils-Rangers and Sabres-Penguins (experts split); Creighton-Xavier and other college basketball (experts only, no second signal). Montreal's edge (−2.75¢) is a little past the usual cutoff and the Jets-Predators under rests partly on an automated pick. 5 legs are tonight (Tuesday NHL) and 3 are Wednesday bowl games (Louisiana 2pm ET, Air Force 5:30pm ET, Liberty 9pm ET).",
+ "honest": "Every leg costs slightly more than its de-vigged fair price (edge about −0.8 to −2.8¢ each), so the expected return is slightly negative and gets worse with every leg added.",
  "ladder": [
   {
    "id": "KXNHLGAME-26DEC22SJSEA-SEA:yes",
@@ -45,14 +45,14 @@
    "cost": 60.6933,
    "fair": 58.9,
    "sharp": null,
-   "why": "Three published picks back Louisiana in the New Orleans Bowl: VSiN's Makinen and Oddspedia both lay \u22122.5, and the Sun-Times has the Cajuns straight up. Oddspedia cites Louisiana's ~205 rushing yards a game, and Jacksonville State QB Caden Creel has entered the transfer portal. No tracked trader money on this game.",
+   "why": "Three published picks back Louisiana in the New Orleans Bowl: VSiN's Makinen and Oddspedia both lay −2.5, and the Sun-Times has the Cajuns straight up. Oddspedia cites Louisiana's ~205 rushing yards a game, and Jacksonville State QB Caden Creel has entered the transfer portal. No tracked trader money on this game.",
    "sources": [
     {
-     "name": "VSiN / Steve Makinen (Louisiana \u22122.5)",
+     "name": "VSiN / Steve Makinen (Louisiana −2.5)",
      "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/"
     },
     {
-     "name": "Oddspedia / Chris Roberts (Louisiana \u22122.5)",
+     "name": "Oddspedia / Chris Roberts (Louisiana −2.5)",
      "url": "https://oddspedia.com/insights/college-football/new-orleans-bowl-odds"
     },
     {
@@ -63,7 +63,8 @@
      "name": "SBR opt-out tracker (Jacksonville State QB in portal)",
      "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNHLGAME-26DEC22MTLCBJ-MTL:yes",
@@ -76,7 +77,7 @@
    "cost": 62.6653,
    "fair": 59.9,
    "sharp": null,
-   "why": "Five outlets take Montreal (SI, Sportsbettingdime, Last Word On Sports, Pickswise, RG.org). Columbus is on the second night of a back-to-back after Monday's 4-3 overtime win in Philadelphia, Montreal is 11-4-3 on the road and beat Columbus 5-2 ten days ago, and LWOS gives Fowler (.909) the goalie edge over Greaves (.888). No trader money tracked, and the price is a bit dearer than other legs (edge about \u22122.8\u00a2).",
+   "why": "Five outlets take Montreal (SI, Sportsbettingdime, Last Word On Sports, Pickswise, RG.org). Columbus is on the second night of a back-to-back after Monday's 4-3 overtime win in Philadelphia, Montreal is 11-4-3 on the road and beat Columbus 5-2 ten days ago, and LWOS gives Fowler (.909) the goalie edge over Greaves (.888). No trader money tracked, and the price is a bit dearer than other legs (edge about −2.8¢).",
    "sources": [
     {
      "name": "Sports Illustrated / Ryan Gilbert (Canadiens ML)",
@@ -114,10 +115,10 @@
      "HomeRunHazard"
     ]
    },
-   "why": "VSiN's Makinen lays \u22123 with Liberty (New Mexico is 2-7 straight up in its last nine bowls) and the Sun-Times picks Liberty to win. New Mexico's head coach Jason Eck left for TCU, starting QB Toa Fa'avae is in the portal and RB Scottre Humphrey is out. Top-trader money is on Liberty (moneyline and \u22123.5), with none against. Oddspedia takes New Mexico +3.5, which still allows a narrow Liberty win.",
+   "why": "VSiN's Makinen lays −3 with Liberty (New Mexico is 2-7 straight up in its last nine bowls) and the Sun-Times picks Liberty to win. New Mexico's head coach Jason Eck left for TCU, starting QB Toa Fa'avae is in the portal and RB Scottre Humphrey is out. Top-trader money is on Liberty (moneyline and −3.5), with none against. Oddspedia takes New Mexico +3.5, which still allows a narrow Liberty win.",
    "sources": [
     {
-     "name": "VSiN / Steve Makinen (Liberty \u22123)",
+     "name": "VSiN / Steve Makinen (Liberty −3)",
      "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/"
     },
     {
@@ -128,7 +129,8 @@
      "name": "Albuquerque Journal (New Mexico coach/QB departures)",
      "url": "https://www.abqjournal.com/sports/everything-you-need-to-know-about-new-mexicos-frisco-bowl-matchup-against-liberty/3184371"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNHLTOTAL-26DEC22WPGNSH-7:no",
@@ -239,21 +241,22 @@
      "HomeRunHazard"
     ]
    },
-   "why": "Four published picks back Air Force in the Armed Forces Bowl: VSiN's Makinen and Oddspedia lay \u22128.5, and the Sun-Times and The Game Haus pick the Falcons. UTSA head coach Jeff Traylor left for Baylor, so an interim staff has to prepare for the option, and Air Force runs for about 336 yards a game. Air Force QB Liam Szarka is out, with Evan Medders starting. Top-trader money is on Air Force, with none against.",
+   "why": "Four published picks back Air Force in the Armed Forces Bowl: VSiN's Makinen and Oddspedia lay −8.5, and the Sun-Times and The Game Haus pick the Falcons. UTSA head coach Jeff Traylor left for Baylor, so an interim staff has to prepare for the option, and Air Force runs for about 336 yards a game. Air Force QB Liam Szarka is out, with Evan Medders starting. Top-trader money is on Air Force, with none against.",
    "sources": [
     {
-     "name": "VSiN / Steve Makinen (Air Force \u22128.5)",
+     "name": "VSiN / Steve Makinen (Air Force −8.5)",
      "url": "https://vsin.com/college-football/steve-makinen-college-football-pre-christmas-bowl-playoff-games-best-bets-predictions-and-picks/"
     },
     {
-     "name": "Oddspedia / Chris Roberts (Air Force \u22128.5)",
+     "name": "Oddspedia / Chris Roberts (Air Force −8.5)",
      "url": "https://oddspedia.com/insights/college-football/armed-forces-bowl-odds"
     },
     {
      "name": "The Game Haus / Joe DiTullio (Air Force)",
      "url": "https://thegamehaus.com/college-football/2026-lockheed-martin-armed-forces-bowl-preview/2026/12/12/"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }
