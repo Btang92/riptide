@@ -41,7 +41,7 @@ const lr1=t=>{const c=C[t],p=C[t-M];return c&&p&&c[4]&&p[4]?L(c[4]/p[4]):null;};
 const sw=(t,w)=>{const e=t+3*M,v=[];for(let k=0;k<w;k++){const r=lr1(e-k*M);if(r!=null)v.push(r);}if(v.length<w*.7)return null;const m=v.reduce((s,x)=>s+x,0)/v.length;return Math.sqrt(v.reduce((s,x)=>s+(x-m)**2,0)/(v.length-1));};
 const band=(pu,ya,na)=>{const c=pu>=.5?1:0,k=c?ya:na;return k>=75&&k<=90&&Math.max(pu,1-pu)*100-k-feeP(k)>=3?c:null;};
 const cons=rows.map(r=>{if(!r.cal||r.cal.part!=='band')return false;const q=(H.cd[r.t]||[]).find(x=>x[0]===240),ya=q[2]*100,na=100-q[1]*100;
- const s60=sw(r.t,60);if(!s60)return false;for(const w of[15,30,120,240]){const s=sw(r.t,w);if(!s)continue;if(band(Phi(iPhi(r.pc)*s60/s),ya,na)!==r.cal.c)return false;}return true;});
+ const s60=sw(r.t,60);if(!s60)return false;for(const w of[15,30,120,240]){const s=sw(r.t,w);if(!s)continue;if(band(Phi(iPhi(r.pc)*s60/s),ya,na)!==(r.pc>=.5?1:0))return false;}return true;}); // fixed Dec 24: rows carry no side; band bets take the read side
 {const cb=rows.filter((r,i)=>cons[i]).map(r=>r.cal),nb=rows.filter((r,i)=>r.cal&&r.cal.part==='band'&&!cons[i]).map(r=>r.cal);
  const s1=ms(cb.map(x=>x.pnl)),s2=ms(nb.map(x=>x.pnl));console.log(`\n(B) consensus band bets ${s1.n} ${f(s1.m)}±${s1.se.toFixed(1)}¢/ct | other band bets ${s2.n} ${f(s2.m)}±${s2.se.toFixed(1)}`);
  const d=ms(rows.map((r,i)=>cons[i]?r.cal.pnl:0));console.log(`(B) 2× on consensus Δ vs 18a ${f(d.m,3)}±${d.se.toFixed(3)} ¢/round (${(d.m/d.se).toFixed(2)} SE)`);}
