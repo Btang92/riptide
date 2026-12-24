@@ -12,6 +12,8 @@
 // (2) Kalshi /historical/ Jun 9–Sep 19 (lab/data/hist18a.json, 4:00 candle-close asks) — untouched; this decides.
 // PASS (set now): on the untouched archive the filter's Δ vs LIVE in ¢/round has mean − 1 SE > 0, the filter makes 150+ bets,
 // AND its Δ on the rebuilt newer half is ≥ 0. Otherwise no proposal. Also reported: ¢/contract, bets, win %, max drawdown ($).
+// DATA FIX (made before results were read): the rebuilt sample uses same-second Kalshi minute quotes only (khist-server Sep 20–Oct 20 +
+// lab/kxrebuild Oct 29–Dec 24 → lab/data/rounds-1224.json, src kh), not server checkpoints (their asks are ~20 s stale; see notebook data limits).
 // Usage: node lab/replay/test-1224-eve.mjs
 import fs from 'fs';import {pUp,et} from './lib.mjs';
 const J=p=>JSON.parse(fs.readFileSync(p)),M=6e4,feeP=a=>0.07*a*(100-a)/100,f=(v,d=1)=>(v>=0?'+':'')+v.toFixed(d);
@@ -45,7 +47,7 @@ function report(name,rows){console.log(`\n=== ${name}: ${rows.length} rounds ${n
   for(const n of Object.keys(RULES)){out[n]={};console.log(` ${n}`);for(const[p,A]of Object.entries(parts)){const s=st(A,n),d=pr(A,n);out[n][p]={...s,d};console.log(`   ${p.padEnd(8)} ${s.txt.padEnd(62)} Δ vs LIVE ${n==='LIVE'?'—':d.txt}`);}}
   return out;}
 // (1) rebuilt rounds
-const C=J('lab/data/candles.json'),R=J('lab/data/rounds.json').filter(o=>o.strike&&o.at[240]&&o.at[240].ya!=null&&o.at[240].na!=null).map(o=>({t:o.t,k:o.strike,up:o.up,ya:o.at[240].ya,na:o.at[240].na})).sort((a,b)=>a.t-b.t);
+const C=J('lab/data/candles.json'),R=J(process.env.ROUNDS||'lab/data/rounds-1224.json').filter(o=>(o.src||'kh')==='kh'&&o.strike&&o.at[240]&&o.at[240].ya!=null&&o.at[240].na!=null).map(o=>({t:o.t,k:o.strike,up:o.up,ya:o.at[240].ya,na:o.at[240].na})).sort((a,b)=>a.t-b.t);
 const rec=report('REBUILT (overlaps the discovery sample)',build(R,C));
 // (2) untouched archive
 const H=J('lab/data/hist18a.json'),CH=J('lab/data/candles-hist.json'),HR=[];
