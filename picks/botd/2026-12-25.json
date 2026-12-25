@@ -1,0 +1,214 @@
+{
+ "at": "2026-12-25T15:56:27Z",
+ "date": "2026-12-25",
+ "method": "From 1,741 priced Kalshi legs (next 36h) I kept legs priced 30-85¢ with edge ≥ about −2.5, no flags, one per game. I compared them with the 89 expert picks collected today plus yesterday's picks for the Christmas games, tracked Polymarket top-trader money, and injury and opt-out news from the preview pages. I kept a leg only when at least two of those agreed and nothing heavy pointed the other way. Dropped today: Spurs @ Knicks (Covers Knicks -1.5 vs others on the Spurs; tip-off imminent); Bills -3.5 (experts on Buffalo, ~$53k of top-trader money on Denver +3.5); Rams @ Seahawks (experts split, and top traders on the Over against the Under pickers); 76ers @ Lakers (the line flipped to Philadelphia favoured, against most experts' Lakers picks, with no news found to explain it); Nuggets @ Warriors (previews still contradict each other on the season series); Bengals @ Colts (experts on Cincinnati, top traders against the Bengals ML and -6.5); Marshall @ CMU Under (top traders on the Over); JMU @ Pitt, Minnesota @ UCF and Thunder @ Wolves (experts split, or the matching leg priced worse than −2.5). Only 7 legs qualified, below the usual 8-12.",
+ "honest": "Every leg costs slightly more than its de-vigged fair price (Kalshi fee), so expected return is slightly negative and gets worse with each leg added.",
+ "ladder": [
+  {
+   "id": "KXNFLGAME-26DEC25GBCHI-CHI:yes",
+   "league": "NFL",
+   "game": "Green Bay Packers @ Chicago Bears",
+   "start": "2026-12-25T18:00:00.000Z",
+   "mk": "ML",
+   "label": "Chicago Bears",
+   "ask": 63,
+   "cost": 64.6317,
+   "fair": 62.1,
+   "sharp": {
+    "for": 4891,
+    "against": 71,
+    "who": [
+     "LightParadox",
+     "VeryLucky888"
+    ]
+   },
+   "why": "AP Pro Picks (Bears 27-24), CBS's John Breech (Bears 34-27) and Pete Prisco (Bears 33-32) all pick Chicago to win; Breech says Green Bay has struggled against the run since Week 11 and Caleb Williams is back from a three-game hamstring absence. Sports Gambling Podcast's Cody Zeeb made Bears -3.5 his best bet. Tracked top traders have about $4.9k on the Bears moneyline (under $100 against) and far more on Bears -2.5. Several outlets take Packers +3.5, which still fits a narrow Bears win.",
+   "sources": [
+    {
+     "name": "Fox Sports / AP Pro Picks (Bears 27-24)",
+     "url": "https://www.foxsports.com/articles/nfl/pro-picks-bills-will-beat-the-broncos-in-a-battle-for-the-afcs-no-1-seed"
+    },
+    {
+     "name": "CBS Sports / John Breech (Bears 34-27)",
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/"
+    },
+    {
+     "name": "CBS Sports / Pete Prisco (Bears 33-32)",
+     "url": "https://cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/"
+    },
+    {
+     "name": "Sports Gambling Podcast / Cody Zeeb (Bears -3.5)",
+     "url": "https://www.sportsgamblingpodcast.com/2026/12/23/christmas-day-2026-nfl-picks-preview-and-best-bets/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC25MIABOS-BOS7:yes",
+   "league": "NBA",
+   "game": "Miami Heat @ Boston Celtics",
+   "start": "2026-12-25T19:30:00.000Z",
+   "mk": "SPREAD",
+   "label": "Boston Celtics −6.5",
+   "ask": 50,
+   "cost": 51.75,
+   "fair": 49.8,
+   "sharp": {
+    "for": 4725,
+    "against": 2697,
+    "who": [
+     "Venusian",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "ESPN's Eric Moody, TheRX's Jordan Harlow and TheLines take Celtics -6.5, and Covers' Jon Metler has Boston -5.5. Moody notes Boston has won eight straight behind Tatum and Miami scores 9.1 fewer points on the road; Harlow notes Boston is 11-2 at home. Top-trader money leans Boston (~$4.7k vs ~$2.7k). RG.org's Sergey Demidov takes Heat +6.5, the one dissent.",
+   "sources": [
+    {
+     "name": "ESPN / Eric Moody (Celtics -6.5)",
+     "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
+    },
+    {
+     "name": "TheRX / Jordan Harlow (Celtics -6.5)",
+     "url": "https://www.therx.com/nba/heat-celtics-prediction-december-25-2026/58230/"
+    },
+    {
+     "name": "Covers / Jon Metler (Celtics -5.5)",
+     "url": "https://www.covers.com/nba/christmas-day-odds-picks-predictions-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFSPREAD-26DEC26UVANW-NW3:no",
+   "league": "College football",
+   "game": "Virginia Cavaliers @ Northwestern Wildcats",
+   "start": "2026-12-26T17:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Virginia Cavaliers +2.5",
+   "ask": 50,
+   "cost": 51.75,
+   "fair": 49.8,
+   "sharp": {
+    "for": 938,
+    "against": 0,
+    "who": [
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Pinstripe Bowl. SportsbookReview's AI-assisted pick takes Virginia +3.5 and projects a 24-20 Virginia win, citing Virginia's three-game win streak, Northwestern losing offensive coordinator Chip Kelly and QB Aidan Chiles being hurt. Tracked top traders have about $940 on Virginia +2.5 and nothing against. Only one published pick was found for this game.",
+   "sources": [
+    {
+     "name": "SportsbookReview / Quinn Allen, AI-assisted (Virginia +3.5)",
+     "url": "https://www.sportsbookreview.com/picks/college-football/college-football-bowl-game-ai-predictions-dec-21-26-2026/"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLTOTAL-26DEC25BUFDEN-51:yes",
+   "league": "NFL",
+   "game": "Buffalo Bills @ Denver Broncos",
+   "start": "2026-12-25T21:30:00.000Z",
+   "mk": "TOTAL",
+   "label": "Over 50.5",
+   "ask": 57,
+   "cost": 58.7157,
+   "fair": 57.5,
+   "sharp": {
+    "for": 1940,
+    "against": 845,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "WagerTalk's GoldSheet made Over 52.5 its best bet: Buffalo's last three games averaged 62.3 points and Denver has gone over in 7 of its last 8. Breech (Bills 30-23) and Prisco (Bills 31-30) both project totals above 50.5. Tracked top traders lean Over 50.5 (~$1.9k vs ~$0.8k). Broncos leading tackler Alex Singleton is out after ankle surgery.",
+   "sources": [
+    {
+     "name": "WagerTalk / GoldSheet (Over 52.5)",
+     "url": "https://www.wagertalk.com/news/nfl/bills-vs-broncos-predictions-picks-and-odds-december-25-2026/"
+    },
+    {
+     "name": "CBS Sports / John Breech (Bills 30-23)",
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/"
+    },
+    {
+     "name": "CBS Sports / Pete Prisco (Bills 31-30)",
+     "url": "https://cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLTOTAL-26DEC26WASMIN-43:no",
+   "league": "NFL",
+   "game": "Washington Commanders @ Minnesota Vikings",
+   "start": "2026-12-27T01:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 42.5",
+   "ask": 49,
+   "cost": 50.7493,
+   "fair": 48.5,
+   "sharp": {
+    "for": 1450,
+    "against": 0,
+    "who": [
+     "VeryLucky888"
+    ]
+   },
+   "why": "Squawka's Tom Dutton takes Under 40.5 (4/5 confidence): Minnesota allows an NFL-best 16.3 points a game and scores 19.9 (25th). AP (22-17), Breech (24-17) and Prisco (22-20) all project totals under 42.5. Tracked top traders have about $1.45k on Under 42.5 and nothing against. Jayden Daniels' status is reported inconsistently.",
+   "sources": [
+    {
+     "name": "Squawka / Tom Dutton (Under 40.5)",
+     "url": "https://www.squawka.com/us/nfl/nfl-news/commanders-vs-vikings-prediction-picks-week-16/"
+    },
+    {
+     "name": "Fox Sports / AP Pro Picks (Vikings 22-17)",
+     "url": "https://www.foxsports.com/articles/nfl/pro-picks-bills-will-beat-the-broncos-in-a-battle-for-the-afcs-no-1-seed"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFTOTAL-26DEC26ILLUNC-48:no",
+   "league": "College football",
+   "game": "Illinois Fighting Illini @ North Carolina Tar Heels",
+   "start": "2026-12-26T20:30:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 47.5",
+   "ask": 52,
+   "cost": 53.7472,
+   "fair": 51.5,
+   "sharp": null,
+   "why": "Duke's Mayo Bowl. Oddspedia's Chris Roberts made Under 47.5 his best bet because of QB uncertainty on both sides: Illinois starter Katin Houser and WR Collin Dixon opted out, UNC's Billy Edwards Jr. is sidelined so freshman Travis Burgess is expected to start, and UNC OC Bobby Petrino left for UTEP. No tracked top-trader money. SBR's AI projection (31-17) lands just over, so this is a thinner leg.",
+   "sources": [
+    {
+     "name": "Oddspedia / Chris Roberts (Under 47.5)",
+     "url": "https://oddspedia.com/insights/college-football/mayo-bowl-odds"
+    },
+    {
+     "name": "Fox Sports / Geoff Schwartz (Illinois QB situation)",
+     "url": "https://www.foxsports.com/stories/college-football/2026-27-college-football-bowl-expert-picks-back-tar-heels-gators-cover"
+    }
+   ]
+  },
+  {
+   "id": "KXEPLTOTAL-26DEC26HULLFC-3:no",
+   "league": "Premier League",
+   "game": "Liverpool @ Hull City",
+   "start": "2026-12-26T17:30:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 2.5",
+   "ask": 38,
+   "cost": 39.6492,
+   "fair": 39.6,
+   "sharp": null,
+   "why": "Forza Football's value tip is Under 2.5, with a predicted 1-1: Hull are unbeaten at home in the league with 5 draws in 8. Liverpool are without Araujo (suspended), Ekitike and Gravenberch, and Hull lose top striker Oli McBurnie for 3-4 weeks. Football365's David Tindall calls the draw. No tracked top-trader money. At 38¢ this is the longest leg.",
+   "sources": [
+    {
+     "name": "Forza Football (Under 2.5, 1-1)",
+     "url": "https://forzafootball.com/gb/play/betting-tips/hull-vs-liverpool-premier-league-predictions-odds"
+    },
+    {
+     "name": "Football365 / David Tindall (Draw)",
+     "url": "https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet"
+    }
+   ]
+  }
+ ]
+}
