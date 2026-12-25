@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:59:19.588531+00:00",
+ "updated": "2026-12-25T15:57:44.385864+00:00",
  "graded_files": [
   "2026-10-31",
   "2026-11-01",
@@ -191,8 +191,8 @@
    "p": 0
   },
   "Covers / Jason Logan": {
-   "w": 58,
-   "l": 71,
+   "w": 59,
+   "l": 72,
    "p": 0
   },
   "Covers / Joe Osborne": {
@@ -452,7 +452,7 @@
   },
   "RG.org / Sergey Demidov": {
    "w": 7,
-   "l": 7,
+   "l": 9,
    "p": 0
   },
   "SI / Peter Dewey": {
@@ -521,8 +521,8 @@
    "p": 0
   },
   "VSiN / Zachary Cohen": {
-   "w": 31,
-   "l": 40,
+   "w": 33,
+   "l": 41,
    "p": 0
   },
   "WagerTalk / Kyle Kargel": {
@@ -592,7 +592,7 @@
   },
   "SportsbookReview / Liam Fox": {
    "w": 1,
-   "l": 1,
+   "l": 2,
    "p": 0
   },
   "Action Network (via Yahoo) / Sam Farley": {
@@ -601,8 +601,8 @@
    "p": 0
   },
   "SportsBettingDime / Michael Harrison": {
-   "w": 8,
-   "l": 9,
+   "w": 9,
+   "l": 11,
    "p": 0
   },
   "BettorsInsider / Earnest Horn": {
@@ -622,7 +622,7 @@
   },
   "Covers / Chris Vasile": {
    "w": 60,
-   "l": 70,
+   "l": 71,
    "p": 0
   },
   "Yahoo Sports / Matt Jacob": {
@@ -641,7 +641,7 @@
    "p": 0
   },
   "Sports Illustrated / Peter Dewey": {
-   "w": 55,
+   "w": 56,
    "l": 60,
    "p": 1
   },
@@ -1206,7 +1206,7 @@
    "p": 0
   },
   "Covers / Kyle LaRusic": {
-   "w": 3,
+   "w": 4,
    "l": 0,
    "p": 0
   },
@@ -2751,7 +2751,7 @@
    "p": 0
   },
   "Pick Dawgz / John Ryan": {
-   "w": 5,
+   "w": 6,
    "l": 5,
    "p": 0
   },
@@ -3191,8 +3191,8 @@
    "p": 0
   },
   "SportsbookReview / Mike Spector": {
-   "w": 0,
-   "l": 2,
+   "w": 1,
+   "l": 3,
    "p": 0
   },
   "Pickswise (model)": {
@@ -3416,7 +3416,7 @@
    "p": 0
   },
   "Doc's Sports / Joey House": {
-   "w": 6,
+   "w": 8,
    "l": 6,
    "p": 0
   },
@@ -3452,7 +3452,7 @@
   },
   "VegasOdds / Tom McNeil": {
    "w": 2,
-   "l": 4,
+   "l": 5,
    "p": 0
   },
   "The Analyst (Opta) / Craig Haley": {
@@ -4041,7 +4041,7 @@
    "p": 0
   },
   "Oddspedia / Chris Roberts": {
-   "w": 12,
+   "w": 13,
    "l": 6,
    "p": 0
   },
@@ -4199,27 +4199,42 @@
    "w": 1,
    "l": 1,
    "p": 0
+  },
+  "bet365 News / Spotlight Sports Group": {
+   "w": 1,
+   "l": 1,
+   "p": 0
+  },
+  "97.5 The Fanatic / Ezra Bernstein": {
+   "w": 1,
+   "l": 0,
+   "p": 0
+  },
+  "SportsbookReview / Corey Scott": {
+   "w": 0,
+   "l": 1,
+   "p": 0
   }
  },
  "Bet of the Day": {
   "1": {
-   "w": 25,
+   "w": 26,
    "l": 21
   },
   "2": {
-   "w": 11,
+   "w": 12,
    "l": 35
   },
   "3": {
-   "w": 3,
+   "w": 4,
    "l": 43
   },
   "4": {
-   "w": 1,
+   "w": 2,
    "l": 44
   },
   "5": {
-   "w": 0,
+   "w": 1,
    "l": 45
   },
   "6": {
@@ -4248,7 +4263,8 @@
   }
  },
  "partial_files": {
-  "2026-12-23": "All Dec 23 games graded (18 Dec 22 carry-overs on Dec 23 bowls counted once, under 2026-12-22); 37 picks on Dec 24 games pending (Wyoming @ Tulane, San Diego State @ UNLV, Texans @ Eagles)"
+  "2026-12-23": "All Dec 23 games graded; Texans @ Eagles (HOU 17-13, Fox Sports box score) graded Dec 25 except McKee/Marks/Smith props (full box score not read); Wyoming @ Tulane and San Diego State @ UNLV picks pending",
+  "2026-12-24": "Texans @ Eagles graded Dec 25 (duplicates of Dec 23 picks counted once, under 2026-12-23) except McKee/Marks/Smith props; bowls and Dec 25 games pending"
  },
  "botd_graded": [
   "2026-11-11",
@@ -4354,7 +4370,8 @@
   "2026-12-20": "all lengths settled; leg 9 Texas State won (65-17); no tally change",
   "2026-12-21": "all lengths settled: leg 1 Suns +8.5 won (lost 113-119 at Minnesota), so length 1 won; leg 2 Panthers ML lost (5-7 to St. Louis), so lengths 2-8 lost; legs 3 Under 6.5 (CAR 1-4 VGK), 6 Nuggets (126-88) and 8 Magic (136-103) won, leg 7 Chiefs lost (20-23 to New England); leg 4 Delaware-Miami (OH) Over 55.5 lost (9-28), leg 5 Washington ML won (41-23); no tally change",
   "2026-12-22": "all lengths settled (lost, tallied Dec 23): leg 1 Kraken ML lost; leg 2 Louisiana ML won (31-25), leg 4 Liberty ML lost (20-34 at New Mexico), leg 8 Air Force ML won (31-7); no tally change",
-  "2026-12-23": "legs 2-5 and 7 won (Memphis +1.5 141-104, Air Force 31-7, Wolves 104-96 at MIL, Celtics 107-104 OT, Spurs 94-90 at BKN); leg 1 Texans-Eagles Under 38.5 and leg 6 Wyoming +1.5 pending Dec 24, so no length tallied yet"
+  "2026-12-23": "lengths 1-5 settled and won (tallied Dec 25): leg 1 Texans-Eagles Under 38.5 won (HOU 17-13, 30 total), legs 2-5 won; leg 6 Wyoming +1.5 pending, so lengths 6-7 not tallied yet; leg 7 Spurs won",
+  "2026-12-24": "leg 3 Texans-Eagles Under 38.5 won (30 total); leg 1 Wyoming @ Tulane Under 45.5 and leg 4 SDSU @ UNLV pending (no result found Dec 25), legs 2, 5-7 are Dec 25 games; no length tallied yet"
  },
  "corrections": {
   "2026-11-19": "leg 2 Carolina ML re-graded win->loss (Montreal won 2-1 in OT per ESPN); length-2 tally moved from win to loss",

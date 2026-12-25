@@ -2641,7 +2641,8 @@
    "line": -6.5,
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/texans-vs-eagles-prediction-picks-odds-early-leans-week-16-2026",
-   "note": "Line fell from -8.5; Eagles down to Tanner McKee, Houston has better QB and healthier roster"
+   "note": "Line fell from -8.5; Eagles down to Tanner McKee, Houston has better QB and healthier roster",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2653,7 +2654,8 @@
    "side": "under",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/texans-vs-eagles-prediction-picks-odds-early-leans-week-16-2026",
-   "note": "Rain likely, Stroud worse outdoors, Philly averaged 15 pts in McKee's three starts"
+   "note": "Rain likely, Stroud worse outdoors, Philly averaged 15 pts in McKee's three starts",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2665,7 +2667,8 @@
    "side": "under",
    "source": "Covers / Kyle LaRusic",
    "url": "https://www.covers.com/nfl/christmas-day-predictions-odds-2026",
-   "note": "Early (pre-season) pick: both defenses better than offenses"
+   "note": "Early (pre-season) pick: both defenses better than offenses",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2677,7 +2680,8 @@
    "line": 8.5,
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026",
-   "note": "Houston scored 19 or fewer in three straight and is 3-11 ATS; low total makes points valuable"
+   "note": "Houston scored 19 or fewer in three straight and is 3-11 ATS; low total makes points valuable",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2689,7 +2693,8 @@
    "line": 7.5,
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/texans-vs-eagles-predictions-week-16-thursday-night-football-odds-picks-and-player-props/",
-   "note": "Houston last in rush EPA/play, offense 25th in EPA/play over last five, on the road"
+   "note": "Houston last in rush EPA/play, offense 25th in EPA/play over last five, on the road",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2700,7 +2705,8 @@
    "team": "Philadelphia Eagles",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/texans-vs-eagles-predictions-week-16-thursday-night-football-odds-picks-and-player-props/",
-   "note": "Half-unit sprinkle on Eagles outright at +300"
+   "note": "Half-unit sprinkle on Eagles outright at +300",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2714,7 +2720,8 @@
    "stat": "passing yards",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/texans-vs-eagles-predictions-week-16-thursday-night-football-odds-picks-and-player-props/",
-   "note": "Lean; OptaAI projects 205.7 yards vs. Eagles defense"
+   "note": "Lean; OptaAI projects 205.7 yards vs. Eagles defense",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2726,7 +2733,8 @@
    "line": -6.5,
    "source": "SportsBettingDime / Michael Harrison",
    "url": "https://www.sportsbettingdime.com/news/nfl/early-picks-weather-forecast-texans-vs-eagles/",
-   "note": "Houston outscores, outgains and wins turnover battle vs. Philly; McKee starting"
+   "note": "Houston outscores, outgains and wins turnover battle vs. Philly; McKee starting",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2738,7 +2746,8 @@
    "side": "under",
    "source": "SportsBettingDime / Michael Harrison",
    "url": "https://www.sportsbettingdime.com/news/nfl/early-picks-weather-forecast-texans-vs-eagles/",
-   "note": "Houston's last five went under 4-1; both pass rushes generate heavy pressure"
+   "note": "Houston's last five went under 4-1; both pass rushes generate heavy pressure",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2752,7 +2761,8 @@
    "stat": "anytime TD",
    "source": "SportsBettingDime / Michael Harrison",
    "url": "https://www.sportsbettingdime.com/news/nfl/early-picks-weather-forecast-texans-vs-eagles/",
-   "note": "Expects Collins targeted deep vs. Philly secondary (+178)"
+   "note": "Expects Collins targeted deep vs. Philly secondary (+178)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2764,7 +2774,8 @@
    "side": "under",
    "source": "bet365 News / Spotlight Sports Group",
    "url": "https://news.bet365.com/en-us/article/tnf-texans-eagles-predictions-player-props-odds/2026122313274166741",
-   "note": "Both offenses struggling and heavy rain forecast"
+   "note": "Both offenses struggling and heavy rain forecast",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2778,7 +2789,8 @@
    "stat": "kicking points",
    "source": "bet365 News / Spotlight Sports Group",
    "url": "https://news.bet365.com/en-us/article/tnf-texans-eagles-predictions-player-props-odds/2026122313274166741",
-   "note": "Houston 1-for-13 on 3rd down last week; rain may force field goals; Fairbairn 30/33 FG"
+   "note": "Houston 1-for-13 on 3rd down last week; rain may force field goals; Fairbairn 30/33 FG",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2820,7 +2832,8 @@
    "stat": "passing touchdowns",
    "source": "97.5 The Fanatic / Ezra Bernstein",
    "url": "https://975thefanatic.com/2026/12/23/houston-texans-vs-philadelphia-eagles-odds-and-predictions/",
-   "note": "Eagles allow 7th-most passing TDs; plus-money price (+110); predicts Texans 27-17"
+   "note": "Eagles allow 7th-most passing TDs; plus-money price (+110); predicts Texans 27-17",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2834,7 +2847,8 @@
    "stat": "passing yards",
    "source": "SportsbookReview / Corey Scott",
    "url": "https://www.sportsbookreview.com/picks/nfl/player-props-week-16-2026/",
-   "note": "Philly 27th in defensive EPA/pass; Stroud averages 330.7 yds vs. bottom-10 pass Ds"
+   "note": "Philly 27th in defensive EPA/pass; Stroud averages 330.7 yds vs. bottom-10 pass Ds",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2846,7 +2860,8 @@
    "side": "over",
    "source": "SportsbookReview / Mike Spector",
    "url": "https://www.sportsbookreview.com/picks/nfl/",
-   "note": "Houston had 2nd-most explosive pass plays before Jaguars game; heavy pass volume"
+   "note": "Houston had 2nd-most explosive pass plays before Jaguars game; heavy pass volume",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2858,7 +2873,8 @@
    "line": 6.5,
    "source": "SportsbookReview / Mike Spector",
    "url": "https://www.sportsbookreview.com/picks/nfl/",
-   "note": "Philly home third straight week with extra rest; Texans 2-8 in one-score games, most losses as favorite"
+   "note": "Philly home third straight week with extra rest; Texans 2-8 in one-score games, most losses as favorite",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2872,7 +2888,8 @@
    "stat": "passing touchdowns",
    "source": "SportsbookReview / Liam Fox",
    "url": "https://www.sportsbookreview.com/picks/nfl/",
-   "note": "Stroud under 2 TDs in three straight; Houston OL struggling vs. Philly pressure (9th in hurry %)"
+   "note": "Stroud under 2 TDs in three straight; Houston OL struggling vs. Philly pressure (9th in hurry %)",
+   "result": "loss"
   },
   {
    "league": "NFL",
