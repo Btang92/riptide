@@ -11,7 +11,8 @@
    "line": -2.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-21-to-26-2026",
-   "note": "Tulane's bowl eligibility came via narrow wins; Wyoming run game 10th in success rate"
+   "note": "Tulane's bowl eligibility came via narrow wins; Wyoming run game 10th in success rate",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -22,7 +23,8 @@
    "team": "Wyoming Cowboys",
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-season-2026",
-   "note": "Wyoming has regional edge in Albuquerque and more solid overall profile (-133)"
+   "note": "Wyoming has regional edge in Albuquerque and more solid overall profile (-133)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -34,7 +36,8 @@
    "line": -2.5,
    "source": "ClutchPoints / Bryan Logan",
    "url": "https://clutchpoints.com/ncaa-football/picks-predictions-odds-for-every-2026-college-football-bowl-game",
-   "note": "Predicts Wyoming 18-12; Tulane offense outside top 75 in most categories"
+   "note": "Predicts Wyoming 18-12; Tulane offense outside top 75 in most categories",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -46,7 +49,8 @@
    "line": -2.5,
    "source": "RotoWire / Chris Benzine",
    "url": "https://www.rotowire.com/cfootball/article/2026-27-college-football-bowl-staff-picks-151362",
-   "note": "RotoWire staff ATS pick (staff 10-3 on Wyoming -2.5)"
+   "note": "RotoWire staff ATS pick (staff 10-3 on Wyoming -2.5)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -58,7 +62,8 @@
    "line": -2.5,
    "source": "RotoWire / Henry Bredemeier",
    "url": "https://www.rotowire.com/cfootball/article/2026-27-college-football-bowl-staff-picks-151362",
-   "note": "RotoWire staff ATS pick (staff 10-3 on Wyoming -2.5)"
+   "note": "RotoWire staff ATS pick (staff 10-3 on Wyoming -2.5)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -70,7 +75,8 @@
    "line": 2.5,
    "source": "RotoWire / Greg Vara",
    "url": "https://www.rotowire.com/cfootball/article/2026-27-college-football-bowl-staff-picks-151362",
-   "note": "RotoWire staff ATS pick (staff 10-3 on Wyoming -2.5)"
+   "note": "RotoWire staff ATS pick (staff 10-3 on Wyoming -2.5)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -82,7 +88,8 @@
    "line": -1.5,
    "source": "Pickswise / Joe Williams",
    "url": "https://www.pickswise.com/college-football/games/tulane-wyoming-college-football-2026-12-24-1430/picks/",
-   "note": "Tulane covered 2 of last 6; Wyoming covered 6 of last 7 and senior dual-threat QB returns"
+   "note": "Tulane covered 2 of last 6; Wyoming covered 6 of last 7 and senior dual-threat QB returns",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -93,7 +100,8 @@
    "team": "Wyoming Cowboys",
    "source": "FanDuel Research / numberFire (Data Skrive)",
    "url": "https://www.fanduel.com/research/wyoming-vs-tulane-new-mexico-bowl-college-football-odds-picks-best-bets-for-12-24-2026",
-   "note": "numberFire gives Wyoming 62.8% win probability"
+   "note": "numberFire gives Wyoming 62.8% win probability",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -104,7 +112,8 @@
    "team": "Tulane Green Wave",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/college-football/wyoming-vs-tulane-prediction-new-mexico-bowl-december-24-2026/",
-   "note": "Tulane ML +110 (1.5u); Tulane run game vs weak Wyoming run defense"
+   "note": "Tulane ML +110 (1.5u); Tulane run game vs weak Wyoming run defense",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -116,7 +125,8 @@
    "line": -2.5,
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/new-mexico-bowl-odds",
-   "note": "Best bet; more dependable defense and stronger rushing attack"
+   "note": "Best bet; more dependable defense and stronger rushing attack",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -127,7 +137,8 @@
    "team": "Wyoming Cowboys",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/new-mexico-bowl-odds",
-   "note": "Wyoming ML -131 in picks table; projects Wyoming 24-20"
+   "note": "Wyoming ML -131 in picks table; projects Wyoming 24-20",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -139,7 +150,8 @@
    "side": "under",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/new-mexico-bowl-odds",
-   "note": "Both teams average under 22 points per game"
+   "note": "Both teams average under 22 points per game",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -151,7 +163,8 @@
    "line": 1.5,
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/college-football/wyoming-vs-tulane-prediction-new-mexico-bowl-preview/",
-   "note": "Market moved toward Tulane; projects one-score game (23-22)"
+   "note": "Market moved toward Tulane; projects one-score game (23-22)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -163,7 +176,8 @@
    "line": -2.5,
    "source": "The Rx / Ryan Callahan",
    "url": "https://www.therx.com/college-football/wyoming-tulane-new-mexico-bowl-picks-2026/58090/",
-   "note": "Hughes return adds a runner vs defense that struggles vs run; pass at -3.5"
+   "note": "Hughes return adds a runner vs defense that struggles vs run; pass at -3.5",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -175,7 +189,8 @@
    "side": "under",
    "source": "The Rx / Ryan Callahan",
    "url": "https://www.therx.com/college-football/wyoming-tulane-new-mexico-bowl-picks-2026/58090/",
-   "note": "Poor red-zone TD rates and run-heavy game limit possessions"
+   "note": "Poor red-zone TD rates and run-heavy game limit possessions",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -187,7 +202,8 @@
    "line": -1.5,
    "source": "Sports Chat Place / Nikos Lagouretos",
    "url": "https://sportschatplace.com/college-football-picks/wyoming-vs-tulane-prediction/",
-   "note": "Better defense (21 ppg allowed vs FBS), strong run game, Tulane ATS struggles in December"
+   "note": "Better defense (21 ppg allowed vs FBS), strong run game, Tulane ATS struggles in December",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -199,7 +215,8 @@
    "line": -2.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-21-to-26-2026",
-   "note": "SDSU outside top 125 in offensive and defensive success rate with injuries/portal losses; UNLV has Jackson Arnold"
+   "note": "SDSU outside top 125 in offensive and defensive success rate with injuries/portal losses; UNLV has Jackson Arnold",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -210,7 +227,8 @@
    "team": "UNLV Rebels",
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-season-2026",
-   "note": "SDSU coming off conference-title loss; UNLV had more prep time and steadier offense (-127)"
+   "note": "SDSU coming off conference-title loss; UNLV had more prep time and steadier offense (-127)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -222,7 +240,8 @@
    "line": -1.5,
    "source": "ClutchPoints / Bryan Logan",
    "url": "https://clutchpoints.com/ncaa-football/picks-predictions-odds-for-every-2026-college-football-bowl-game",
-   "note": "Predicts UNLV 31-20; better offense and extra prep time vs. poor SDSU scoring defense"
+   "note": "Predicts UNLV 31-20; better offense and extra prep time vs. poor SDSU scoring defense",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -234,7 +253,8 @@
    "line": 1.5,
    "source": "RotoWire / Spencer Teman",
    "url": "https://www.rotowire.com/cfootball/article/2026-27-college-football-bowl-staff-picks-151362",
-   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)"
+   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -246,7 +266,8 @@
    "line": 1.5,
    "source": "RotoWire / Daniel Dobish",
    "url": "https://www.rotowire.com/cfootball/article/2026-27-college-football-bowl-staff-picks-151362",
-   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)"
+   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -258,7 +279,8 @@
    "line": -1.5,
    "source": "RotoWire / Chris Benzine",
    "url": "https://www.rotowire.com/cfootball/article/2026-27-college-football-bowl-staff-picks-151362",
-   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)"
+   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -270,7 +292,8 @@
    "line": -1.5,
    "source": "RotoWire / Luke Nemoir",
    "url": "https://www.rotowire.com/cfootball/article/2026-27-college-football-bowl-staff-picks-151362",
-   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)"
+   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -282,7 +305,8 @@
    "line": -2.5,
    "source": "Pickswise / Aaron Taylor",
    "url": "https://www.pickswise.com/college-football/games/unlv-san-diego-state-college-football-2026-12-24-1900/picks/",
-   "note": "Market underrates UNLV (3 straight wins); SDSU pass defense near the bottom (playable to -4.5)"
+   "note": "Market underrates UNLV (3 straight wins); SDSU pass defense near the bottom (playable to -4.5)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -294,7 +318,8 @@
    "line": -2.5,
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/hawaii-bowl-odds",
-   "note": "Best bet; UNLV offense, three-game win streak, earlier win in Honolulu"
+   "note": "Best bet; UNLV offense, three-game win streak, earlier win in Honolulu",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -305,7 +330,8 @@
    "team": "UNLV Rebels",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/hawaii-bowl-odds",
-   "note": "UNLV ML -130 in picks table; projects UNLV 28-24"
+   "note": "UNLV ML -130 in picks table; projects UNLV 28-24",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -317,7 +343,8 @@
    "side": "over",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/hawaii-bowl-odds",
-   "note": "Lean; both offenses should find success"
+   "note": "Lean; both offenses should find success",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -329,7 +356,8 @@
    "line": -2.5,
    "source": "Sports Gambling Podcast / Ryan Kramer",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/san-diego-state-vs-unlv-prediction-bowl-games-2026/",
-   "note": "SDSU may treat Hawaii as a vacation; UNLV the more serious program"
+   "note": "SDSU may treat Hawaii as a vacation; UNLV the more serious program",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -341,7 +369,8 @@
    "line": -2.5,
    "source": "Sports Gambling Podcast / Sean Green",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/san-diego-state-vs-unlv-prediction-bowl-games-2026/",
-   "note": "UNLV -2.5 (no reasoning given)"
+   "note": "UNLV -2.5 (no reasoning given)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -353,7 +382,8 @@
    "line": -2.5,
    "source": "Sports Gambling Podcast / Colby Dant",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/san-diego-state-vs-unlv-prediction-bowl-games-2026/",
-   "note": "UNLV much better team this year"
+   "note": "UNLV much better team this year",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -365,7 +395,8 @@
    "line": 2.5,
    "source": "Predictem / Rich Crew",
    "url": "https://www.predictem.com/college-football/san-diego-state-vs-unlv-hawaii-bowl-preview-christmas-eve/",
-   "note": "Market overreacted to UNLV passing game; SDSU ground game matters; projects 24-23 SDSU"
+   "note": "Market overreacted to UNLV passing game; SDSU ground game matters; projects 24-23 SDSU",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -377,7 +408,8 @@
    "line": 2.5,
    "source": "Doc's Sports / Josh Schonwald",
    "url": "https://www.docsports.com/free-picks/football/2026/san-diego-state-aztecs-vs-unlv-rebels-prediction-12-24-2026-college-football-picks-best-bets-odds.html",
-   "note": "Take the Aztecs +2.5 (stats-only writeup)"
+   "note": "Take the Aztecs +2.5 (stats-only writeup)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -389,7 +421,8 @@
    "line": -2.5,
    "source": "The Rx / Ryan Callahan",
    "url": "https://www.therx.com/college-football/san-diego-state-unlv-hawaii-bowl-picks-2026/58092/",
-   "note": "Arnold's dual-threat ability extends drives; pass at -3.5; projects 26-20"
+   "note": "Arnold's dual-threat ability extends drives; pass at -3.5; projects 26-20",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -401,7 +434,8 @@
    "side": "under",
    "source": "The Rx / Ryan Callahan",
    "url": "https://www.therx.com/college-football/san-diego-state-unlv-hawaii-bowl-picks-2026/58092/",
-   "note": "None of SDSU's last five games topped 46 points"
+   "note": "None of SDSU's last five games topped 46 points",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -413,7 +447,8 @@
    "side": "under",
    "source": "SBG Global / Patrick Jones",
    "url": "https://www.sbgglobal.eu/ncaa-college-football-betting/hawaii-bowl-unlv-vs-san-diego-state-aztecs-betting-analysis/",
-   "note": "Best bet 'UNLV and Under'; sharps on UNLV and under"
+   "note": "Best bet 'UNLV and Under'; sharps on UNLV and under",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -588,7 +623,8 @@
    "stat": "passing touchdowns",
    "source": "bet365 News / Spotlight Sports Group",
    "url": "https://news.bet365.com/en-us/article/tnf-texans-eagles-predictions-player-props-odds/2026122313274166741",
-   "note": "McKee has 2 TD passes in five games with a 35.1 passer rating (+135)"
+   "note": "McKee has 2 TD passes in five games with a 35.1 passer rating (+135)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -602,7 +638,8 @@
    "stat": "rushing yards",
    "source": "97.5 The Fanatic / Ezra Bernstein",
    "url": "https://975thefanatic.com/2026/12/23/houston-texans-vs-philadelphia-eagles-odds-and-predictions/",
-   "note": "Line 'ludicrously low' vs. defense allowing 132.2 rush ypg; Texans expected to lead"
+   "note": "Line 'ludicrously low' vs. defense allowing 132.2 rush ypg; Texans expected to lead",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -687,7 +724,8 @@
    "stat": "completions",
    "source": "SportsbookReview / Liam Fox",
    "url": "https://www.sportsbookreview.com/picks/nfl/",
-   "note": "Checkdown-friendly McKee went over this line in all five career starts"
+   "note": "Checkdown-friendly McKee went over this line in all five career starts",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -701,7 +739,8 @@
    "stat": "rushing yards",
    "source": "SportsbookReview / Liam Fox",
    "url": "https://www.sportsbookreview.com/picks/nfl/",
-   "note": "Low line for a starting RB; Marks cleared it in 7 of last 9"
+   "note": "Low line for a starting RB; Marks cleared it in 7 of last 9",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -780,7 +819,8 @@
    "stat": "receiving yards",
    "source": "Doc's Sports / Joey House",
    "url": "https://www.docsports.com/2026/thursday-night-football-picks-houston-texans-philadelphia-eagles-best-bets.html",
-   "note": "McKee's shaky starts, Houston's 10th-ranked pass D and short throws in rain"
+   "note": "McKee's shaky starts, Houston's 10th-ranked pass D and short throws in rain",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -833,7 +873,8 @@
    "side": "under",
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/news/basketball/spurs-vs-knicks-76ers-vs-lakers-nba-christmas-day-odds-best-bets",
-   "note": "Both defenses allow ~106 ppg and key scorers may be missing"
+   "note": "Both defenses allow ~106 ppg and key scorers may be missing",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -847,7 +888,8 @@
    "stat": "points+rebounds",
    "source": "Pickswise / Filip Tomic",
    "url": "https://www.pickswise.com/nba/news/nba-christmas-day-best-bets-picks-and-predictions-for-2026/",
-   "note": "Towns has a double-double every game and 15+ rebounds in three straight"
+   "note": "Towns has a double-double every game and 15+ rebounds in three straight",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -859,7 +901,8 @@
    "line": 4.5,
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/24/spurs-vs-knicks-prediction-expert-picks-odds-stats-and-best-bets-friday-december-25-2026/",
-   "note": "Data-driven pick; no written reasoning (projects Spurs 111-107)"
+   "note": "Data-driven pick; no written reasoning (projects Spurs 111-107)",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -871,7 +914,8 @@
    "side": "over",
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/24/spurs-vs-knicks-prediction-expert-picks-odds-stats-and-best-bets-friday-december-25-2026/",
-   "note": "Teams combine for 224.8 ppg, 10.3 above the total"
+   "note": "Teams combine for 224.8 ppg, 10.3 above the total",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -883,7 +927,8 @@
    "line": -3.5,
    "source": "ESPN / Eric Moody",
    "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-   "note": "Spurs outscore opponents by 10.5 ppg as road favorites; lays 3.5 even if Brunson returns"
+   "note": "Spurs outscore opponents by 10.5 ppg as road favorites; lays 3.5 even if Brunson returns",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -894,7 +939,8 @@
    "team": "San Antonio Spurs",
    "source": "ESPN / Zach Kram",
    "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-   "note": "Straight-up winner pick: Spurs"
+   "note": "Straight-up winner pick: Spurs",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -905,7 +951,8 @@
    "team": "San Antonio Spurs",
    "source": "ESPN / Ben Golliver",
    "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-   "note": "Straight-up winner pick: Spurs"
+   "note": "Straight-up winner pick: Spurs",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -917,7 +964,8 @@
    "line": -3.5,
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview/san-antonio-spurs-vs-new-york-knicks-player-props-injury-report-and-prediction--nba_611733.html",
-   "note": "Spurs +9.9 point differential; Knicks winless at home since November"
+   "note": "Spurs +9.9 point differential; Knicks winless at home since November",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -929,7 +977,8 @@
    "side": "over",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview/san-antonio-spurs-vs-new-york-knicks-player-props-injury-report-and-prediction--nba_611733.html",
-   "note": "Cross-matched scoring/allowed averages project ~219"
+   "note": "Cross-matched scoring/allowed averages project ~219",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -943,7 +992,8 @@
    "stat": "points",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview/san-antonio-spurs-vs-new-york-knicks-player-props-injury-report-and-prediction--nba_611733.html",
-   "note": "Wembanyama shot 42.3% vs Knicks in the Finals with Towns guarding him"
+   "note": "Wembanyama shot 42.3% vs Knicks in the Finals with Towns guarding him",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -957,7 +1007,8 @@
    "stat": "rebounds",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview/san-antonio-spurs-vs-new-york-knicks-player-props-injury-report-and-prediction--nba_611733.html",
-   "note": "No other Knicks starter averages more than Hart's 6.5 boards"
+   "note": "No other Knicks starter averages more than Hart's 6.5 boards",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -969,7 +1020,8 @@
    "line": -3.5,
    "source": "TheRX / Jordan Harlow",
    "url": "https://www.therx.com/nba/spurs-knicks-prediction-december-25-2026/58227/",
-   "note": "Spurs +10.1 ppg margin vs Knicks' +2.4; Harper and Castle add depth"
+   "note": "Spurs +10.1 ppg margin vs Knicks' +2.4; Harper and Castle add depth",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -981,7 +1033,8 @@
    "side": "over",
    "source": "TheRX / Jordan Harlow",
    "url": "https://www.therx.com/nba/spurs-knicks-prediction-december-25-2026/58227/",
-   "note": "Knicks average 109 and Spurs allow 106.2; injury-sensitive lean"
+   "note": "Knicks average 109 and Spurs allow 106.2; injury-sensitive lean",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -993,7 +1046,8 @@
    "side": "over",
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/packers-vs-bears-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026",
-   "note": "GB 7th in EPA/pass vs a Bears secondary missing CBs; Chicago just got lit up by Buffalo"
+   "note": "GB 7th in EPA/pass vs a Bears secondary missing CBs; Chicago just got lit up by Buffalo",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1005,7 +1059,8 @@
    "line": 3.5,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
-   "note": "GB edge vs banged-up Bears secondary; Love threw for 367 in a 31-7 win in first meeting"
+   "note": "GB edge vs banged-up Bears secondary; Love threw for 367 in a 31-7 win in first meeting",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1017,7 +1072,8 @@
    "side": "over",
    "source": "Covers / Neil Parker",
    "url": "https://www.covers.com/nfl/packers-vs-bears-prediction-picks-odds-dec-25-2026",
-   "note": "Both offenses scoring heavily lately; four Bears DBs missed Tuesday practice (playable to 49.5)"
+   "note": "Both offenses scoring heavily lately; four Bears DBs missed Tuesday practice (playable to 49.5)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1031,7 +1087,8 @@
    "stat": "anytime TD",
    "source": "Covers / Neil Parker",
    "url": "https://www.covers.com/nfl/packers-vs-bears-prediction-picks-odds-dec-25-2026",
-   "note": "Scored in 3 of last 4 with nine red-zone carries; GB has allowed 18 TDs to RBs"
+   "note": "Scored in 3 of last 4 with nine red-zone carries; GB has allowed 18 TDs to RBs",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1043,7 +1100,8 @@
    "line": 3.5,
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/packers-vs-bears-predictions-week-16-christmas-day-odds-picks-and-player-props/",
-   "note": "Likes GB's deep passing vs Chicago's struggling pass defense in a close game"
+   "note": "Likes GB's deep passing vs Chicago's struggling pass defense in a close game",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1057,7 +1115,8 @@
    "stat": "receiving yards",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/packers-vs-bears-predictions-week-16-christmas-day-odds-picks-and-player-props/",
-   "note": "Lean: OptaAI projects ~98 yards; Golden had 123 vs Chicago in October"
+   "note": "Lean: OptaAI projects ~98 yards; Golden had 123 vs Chicago in October",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1069,7 +1128,8 @@
    "line": 3.5,
    "source": "WagerTalk / GoldSheet",
    "url": "https://www.wagertalk.com/news/nfl/packers-vs-bears-predictions-picks-and-odds-december-25-2026/",
-   "note": "Best bet: Chicago secondary depleted and GB defense rested after only 40 plays vs Miami"
+   "note": "Best bet: Chicago secondary depleted and GB defense rested after only 40 plays vs Miami",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1081,7 +1141,8 @@
    "side": "over",
    "source": "WagerTalk / GoldSheet",
    "url": "https://www.wagertalk.com/news/nfl/packers-vs-bears-predictions-picks-and-odds-december-25-2026/",
-   "note": "Love vs injured DBs and Williams coming off a 391-yard game"
+   "note": "Love vs injured DBs and Williams coming off a 391-yard game",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1093,7 +1154,8 @@
    "line": 4.5,
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/news/football/bills-vs-broncos-packers-vs-bears-nfl-week-16-odds-and-best-bets",
-   "note": "Small-stakes lean: GB at +4.5 is the better side of a split market (pass at +3.5)"
+   "note": "Small-stakes lean: GB at +4.5 is the better side of a split market (pass at +3.5)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1105,7 +1167,8 @@
    "side": "over",
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/en-ca/news/football/bills-vs-broncos-rams-vs-seahawks-nfl-christmas-odds-picks-2026",
-   "note": "Chicago's thin secondary vs Green Bay's strong passing game"
+   "note": "Chicago's thin secondary vs Green Bay's strong passing game",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1117,7 +1180,8 @@
    "line": -3.5,
    "source": "Sports Gambling Podcast / Cody Zeeb",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/23/christmas-day-2026-nfl-picks-preview-and-best-bets/",
-   "note": "Best bet: Bears too good at home; Caleb Williams missed GB's earlier blowout win"
+   "note": "Best bet: Bears too good at home; Caleb Williams missed GB's earlier blowout win",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1129,7 +1193,8 @@
    "line": -3.5,
    "source": "VegasOdds / Tom McNeil",
    "url": "https://www.vegasodds.com/nfl/picks/christmas-games/",
-   "note": "Expects a Chicago response at home after its eight-game win streak ended in Buffalo"
+   "note": "Expects a Chicago response at home after its eight-game win streak ended in Buffalo",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1143,7 +1208,8 @@
    "stat": "receptions",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/american-football/nfl-week-16-player-props",
-   "note": "Expects Watson heavily involved, especially if Green Bay trails"
+   "note": "Expects Watson heavily involved, especially if Green Bay trails",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1155,7 +1221,8 @@
    "line": 6.5,
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/news/basketball/spurs-vs-knicks-76ers-vs-lakers-nba-christmas-day-odds-best-bets",
-   "note": "Top two East teams; 6.5 points is too many (author's strongest opinion)"
+   "note": "Top two East teams; 6.5 points is too many (author's strongest opinion)",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1166,7 +1233,8 @@
    "team": "Miami Heat",
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/news/basketball/spurs-vs-knicks-76ers-vs-lakers-nba-christmas-day-odds-best-bets",
-   "note": "Heat moneyline (+190) offered as a bolder small-stake upset option"
+   "note": "Heat moneyline (+190) offered as a bolder small-stake upset option",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1178,7 +1246,8 @@
    "side": "over",
    "source": "Pickswise / Filip Tomic",
    "url": "https://www.pickswise.com/nba/news/nba-christmas-day-best-bets-picks-and-predictions-for-2026/",
-   "note": "Miami scoring more this year and Boston's pace up over last three games"
+   "note": "Miami scoring more this year and Boston's pace up over last three games",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1190,7 +1259,8 @@
    "line": -6.5,
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/24/celtics-vs-heat-prediction-expert-picks-odds-stats-and-best-bets-friday-december-25-2026/",
-   "note": "Data-driven pick; no written reasoning (projects Celtics 118-108)"
+   "note": "Data-driven pick; no written reasoning (projects Celtics 118-108)",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1202,7 +1272,8 @@
    "side": "under",
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/24/celtics-vs-heat-prediction-expert-picks-odds-stats-and-best-bets-friday-december-25-2026/",
-   "note": "Data-driven pick; no written reasoning"
+   "note": "Data-driven pick; no written reasoning",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1214,7 +1285,8 @@
    "line": -6.5,
    "source": "ClutchPoints / Richard Pereira",
    "url": "https://clutchpoints.com/betting/heat-vs-celtics-prediction-odds-pick-2026-nba-christmas-day-showdown",
-   "note": "Boston on a win streak and expected to pull away"
+   "note": "Boston on a win streak and expected to pull away",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1226,7 +1298,8 @@
    "side": "over",
    "source": "ClutchPoints / Richard Pereira",
    "url": "https://clutchpoints.com/betting/heat-vs-celtics-prediction-odds-pick-2026-nba-christmas-day-showdown",
-   "note": "Author expects the game to go over"
+   "note": "Author expects the game to go over",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1238,7 +1311,8 @@
    "line": -6.5,
    "source": "ESPN / Eric Moody",
    "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-   "note": "Miami scores 9.1 fewer on road; Boston has won eight straight behind Tatum"
+   "note": "Miami scores 9.1 fewer on road; Boston has won eight straight behind Tatum",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1249,7 +1323,8 @@
    "team": "Boston Celtics",
    "source": "ESPN / Zach Kram",
    "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-   "note": "Straight-up winner pick: Celtics"
+   "note": "Straight-up winner pick: Celtics",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1260,7 +1335,8 @@
    "team": "Miami Heat",
    "source": "ESPN / Ben Golliver",
    "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-   "note": "Straight-up winner pick: Heat"
+   "note": "Straight-up winner pick: Heat",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1272,7 +1348,8 @@
    "line": -6.5,
    "source": "TheRX / Jordan Harlow",
    "url": "https://www.therx.com/nba/heat-celtics-prediction-december-25-2026/58230/",
-   "note": "Boston 11-2 at home; projects ~118-110 Celtics"
+   "note": "Boston 11-2 at home; projects ~118-110 Celtics",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1284,7 +1361,8 @@
    "side": "over",
    "source": "TheRX / Jordan Harlow",
    "url": "https://www.therx.com/nba/heat-celtics-prediction-december-25-2026/58230/",
-   "note": "Miami's scoring pace and Antetokounmpo's early offense push it over"
+   "note": "Miami's scoring pace and Antetokounmpo's early offense push it over",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1296,7 +1374,8 @@
    "line": -3.5,
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/bills-vs-broncos-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026",
-   "note": "Bills have covered 10 of 14 and are motivated by the AFC No. 1 seed"
+   "note": "Bills have covered 10 of 14 and are motivated by the AFC No. 1 seed",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1308,7 +1387,8 @@
    "line": -3.5,
    "source": "Covers / Neil Parker",
    "url": "https://www.covers.com/nfl/bills-vs-broncos-prediction-picks-odds-dec-25-2026",
-   "note": "Denver covered once in last four (vs weak QBs); Buffalo 2nd in offensive DVOA"
+   "note": "Denver covered once in last four (vs weak QBs); Buffalo 2nd in offensive DVOA",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1322,7 +1402,8 @@
    "stat": "anytime TD",
    "source": "Covers / Neil Parker",
    "url": "https://www.covers.com/nfl/bills-vs-broncos-prediction-picks-odds-dec-25-2026",
-   "note": "Eight TDs and 21 of Denver's 30 red-zone carries over last seven; Bills 25th in run D DVOA"
+   "note": "Eight TDs and 21 of Denver's 30 red-zone carries over last seven; Bills 25th in run D DVOA",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1334,7 +1415,8 @@
    "line": 3,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
-   "note": "Denver 6-0 SU and ATS at home and can clinch a playoff berth"
+   "note": "Denver 6-0 SU and ATS at home and can clinch a playoff berth",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1346,7 +1428,8 @@
    "line": -3,
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/bills-vs-broncos-predictions-week-16-christmas-day-odds-picks-and-player-props/",
-   "note": "Denver can't keep pace with Buffalo's offense through three quarters"
+   "note": "Denver can't keep pace with Buffalo's offense through three quarters",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1360,7 +1443,8 @@
    "stat": "longest rush",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/bills-vs-broncos-predictions-week-16-christmas-day-odds-picks-and-player-props/",
-   "note": "Lean: Cook has recent runs of 34 and 48 yards; Denver allows 6.0 explosive plays per game"
+   "note": "Lean: Cook has recent runs of 34 and 48 yards; Denver allows 6.0 explosive plays per game",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1372,7 +1456,8 @@
    "line": -3,
    "source": "ESPN / Eric Moody",
    "url": "https://abc7.com/post/early-bets-week-16-favorites-take-before-lines-move/20185120/",
-   "note": "Buffalo scored 74 points in last two wins; three of six road wins by exactly three"
+   "note": "Buffalo scored 74 points in last two wins; three of six road wins by exactly three",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1384,7 +1469,8 @@
    "line": -3,
    "source": "WagerTalk / GoldSheet",
    "url": "https://www.wagertalk.com/news/nfl/bills-vs-broncos-predictions-picks-and-odds-december-25-2026/",
-   "note": "Buffalo has an extra day of rest and outplayed Denver in last season's playoff meeting"
+   "note": "Buffalo has an extra day of rest and outplayed Denver in last season's playoff meeting",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1396,7 +1482,8 @@
    "side": "over",
    "source": "WagerTalk / GoldSheet",
    "url": "https://www.wagertalk.com/news/nfl/bills-vs-broncos-predictions-picks-and-odds-december-25-2026/",
-   "note": "Best bet: Bills' last three games averaged 62.3 points; Denver over in 7 of last 8"
+   "note": "Best bet: Bills' last three games averaged 62.3 points; Denver over in 7 of last 8",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1408,7 +1495,8 @@
    "line": 3,
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/news/football/bills-vs-broncos-packers-vs-bears-nfl-week-16-odds-and-best-bets",
-   "note": "Denver unbeaten at home and getting a field goal"
+   "note": "Denver unbeaten at home and getting a field goal",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1420,7 +1508,8 @@
    "line": -3,
    "source": "Sports Gambling Podcast / Cody Zeeb",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/23/christmas-day-2026-nfl-picks-preview-and-best-bets/",
-   "note": "Best bet: Buffalo's clearly better offense plus revenge motive"
+   "note": "Best bet: Buffalo's clearly better offense plus revenge motive",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1432,7 +1521,8 @@
    "line": -3,
    "source": "VegasOdds / Tom McNeil",
    "url": "https://www.vegasodds.com/nfl/picks/christmas-games/",
-   "note": "Buffalo's offense has scored on good teams; only to -3 since Denver wins close games"
+   "note": "Buffalo's offense has scored on good teams; only to -3 since Denver wins close games",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1446,7 +1536,8 @@
    "stat": "passing yards",
    "source": "SportsBettingDime / Brady Trettenero",
    "url": "https://www.sportsbettingdime.com/news/nfl/early-nfl-player-props-week-16-bo-nix-tetairoa-mcmillan-2026/",
-   "note": "Nix cleared this in three straight; Bills just allowed 391 passing yards to Caleb Williams"
+   "note": "Nix cleared this in three straight; Bills just allowed 391 passing yards to Caleb Williams",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1460,7 +1551,8 @@
    "stat": "anytime TD",
    "source": "SportsbookReview / LJ Blut",
    "url": "https://www.sportsbookreview.com/picks/nfl/anytime-touchdown-scorer-predictions-week-16-2026/",
-   "note": "Reliable goal-line back with TDs in three straight games"
+   "note": "Reliable goal-line back with TDs in three straight games",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1474,7 +1566,8 @@
    "stat": "anytime TD",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/american-football/nfl-week-16-player-props",
-   "note": "Reliable target who creates after the catch; value at +205"
+   "note": "Reliable target who creates after the catch; value at +205",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1486,7 +1579,8 @@
    "line": -7.5,
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/news/basketball/spurs-vs-knicks-76ers-vs-lakers-nba-christmas-day-odds-best-bets",
-   "note": "Doncic averaging 36.5, Embiid out, Philly 4-6 in last 10"
+   "note": "Doncic averaging 36.5, Embiid out, Philly 4-6 in last 10",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1500,7 +1594,8 @@
    "stat": "threes",
    "source": "Pickswise / Filip Tomic",
    "url": "https://www.pickswise.com/nba/news/nba-christmas-day-best-bets-picks-and-predictions-for-2026/",
-   "note": "LeBron hitting ~3 threes per game on 53.8% in December (2+ made threes)"
+   "note": "LeBron hitting ~3 threes per game on 53.8% in December (2+ made threes)",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1512,7 +1607,8 @@
    "line": -3.5,
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/24/lakers-vs-76ers-prediction-expert-picks-odds-stats-and-best-bets-friday-december-25-2026/",
-   "note": "Data-driven pick; Lakers 19-11 ATS (projects 117-109)"
+   "note": "Data-driven pick; Lakers 19-11 ATS (projects 117-109)",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1524,7 +1620,8 @@
    "side": "over",
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/24/lakers-vs-76ers-prediction-expert-picks-odds-stats-and-best-bets-friday-december-25-2026/",
-   "note": "Teams combine for 227.4 ppg, 3.9 above the total"
+   "note": "Teams combine for 227.4 ppg, 3.9 above the total",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1535,7 +1632,8 @@
    "team": "Los Angeles Lakers",
    "source": "ESPN / Zach Kram",
    "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-   "note": "Straight-up winner pick: Lakers"
+   "note": "Straight-up winner pick: Lakers",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1546,7 +1644,8 @@
    "team": "Los Angeles Lakers",
    "source": "ESPN / Ben Golliver",
    "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-   "note": "Straight-up winner pick: Lakers"
+   "note": "Straight-up winner pick: Lakers",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1558,7 +1657,8 @@
    "line": -3.5,
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview/philadelphia-76ers-vs-los-angeles-lakers-player-props-injury-report-and-prediction--nba_611736.html",
-   "note": "Lakers 10-4 at home; 76ers' last four losses all by double digits"
+   "note": "Lakers 10-4 at home; 76ers' last four losses all by double digits",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1570,7 +1670,8 @@
    "side": "under",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview/philadelphia-76ers-vs-los-angeles-lakers-player-props-injury-report-and-prediction--nba_611736.html",
-   "note": "Four of Philly's last five went under; Embiid out"
+   "note": "Four of Philly's last five went under; Embiid out",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1584,7 +1685,8 @@
    "stat": "rebounds",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview/philadelphia-76ers-vs-los-angeles-lakers-player-props-injury-report-and-prediction--nba_611736.html",
-   "note": "Philly missing the big who'd keep him off the glass"
+   "note": "Philly missing the big who'd keep him off the glass",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1598,7 +1700,8 @@
    "stat": "points",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview/philadelphia-76ers-vs-los-angeles-lakers-player-props-injury-report-and-prediction--nba_611736.html",
-   "note": "Carries heavy scoring share whether or not Doncic plays"
+   "note": "Carries heavy scoring share whether or not Doncic plays",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1612,7 +1715,8 @@
    "stat": "threes",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/la-lakers/preview/philadelphia-76ers-vs-los-angeles-lakers-player-props-injury-report-and-prediction--nba_611736.html",
-   "note": "Deep shot unreliable; defenses can crowd him with Embiid out"
+   "note": "Deep shot unreliable; defenses can crowd him with Embiid out",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1624,7 +1728,8 @@
    "line": -7.5,
    "source": "TheRX / Jordan Harlow",
    "url": "https://www.therx.com/nba/76ers-lakers-prediction-december-25-2026/58228/",
-   "note": "Embiid's absence lets Kessler exploit Philly frontcourt; projects 118-106"
+   "note": "Embiid's absence lets Kessler exploit Philly frontcourt; projects 118-106",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1636,7 +1741,8 @@
    "side": "under",
    "source": "TheRX / Jordan Harlow",
    "url": "https://www.therx.com/nba/76ers-lakers-prediction-december-25-2026/58228/",
-   "note": "Embiid out makes a lower-scoring game plausible"
+   "note": "Embiid out makes a lower-scoring game plausible",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1648,7 +1754,8 @@
    "line": 4.5,
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/news/basketball/spurs-vs-knicks-76ers-vs-lakers-nba-christmas-day-odds-best-bets",
-   "note": "SGA best player on floor; both teams missing key players"
+   "note": "SGA best player on floor; both teams missing key players",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1660,7 +1767,8 @@
    "line": -3.5,
    "source": "Pickswise / Filip Tomic",
    "url": "https://www.pickswise.com/nba/news/nba-christmas-day-best-bets-picks-and-predictions-for-2026/",
-   "note": "OKC injury-hit on third game in four nights; Minnesota leads in 3P accuracy"
+   "note": "OKC injury-hit on third game in four nights; Minnesota leads in 3P accuracy",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1671,7 +1779,8 @@
    "team": "Minnesota Timberwolves",
    "source": "ESPN / Zach Kram",
    "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-   "note": "Straight-up winner pick: Timberwolves"
+   "note": "Straight-up winner pick: Timberwolves",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1682,7 +1791,8 @@
    "team": "Minnesota Timberwolves",
    "source": "ESPN / Ben Golliver",
    "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-   "note": "Straight-up winner pick: Timberwolves"
+   "note": "Straight-up winner pick: Timberwolves",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1694,7 +1804,8 @@
    "line": -4.5,
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/okc-thunder/preview/oklahoma-city-thunder-vs-minnesota-timberwolves-player-props-injury-report-and-prediction--nba_611739.html",
-   "note": "Minnesota net rating +6.8 vs OKC +2.6"
+   "note": "Minnesota net rating +6.8 vs OKC +2.6",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1706,7 +1817,8 @@
    "side": "under",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/okc-thunder/preview/oklahoma-city-thunder-vs-minnesota-timberwolves-player-props-injury-report-and-prediction--nba_611739.html",
-   "note": "Wolves home games average 221.9; OKC pace 97.8"
+   "note": "Wolves home games average 221.9; OKC pace 97.8",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1720,7 +1832,8 @@
    "stat": "rebounds",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/okc-thunder/preview/oklahoma-city-thunder-vs-minnesota-timberwolves-player-props-injury-report-and-prediction--nba_611739.html",
-   "note": "Had 16 boards in first meeting; Wolves' poor FT shooting adds misses"
+   "note": "Had 16 boards in first meeting; Wolves' poor FT shooting adds misses",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1734,7 +1847,8 @@
    "stat": "assists",
    "source": "Sports Mole / Vladimir Kovacevic",
    "url": "https://www.sportsmole.co.uk/basketball/okc-thunder/preview/oklahoma-city-thunder-vs-minnesota-timberwolves-player-props-injury-report-and-prediction--nba_611739.html",
-   "note": "Had eight assists vs OKC in November despite leaving early"
+   "note": "Had eight assists vs OKC in November despite leaving early",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1746,7 +1860,8 @@
    "line": -3.5,
    "source": "TheRX / Jordan Harlow",
    "url": "https://www.therx.com/nba/thunder-timberwolves-prediction-december-25-2026/58243/",
-   "note": "Won by seven in first meeting; Mitchell's absence lets Wolves load up on SGA"
+   "note": "Won by seven in first meeting; Mitchell's absence lets Wolves load up on SGA",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1758,7 +1873,8 @@
    "side": "under",
    "source": "TheRX / Jordan Harlow",
    "url": "https://www.therx.com/nba/thunder-timberwolves-prediction-december-25-2026/58243/",
-   "note": "Without Mitchell, OKC struggles to score when SGA sits"
+   "note": "Without Mitchell, OKC struggles to score when SGA sits",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1770,7 +1886,8 @@
    "line": 4.5,
    "source": "Sports Illustrated / Peter Dewey",
    "url": "https://www.si.com/betting/rams-vs-seahawks-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026",
-   "note": "Two elite defenses, Seattle 21st in EPA/rush with Charbonnet in concussion protocol; trusts Stafford"
+   "note": "Two elite defenses, Seattle 21st in EPA/rush with Charbonnet in concussion protocol; trusts Stafford",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1782,7 +1899,8 @@
    "line": -3.5,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
-   "note": "Seattle allows ~4.3 yards per snap; Rams without Nacua; Seattle has extra rest"
+   "note": "Seattle allows ~4.3 yards per snap; Rams without Nacua; Seattle has extra rest",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1794,7 +1912,8 @@
    "line": -3.5,
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/rams-vs-seahawks-predictions-week-16-christmas-day-odds-picks-and-player-props/",
-   "note": "Seattle's run defense and pass rush limit Stafford; home offense wins a close one"
+   "note": "Seattle's run defense and pass rush limit Stafford; home offense wins a close one",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1808,7 +1927,8 @@
    "stat": "rushing yards",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/nfl/rams-vs-seahawks-predictions-week-16-christmas-day-odds-picks-and-player-props/",
-   "note": "Lean: Seattle's top-tier front; OptaAI projects ~59.6 yards"
+   "note": "Lean: Seattle's top-tier front; OptaAI projects ~59.6 yards",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1820,7 +1940,8 @@
    "line": 3.5,
    "source": "bet365 News / Partner Author",
    "url": "https://news.bet365.com/en-us/article/nfl-rams-seahawks-predictions-player-props-odds/2026122318043143855",
-   "note": "Corum's workload and Myles Garrett ending drives keep LA inside the number"
+   "note": "Corum's workload and Myles Garrett ending drives keep LA inside the number",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1832,7 +1953,8 @@
    "side": "under",
    "source": "bet365 News / Partner Author",
    "url": "https://news.bet365.com/en-us/article/nfl-rams-seahawks-predictions-player-props-odds/2026122318043143855",
-   "note": "Seattle's big games came vs NFC East; expects Seahawks to settle for field goals"
+   "note": "Seattle's big games came vs NFC East; expects Seahawks to settle for field goals",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1844,7 +1966,8 @@
    "line": 3.5,
    "source": "ClutchPoints / Garrett Kerman",
    "url": "https://clutchpoints.com/betting/rams-vs-seahawks-prediction-odds-pick-for-week-16-christmas-day-showdown-2026",
-   "note": "Value in the points in a tight divisional game; LA's balance and pass rush"
+   "note": "Value in the points in a tight divisional game; LA's balance and pass rush",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1856,7 +1979,8 @@
    "side": "under",
    "source": "ClutchPoints / Garrett Kerman",
    "url": "https://clutchpoints.com/betting/rams-vs-seahawks-prediction-odds-pick-for-week-16-christmas-day-showdown-2026",
-   "note": "Two stingy defenses plus short-week fatigue"
+   "note": "Two stingy defenses plus short-week fatigue",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1868,7 +1992,8 @@
    "line": -3.5,
    "source": "TheRx / Tyler McKenna",
    "url": "https://www.therx.com/nfl/rams-seahawks-prediction-december-25-2026/58250/",
-   "note": "Seattle's front slows Corum; Darnold's ball security limits Rams short fields"
+   "note": "Seattle's front slows Corum; Darnold's ball security limits Rams short fields",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1880,7 +2005,8 @@
    "side": "over",
    "source": "TheRx / Tyler McKenna",
    "url": "https://www.therx.com/nfl/rams-seahawks-prediction-december-25-2026/58250/",
-   "note": "JSN can score from distance to get around the Rams' red-zone defense"
+   "note": "JSN can score from distance to get around the Rams' red-zone defense",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1892,7 +2018,8 @@
    "side": "under",
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/news/football/bills-vs-broncos-packers-vs-bears-nfl-week-16-odds-and-best-bets",
-   "note": "Lean: Seattle defense allows about 16.6 points per game"
+   "note": "Lean: Seattle defense allows about 16.6 points per game",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1904,7 +2031,8 @@
    "line": -3.5,
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/en-ca/news/football/bills-vs-broncos-rams-vs-seahawks-nfl-christmas-odds-picks-2026",
-   "note": "Seattle's receiving edge led by Jaxon Smith-Njigba"
+   "note": "Seattle's receiving edge led by Jaxon Smith-Njigba",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1916,7 +2044,8 @@
    "line": -3.5,
    "source": "Sports Gambling Podcast / Cody Zeeb",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/23/christmas-day-2026-nfl-picks-preview-and-best-bets/",
-   "note": "Seattle won 3 of last 4 meetings; Rams 0-2 ATS as road dogs and too banged up"
+   "note": "Seattle won 3 of last 4 meetings; Rams 0-2 ATS as road dogs and too banged up",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1928,7 +2057,8 @@
    "line": -3.5,
    "source": "VegasOdds / Tom McNeil",
    "url": "https://www.vegasodds.com/nfl/picks/christmas-games/",
-   "note": "More firepower plus a defense to pressure Stafford on a short week"
+   "note": "More firepower plus a defense to pressure Stafford on a short week",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1942,7 +2072,8 @@
    "stat": "anytime TD",
    "source": "SportsbookReview / LJ Blut",
    "url": "https://www.sportsbookreview.com/picks/nfl/anytime-touchdown-scorer-predictions-week-16-2026/",
-   "note": "Darnold's top target with four TDs over his last two games"
+   "note": "Darnold's top target with four TDs over his last two games",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1956,7 +2087,8 @@
    "stat": "anytime TD",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/american-football/nfl-week-16-player-props",
-   "note": "Coming off 149 yards and a TD vs Dallas, past 1,000 rushing yards"
+   "note": "Coming off 149 yards and a TD vs Dallas, past 1,000 rushing yards",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1967,7 +2099,8 @@
    "team": "Denver Nuggets",
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/news/basketball/spurs-vs-knicks-76ers-vs-lakers-nba-christmas-day-odds-best-bets",
-   "note": "Jokic edge given Golden State's uncertain frontcourt (small stake)"
+   "note": "Jokic edge given Golden State's uncertain frontcourt (small stake)",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1979,7 +2112,8 @@
    "line": -2.5,
    "source": "Pickswise / Filip Tomic",
    "url": "https://www.pickswise.com/nba/news/nba-christmas-day-best-bets-picks-and-predictions-for-2026/",
-   "note": "Denver beat GSW by 20 and 25 this season; Warriors lost five of six"
+   "note": "Denver beat GSW by 20 and 25 this season; Warriors lost five of six",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1990,7 +2124,8 @@
    "team": "Golden State Warriors",
    "source": "ESPN / Eric Moody",
    "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-   "note": "Warriors beat Denver twice by combined 45; assumes Curry and Green return"
+   "note": "Warriors beat Denver twice by combined 45; assumes Curry and Green return",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2001,7 +2136,8 @@
    "team": "Denver Nuggets",
    "source": "ESPN / Zach Kram",
    "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-   "note": "Straight-up winner pick: Nuggets"
+   "note": "Straight-up winner pick: Nuggets",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2012,7 +2148,8 @@
    "team": "Denver Nuggets",
    "source": "ESPN / Ben Golliver",
    "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-   "note": "Straight-up winner pick: Nuggets"
+   "note": "Straight-up winner pick: Nuggets",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2024,7 +2161,8 @@
    "line": 1.5,
    "source": "TheRX / Jordan Harlow",
    "url": "https://www.therx.com/nba/nuggets-warriors-prediction-december-25-2026/58238/",
-   "note": "Covers with a win or one-point loss; third blowout unlikely"
+   "note": "Covers with a win or one-point loss; third blowout unlikely",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2036,7 +2174,8 @@
    "side": "under",
    "source": "TheRX / Jordan Harlow",
    "url": "https://www.therx.com/nba/nuggets-warriors-prediction-december-25-2026/58238/",
-   "note": "Denver forcing longer possessions keeps scoring down (riskier pick)"
+   "note": "Denver forcing longer possessions keeps scoring down (riskier pick)",
+   "result": "win"
   }
  ]
 }

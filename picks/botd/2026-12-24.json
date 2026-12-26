@@ -36,7 +36,8 @@
      "name": "Albuquerque Journal (portal opt-outs)",
      "url": "https://www.abqjournal.com/sports/portal-activity-seems-to-favor-tulane/3184155"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLTOTAL-26DEC25GBCHI-49:yes",
@@ -70,7 +71,8 @@
      "name": "WagerTalk / GoldSheet (Over 48.5)",
      "url": "https://www.wagertalk.com/news/nfl/packers-vs-bears-predictions-picks-and-odds-december-25-2026/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLTOTAL-26DEC24HOUPHI-39:no",
@@ -138,7 +140,8 @@
      "name": "Predictem (SDSU absences)",
      "url": "https://www.predictem.com/college-football/san-diego-state-vs-unlv-hawaii-bowl-preview-christmas-eve/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNBASPREAD-26DEC25MIABOS-BOS6:yes",
@@ -171,7 +174,8 @@
      "name": "ClutchPoints / Richard Pereira (Celtics −6.5)",
      "url": "https://clutchpoints.com/betting/heat-vs-celtics-prediction-odds-pick-2026-nba-christmas-day-showdown"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNFLSPREAD-26DEC25BUFDEN-DEN2:no",
@@ -204,7 +208,8 @@
      "name": "VSiN / Zachary Cohen (Bills −3)",
      "url": "https://vsin.com/nfl/bills-vs-broncos-predictions-week-16-christmas-day-odds-picks-and-player-props/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBASPREAD-26DEC25OKCMIN-MIN2:yes",
@@ -241,7 +246,8 @@
      "name": "Sports Mole / Vladimir Kovacevic (Wolves −4.5)",
      "url": "https://www.sportsmole.co.uk/basketball/okc-thunder/preview/oklahoma-city-thunder-vs-minnesota-timberwolves-player-props-injury-report-and-prediction--nba_611739.html"
     }
-   ]
+   ],
+   "result": "loss"
   }
  ]
 }

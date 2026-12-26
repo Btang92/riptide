@@ -2452,7 +2452,8 @@
    "line": -2.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-21-to-26-2026",
-   "note": "Tulane's bowl eligibility came via narrow wins; Wyoming run game 10th in success rate"
+   "note": "Tulane's bowl eligibility came via narrow wins; Wyoming run game 10th in success rate",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2463,7 +2464,8 @@
    "team": "Wyoming Cowboys",
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-season-2026",
-   "note": "Wyoming has regional edge in Albuquerque and more solid overall profile (-133)"
+   "note": "Wyoming has regional edge in Albuquerque and more solid overall profile (-133)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2475,7 +2477,8 @@
    "line": -2.5,
    "source": "ClutchPoints / Bryan Logan",
    "url": "https://clutchpoints.com/ncaa-football/picks-predictions-odds-for-every-2026-college-football-bowl-game",
-   "note": "Predicts Wyoming 18-12; Tulane offense outside top 75 in most categories"
+   "note": "Predicts Wyoming 18-12; Tulane offense outside top 75 in most categories",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2487,7 +2490,8 @@
    "line": -2.5,
    "source": "RotoWire / Chris Benzine",
    "url": "https://www.rotowire.com/cfootball/article/2026-27-college-football-bowl-staff-picks-151362",
-   "note": "RotoWire staff ATS pick (staff 10-3 on Wyoming -2.5)"
+   "note": "RotoWire staff ATS pick (staff 10-3 on Wyoming -2.5)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2499,7 +2503,8 @@
    "line": -2.5,
    "source": "RotoWire / Henry Bredemeier",
    "url": "https://www.rotowire.com/cfootball/article/2026-27-college-football-bowl-staff-picks-151362",
-   "note": "RotoWire staff ATS pick (staff 10-3 on Wyoming -2.5)"
+   "note": "RotoWire staff ATS pick (staff 10-3 on Wyoming -2.5)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2511,7 +2516,8 @@
    "line": 2.5,
    "source": "RotoWire / Greg Vara",
    "url": "https://www.rotowire.com/cfootball/article/2026-27-college-football-bowl-staff-picks-151362",
-   "note": "RotoWire staff ATS pick (staff 10-3 on Wyoming -2.5)"
+   "note": "RotoWire staff ATS pick (staff 10-3 on Wyoming -2.5)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2523,7 +2529,8 @@
    "line": -1.5,
    "source": "Pickswise / Joe Williams",
    "url": "https://www.pickswise.com/college-football/games/tulane-wyoming-college-football-2026-12-24-1430/picks/",
-   "note": "Tulane covered 2 of last 6; Wyoming covered 6 of last 7 and senior dual-threat QB returns"
+   "note": "Tulane covered 2 of last 6; Wyoming covered 6 of last 7 and senior dual-threat QB returns",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2534,7 +2541,8 @@
    "team": "Wyoming Cowboys",
    "source": "FanDuel Research / numberFire (Data Skrive)",
    "url": "https://www.fanduel.com/research/wyoming-vs-tulane-new-mexico-bowl-college-football-odds-picks-best-bets-for-12-24-2026",
-   "note": "numberFire gives Wyoming 62.8% win probability"
+   "note": "numberFire gives Wyoming 62.8% win probability",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2546,7 +2554,8 @@
    "line": -2.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-21-to-26-2026",
-   "note": "SDSU outside top 125 in offensive and defensive success rate with injuries/portal losses; UNLV has Jackson Arnold"
+   "note": "SDSU outside top 125 in offensive and defensive success rate with injuries/portal losses; UNLV has Jackson Arnold",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2557,7 +2566,8 @@
    "team": "UNLV Rebels",
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-season-2026",
-   "note": "SDSU coming off conference-title loss; UNLV had more prep time and steadier offense (-127)"
+   "note": "SDSU coming off conference-title loss; UNLV had more prep time and steadier offense (-127)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2569,7 +2579,8 @@
    "line": -1.5,
    "source": "ClutchPoints / Bryan Logan",
    "url": "https://clutchpoints.com/ncaa-football/picks-predictions-odds-for-every-2026-college-football-bowl-game",
-   "note": "Predicts UNLV 31-20; better offense and extra prep time vs. poor SDSU scoring defense"
+   "note": "Predicts UNLV 31-20; better offense and extra prep time vs. poor SDSU scoring defense",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2581,7 +2592,8 @@
    "line": 1.5,
    "source": "RotoWire / Spencer Teman",
    "url": "https://www.rotowire.com/cfootball/article/2026-27-college-football-bowl-staff-picks-151362",
-   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)"
+   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2593,7 +2605,8 @@
    "line": 1.5,
    "source": "RotoWire / Daniel Dobish",
    "url": "https://www.rotowire.com/cfootball/article/2026-27-college-football-bowl-staff-picks-151362",
-   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)"
+   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2605,7 +2618,8 @@
    "line": -1.5,
    "source": "RotoWire / Chris Benzine",
    "url": "https://www.rotowire.com/cfootball/article/2026-27-college-football-bowl-staff-picks-151362",
-   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)"
+   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2617,7 +2631,8 @@
    "line": -1.5,
    "source": "RotoWire / Luke Nemoir",
    "url": "https://www.rotowire.com/cfootball/article/2026-27-college-football-bowl-staff-picks-151362",
-   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)"
+   "note": "RotoWire staff ATS pick (staff 8-5 on San Diego State +1.5)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2629,7 +2644,8 @@
    "line": -2.5,
    "source": "Pickswise / Aaron Taylor",
    "url": "https://www.pickswise.com/college-football/games/unlv-san-diego-state-college-football-2026-12-24-1900/picks/",
-   "note": "Market underrates UNLV (3 straight wins); SDSU pass defense near the bottom (playable to -4.5)"
+   "note": "Market underrates UNLV (3 straight wins); SDSU pass defense near the bottom (playable to -4.5)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2804,7 +2820,8 @@
    "stat": "passing touchdowns",
    "source": "bet365 News / Spotlight Sports Group",
    "url": "https://news.bet365.com/en-us/article/tnf-texans-eagles-predictions-player-props-odds/2026122313274166741",
-   "note": "McKee has 2 TD passes in five games with a 35.1 passer rating (+135)"
+   "note": "McKee has 2 TD passes in five games with a 35.1 passer rating (+135)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2818,7 +2835,8 @@
    "stat": "rushing yards",
    "source": "97.5 The Fanatic / Ezra Bernstein",
    "url": "https://975thefanatic.com/2026/12/23/houston-texans-vs-philadelphia-eagles-odds-and-predictions/",
-   "note": "Line 'ludicrously low' vs. defense allowing 132.2 rush ypg; Texans expected to lead"
+   "note": "Line 'ludicrously low' vs. defense allowing 132.2 rush ypg; Texans expected to lead",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2903,7 +2921,8 @@
    "stat": "completions",
    "source": "SportsbookReview / Liam Fox",
    "url": "https://www.sportsbookreview.com/picks/nfl/",
-   "note": "Checkdown-friendly McKee went over this line in all five career starts"
+   "note": "Checkdown-friendly McKee went over this line in all five career starts",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2917,7 +2936,8 @@
    "stat": "rushing yards",
    "source": "SportsbookReview / Liam Fox",
    "url": "https://www.sportsbookreview.com/picks/nfl/",
-   "note": "Low line for a starting RB; Marks cleared it in 7 of last 9"
+   "note": "Low line for a starting RB; Marks cleared it in 7 of last 9",
+   "result": "win"
   }
  ]
 }

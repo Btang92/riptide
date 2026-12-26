@@ -11,7 +11,8 @@
    "line": -1.5,
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/christmas-day-odds-picks-predictions-2026",
-   "note": "Towns' spacing limits Wembanyama's roaming"
+   "note": "Towns' spacing limits Wembanyama's roaming",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -23,7 +24,8 @@
    "line": -5.5,
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/christmas-day-odds-picks-predictions-2026",
-   "note": "Miami's interior defense doesn't match Boston's three-heavy offense"
+   "note": "Miami's interior defense doesn't match Boston's three-heavy offense",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -35,7 +37,8 @@
    "line": 1.5,
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/christmas-day-odds-picks-predictions-2026",
-   "note": "Philly shouldn't be an underdog; Jaylen Brown can slow Doncic"
+   "note": "Philly shouldn't be an underdog; Jaylen Brown can slow Doncic",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -47,7 +50,8 @@
    "line": 3.5,
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/christmas-day-odds-picks-predictions-2026",
-   "note": "OKC without Lu Dort; Wolves can handle Thunder pressure"
+   "note": "OKC without Lu Dort; Wolves can handle Thunder pressure",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -59,7 +63,8 @@
    "line": -3.5,
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/nba/christmas-day-odds-picks-predictions-2026",
-   "note": "Healthy Denver starting five is elite"
+   "note": "Healthy Denver starting five is elite",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -71,7 +76,8 @@
    "side": "under",
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/en-ca/news/basketball/heat-vs-celtics-thunder-vs-wolves-nba-christmas-odds-picks-2026",
-   "note": "Both allow ~106 ppg and the absent players are main scorers"
+   "note": "Both allow ~106 ppg and the absent players are main scorers",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -83,7 +89,8 @@
    "line": 6.5,
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/en-ca/news/basketball/heat-vs-celtics-thunder-vs-wolves-nba-christmas-odds-picks-2026",
-   "note": "Standings gap is a point, not 6.5 on the floor"
+   "note": "Standings gap is a point, not 6.5 on the floor",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -94,7 +101,8 @@
    "team": "Miami Heat",
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/en-ca/news/basketball/heat-vs-celtics-thunder-vs-wolves-nba-christmas-odds-picks-2026",
-   "note": "Secondary play: called a fair upset price (2.81)"
+   "note": "Secondary play: called a fair upset price (2.81)",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -106,7 +114,8 @@
    "line": -7.5,
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/en-ca/news/basketball/heat-vs-celtics-thunder-vs-wolves-nba-christmas-odds-picks-2026",
-   "note": "Embiid out; Philly 4-6 in last 10; Lakers on five-game win streak"
+   "note": "Embiid out; Philly 4-6 in last 10; Lakers on five-game win streak",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -118,7 +127,8 @@
    "line": 4.5,
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/en-ca/news/basketball/heat-vs-celtics-thunder-vs-wolves-nba-christmas-odds-picks-2026",
-   "note": "Wolves' favoritism leans on record, not who is available"
+   "note": "Wolves' favoritism leans on record, not who is available",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -129,7 +139,8 @@
    "team": "Denver Nuggets",
    "source": "RG.org / Sergey Demidov",
    "url": "https://rg.org/en-ca/news/basketball/heat-vs-celtics-thunder-vs-wolves-nba-christmas-odds-picks-2026",
-   "note": "Small stake; teams almost level"
+   "note": "Small stake; teams almost level",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -141,7 +152,8 @@
    "line": -1.5,
    "source": "TheLines / Chris Kubala",
    "url": "https://www.thelines.com/nba/nba-christmas-day-predictions-opening-odds-for-2026-spurs-knicks-clash-highlights-slate/",
-   "note": "Opening-odds pick (Aug): Wembanyama a near-impossible matchup"
+   "note": "Opening-odds pick (Aug): Wembanyama a near-impossible matchup",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -153,7 +165,8 @@
    "line": -6.5,
    "source": "TheLines / Chris Kubala",
    "url": "https://www.thelines.com/nba/nba-christmas-day-predictions-opening-odds-for-2026-spurs-knicks-clash-highlights-slate/",
-   "note": "Opening-odds pick (Aug): Boston has better depth"
+   "note": "Opening-odds pick (Aug): Boston has better depth",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -164,7 +177,8 @@
    "team": "Philadelphia 76ers",
    "source": "TheLines / Chris Kubala",
    "url": "https://www.thelines.com/nba/nba-christmas-day-predictions-opening-odds-for-2026-spurs-knicks-clash-highlights-slate/",
-   "note": "Opening-odds pick (Aug): Lakers lack firepower to match Philly"
+   "note": "Opening-odds pick (Aug): Lakers lack firepower to match Philly",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -176,7 +190,8 @@
    "line": -4.5,
    "source": "TheLines / Chris Kubala",
    "url": "https://www.thelines.com/nba/nba-christmas-day-predictions-opening-odds-for-2026-spurs-knicks-clash-highlights-slate/",
-   "note": "Opening-odds pick (Aug): SGA and OKC talent edge"
+   "note": "Opening-odds pick (Aug): SGA and OKC talent edge",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -188,7 +203,8 @@
    "line": -2.5,
    "source": "TheLines / Chris Kubala",
    "url": "https://www.thelines.com/nba/nba-christmas-day-predictions-opening-odds-for-2026-spurs-knicks-clash-highlights-slate/",
-   "note": "Opening-odds pick (Aug): Warriors lack depth even at home"
+   "note": "Opening-odds pick (Aug): Warriors lack depth even at home",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -199,7 +215,8 @@
    "team": "Buffalo Bills",
    "source": "Fox Sports / AP Pro Picks",
    "url": "https://www.foxsports.com/articles/nfl/pro-picks-bills-will-beat-the-broncos-in-a-battle-for-the-afcs-no-1-seed",
-   "note": "Best bet Bills 27-20; Denver defense 16th in yards allowed"
+   "note": "Best bet Bills 27-20; Denver defense 16th in yards allowed",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -210,7 +227,8 @@
    "team": "Chicago Bears",
    "source": "Fox Sports / AP Pro Picks",
    "url": "https://www.foxsports.com/articles/nfl/pro-picks-bills-will-beat-the-broncos-in-a-battle-for-the-afcs-no-1-seed",
-   "note": "Bears 27-24"
+   "note": "Bears 27-24",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -221,7 +239,8 @@
    "team": "Seattle Seahawks",
    "source": "Fox Sports / AP Pro Picks",
    "url": "https://www.foxsports.com/articles/nfl/pro-picks-bills-will-beat-the-broncos-in-a-battle-for-the-afcs-no-1-seed",
-   "note": "Seahawks 24-23; 12-0 when Darnold has no turnover"
+   "note": "Seahawks 24-23; 12-0 when Darnold has no turnover",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -255,7 +274,8 @@
    "line": 3.5,
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/picks-and-predictions-week-16-2026",
-   "note": "Thin Chicago secondary; Packers won 31-7 in Week 5"
+   "note": "Thin Chicago secondary; Packers won 31-7 in Week 5",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -267,7 +287,8 @@
    "line": 3.5,
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/picks-and-predictions-week-16-2026",
-   "note": "Rams lean on run game; Seattle backfield compromised"
+   "note": "Rams lean on run game; Seattle backfield compromised",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -281,7 +302,8 @@
    "stat": "passing yards",
    "source": "RotoBaller / Kipp Heisterman",
    "url": "https://www.rotoballer.com/nfl-betting-picks-player-props-for-christmas-day/2028315",
-   "note": "30+ attempts in last 3; 367 yds vs Chicago in Week 5"
+   "note": "30+ attempts in last 3; 367 yds vs Chicago in Week 5",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -295,7 +317,8 @@
    "stat": "receiving yards",
    "source": "RotoBaller / Kipp Heisterman",
    "url": "https://www.rotoballer.com/nfl-betting-picks-player-props-for-christmas-day/2028315",
-   "note": "~7 targets/game; Bears 31st in WR yards allowed"
+   "note": "~7 targets/game; Bears 31st in WR yards allowed",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -309,7 +332,8 @@
    "stat": "anytime TD",
    "source": "RotoBaller / Kipp Heisterman",
    "url": "https://www.rotoballer.com/nfl-betting-picks-player-props-for-christmas-day/2028315",
-   "note": "11 TDs this season, TD in 4 straight"
+   "note": "11 TDs this season, TD in 4 straight",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -323,7 +347,8 @@
    "stat": "rushing yards",
    "source": "RotoBaller / Kipp Heisterman",
    "url": "https://www.rotoballer.com/nfl-betting-picks-player-props-for-christmas-day/2028315",
-   "note": "Packers last in rush yds allowed over 5 weeks"
+   "note": "Packers last in rush yds allowed over 5 weeks",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -337,7 +362,8 @@
    "stat": "rushing yards",
    "source": "RotoBaller / Kipp Heisterman",
    "url": "https://www.rotoballer.com/nfl-betting-picks-player-props-for-christmas-day/2028315",
-   "note": "40+ rush yds in 4 straight"
+   "note": "40+ rush yds in 4 straight",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -351,7 +377,8 @@
    "stat": "receiving yards",
    "source": "RotoBaller / Kipp Heisterman",
    "url": "https://www.rotoballer.com/nfl-betting-picks-player-props-for-christmas-day/2028315",
-   "note": "Over in 3 straight; Bills 19th vs WRs"
+   "note": "Over in 3 straight; Bills 19th vs WRs",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -362,7 +389,8 @@
    "team": "Chicago Bears",
    "source": "CBS Sports / John Breech",
    "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
-   "note": "Bears 34-27; Packers struggle vs run since Week 11"
+   "note": "Bears 34-27; Packers struggle vs run since Week 11",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -373,7 +401,8 @@
    "team": "Buffalo Bills",
    "source": "CBS Sports / John Breech",
    "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
-   "note": "Bills 30-23; revenge for playoff loss"
+   "note": "Bills 30-23; revenge for playoff loss",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -384,7 +413,8 @@
    "team": "Los Angeles Rams",
    "source": "CBS Sports / John Breech",
    "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
-   "note": "Rams 23-20; pass rush pressures Darnold"
+   "note": "Rams 23-20; pass rush pressures Darnold",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -417,7 +447,8 @@
    "team": "Chicago Bears",
    "source": "CBS Sports / Pete Prisco",
    "url": "https://cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
-   "note": "Bears 33-32"
+   "note": "Bears 33-32",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -428,7 +459,8 @@
    "team": "Buffalo Bills",
    "source": "CBS Sports / Pete Prisco",
    "url": "https://cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
-   "note": "Bills 31-30; Allen seeks revenge"
+   "note": "Bills 31-30; Allen seeks revenge",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -439,7 +471,8 @@
    "team": "Seattle Seahawks",
    "source": "CBS Sports / Pete Prisco",
    "url": "https://cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
-   "note": "Seahawks 21-20 on a late field goal"
+   "note": "Seahawks 21-20 on a late field goal",
+   "result": "win"
   },
   {
    "league": "NFL",
