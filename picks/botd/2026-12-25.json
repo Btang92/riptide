@@ -102,7 +102,8 @@
      "name": "SportsbookReview / Quinn Allen, AI-assisted (Virginia +3.5)",
      "url": "https://www.sportsbookreview.com/picks/college-football/college-football-bowl-game-ai-predictions-dec-21-26-2026/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLTOTAL-26DEC25BUFDEN-51:yes",
@@ -165,7 +166,8 @@
      "name": "Fox Sports / AP Pro Picks (Vikings 22-17)",
      "url": "https://www.foxsports.com/articles/nfl/pro-picks-bills-will-beat-the-broncos-in-a-battle-for-the-afcs-no-1-seed"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNCAAFTOTAL-26DEC26ILLUNC-48:no",
@@ -188,7 +190,8 @@
      "name": "Fox Sports / Geoff Schwartz (Illinois QB situation)",
      "url": "https://www.foxsports.com/stories/college-football/2026-27-college-football-bowl-expert-picks-back-tar-heels-gators-cover"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXEPLTOTAL-26DEC26HULLFC-3:no",
@@ -211,7 +214,8 @@
      "name": "Football365 / David Tindall (Draw)",
      "url": "https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }

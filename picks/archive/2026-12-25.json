@@ -251,7 +251,9 @@
    "team": "Cincinnati Bengals",
    "source": "Fox Sports / AP Pro Picks",
    "url": "https://www.foxsports.com/articles/nfl/pro-picks-bills-will-beat-the-broncos-in-a-battle-for-the-afcs-no-1-seed",
-   "note": "Bengals 30-16; lead AFC North"
+   "note": "Bengals 30-16; lead AFC North",
+   "result": "win",
+   "detail": "CIN 41-23 IND"
   },
   {
    "league": "NFL",
@@ -262,7 +264,9 @@
    "team": "Minnesota Vikings",
    "source": "Fox Sports / AP Pro Picks",
    "url": "https://www.foxsports.com/articles/nfl/pro-picks-bills-will-beat-the-broncos-in-a-battle-for-the-afcs-no-1-seed",
-   "note": "Vikings 22-17; Cousins vs former team"
+   "note": "Vikings 22-17; Cousins vs former team",
+   "result": "loss",
+   "detail": "WAS 17-10 MIN"
   },
   {
    "league": "NFL",
@@ -425,7 +429,9 @@
    "team": "Cincinnati Bengals",
    "source": "CBS Sports / John Breech",
    "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
-   "note": "Bengals 27-17"
+   "note": "Bengals 27-17",
+   "result": "win",
+   "detail": "CIN 41-23 IND"
   },
   {
    "league": "NFL",
@@ -436,7 +442,9 @@
    "team": "Minnesota Vikings",
    "source": "CBS Sports / John Breech",
    "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
-   "note": "Vikings 24-17"
+   "note": "Vikings 24-17",
+   "result": "loss",
+   "detail": "WAS 17-10 MIN"
   },
   {
    "league": "NFL",
@@ -483,7 +491,9 @@
    "team": "Cincinnati Bengals",
    "source": "CBS Sports / Pete Prisco",
    "url": "https://cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
-   "note": "Bengals 27-24; Colts playing better at home"
+   "note": "Bengals 27-24; Colts playing better at home",
+   "result": "win",
+   "detail": "CIN 41-23 IND"
   },
   {
    "league": "NFL",
@@ -494,7 +504,9 @@
    "team": "Minnesota Vikings",
    "source": "CBS Sports / Pete Prisco",
    "url": "https://cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
-   "note": "Vikings 22-20"
+   "note": "Vikings 22-20",
+   "result": "loss",
+   "detail": "WAS 17-10 MIN"
   },
   {
    "league": "NFL",
@@ -503,10 +515,12 @@
    "start": "2026-12-26T21:30:00Z",
    "type": "SPREAD",
    "team": "Indianapolis Colts",
-   "line": 7.0,
+   "line": 7,
    "source": "Doc's Sports / Guy Bruhn",
    "url": "https://www.docsports.com/free-picks/nfl/2026/cincinnati-bengals-vs-indianapolis-colts-prediction-12-26-2026-nfl-picks-best-bets-odds-week-16.html",
-   "note": "Takes the touchdown with Indy"
+   "note": "Takes the touchdown with Indy",
+   "result": "loss",
+   "detail": "CIN 41-23 IND"
   },
   {
    "league": "NFL",
@@ -517,7 +531,9 @@
    "team": "Cincinnati Bengals",
    "source": "Squawka / Tom Dutton",
    "url": "https://www.squawka.com/us/nfl/nfl-news/bengals-vs-colts-prediction-picks-week-16/",
-   "note": "Cincy lead NFL in passing; best red-zone defense"
+   "note": "Cincy lead NFL in passing; best red-zone defense",
+   "result": "win",
+   "detail": "CIN 41-23 IND"
   },
   {
    "league": "NFL",
@@ -526,10 +542,12 @@
    "start": "2026-12-26T21:30:00Z",
    "type": "SPREAD",
    "team": "Cincinnati Bengals",
-   "line": -7.0,
+   "line": -7,
    "source": "Squawka / Tom Dutton",
    "url": "https://www.squawka.com/us/nfl/nfl-news/bengals-vs-colts-prediction-picks-week-16/",
-   "note": "Win by 7+: 26.9 ppg vs Colts 20.1"
+   "note": "Win by 7+: 26.9 ppg vs Colts 20.1",
+   "result": "win",
+   "detail": "CIN 41-23 IND"
   },
   {
    "league": "NFL",
@@ -541,7 +559,9 @@
    "side": "under",
    "source": "Squawka / Tom Dutton",
    "url": "https://www.squawka.com/us/nfl/nfl-news/commanders-vs-vikings-prediction-picks-week-16/",
-   "note": "MIN allow NFL-best 16.3 ppg, score 19.9"
+   "note": "MIN allow NFL-best 16.3 ppg, score 19.9",
+   "result": "win",
+   "detail": "total 27 (WAS 17-10 MIN)"
   },
   {
    "league": "NFL",
@@ -552,7 +572,9 @@
    "team": "Minnesota Vikings",
    "source": "Squawka / Tom Dutton",
    "url": "https://www.squawka.com/us/nfl/nfl-news/commanders-vs-vikings-prediction-picks-week-16/",
-   "note": "Home with best scoring defense"
+   "note": "Home with best scoring defense",
+   "result": "loss",
+   "detail": "WAS 17-10 MIN"
   },
   {
    "league": "NFL",
@@ -566,7 +588,9 @@
    "stat": "passing yards",
    "source": "ClutchPoints / Garrett Kerman",
    "url": "https://clutchpoints.com/nfl/nfl-stories/bengals-vs-colts-bold-predictions-for-nfl-week-16",
-   "note": "Bold prediction: Colts allow 25.1 ppg"
+   "note": "Bold prediction: Colts allow 25.1 ppg",
+   "result": "loss",
+   "detail": "117 pass yds"
   },
   {
    "league": "NFL",
@@ -580,7 +604,9 @@
    "stat": "receiving yards",
    "source": "ClutchPoints / Garrett Kerman",
    "url": "https://clutchpoints.com/nfl/nfl-stories/bengals-vs-colts-bold-predictions-for-nfl-week-16",
-   "note": "Bold prediction: one-on-one when Chase bracketed"
+   "note": "Bold prediction: one-on-one when Chase bracketed",
+   "result": "loss",
+   "detail": "1 rec 3 yds"
   },
   {
    "league": "NFL",
@@ -594,7 +620,9 @@
    "stat": "rushing yards",
    "source": "ClutchPoints / Garrett Kerman",
    "url": "https://clutchpoints.com/nfl/nfl-stories/bengals-vs-colts-bold-predictions-for-nfl-week-16",
-   "note": "Bold prediction: run game keeps it close"
+   "note": "Bold prediction: run game keeps it close",
+   "result": "loss",
+   "detail": "13-62 rush"
   },
   {
    "league": "NFL",
@@ -605,7 +633,9 @@
    "team": "Cincinnati Bengals",
    "source": "ClutchPoints / Garrett Kerman",
    "url": "https://clutchpoints.com/nfl/nfl-stories/bengals-vs-colts-bold-predictions-for-nfl-week-16",
-   "note": "Predicts Bengals 34-23"
+   "note": "Predicts Bengals 34-23",
+   "result": "win",
+   "detail": "CIN 41-23 IND"
   },
   {
    "league": "EPL",
@@ -616,7 +646,9 @@
    "team": "Leeds United",
    "source": "Forza Football",
    "url": "https://forzafootball.com/gb/play/betting-tips/premier-league-betting-tips-matchweek-17",
-   "note": "Value tip: most even game on the odds"
+   "note": "Value tip: most even game on the odds",
+   "result": "loss",
+   "detail": "AVL 2-0 LEE"
   },
   {
    "league": "EPL",
@@ -628,7 +660,9 @@
    "side": "under",
    "source": "Forza Football",
    "url": "https://forzafootball.com/gb/play/betting-tips/premier-league-betting-tips-matchweek-17",
-   "note": "Main tip under 3.5"
+   "note": "Main tip under 3.5",
+   "result": "win",
+   "detail": "total 2 (AVL 2-0 LEE)"
   },
   {
    "league": "EPL",
@@ -640,7 +674,9 @@
    "side": "under",
    "source": "Forza Football",
    "url": "https://forzafootball.com/gb/play/betting-tips/premier-league-betting-tips-matchweek-17",
-   "note": "Value angle under 2.5"
+   "note": "Value angle under 2.5",
+   "result": "win",
+   "detail": "total 2 (SUN 2-0 EVE)"
   },
   {
    "league": "EPL",
@@ -652,7 +688,9 @@
    "side": "under",
    "source": "Forza Football",
    "url": "https://forzafootball.com/gb/play/betting-tips/premier-league-betting-tips-matchweek-17",
-   "note": "Value tip under 3.5; predicted 0-1 Brighton"
+   "note": "Value tip under 3.5; predicted 0-1 Brighton",
+   "result": "loss",
+   "detail": "total 4 (BHA 4-0 FUL)"
   },
   {
    "league": "EPL",
@@ -664,7 +702,9 @@
    "side": "under",
    "source": "Forza Football",
    "url": "https://forzafootball.com/gb/play/betting-tips/premier-league-betting-tips-matchweek-17",
-   "note": "Value tip under 3.5; predicted 1-2 Brentford"
+   "note": "Value tip under 3.5; predicted 1-2 Brentford",
+   "result": "win",
+   "detail": "total 0 (BRE 0-0 IPS)"
   },
   {
    "league": "EPL",
@@ -676,7 +716,9 @@
    "side": "under",
    "source": "Forza Football",
    "url": "https://forzafootball.com/gb/play/betting-tips/premier-league-betting-tips-matchweek-17",
-   "note": "Value tip under 3.5; predicted 2-1 Spurs"
+   "note": "Value tip under 3.5; predicted 2-1 Spurs",
+   "result": "win",
+   "detail": "total 1 (TOT 1-0 BOU)"
   },
   {
    "league": "EPL",
@@ -688,7 +730,9 @@
    "side": "under",
    "source": "Forza Football",
    "url": "https://forzafootball.com/gb/play/betting-tips/hull-vs-liverpool-premier-league-predictions-odds",
-   "note": "Hull unbeaten at home; Liverpool missing Araujo and Ekitike"
+   "note": "Hull unbeaten at home; Liverpool missing Araujo and Ekitike",
+   "result": "win",
+   "detail": "total 2 (LIV 1-1 HUL)"
   },
   {
    "league": "EPL",
@@ -699,7 +743,9 @@
    "team": "Draw",
    "source": "Forza Football",
    "url": "https://forzafootball.com/gb/play/betting-tips/hull-vs-liverpool-premier-league-predictions-odds",
-   "note": "Predicted 1-1; Hull 5 draws in 8 home games"
+   "note": "Predicted 1-1; Hull 5 draws in 8 home games",
+   "result": "win",
+   "detail": "Draw 1-1"
   },
   {
    "league": "EPL",
@@ -713,7 +759,9 @@
    "stat": "goals",
    "source": "Forza Football",
    "url": "https://forzafootball.com/gb/play/betting-tips/hull-vs-liverpool-premier-league-predictions-odds",
-   "note": "Anytime scorer tip"
+   "note": "Anytime scorer tip",
+   "result": "loss",
+   "detail": "played 90, no goal"
   },
   {
    "league": "EPL",
@@ -725,7 +773,9 @@
    "side": "under",
    "source": "Forza Football",
    "url": "https://forzafootball.com/gb/play/betting-tips/newcastle-vs-manchester-city-premier-league-predictions-odds",
-   "note": "Value tip under 2.5; predicted 1-1"
+   "note": "Value tip under 2.5; predicted 1-1",
+   "result": "loss",
+   "detail": "total 3 (MCI 2-1 NEW)"
   },
   {
    "league": "EPL",
@@ -739,7 +789,9 @@
    "stat": "goals",
    "source": "Forza Football",
    "url": "https://forzafootball.com/gb/play/betting-tips/newcastle-vs-manchester-city-premier-league-predictions-odds",
-   "note": "Anytime scorer tip"
+   "note": "Anytime scorer tip",
+   "result": "win",
+   "detail": "scored 17'"
   },
   {
    "league": "EPL",
@@ -753,7 +805,9 @@
    "stat": "goals",
    "source": "Forza Football",
    "url": "https://forzafootball.com/gb/play/betting-tips/newcastle-vs-manchester-city-premier-league-predictions-odds",
-   "note": "Anytime scorer tip"
+   "note": "Anytime scorer tip",
+   "result": "loss",
+   "detail": "started, no goal"
   },
   {
    "league": "EPL",
@@ -767,7 +821,9 @@
    "stat": "goals",
    "source": "Sporting Life",
    "url": "https://www.sportinglife.com/football/news/boxing-day-tips-newcastle-vs-man-city-predictions-best-bets-and-premier-league-preview/236201",
-   "note": "Haaland on a six-game scoring run (2pts)"
+   "note": "Haaland on a six-game scoring run (2pts)",
+   "result": "win",
+   "detail": "scored 17'"
   },
   {
    "league": "EPL",
@@ -781,7 +837,9 @@
    "stat": "goals",
    "source": "Sporting Life",
    "url": "https://www.sportinglife.com/football/news/boxing-day-tips-newcastle-vs-man-city-predictions-best-bets-and-premier-league-preview/236201",
-   "note": "Newcastle counter-attack at home"
+   "note": "Newcastle counter-attack at home",
+   "result": "loss",
+   "detail": "started, no goal"
   },
   {
    "league": "EPL",
@@ -795,7 +853,9 @@
    "stat": "goals",
    "source": "Football365 / David Tindall",
    "url": "https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet",
-   "note": "Back-up penalty taker with McBurnie out (16/1)"
+   "note": "Back-up penalty taker with McBurnie out (16/1)",
+   "result": "loss",
+   "detail": "started, no goal"
   },
   {
    "league": "NCAAF",
@@ -807,7 +867,9 @@
    "line": 2.5,
    "source": "Sports Gambling Podcast / Ryan Kramer",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/minnesota-vs-ucf-prediction-bowl-games-2026/",
-   "note": "Fleck's strong bowl record and prep time"
+   "note": "Fleck's strong bowl record and prep time",
+   "result": "loss",
+   "detail": "UCF 24-3 MINN"
   },
   {
    "league": "NCAAF",
@@ -819,7 +881,9 @@
    "line": 2.5,
    "source": "Sports Gambling Podcast / Sean Green",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/minnesota-vs-ucf-prediction-bowl-games-2026/",
-   "note": "Fleck's strong bowl record and prep time"
+   "note": "Fleck's strong bowl record and prep time",
+   "result": "loss",
+   "detail": "UCF 24-3 MINN"
   },
   {
    "league": "NCAAF",
@@ -831,7 +895,9 @@
    "line": 2.5,
    "source": "Sports Gambling Podcast / Colby Dant",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/minnesota-vs-ucf-prediction-bowl-games-2026/",
-   "note": "Fleck's strong bowl record and prep time"
+   "note": "Fleck's strong bowl record and prep time",
+   "result": "loss",
+   "detail": "UCF 24-3 MINN"
   },
   {
    "league": "NCAAF",
@@ -843,7 +909,9 @@
    "line": -2.5,
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/cactus-bowl-odds",
-   "note": "Best bet: UCF ~30 ppg vs Minnesota 21.8; Gophers QB unsettled"
+   "note": "Best bet: UCF ~30 ppg vs Minnesota 21.8; Gophers QB unsettled",
+   "result": "win",
+   "detail": "UCF 24-3 MINN"
   },
   {
    "league": "NCAAF",
@@ -855,7 +923,9 @@
    "side": "under",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/cactus-bowl-odds",
-   "note": "Low-scoring game expected"
+   "note": "Low-scoring game expected",
+   "result": "win",
+   "detail": "total 27 (UCF 24-3 MINN)"
   },
   {
    "league": "NCAAF",
@@ -867,7 +937,9 @@
    "line": -3.5,
    "source": "SportsbookReview / Quinn Allen (AI-assisted)",
    "url": "https://www.sportsbookreview.com/picks/college-football/college-football-bowl-game-ai-predictions-dec-21-26-2026/",
-   "note": "Projects UCF 24-16; Minnesota QB departed"
+   "note": "Projects UCF 24-16; Minnesota QB departed",
+   "result": "win",
+   "detail": "UCF 24-3 MINN"
   },
   {
    "league": "NCAAF",
@@ -879,7 +951,9 @@
    "line": -4.5,
    "source": "Sports Gambling Podcast / Ryan Kramer",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/james-madison-vs-pittsburgh-prediction-bowl-games-2026/",
-   "note": "Not getting tricked"
+   "note": "Not getting tricked",
+   "result": "win",
+   "detail": "JMU 31-17 PITT"
   },
   {
    "league": "NCAAF",
@@ -891,7 +965,9 @@
    "line": 4.5,
    "source": "Sports Gambling Podcast / Sean Green",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/james-madison-vs-pittsburgh-prediction-bowl-games-2026/",
-   "note": "Narduzzi 2-6 ATS in bowls, Napier 1-4"
+   "note": "Narduzzi 2-6 ATS in bowls, Napier 1-4",
+   "result": "loss",
+   "detail": "JMU 31-17 PITT"
   },
   {
    "league": "NCAAF",
@@ -903,7 +979,9 @@
    "line": 4.5,
    "source": "Sports Gambling Podcast / Colby Dant",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/james-madison-vs-pittsburgh-prediction-bowl-games-2026/",
-   "note": "Dislikes JMU's late-season play"
+   "note": "Dislikes JMU's late-season play",
+   "result": "loss",
+   "detail": "JMU 31-17 PITT"
   },
   {
    "league": "NCAAF",
@@ -915,7 +993,9 @@
    "line": -5.5,
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/fenway-bowl-odds",
-   "note": "Best bet: JMU 41.2 ppg; Pitt QB Heintschel out"
+   "note": "Best bet: JMU 41.2 ppg; Pitt QB Heintschel out",
+   "result": "win",
+   "detail": "JMU 31-17 PITT"
   },
   {
    "league": "NCAAF",
@@ -927,7 +1007,9 @@
    "side": "over",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/fenway-bowl-odds",
-   "note": "JMU scoring potential"
+   "note": "JMU scoring potential",
+   "result": "loss",
+   "detail": "total 48 (JMU 31-17 PITT)"
   },
   {
    "league": "NCAAF",
@@ -939,7 +1021,9 @@
    "line": -4.5,
    "source": "SportsbookReview / Quinn Allen (AI-assisted)",
    "url": "https://www.sportsbookreview.com/picks/college-football/college-football-bowl-game-ai-predictions-dec-21-26-2026/",
-   "note": "Projects JMU 31-20"
+   "note": "Projects JMU 31-20",
+   "result": "win",
+   "detail": "JMU 31-17 PITT"
   },
   {
    "league": "NCAAF",
@@ -951,7 +1035,9 @@
    "line": 6.5,
    "source": "Sports Gambling Podcast / Ryan Kramer",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/illinois-vs-north-carolina-prediction-bowl-games-2026/",
-   "note": "6.5 too many; Illinois coach dangerous as an underdog"
+   "note": "6.5 too many; Illinois coach dangerous as an underdog",
+   "result": "win",
+   "detail": "ILL 35-14 UNC"
   },
   {
    "league": "NCAAF",
@@ -963,7 +1049,9 @@
    "line": 6.5,
    "source": "Sports Gambling Podcast / Sean Green",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/illinois-vs-north-carolina-prediction-bowl-games-2026/",
-   "note": "6.5 too many; Illinois coach dangerous as an underdog"
+   "note": "6.5 too many; Illinois coach dangerous as an underdog",
+   "result": "win",
+   "detail": "ILL 35-14 UNC"
   },
   {
    "league": "NCAAF",
@@ -975,7 +1063,9 @@
    "line": 6.5,
    "source": "Sports Gambling Podcast / Colby Dant",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/illinois-vs-north-carolina-prediction-bowl-games-2026/",
-   "note": "6.5 too many; Illinois coach dangerous as an underdog"
+   "note": "6.5 too many; Illinois coach dangerous as an underdog",
+   "result": "win",
+   "detail": "ILL 35-14 UNC"
   },
   {
    "league": "NCAAF",
@@ -987,7 +1077,9 @@
    "line": -6.5,
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/mayo-bowl-odds",
-   "note": "Home-state edge; Illinois QB Houser opted out"
+   "note": "Home-state edge; Illinois QB Houser opted out",
+   "result": "loss",
+   "detail": "ILL 35-14 UNC"
   },
   {
    "league": "NCAAF",
@@ -999,7 +1091,9 @@
    "side": "under",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/mayo-bowl-odds",
-   "note": "Best bet: QB uncertainty on both sides"
+   "note": "Best bet: QB uncertainty on both sides",
+   "result": "loss",
+   "detail": "total 49 (ILL 35-14 UNC)"
   },
   {
    "league": "NCAAF",
@@ -1011,7 +1105,9 @@
    "line": -6.5,
    "source": "Fox Sports / Geoff Schwartz",
    "url": "https://www.foxsports.com/stories/college-football/2026-27-college-football-bowl-expert-picks-back-tar-heels-gators-cover",
-   "note": "Backup Burgess dual-threat; Illinois QB room weak"
+   "note": "Backup Burgess dual-threat; Illinois QB room weak",
+   "result": "loss",
+   "detail": "ILL 35-14 UNC"
   },
   {
    "league": "NCAAF",
@@ -1023,7 +1119,9 @@
    "line": -6.5,
    "source": "SportsbookReview / Quinn Allen (AI-assisted)",
    "url": "https://www.sportsbookreview.com/picks/college-football/college-football-bowl-game-ai-predictions-dec-21-26-2026/",
-   "note": "Projects UNC 31-17; Illinois opt-outs"
+   "note": "Projects UNC 31-17; Illinois opt-outs",
+   "result": "loss",
+   "detail": "ILL 35-14 UNC"
   },
   {
    "league": "NCAAF",
@@ -1035,7 +1133,9 @@
    "line": 3.5,
    "source": "Sports Gambling Podcast / Ryan Kramer",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/marshall-vs-central-michigan-prediction-bowl-games-2026/",
-   "note": "CMU seniors playing their last game"
+   "note": "CMU seniors playing their last game",
+   "result": "loss",
+   "detail": "MRSH 41-24 CMU"
   },
   {
    "league": "NCAAF",
@@ -1047,7 +1147,9 @@
    "line": -3.5,
    "source": "Sports Gambling Podcast / Sean Green",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/marshall-vs-central-michigan-prediction-bowl-games-2026/",
-   "note": "CMU down to third-string QB Beamon"
+   "note": "CMU down to third-string QB Beamon",
+   "result": "win",
+   "detail": "MRSH 41-24 CMU"
   },
   {
    "league": "NCAAF",
@@ -1059,7 +1161,9 @@
    "line": -3.5,
    "source": "Sports Gambling Podcast / Colby Dant",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/22/marshall-vs-central-michigan-prediction-bowl-games-2026/",
-   "note": "CMU QB situation"
+   "note": "CMU QB situation",
+   "result": "win",
+   "detail": "MRSH 41-24 CMU"
   },
   {
    "league": "NCAAF",
@@ -1071,7 +1175,9 @@
    "line": 3.5,
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/68-ventures-bowl-odds",
-   "note": "Best bet: CMU defense and run game"
+   "note": "Best bet: CMU defense and run game",
+   "result": "loss",
+   "detail": "MRSH 41-24 CMU"
   },
   {
    "league": "NCAAF",
@@ -1083,7 +1189,9 @@
    "side": "under",
    "source": "Oddspedia / Chris Roberts",
    "url": "https://oddspedia.com/insights/college-football/68-ventures-bowl-odds",
-   "note": "Both offenses under 23 ppg"
+   "note": "Both offenses under 23 ppg",
+   "result": "loss",
+   "detail": "total 65 (MRSH 41-24 CMU)"
   },
   {
    "league": "NCAAF",
@@ -1095,7 +1203,9 @@
    "line": 4.5,
    "source": "SportsbookReview / Quinn Allen (AI-assisted)",
    "url": "https://www.sportsbookreview.com/picks/college-football/college-football-bowl-game-ai-predictions-dec-21-26-2026/",
-   "note": "Projects Marshall 24-21; Marshall OC departed"
+   "note": "Projects Marshall 24-21; Marshall OC departed",
+   "result": "loss",
+   "detail": "MRSH 41-24 CMU"
   },
   {
    "league": "NCAAF",
@@ -1107,7 +1217,9 @@
    "line": 3.5,
    "source": "SportsbookReview / Quinn Allen (AI-assisted)",
    "url": "https://www.sportsbookreview.com/picks/college-football/college-football-bowl-game-ai-predictions-dec-21-26-2026/",
-   "note": "Projects Virginia 24-20; Northwestern lost OC, QB Chiles hurt"
+   "note": "Projects Virginia 24-20; Northwestern lost OC, QB Chiles hurt",
+   "result": "loss",
+   "detail": "NU 20-14 UVA"
   }
  ]
 }
