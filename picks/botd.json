@@ -1,295 +1,251 @@
 {
- "at": "2026-12-26T15:56:41Z",
- "date": "2026-12-26",
- "method": "From 2,839 priced Kalshi legs (next 36h) I kept legs priced 30-85¢ with edge ≥ −2.5, no flags, one per game, then compared them with the 200 expert picks collected today, tracked Polymarket top-trader money and the injury and opt-out news on the preview pages. I kept legs where at least two of those agree and the expert majority is on the same side. Dropped today: Bengals @ Colts (experts unanimous Bengals −7, top traders ~$3.7k on Colts +6.5), Suns @ Mavericks (experts Dallas −3.5, top traders ~$1.7k on Suns +4.5), Grizzlies @ Clippers (experts Memphis −8.5, top traders on Clippers +7.5 to +10.5), Blazers @ Wizards (experts Portland, top traders on the Wizards moneyline), Virginia @ Northwestern (experts lean Northwestern, top traders ~$6.1k on Virginia +2.5), Panthers @ Steelers and Browns @ Ravens (experts split while top traders were one-sided), 49ers @ Chiefs (experts 49ers, top traders on the Chiefs and the Under), Marshall @ Central Michigan Under (six expert Unders, but top-trader money is split and slightly on the Over), and Titans @ Raiders (Maxx Crosby doubtful).",
- "honest": "Every leg costs slightly more than its de-vigged fair price (Kalshi fee), so expected return is slightly negative and gets worse with each leg added.",
+ "at": "2026-12-27T16:00:49.650Z",
+ "date": "2026-12-27",
+ "method": "Started from 44 priced Kalshi game legs at 30-85¢ with edge ≥ about -2.5 and no flags (one leg per game), then checked each against the day's 232 expert picks, tracked top-trader money and the injury news we read. A leg was kept only when at least two of the three agreed and none clearly disagreed. Dropped because experts and top traders split: Saints -7.5 (money on New Orleans, four experts on Arizona), Jaguars -3.5 (most experts on Jacksonville, about $19k of top-trader money on Dallas +3.5), Rockets -17.5 and the Thunder-Rockets Under (money on Houston, Dimers and TheSpread on Oklahoma City +16.5), Panthers -2.5, Browns-Ravens, Lakers, Chargers -4.5 and Raiders -2.5. Also dropped where expert picks split: Army-Virginia Tech, Duke-Arizona total, and the SNF and Arsenal totals. No other leg qualified, so the ladder is 7 legs, short of the usual 8.",
+ "honest": "Every leg costs slightly more than its fair price after Kalshi's fee, so expected return is slightly negative and gets worse with every leg you add.",
  "ladder": [
   {
-   "id": "KXNCAAFSPREAD-26DEC26JMUPITT-JMU5:yes",
-   "league": "College football",
-   "game": "James Madison Dukes @ Pittsburgh Panthers",
-   "start": "2026-12-26T19:00:00.000Z",
+   "id": "KXNFLSPREAD-26DEC27TBATL-TB4:yes",
+   "league": "NFL",
+   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+   "start": "2026-12-27T18:00:00.000Z",
    "mk": "SPREAD",
-   "label": "James Madison Dukes −4.5",
-   "ask": 64,
-   "cost": 65.61280000000001,
-   "fair": 63,
+   "label": "Tampa Bay Buccaneers −3.5",
+   "ask": 48,
+   "cost": 49.7472,
+   "fair": 48.1,
    "sharp": {
-    "for": 4926,
+    "for": 30481,
     "against": 0,
     "who": [
+     "BreakTheBank",
+     "Pwaddler",
+     "VeryLucky888",
      "HomeRunHazard"
     ]
    },
-   "why": "Fenway Bowl. Five published picks all back James Madison (VSiN's Burke and Makinen at -4.5, TheRx -5, Oddspedia -5.5 as its best bet, The Big Lead -4.5, ESPN's Zinno on the moneyline). Pitt is without QB Mason Heintschel (torn ACL), has gone 1-6 since, and may miss up to three offensive-line starters. Tracked top-trader money on JMU -4.5 is about $4.9k, none against.",
+   "why": "Atlanta starts Daniel Jones, its fourth starting QB this season, with Bijan Robinson (knee) and Drake London (concussion) ruled out. CBS's Mike Tierney, Covers' Chris Vasile, RotoWire's Nick Whalen, SportsbookReview, Pickswise's Aaron Taylor (max play) and the SportsLine model (which flipped after the injuries) all take Tampa Bay -3, and NFL.com's Jeremy Bergman predicts 23-16; tracked top traders have about $30k on this line and nothing against. Caveats: Kalshi's line is -3.5, so a 3-point win loses here, and FOX's Will Hill takes Atlanta +3.",
    "sources": [
     {
-     "name": "VSiN / Adam Burke (JMU -4.5)",
-     "url": "https://vsin.com/college-football/james-madison-vs-pitt-prediction-fenway-bowl-december-26-2026/"
+     "name": "CBS Sports / Mike Tierney (Buccaneers -3)",
+     "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27/"
     },
     {
-     "name": "Oddspedia / Chris Roberts (JMU -5.5)",
-     "url": "https://oddspedia.com/insights/college-football/fenway-bowl-odds"
+     "name": "Covers / Chris Vasile (Buccaneers -3)",
+     "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026"
     },
     {
-     "name": "The Big Lead / Matt De Lima (JMU -4.5)",
-     "url": "https://www.thebiglead.com/college-football-bowl-best-bets-north-carolina-picks-dec-24-26-slate/"
+     "name": "Pickswise / Aaron Taylor (Buccaneers -3, max play)",
+     "url": "https://www.pickswise.com/nfl/games/atlanta-falcons-tampa-bay-buccaneers-nfl-2026-12-29-1300/picks/"
+    },
+    {
+     "name": "CBS Sports / SportsLine model (Buccaneers -3)",
+     "url": "https://www.cbssports.com/nfl/news/nfl-odds-picks-spread-predictions-best-bets-today-week-16-2026"
+    },
+    {
+     "name": "NFL.com / Jeremy Bergman (Buccaneers 23-16)",
+     "url": "https://nfl.com/news/nfl-picks-week-16-2026-nfl-season"
     }
    ]
   },
   {
-   "id": "KXNFLSPREAD-26DEC27LACMIA-LAC5:yes",
-   "league": "NFL",
-   "game": "Los Angeles Chargers @ Miami Dolphins",
-   "start": "2026-12-27T18:00:00.000Z",
+   "id": "KXNBASPREAD-26DEC27INDDEN-DEN10:no",
+   "league": "NBA",
+   "game": "Indiana Pacers @ Denver Nuggets",
+   "start": "2026-12-28T01:00:00.000Z",
    "mk": "SPREAD",
-   "label": "Los Angeles Chargers −4.5",
-   "ask": 49,
-   "cost": 50.7493,
-   "fair": 48.8,
+   "label": "Indiana Pacers +9.5",
+   "ask": 48,
+   "cost": 49.7472,
+   "fair": 47.5,
    "sharp": {
-    "for": 5703,
+    "for": 12524,
+    "against": 0,
+    "who": [
+     "Flaznorp",
+     "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
+     "LightParadox",
+     "Limousin"
+    ]
+   },
+   "why": "Four outlets take Indiana +9.5: Predictem's Eric King (Denver 3-8 ATS at home, net ratings nearly equal), Squawka's Anthony Colwell (projects Nuggets 120-113), plus the Dimers and Bleacher Nation models. Denver is without DeMar DeRozan (personal) with Rui Hachimura doubtful; tracked top traders have about $12.5k on Pacers +9.5 and none against. Against it: Indiana is on a back-to-back after winning at Utah Saturday and Haliburton is out.",
+   "sources": [
+    {
+     "name": "Predictem / Eric King (Pacers +9.5)",
+     "url": "https://www.predictem.com/nba/pacers-at-nuggets-nba-odds-prediction-pick-for-dec-27/"
+    },
+    {
+     "name": "Squawka / Anthony Colwell (Pacers +9.5)",
+     "url": "https://www.squawka.com/ca/news/nba/nba-picks-today-27-december-2026/"
+    },
+    {
+     "name": "Dimers model (Pacers +9.5)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac"
+    },
+    {
+     "name": "Bleacher Nation / Data Skrive (Pacers +9.5)",
+     "url": "https://www.bleachernation.com/picks/2026/12/27/nuggets-vs-pacers-predictions-best-bets-and-odds-sunday-december-27-2026/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-26DEC27CHAMIA-MIA:yes",
+   "league": "NBA",
+   "game": "Charlotte Hornets @ Miami Heat",
+   "start": "2026-12-27T23:00:00.000Z",
+   "mk": "ML",
+   "label": "Miami Heat",
+   "ask": 78,
+   "cost": 79.2012,
+   "fair": 77,
+   "sharp": {
+    "for": 2747,
     "against": 0,
     "who": [
      "VeryLucky888",
      "HomeRunHazard"
     ]
    },
-   "why": "Every bettor-facing pick found takes the Chargers: SI's Ryan Gilbert at -4.5, RotoWire's Nick Whalen and The Ringer's Anthony Dabbundo at -3.5, citing the talent gap. Herbert is not on the injury report. About $5.7k of tracked top-trader money is on Chargers -4.5, none against.",
+   "why": "Charlotte is on the second night of a back-to-back after winning 111-107 at Atlanta Saturday, and Sports Mole lists Kon Knueppel out with Coby White being re-evaluated (groin). Squawka projects Miami 113-107; tracked top traders have about $2.7k on the Heat moneyline and none against. Squawka and Sports Mole both like Charlotte +9.5, which still fits a narrow Heat win.",
    "sources": [
     {
-     "name": "Sports Illustrated / Ryan Gilbert (LAC -4.5)",
-     "url": "https://www.si.com/betting/chargers-vs-dolphins-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026"
+     "name": "Squawka / Anthony Colwell (Heat 113-107)",
+     "url": "https://www.squawka.com/ca/news/nba/nba-picks-today-27-december-2026/"
     },
     {
-     "name": "The Ringer / Anthony Dabbundo (LAC -3.5)",
-     "url": "https://www.theringer.com/2026/12/24/nfl/nfl-best-bets-week-16"
+     "name": "Sports Mole (Hornets injury news; Hornets +9.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html"
     },
     {
-     "name": "RotoWire / Nick Whalen (LAC -3.5)",
-     "url": "https://www.rotowire.com/football/article/nfl-week-16-picks-predictions-153331"
+     "name": "ESPN (Hornets 111-107 at Atlanta, Dec 26)",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910188"
     }
    ]
   },
   {
-   "id": "KXNFLTOTAL-26DEC26WASMIN-43:no",
-   "league": "NFL",
-   "game": "Washington Commanders @ Minnesota Vikings",
-   "start": "2026-12-27T01:00:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 42.5",
-   "ask": 49,
-   "cost": 50.7493,
-   "fair": 48.5,
-   "sharp": {
-    "for": 1266,
-    "against": 0,
-    "who": [
-     "VeryLucky888"
-    ]
-   },
-   "why": "Pickswise's Kevin Rogers (Minnesota's defense limits explosive plays; Washington 25th in rush success) and The Ringer's Dabbundo (Washington's dropback passing struggling against Flores' pressure) both take Under 42.5. About $1.3k of tracked top-trader money is on the Under, none on the Over.",
-   "sources": [
-    {
-     "name": "Pickswise / Kevin Rogers (Under 42.5)",
-     "url": "https://www.pickswise.com/nfl/games/minnesota-vikings-washington-commanders-nfl-2026-12-29-1300/picks/"
-    },
-    {
-     "name": "The Ringer / Anthony Dabbundo (Under 42.5)",
-     "url": "https://www.theringer.com/2026/12/24/nfl/nfl-best-bets-week-16"
-    }
-   ]
-  },
-  {
-   "id": "KXNCAAFTOTAL-26DEC26MINNUCF-42:no",
-   "league": "College football",
-   "game": "Minnesota Golden Gophers @ UCF Knights",
-   "start": "2026-12-27T00:30:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 41.5",
-   "ask": 50,
-   "cost": 51.75,
-   "fair": 49.5,
-   "sharp": null,
-   "why": "Cactus Bowl. Every total pick found is Under (VSiN's Burke 42, Oddspedia, Covers' Rob Paul and The Big Lead at 41.5). Minnesota is without QB Drake Lindsey (transfer portal) and opted-out lineman Greg Johnson, and Covers rates its offense 137th in success rate. No tracked top-trader money either way.",
-   "sources": [
-    {
-     "name": "Covers / Rob Paul (Under 41.5)",
-     "url": "https://covers.com/ncaaf/minnesota-vs-ucf-prediction-picks-odds-dec-26-2026"
-    },
-    {
-     "name": "VSiN / Adam Burke (Under 42)",
-     "url": "https://vsin.com/college-football/minnesota-vs-ucf-prediction-cactus-bowl-december-26-2026/"
-    },
-    {
-     "name": "The Big Lead / Matt De Lima (Under 41.5)",
-     "url": "https://www.thebiglead.com/college-football-bowl-best-bets-north-carolina-picks-dec-24-26-slate/"
-    }
-   ]
-  },
-  {
-   "id": "KXNFLSPREAD-26DEC27TBATL-TB3:yes",
-   "league": "NFL",
-   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-   "start": "2026-12-27T18:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Tampa Bay Buccaneers −2.5",
-   "ask": 56,
-   "cost": 57.7248,
-   "fair": 55.5,
-   "sharp": {
-    "for": 23342,
-    "against": 13944,
-    "who": [
-     "Pwaddler",
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Atlanta ruled out Bijan Robinson and Drake London, and Daniel Jones makes his first Falcons start. Pickswise (a max play), RotoWire and the CBS SportsLine model all take Tampa Bay -3; FOX's Will Hill dissents (won't lay points in NFC South games). Tracked top-trader money leans Bucs -2.5 (about $23k vs $14k).",
-   "sources": [
-    {
-     "name": "Pickswise / Aaron Taylor (TB -3)",
-     "url": "https://www.pickswise.com/nfl/games/atlanta-falcons-tampa-bay-buccaneers-nfl-2026-12-29-1300/picks/"
-    },
-    {
-     "name": "CBS Sports / SportsLine model (TB -3)",
-     "url": "https://www.cbssports.com/nfl/news/nfl-odds-picks-spread-predictions-best-bets-today-week-16-2026"
-    }
-   ]
-  },
-  {
-   "id": "KXNFLSPREAD-26DEC27JACDAL-JAC4:yes",
-   "league": "NFL",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "start": "2026-12-28T01:20:00.000Z",
-   "mk": "SPREAD",
-   "label": "Jacksonville Jaguars −3.5",
-   "ask": 50,
-   "cost": 51.75,
-   "fair": 50.7,
-   "sharp": null,
-   "why": "Covers' Jason Logan and ClutchPoints' Garrett Kerman take Jacksonville -3.5, pointing to a Dallas defense that ranks 31st in points allowed; RotoWire dissents with Dallas +4. Trevor Lawrence (concussion) practiced fully and is trending toward starting; Dallas put TE Jake Ferguson on IR. Top-trader money is on the Jaguars moneyline and -6.5, none tracked on this exact line.",
-   "sources": [
-    {
-     "name": "Covers / Jason Logan (JAX -3.5)",
-     "url": "https://www.covers.com/nfl/jaguars-vs-cowboys-prediction-picks-odds-early-leans-week-16-2026"
-    },
-    {
-     "name": "ClutchPoints / Garrett Kerman (JAX -3.5)",
-     "url": "https://clutchpoints.com/betting/jaguars-vs-cowboys-prediction-odds-pick-for-week-16-sunday-night-football"
-    }
-   ]
-  },
-  {
-   "id": "KXNHLTOTAL-26DEC26WPGMIN-7:no",
-   "league": "NHL",
-   "game": "Winnipeg Jets @ Minnesota Wild",
-   "start": "2026-12-27T00:00:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 6.5",
-   "ask": 55,
-   "cost": 56.7325,
-   "fair": 54.4,
-   "sharp": {
-    "for": 561,
-    "against": 0,
-    "who": [
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Pickswise's Connor Grootenhuis takes Under 6: the Wild haven't scored more than three goals in five straight games. About $560 of tracked top-trader money is on Under 6.5, none on the Over. Starting goalies were unconfirmed at the time of writing.",
-   "sources": [
-    {
-     "name": "Pickswise / Connor Grootenhuis (Under 6)",
-     "url": "https://www.pickswise.com/nhl/games/minnesota-wild-winnipeg-jets-nhl-2026-12-26-1900/picks/"
-    },
-    {
-     "name": "Daily Faceoff (projected goalies)",
-     "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-26"
-    }
-   ]
-  },
-  {
-   "id": "KXNHLTOTAL-26DEC26TORMTL-7:no",
-   "league": "NHL",
-   "game": "Toronto Maple Leafs @ Montreal Canadiens",
-   "start": "2026-12-27T00:00:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 6.5",
-   "ask": 55,
-   "cost": 56.7325,
-   "fair": 54.4,
-   "sharp": {
-    "for": 354,
-    "against": 0,
-    "who": [
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Pickswise's Christopher Morais takes Under 6.5 (two stars), calling both teams low-scoring of late. About $350 of tracked top-trader money is on the Under, none on the Over.",
-   "sources": [
-    {
-     "name": "Pickswise / Christopher Morais (Under 6.5)",
-     "url": "https://www.pickswise.com/nhl/games/montr-al-canadiens-toronto-maple-leafs-nhl-2026-12-26-1900/picks/"
-    }
-   ]
-  },
-  {
-   "id": "KXNBASPREAD-26DEC26NOPBKN-BKN2:yes",
+   "id": "KXNBAGAME-26DEC27WASCLE-CLE:yes",
    "league": "NBA",
-   "game": "New Orleans Pelicans @ Brooklyn Nets",
-   "start": "2026-12-26T23:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Brooklyn Nets −1.5",
-   "ask": 53,
-   "cost": 54.7437,
-   "fair": 52.5,
+   "game": "Washington Wizards @ Cleveland Cavaliers",
+   "start": "2026-12-27T23:00:00.000Z",
+   "mk": "ML",
+   "label": "Cleveland Cavaliers",
+   "ask": 81,
+   "cost": 82.0773,
+   "fair": 79.9,
    "sharp": {
-    "for": 1863,
+    "for": 4730,
+    "against": 245,
+    "who": [
+     "LightParadox",
+     "rabbitfoot1",
+     "VeryLucky888",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Washington is on a back-to-back after beating Portland 123-113 Saturday, and Sports Mole says Anthony Davis's status was unconfirmed after he sat out that game. Tracked top traders have about $4.7k on Cleveland's moneyline against $245. No outlet we read picks Washington to win; the Dimers model's Wizards +11.5 still has Cleveland winning.",
+   "sources": [
+    {
+     "name": "Sports Mole (Davis status; Over 228.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html"
+    },
+    {
+     "name": "ESPN (Wizards 123-113 vs Portland, Dec 26)",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910187"
+    },
+    {
+     "name": "Dimers model (Wizards +11.5)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-26DEC27BKNNYK-NYK:yes",
+   "league": "NBA",
+   "game": "Brooklyn Nets @ New York Knicks",
+   "start": "2026-12-27T23:00:00.000Z",
+   "mk": "ML",
+   "label": "New York Knicks",
+   "ask": 82,
+   "cost": 83.0332,
+   "fair": 81.1,
+   "sharp": {
+    "for": 1112,
     "against": 0,
     "who": [
      "HomeRunHazard"
     ]
    },
-   "why": "New Orleans has lost five straight (six per Before You Bet) and Brooklyn won both meetings this season. Sports Mole takes Nets -2.5 and Before You Bet the Nets moneyline. Tracked top-trader money is about $1.9k on Nets -1.5 with none against. Zion Williamson is expected back for New Orleans.",
+   "why": "BettingPros' Frank Ammirante takes the Knicks -11.5 (he expects a 12+ point win), Squawka projects Knicks 111-103, and Sports Gambling Podcast's Jeff Fox makes his own line NY -7 even while taking Brooklyn's points. Tracked top traders have about $1.1k on the Knicks moneyline and none against. Caveats: New York has lost four straight and Miles McBride is out.",
    "sources": [
     {
-     "name": "Sports Mole / Adepoju Marvellous (BKN -2.5)",
-     "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--26-december-2026_611825.html"
+     "name": "BettingPros / Frank Ammirante (Knicks -11.5)",
+     "url": "https://www.bettingpros.com/articles/nba-picks-predictions-sunday-12-27-2026/"
     },
     {
-     "name": "Before You Bet / Johnny Houston (BKN ML)",
-     "url": "https://www.beforeyoubet.com.au/nba-betting-tips-2026-27-sunday-december-27th"
+     "name": "Squawka / Anthony Colwell (Knicks 111-103)",
+     "url": "https://www.squawka.com/ca/news/nba/nba-picks-today-27-december-2026/"
+    },
+    {
+     "name": "Sports Gambling Podcast / Jeff Fox (his line NY -7; Nets +11.5)",
+     "url": "https://www.sportsgamblingpodcast.com/2026/12/26/nba-picks-preview-predictions-for-sunday-dec-27th/"
     }
    ]
   },
   {
-   "id": "KXEPLGAME-26DEC27CRYARS-ARS:yes",
-   "league": "Premier League",
-   "game": "Arsenal @ Crystal Palace",
-   "start": "2026-12-27T19:00:00.000Z",
-   "mk": "ML",
-   "label": "Arsenal",
-   "ask": 70,
-   "cost": 71.47,
-   "fair": 69.1,
-   "sharp": {
-    "for": 3983,
-    "against": 3152,
-    "who": [
-     "Flaznorp",
-     "VeryLucky888"
-    ]
-   },
-   "why": "Forza Football and Squawka both back an Arsenal win at 4/9. Arsenal top the table and have lost once in 16 league games; Palace have lost five of seven at home, have conceded the most goals (38), and are without Jean-Philippe Mateta (hamstring). Saka (thigh) is a doubt. Tracked top-trader money leans Arsenal (about $4.0k vs $3.2k).",
+   "id": "KXNHLTOTAL-26DEC27COLANA-7:no",
+   "league": "NHL",
+   "game": "Colorado Avalanche @ Anaheim Ducks",
+   "start": "2026-12-28T01:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 6.5",
+   "ask": 46,
+   "cost": 47.7388,
+   "fair": 45.7,
+   "sharp": null,
+   "why": "Sportsgambler's Kevin Thompson takes Under 6.5, noting 6.5 goals has not been cleared in the last six meetings, and Last Word on Sports' model projects Colorado 4-2. Anaheim is without Troy Terry and Colorado is missing Blackwood, O'Connor and Manson. There is no top-trader money on this market either way, and the starting goalies were still unconfirmed.",
    "sources": [
     {
-     "name": "Forza Football (Arsenal win)",
-     "url": "https://forzafootball.com/gb/play/betting-tips/crystal-palace-vs-arsenal-premier-league-predictions-odds"
+     "name": "Sportsgambler / Kevin Thompson (Under 6.5)",
+     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/colorado-avalanche-vs-anaheim-ducks-prediction-odds-2026-12-27/"
     },
     {
-     "name": "Squawka / Anthony Eadson (Arsenal win)",
-     "url": "https://www.squawka.com/en/news/previews/crystal-palace-vs-arsenal-predictions-betting-tips-27-12-26/"
+     "name": "Last Word on Sports / Ken Culbertson (projects 4-2)",
+     "url": "https://lastwordonsports.com/hockey/2026/12/27/nhl-predictions-col-ana-sun/"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLGAME-26DEC28NYGDET-DET:yes",
+   "league": "NFL",
+   "game": "New York Giants @ Detroit Lions",
+   "start": "2026-12-29T01:15:00.000Z",
+   "mk": "ML",
+   "label": "Detroit Lions",
+   "ask": 72,
+   "cost": 73.4112,
+   "fair": 71.4,
+   "sharp": {
+    "for": 0,
+    "against": 94,
+    "who": []
+   },
+   "why": "Detroit clinches a playoff berth with a win. Covers' Jason Logan, Joe Osborne and Chris Vasile all take Lions -5.5, citing a league-high 52 sacks against a Giants line that has allowed J.J. McCarthy to be sacked 22 times in nine starts, and NFL.com's Jeremy Bergman predicts 31-17. Risks: Amon-Ra St. Brown is questionable with a broken rib, and tracked top traders have a small $94 against.",
+   "sources": [
+    {
+     "name": "Covers / Jason Logan (Lions -5.5)",
+     "url": "https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-early-leans-week-16-2026"
+    },
+    {
+     "name": "Covers / Joe Osborne (Lions -5.5)",
+     "url": "https://www.covers.com/sport/football/nfl/matchup/380148/picks"
+    },
+    {
+     "name": "NFL.com / Jeremy Bergman (Lions 31-17)",
+     "url": "https://nfl.com/news/nfl-picks-week-16-2026-nfl-season"
+    },
+    {
+     "name": "theScore (St. Brown availability)",
+     "url": "https://thescore.com/nfl/news/3692547/lions-st-brown-says-availability-dependent-on-pain-tolerance-amid-broken-rib"
     }
    ]
   }
