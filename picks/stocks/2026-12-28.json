@@ -1,0 +1,52 @@
+{
+ "at": "2026-12-28T12:59:00Z",
+ "date": "2026-12-28",
+ "note": "Risk-off Monday: stock futures are lower (Nasdaq-100 about -0.9 to -1%, S&P 500 about -0.5% around 5:40-7:40 AM ET) after two weekend shocks: a US military strike on Havana, Cuba, and Trump saying he will let the China chip export-control bill (effective Jan 1) become law without signing it. Chip stocks are leading the drop, cruise lines are down about 2-2.5% and airlines about 1-1.5% on the Cuba news, and defense names (LMT, RTX, NOC) are up about 1%. Nvidia is down about 2.5-3%, just under the 3% bar. The three picks are all the same chip sell-off, so treat them as one bet and don't load up on all three. No pre-market prices could be confirmed (price is null) and gaps come from articles written around 5-7 AM ET, not a live feed - recheck every gap and price before trading. No list of today's analyst upgrades/downgrades could be read.",
+ "picks": [
+  {
+   "sym": "MU",
+   "gap": -3.3,
+   "price": null,
+   "catalyst": "Gap down: chip sector sell-off as China chip export bill is set to become law",
+   "why": "Micron and other chipmakers are falling because Trump said he will let a bill limiting AI chip and chipmaking-tool sales to China become law; it hurts sentiment more than Micron's business (it just posted a record quarter), so sector sell-offs like this can bounce - wait 15-30 minutes after the open to see if buyers step in before going long.",
+   "quality": "ok",
+   "sources": [
+    { "name": "StockAnalysis (Chip stocks slide premarket as China export bill nears law, Dec 28 6:42 AM ET)", "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/" },
+    { "name": "TipRanks (Stock Market Today, Dec. 28)", "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins" }
+   ]
+  },
+  {
+   "sym": "MRVL",
+   "gap": -3.3,
+   "price": null,
+   "catalyst": "Gap down: chip sector sell-off as China chip export bill is set to become law",
+   "why": "Marvell is down with the whole chip group on the China export bill, not on news about its own business, so it can reverse if the market steadies - but it moves with Micron and Nvidia, so if those keep falling, Marvell will too.",
+   "quality": "ok",
+   "sources": [
+    { "name": "StockAnalysis (Chip stocks slide premarket as China export bill nears law, Dec 28 6:42 AM ET)", "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/" }
+   ]
+  },
+  {
+   "sym": "ARM",
+   "gap": -3.4,
+   "price": null,
+   "catalyst": "Gap down: chip sector sell-off as China chip export bill is set to become law",
+   "why": "Arm, which designs the chips inside most phones, is down with the chip group on the China export bill; there is no Arm-specific bad news, so this is a sector sell-off that can bounce, but it is the same bet as Micron and Marvell.",
+   "quality": "ok",
+   "sources": [
+    { "name": "StockAnalysis (Chip stocks slide premarket as China export bill nears law, Dec 28 6:42 AM ET)", "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/" }
+   ]
+  }
+ ],
+ "avoid": [
+  { "sym": "SMCI", "why": "Down ~7% overnight after proposing to raise its authorized shares 75% (1B to 1.75B) - a dilution worry" },
+  { "sym": "USAR", "why": "Up ~8-13% to about $6.86 on rare-earth chatter with no news of its own; under $10" },
+  { "sym": "UUUU", "why": "Up ~6% with the rare-earth group but no company news, and no price could be confirmed" },
+  { "sym": "CRML", "why": "Up ~15% to about $3.37 with no reason given; under $10" },
+  { "sym": "CDLR", "why": "Up ~3.5% on a EUR 200-300M offshore wind contract, but only about $5.62; under $10" },
+  { "sym": "RETO", "why": "Down ~58% to about $0.13 after a share offering (dilution); penny stock" },
+  { "sym": "RIME", "why": "Down ~43% to about $0.06; penny stock" },
+  { "sym": "BRLS", "why": "Up ~59% to about $1.24 with no news; penny stock" },
+  { "sym": "RCL", "why": "Cruise lines (RCL, CCL, NCLH) down only ~2-2.5% on the Cuba strike - under the 3% bar and the news risk could keep growing" }
+ ]
+}
