@@ -1,7 +1,7 @@
 {
  "at": "2026-12-26T15:56:41Z",
  "date": "2026-12-26",
- "method": "From 2,839 priced Kalshi legs (next 36h) I kept legs priced 30-85¢ with edge ≥ −2.5, no flags, one per game, then compared them with the 200 expert picks collected today, tracked Polymarket top-trader money and the injury and opt-out news on the preview pages. I kept legs where at least two of those agree and the expert majority is on the same side. Dropped today: Bengals @ Colts (experts unanimous Bengals −7, top traders ~$3.7k on Colts +6.5), Suns @ Mavericks (experts Dallas −3.5, top traders ~$1.7k on Suns +4.5), Grizzlies @ Clippers (experts Memphis −8.5, top traders on Clippers +7.5 to +10.5), Blazers @ Wizards (experts Portland, top traders on the Wizards moneyline), Virginia @ Northwestern (experts lean Northwestern, top traders ~$6.1k on Virginia +2.5), Panthers @ Steelers and Browns @ Ravens (experts split while top traders were one-sided), 49ers @ Chiefs (experts 49ers, top traders on the Chiefs and the Under), Marshall @ Central Michigan Under (six expert Unders, but top-trader money is split and slightly on the Over), and Titans @ Raiders (Maxx Crosby doubtful).",
+ "method": "From 2,839 priced Kalshi legs (next 36h) I kept legs priced 30-85\u00a2 with edge \u2265 \u22122.5, no flags, one per game, then compared them with the 200 expert picks collected today, tracked Polymarket top-trader money and the injury and opt-out news on the preview pages. I kept legs where at least two of those agree and the expert majority is on the same side. Dropped today: Bengals @ Colts (experts unanimous Bengals \u22127, top traders ~$3.7k on Colts +6.5), Suns @ Mavericks (experts Dallas \u22123.5, top traders ~$1.7k on Suns +4.5), Grizzlies @ Clippers (experts Memphis \u22128.5, top traders on Clippers +7.5 to +10.5), Blazers @ Wizards (experts Portland, top traders on the Wizards moneyline), Virginia @ Northwestern (experts lean Northwestern, top traders ~$6.1k on Virginia +2.5), Panthers @ Steelers and Browns @ Ravens (experts split while top traders were one-sided), 49ers @ Chiefs (experts 49ers, top traders on the Chiefs and the Under), Marshall @ Central Michigan Under (six expert Unders, but top-trader money is split and slightly on the Over), and Titans @ Raiders (Maxx Crosby doubtful).",
  "honest": "Every leg costs slightly more than its de-vigged fair price (Kalshi fee), so expected return is slightly negative and gets worse with each leg added.",
  "ladder": [
   {
@@ -10,7 +10,7 @@
    "game": "James Madison Dukes @ Pittsburgh Panthers",
    "start": "2026-12-26T19:00:00.000Z",
    "mk": "SPREAD",
-   "label": "James Madison Dukes −4.5",
+   "label": "James Madison Dukes \u22124.5",
    "ask": 64,
    "cost": 65.61280000000001,
    "fair": 63,
@@ -44,7 +44,7 @@
    "game": "Los Angeles Chargers @ Miami Dolphins",
    "start": "2026-12-27T18:00:00.000Z",
    "mk": "SPREAD",
-   "label": "Los Angeles Chargers −4.5",
+   "label": "Los Angeles Chargers \u22124.5",
    "ask": 49,
    "cost": 50.7493,
    "fair": 48.8,
@@ -70,7 +70,8 @@
      "name": "RotoWire / Nick Whalen (LAC -3.5)",
      "url": "https://www.rotowire.com/football/article/nfl-week-16-picks-predictions-153331"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLTOTAL-26DEC26WASMIN-43:no",
@@ -136,7 +137,7 @@
    "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
    "start": "2026-12-27T18:00:00.000Z",
    "mk": "SPREAD",
-   "label": "Tampa Bay Buccaneers −2.5",
+   "label": "Tampa Bay Buccaneers \u22122.5",
    "ask": 56,
    "cost": 57.7248,
    "fair": 55.5,
@@ -158,7 +159,8 @@
      "name": "CBS Sports / SportsLine model (TB -3)",
      "url": "https://www.cbssports.com/nfl/news/nfl-odds-picks-spread-predictions-best-bets-today-week-16-2026"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNFLSPREAD-26DEC27JACDAL-JAC4:yes",
@@ -166,7 +168,7 @@
    "game": "Jacksonville Jaguars @ Dallas Cowboys",
    "start": "2026-12-28T01:20:00.000Z",
    "mk": "SPREAD",
-   "label": "Jacksonville Jaguars −3.5",
+   "label": "Jacksonville Jaguars \u22123.5",
    "ask": 50,
    "cost": 51.75,
    "fair": 50.7,
@@ -181,7 +183,8 @@
      "name": "ClutchPoints / Garrett Kerman (JAX -3.5)",
      "url": "https://clutchpoints.com/betting/jaguars-vs-cowboys-prediction-odds-pick-for-week-16-sunday-night-football"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNHLTOTAL-26DEC26WPGMIN-7:no",
@@ -245,7 +248,7 @@
    "game": "New Orleans Pelicans @ Brooklyn Nets",
    "start": "2026-12-26T23:00:00.000Z",
    "mk": "SPREAD",
-   "label": "Brooklyn Nets −1.5",
+   "label": "Brooklyn Nets \u22121.5",
    "ask": 53,
    "cost": 54.7437,
    "fair": 52.5,
@@ -297,7 +300,8 @@
      "name": "Squawka / Anthony Eadson (Arsenal win)",
      "url": "https://www.squawka.com/en/news/previews/crystal-palace-vs-arsenal-predictions-betting-tips-27-12-26/"
     }
-   ]
+   ],
+   "result": "loss"
   }
  ]
 }

@@ -10,7 +10,8 @@
    "team": "Draw",
    "source": "Goal.com / George Priestman",
    "url": "https://www.goal.com/en-za/betting/tips/manchester-united-vs-nottingham-forest-predictions-27-12-2026/A%3Abltcdb187428d10e84c",
-   "note": "Tips draw (3.75); predicts 2-2, Forest to fall short of win but both sides score."
+   "note": "Tips draw (3.75); predicts 2-2, Forest to fall short of win but both sides score.",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -24,7 +25,8 @@
    "side": "over",
    "source": "Goal.com / George Priestman",
    "url": "https://www.goal.com/en-za/betting/tips/manchester-united-vs-nottingham-forest-predictions-27-12-2026/A%3Abltcdb187428d10e84c",
-   "note": "Expects both to score (1.55)."
+   "note": "Expects both to score (1.55).",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -38,7 +40,8 @@
    "side": "over",
    "source": "Goal.com / George Priestman",
    "url": "https://www.goal.com/en-za/betting/tips/manchester-united-vs-nottingham-forest-predictions-27-12-2026/A%3Abltcdb187428d10e84c",
-   "note": "Fernandes to score (2.40), expecting another impactful display."
+   "note": "Fernandes to score (2.40), expecting another impactful display.",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -49,7 +52,8 @@
    "team": "Manchester United",
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
-   "note": "Top pick United win (+105); predicts 2-1."
+   "note": "Top pick United win (+105); predicts 2-1.",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -63,7 +67,8 @@
    "side": "over",
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
-   "note": "BTTS yes (-163)."
+   "note": "BTTS yes (-163).",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -75,7 +80,8 @@
    "side": "over",
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
-   "note": "Over 2.5 goals (-138); Forest missing Chris Wood."
+   "note": "Over 2.5 goals (-138); Forest missing Chris Wood.",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -89,7 +95,8 @@
    "side": "over",
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
-   "note": "Listed anytime scorer pick; odds not yet posted."
+   "note": "Listed anytime scorer pick; odds not yet posted.",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -100,7 +107,8 @@
    "team": "Draw",
    "source": "Sports Mole / Adeyeye Oluwapelumi",
    "url": "https://www.sportsmole.co.uk/football/man-utd/preview/man-utd-vs-nottm-forest-prediction-team-news-lineups_611802.html",
-   "note": "Predicts 2-2: United have no clean sheet in 19, Forest poor away."
+   "note": "Predicts 2-2: United have no clean sheet in 19, Forest poor away.",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -111,7 +119,8 @@
    "team": "Draw",
    "source": "Covers / Jason Ence",
    "url": "https://www.covers.com/soccer/man-united-vs-nottingham-forest-prediction-picks-odds-dec-27-2026",
-   "note": "Draw +290 (to +250); both sides wasteful, Forest keep drawing after blowing leads."
+   "note": "Draw +290 (to +250); both sides wasteful, Forest keep drawing after blowing leads.",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -123,7 +132,8 @@
    "side": "over",
    "source": "Covers / Jason Ence",
    "url": "https://www.covers.com/soccer/man-united-vs-nottingham-forest-prediction-picks-odds-dec-27-2026",
-   "note": "Over 3.5 +138; Forest shot volume vs leaky United defense, projects 2-2."
+   "note": "Over 3.5 +138; Forest shot volume vs leaky United defense, projects 2-2.",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -136,7 +146,8 @@
    "side": "over",
    "source": "Forza Football (editorial)",
    "url": "https://forzafootball.com/gb/play/betting-tips/manchester-united-vs-nottingham-forest-premier-league-predictions-odds",
-   "note": "BTTS yes @3/5; BTTS in each of United's last 5, United conceded 35"
+   "note": "BTTS yes @3/5; BTTS in each of United's last 5, United conceded 35",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -148,7 +159,8 @@
    "side": "over",
    "source": "Forza Football (editorial)",
    "url": "https://forzafootball.com/gb/play/betting-tips/manchester-united-vs-nottingham-forest-premier-league-predictions-odds",
-   "note": "Over 3.5 @9/5; United league games average 3.5 goals"
+   "note": "Over 3.5 @9/5; United league games average 3.5 goals",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -162,7 +174,8 @@
    "side": "over",
    "source": "Forza Football (editorial)",
    "url": "https://forzafootball.com/gb/play/betting-tips/manchester-united-vs-nottingham-forest-premier-league-predictions-odds",
-   "note": "Bruno Fernandes anytime @9/5"
+   "note": "Bruno Fernandes anytime @9/5",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -173,7 +186,8 @@
    "team": "Manchester United",
    "source": "Squawka / Anthony Eadson",
    "url": "https://www.squawka.com/en/news/previews/manchester-united-vs-nottingham-forest-predictions-betting-tips-27-12-26/",
-   "note": "Man Utd win @11/10; Forest won only 1 of 8 away"
+   "note": "Man Utd win @11/10; Forest won only 1 of 8 away",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -186,7 +200,8 @@
    "side": "over",
    "source": "Squawka / Anthony Eadson",
    "url": "https://www.squawka.com/en/news/previews/manchester-united-vs-nottingham-forest-predictions-betting-tips-27-12-26/",
-   "note": "BTTS yes @8/13; United no clean sheet in 16 league games"
+   "note": "BTTS yes @8/13; United no clean sheet in 16 league games",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -198,7 +213,8 @@
    "side": "over",
    "source": "Squawka / Anthony Eadson",
    "url": "https://www.squawka.com/en/news/previews/manchester-united-vs-nottingham-forest-predictions-betting-tips-27-12-26/",
-   "note": "Over 2.5 @4/6; United conceded 35"
+   "note": "Over 2.5 @4/6; United conceded 35",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -210,7 +226,8 @@
    "line": -3,
    "source": "CBS Sports / Mike Tierney",
    "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27/",
-   "note": "Falcons start Daniel Jones with Bijan Robinson and Drake London out"
+   "note": "Falcons start Daniel Jones with Bijan Robinson and Drake London out",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -222,7 +239,8 @@
    "line": 3,
    "source": "CBS Sports / Brady Kannon",
    "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27/",
-   "note": "Letdown spot for Carolina after clinching NFC South; Pittsburgh defense stronger"
+   "note": "Letdown spot for Carolina after clinching NFC South; Pittsburgh defense stronger",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -234,7 +252,8 @@
    "line": 3,
    "source": "CBS Sports / Jeff Hochman",
    "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27/",
-   "note": "Ravens defense worn down, Trey Hendrickson out; Browns D allows ~20 ppg with 40 sacks"
+   "note": "Ravens defense worn down, Trey Hendrickson out; Browns D allows ~20 ppg with 40 sacks",
+   "result": "push"
   },
   {
    "league": "NFL",
@@ -246,7 +265,8 @@
    "line": 4.5,
    "source": "CBS Sports / R.J. White",
    "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27/",
-   "note": "Line too large for a weak road favorite; projects it under 3"
+   "note": "Line too large for a weak road favorite; projects it under 3",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -258,7 +278,8 @@
    "line": 6.5,
    "source": "CBS Sports / R.J. White",
    "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27/",
-   "note": "4-10 Saints overvalued after beating turnover-prone Bucs; lookahead line was 3.5"
+   "note": "4-10 Saints overvalued after beating turnover-prone Bucs; lookahead line was 3.5",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -270,7 +291,8 @@
    "line": 2.5,
    "source": "CBS Sports / David Bearman",
    "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27/",
-   "note": "Patriots 3-1 with DeVito; Jets 1-5 SU at home and wins came vs weak teams"
+   "note": "Patriots 3-1 with DeVito; Jets 1-5 SU at home and wins came vs weak teams",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -282,7 +304,8 @@
    "line": -3,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
-   "note": "Atlanta on fourth starting QB (Daniel Jones, 7 TD/13 INT with Colts)"
+   "note": "Atlanta on fourth starting QB (Daniel Jones, 7 TD/13 INT with Colts)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -294,7 +317,8 @@
    "line": 2.5,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
-   "note": "Lamar Jackson and Rashod Bateman out; CLE 9-5 ATS vs BAL 5-9"
+   "note": "Lamar Jackson and Rashod Bateman out; CLE 9-5 ATS vs BAL 5-9",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -306,7 +330,8 @@
    "line": -4,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
-   "note": "Miami averages 14.9 ppg; Herbert 5 TD in last two; extra rest"
+   "note": "Miami averages 14.9 ppg; Herbert 5 TD in last two; extra rest",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -318,7 +343,8 @@
    "line": 6,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
-   "note": "Saints 0-6 ATS at home, allow 27.2 ppg; ARI 4-2 ATS as road dog"
+   "note": "Saints 0-6 ATS at home, allow 27.2 ppg; ARI 4-2 ATS as road dog",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -330,7 +356,8 @@
    "line": 2,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
-   "note": "DeVito playing well; NE beat NYJ 26-19 earlier"
+   "note": "DeVito playing well; NE beat NYJ 26-19 earlier",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -342,7 +369,8 @@
    "line": -3,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
-   "note": "Carolina scored 97 pts last two games; Will Howard makes NFL debut for PIT"
+   "note": "Carolina scored 97 pts last two games; Will Howard makes NFL debut for PIT",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -354,7 +382,8 @@
    "line": 3,
    "source": "SportsbookReview / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nfl/picks-against-the-spread-ats-predictions-week-16-2026/",
-   "note": "4 stars: cold weather, 8th-ranked defense, Steelers 6-1 ATS at home"
+   "note": "4 stars: cold weather, 8th-ranked defense, Steelers 6-1 ATS at home",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -366,7 +395,8 @@
    "line": 2.5,
    "source": "SportsbookReview / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nfl/picks-against-the-spread-ats-predictions-week-16-2026/",
-   "note": "4-star pick (no written reasoning)"
+   "note": "4-star pick (no written reasoning)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -378,7 +408,8 @@
    "line": 2.5,
    "source": "SportsbookReview / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nfl/picks-against-the-spread-ats-predictions-week-16-2026/",
-   "note": "4-star pick (no written reasoning)"
+   "note": "4-star pick (no written reasoning)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -390,7 +421,8 @@
    "line": 4.5,
    "source": "SportsbookReview / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nfl/picks-against-the-spread-ats-predictions-week-16-2026/",
-   "note": "3-star pick (no written reasoning)"
+   "note": "3-star pick (no written reasoning)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -402,7 +434,8 @@
    "line": -3,
    "source": "SportsbookReview / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nfl/picks-against-the-spread-ats-predictions-week-16-2026/",
-   "note": "3-star pick (no written reasoning)"
+   "note": "3-star pick (no written reasoning)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -414,7 +447,8 @@
    "line": 5.5,
    "source": "SportsbookReview / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nfl/picks-against-the-spread-ats-predictions-week-16-2026/",
-   "note": "3-star pick (no written reasoning)"
+   "note": "3-star pick (no written reasoning)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -426,7 +460,8 @@
    "line": -3,
    "source": "RotoWire / Nick Whalen",
    "url": "https://www.rotowire.com/football/article/nfl-staff-picks-week-16-winners-predictions-153132",
-   "note": "Staff ATS pick (BetMGM line)"
+   "note": "Staff ATS pick (BetMGM line)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -438,7 +473,8 @@
    "line": -3,
    "source": "RotoWire / Nick Whalen",
    "url": "https://www.rotowire.com/football/article/nfl-staff-picks-week-16-winners-predictions-153132",
-   "note": "Staff ATS pick (BetMGM line)"
+   "note": "Staff ATS pick (BetMGM line)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -450,7 +486,8 @@
    "line": 2,
    "source": "RotoWire / Nick Whalen",
    "url": "https://www.rotowire.com/football/article/nfl-staff-picks-week-16-winners-predictions-153132",
-   "note": "Staff ATS pick (BetMGM line)"
+   "note": "Staff ATS pick (BetMGM line)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -462,7 +499,8 @@
    "line": -4.5,
    "source": "RotoWire / Nick Whalen",
    "url": "https://www.rotowire.com/football/article/nfl-staff-picks-week-16-winners-predictions-153132",
-   "note": "Staff ATS pick (BetMGM line)"
+   "note": "Staff ATS pick (BetMGM line)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -474,7 +512,8 @@
    "line": 3,
    "source": "RotoWire / Nick Whalen",
    "url": "https://www.rotowire.com/football/article/nfl-staff-picks-week-16-winners-predictions-153132",
-   "note": "Staff ATS pick; unanimous among RotoWire staff"
+   "note": "Staff ATS pick; unanimous among RotoWire staff",
+   "result": "push"
   },
   {
    "league": "NFL",
@@ -486,7 +525,8 @@
    "line": 6.5,
    "source": "RotoWire / Nick Whalen",
    "url": "https://www.rotowire.com/football/article/nfl-staff-picks-week-16-winners-predictions-153132",
-   "note": "Staff ATS pick (BetMGM line)"
+   "note": "Staff ATS pick (BetMGM line)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -500,7 +540,8 @@
    "side": "over",
    "source": "Action Network (via Yahoo) / Sean Koerner",
    "url": "https://sports.yahoo.com/betting/articles/week-16-nfl-player-props-000542586.html",
-   "note": "Bigger rookie role with Ravens eliminated; good vs Cover 1, rising first-read rate"
+   "note": "Bigger rookie role with Ravens eliminated; good vs Cover 1, rising first-read rate",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -514,7 +555,8 @@
    "side": "under",
    "source": "Action Network (via Yahoo) / Sean Koerner",
    "url": "https://sports.yahoo.com/betting/articles/week-16-nfl-player-props-000542586.html",
-   "note": "Fewer scrambles expected; Chargers favored and may run/kneel late"
+   "note": "Fewer scrambles expected; Chargers favored and may run/kneel late",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -528,7 +570,8 @@
    "side": "under",
    "source": "Action Network (via Yahoo) / Sean Koerner",
    "url": "https://sports.yahoo.com/betting/articles/week-16-nfl-player-props-000542586.html",
-   "note": "Young rarely scrambles; Steelers allow few QB rush yards over expected"
+   "note": "Young rarely scrambles; Steelers allow few QB rush yards over expected",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -542,7 +585,8 @@
    "side": "under",
    "source": "Action Network (via Yahoo) / Sean Koerner",
    "url": "https://sports.yahoo.com/betting/articles/week-16-nfl-player-props-000542586.html",
-   "note": "Usage drops when Bucs lead; Falcons scheme limits TEs"
+   "note": "Usage drops when Bucs lead; Falcons scheme limits TEs",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -556,7 +600,8 @@
    "side": "under",
    "source": "Dimers / Jason Bevilacqua",
    "url": "https://www.dimers.com/nfl/news/nfl-player-props-12-27-2026-ac",
-   "note": "Model: 73.3% chance of 20 or fewer yards, 19.8% edge"
+   "note": "Model: 73.3% chance of 20 or fewer yards, 19.8% edge",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -570,7 +615,8 @@
    "side": "under",
    "source": "Dimers / Jason Bevilacqua",
    "url": "https://www.dimers.com/nfl/news/nfl-player-props-12-27-2026-ac",
-   "note": "Top-5 model prop of the day"
+   "note": "Top-5 model prop of the day",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -584,7 +630,8 @@
    "side": "over",
    "source": "Dimers / Jason Bevilacqua",
    "url": "https://www.dimers.com/nfl/news/nfl-player-props-12-27-2026-ac",
-   "note": "Top-5 model prop of the day"
+   "note": "Top-5 model prop of the day",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -595,7 +642,8 @@
    "team": "Tampa Bay Buccaneers",
    "source": "NFL.com / Jeremy Bergman",
    "url": "https://nfl.com/news/nfl-picks-week-16-2026-nfl-season",
-   "note": "Score pick: Buccaneers 23-16"
+   "note": "Score pick: Buccaneers 23-16",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -606,7 +654,8 @@
    "team": "Carolina Panthers",
    "source": "NFL.com / Jeremy Bergman",
    "url": "https://nfl.com/news/nfl-picks-week-16-2026-nfl-season",
-   "note": "Score pick: Panthers 22-13"
+   "note": "Score pick: Panthers 22-13",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -617,7 +666,8 @@
    "team": "Baltimore Ravens",
    "source": "NFL.com / Jeremy Bergman",
    "url": "https://nfl.com/news/nfl-picks-week-16-2026-nfl-season",
-   "note": "Score pick: Ravens 16-14"
+   "note": "Score pick: Ravens 16-14",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -628,7 +678,8 @@
    "team": "Miami Dolphins",
    "source": "NFL.com / Jeremy Bergman",
    "url": "https://nfl.com/news/nfl-picks-week-16-2026-nfl-season",
-   "note": "Score pick: Dolphins 22-21"
+   "note": "Score pick: Dolphins 22-21",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -639,7 +690,8 @@
    "team": "Arizona Cardinals",
    "source": "NFL.com / Jeremy Bergman",
    "url": "https://nfl.com/news/nfl-picks-week-16-2026-nfl-season",
-   "note": "Score pick: Cardinals 24-20"
+   "note": "Score pick: Cardinals 24-20",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -650,7 +702,8 @@
    "team": "New England Patriots",
    "source": "NFL.com / Jeremy Bergman",
    "url": "https://nfl.com/news/nfl-picks-week-16-2026-nfl-season",
-   "note": "Score pick: Patriots 21-18"
+   "note": "Score pick: Patriots 21-18",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -662,7 +715,8 @@
    "line": 3,
    "source": "FOX Sports / Will Hill",
    "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
-   "note": "Carolina may be flat after clinching division"
+   "note": "Carolina may be flat after clinching division",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -674,7 +728,8 @@
    "line": -2,
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/panthers-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
-   "note": "PIT offense declined; CAR 7th in EPA/play, Young improved"
+   "note": "PIT offense declined; CAR 7th in EPA/play, Young improved",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -686,7 +741,8 @@
    "line": 3,
    "source": "The Ringer / Anthony Dabbundo",
    "url": "https://www.theringer.com/2026/12/24/nfl/nfl-best-bets-week-16",
-   "note": "Line overreacts to Pittsburgh narratives"
+   "note": "Line overreacts to Pittsburgh narratives",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -700,7 +756,8 @@
    "side": "over",
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/nfl/nfl-week-16-sunday-player-props-best-bets-for-dec-27/",
-   "note": "Cleared 20.5 in 11 of 14; CAR controls possession vs Will Howard-led PIT"
+   "note": "Cleared 20.5 in 11 of 14; CAR controls possession vs Will Howard-led PIT",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -712,7 +769,8 @@
    "line": -3,
    "source": "Pickswise / Aaron Taylor",
    "url": "https://www.pickswise.com/nfl/games/atlanta-falcons-tampa-bay-buccaneers-nfl-2026-12-29-1300/picks/",
-   "note": "Max play; Daniel Jones first ATL start, ATL missing top players"
+   "note": "Max play; Daniel Jones first ATL start, ATL missing top players",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -724,7 +782,8 @@
    "side": "over",
    "source": "Pickswise / Aaron Taylor",
    "url": "https://www.pickswise.com/nfl/games/atlanta-falcons-tampa-bay-buccaneers-nfl-2026-12-29-1300/picks/",
-   "note": "Both defenses leaking (TB ~29 ppg allowed last 5)"
+   "note": "Both defenses leaking (TB ~29 ppg allowed last 5)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -736,7 +795,8 @@
    "line": 3,
    "source": "FOX Sports / Will Hill",
    "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
-   "note": "Won't lay points in NFC South games"
+   "note": "Won't lay points in NFC South games",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -748,7 +808,8 @@
    "line": -3,
    "source": "CBS Sports / SportsLine model (Ross Kelly)",
    "url": "https://www.cbssports.com/nfl/news/nfl-odds-picks-spread-predictions-best-bets-today-week-16-2026",
-   "note": "Model flipped to TB after Bijan Robinson & Drake London ruled out"
+   "note": "Model flipped to TB after Bijan Robinson & Drake London ruled out",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -760,7 +821,8 @@
    "line": -2,
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/patriots-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
-   "note": "Jets covering streak, healthier; Maye out for NE"
+   "note": "Jets covering streak, healthier; Maye out for NE",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -772,7 +834,8 @@
    "side": "under",
    "source": "The Ringer / Anthony Dabbundo",
    "url": "https://www.theringer.com/2026/12/24/nfl/nfl-best-bets-week-16",
-   "note": "Improved NYJ run D, sack-prone QBs, outdoor December"
+   "note": "Improved NYJ run D, sack-prone QBs, outdoor December",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -786,7 +849,8 @@
    "side": "over",
    "source": "FOX Sports / Will Hill",
    "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
-   "note": "50, 54, 57 yds last three games"
+   "note": "50, 54, 57 yds last three games",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -798,7 +862,8 @@
    "line": -4.5,
    "source": "Sports Illustrated / Ryan Gilbert",
    "url": "https://www.si.com/betting/chargers-vs-dolphins-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
-   "note": "LAC better team with more weapons"
+   "note": "LAC better team with more weapons",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -810,7 +875,8 @@
    "line": -3.5,
    "source": "The Ringer / Anthony Dabbundo",
    "url": "https://www.theringer.com/2026/12/24/nfl/nfl-best-bets-week-16",
-   "note": "Talent gap favors LA"
+   "note": "Talent gap favors LA",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -824,7 +890,8 @@
    "side": "over",
    "source": "FOX Sports / Will Hill",
    "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
-   "note": "Herbert improved since OC change; Miami has one win"
+   "note": "Herbert improved since OC change; Miami has one win",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -836,7 +903,8 @@
    "line": -3,
    "source": "FOX Sports / Will Hill",
    "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
-   "note": "BAL motivated to spoil division rival"
+   "note": "BAL motivated to spoil division rival",
+   "result": "push"
   },
   {
    "league": "NFL",
@@ -848,7 +916,8 @@
    "line": -2.5,
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/browns-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
-   "note": "BAL +1.4 net YPP last 3 wks; CLE record beats its metrics"
+   "note": "BAL +1.4 net YPP last 3 wks; CLE record beats its metrics",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -860,7 +929,8 @@
    "line": 3,
    "source": "CBS Sports / SportsLine model (Ross Kelly)",
    "url": "https://www.cbssports.com/nfl/news/nfl-odds-picks-spread-predictions-best-bets-today-week-16-2026",
-   "note": "CLE 5-0 ATS after loss, BAL 0-6 ATS at home"
+   "note": "CLE 5-0 ATS after loss, BAL 0-6 ATS at home",
+   "result": "push"
   },
   {
    "league": "NFL",
@@ -872,7 +942,8 @@
    "side": "over",
    "source": "FOX Sports / Will Hill",
    "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
-   "note": "Two weak defenses indoors"
+   "note": "Two weak defenses indoors",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -884,7 +955,8 @@
    "side": "over",
    "source": "Sports Illustrated / Ryan Gilbert",
    "url": "https://www.si.com/betting/cardinals-vs-saints-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
-   "note": "NO scored 32+ in last two; both trend over"
+   "note": "NO scored 32+ in last two; both trend over",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -898,7 +970,8 @@
    "side": "over",
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/nfl/nfl-week-16-sunday-player-props-best-bets-for-dec-27/",
-   "note": "ARI worst scoring D; Barion Brown out boosts targets"
+   "note": "ARI worst scoring D; Barion Brown out boosts targets",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -912,7 +985,8 @@
    "side": "under",
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/nfl/nfl-week-16-sunday-player-props-best-bets-for-dec-27/",
-   "note": "Low carry count, under in 6 of 9"
+   "note": "Low carry count, under in 6 of 9",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -923,7 +997,8 @@
    "team": "Arsenal",
    "source": "Goal.com / George Priestman",
    "url": "https://www.goal.com/en-za/betting/tips/crystal-palace-vs-arsenal-predictions-27-12-2026/A%3Ablt3eddf733424a977f",
-   "note": "Arsenal to win (1.42); predicts 1-2."
+   "note": "Arsenal to win (1.42); predicts 1-2.",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -937,7 +1012,8 @@
    "side": "over",
    "source": "Goal.com / George Priestman",
    "url": "https://www.goal.com/en-za/betting/tips/crystal-palace-vs-arsenal-predictions-27-12-2026/A%3Ablt3eddf733424a977f",
-   "note": "Havertz to score (2.15)."
+   "note": "Havertz to score (2.15).",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -948,7 +1024,8 @@
    "team": "Arsenal",
    "source": "Squawka / Anthony Eadson",
    "url": "https://www.squawka.com/en/news/previews/crystal-palace-vs-arsenal-predictions-betting-tips-27-12-26/",
-   "note": "Back Arsenal at 4/9; predicts 1-2 with Palace missing Mateta, Sarr, Strand Larsen."
+   "note": "Back Arsenal at 4/9; predicts 1-2 with Palace missing Mateta, Sarr, Strand Larsen.",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -962,7 +1039,8 @@
    "side": "over",
    "source": "Squawka / Anthony Eadson",
    "url": "https://www.squawka.com/en/news/previews/crystal-palace-vs-arsenal-predictions-betting-tips-27-12-26/",
-   "note": "BTTS yes 8/11; best bet Arsenal win & BTTS."
+   "note": "BTTS yes 8/11; best bet Arsenal win & BTTS.",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -974,7 +1052,8 @@
    "side": "over",
    "source": "Squawka / Anthony Eadson",
    "url": "https://www.squawka.com/en/news/previews/crystal-palace-vs-arsenal-predictions-betting-tips-27-12-26/",
-   "note": "Over 2.5 goals 4/7."
+   "note": "Over 2.5 goals 4/7.",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -985,7 +1064,8 @@
    "team": "Arsenal",
    "source": "Sports Mole / Adeyeye Oluwapelumi",
    "url": "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html",
-   "note": "Predicts 1-2; Arsenal grind out wins below their best."
+   "note": "Predicts 1-2; Arsenal grind out wins below their best.",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -997,7 +1077,8 @@
    "line": 1.5,
    "source": "Covers / James Eastham",
    "url": "https://www.covers.com/soccer/crystal-palace-vs-arsenal-prediction-picks-odds-dec-27-2026",
-   "note": "Palace +1.5 (-145); Arsenal rarely win away by 2+."
+   "note": "Palace +1.5 (-145); Arsenal rarely win away by 2+.",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1009,7 +1090,8 @@
    "side": "under",
    "source": "Covers / James Eastham",
    "url": "https://www.covers.com/soccer/crystal-palace-vs-arsenal-prediction-picks-odds-dec-27-2026",
-   "note": "Under 2.5 (+130); Mateta out, Arsenal away games avg 2.0 goals."
+   "note": "Under 2.5 (+130); Mateta out, Arsenal away games avg 2.0 goals.",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1021,7 +1103,8 @@
    "side": "under",
    "source": "Pickswise / Estevao Maximo",
    "url": "https://www.pickswise.com/epl/games/crystal-palace-arsenal-premier-league-2026-12-27-1400/picks/",
-   "note": "Under 3 goals (+125/+130); Mateta injury blunts Palace attack."
+   "note": "Under 3 goals (+125/+130); Mateta injury blunts Palace attack.",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1032,7 +1115,8 @@
    "team": "Arsenal",
    "source": "Forza Football (editorial)",
    "url": "https://forzafootball.com/gb/play/betting-tips/crystal-palace-vs-arsenal-premier-league-predictions-odds",
-   "note": "Arsenal win @4/9; top on 37 pts, Palace lost 5 of 7 at home"
+   "note": "Arsenal win @4/9; top on 37 pts, Palace lost 5 of 7 at home",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1044,7 +1128,8 @@
    "side": "over",
    "source": "Forza Football (editorial)",
    "url": "https://forzafootball.com/gb/play/betting-tips/crystal-palace-vs-arsenal-premier-league-predictions-odds",
-   "note": "Over 3.5 @29/20; Palace conceded 38 (most), Arsenal scored 7 in last 2"
+   "note": "Over 3.5 @29/20; Palace conceded 38 (most), Arsenal scored 7 in last 2",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1058,7 +1143,8 @@
    "side": "over",
    "source": "Forza Football (editorial)",
    "url": "https://forzafootball.com/gb/play/betting-tips/crystal-palace-vs-arsenal-premier-league-predictions-odds",
-   "note": "Havertz anytime @6/5"
+   "note": "Havertz anytime @6/5",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1071,7 +1157,8 @@
    "side": "over",
    "source": "Squawka / Anthony Eadson",
    "url": "https://www.squawka.com/en/news/previews/crystal-palace-vs-arsenal-predictions-betting-tips-27-12-26/",
-   "note": "BTTS yes @8/11; Palace blanked only 5 times, Arsenal scored in all but one"
+   "note": "BTTS yes @8/11; Palace blanked only 5 times, Arsenal scored in all but one",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1085,7 +1172,8 @@
    "side": "over",
    "source": "Dimers / Nick Slade",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-27-2026-ac",
-   "note": "Anytime goal +500; model shows value vs implied odds."
+   "note": "Anytime goal +500; model shows value vs implied odds.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1099,7 +1187,8 @@
    "side": "over",
    "source": "Dimers / Nick Slade",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-27-2026-ac",
-   "note": "Anytime goal +525; model shows value vs implied odds."
+   "note": "Anytime goal +525; model shows value vs implied odds.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1111,7 +1200,8 @@
    "line": 1.5,
    "source": "Dimers / Dimers Data",
    "url": "https://www.dimers.com/nhl/news/philadelphia-flyers-vs-chicago-blackhawks-prediction-12-27-2026-ac",
-   "note": "Best value Blackhawks +1.5 (-189); thin 0.1% model edge."
+   "note": "Best value Blackhawks +1.5 (-189); thin 0.1% model edge.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1122,7 +1212,8 @@
    "team": "Chicago Blackhawks",
    "source": "TheSpread / Paul Elliot",
    "url": "https://www.thespread.com/nhl-articles/flyers-vs-blackhawks-prediction-picks-12-27-2026/",
-   "note": "Lean Hawks +133; model 45.4% vs market 41.4%, home ice."
+   "note": "Lean Hawks +133; model 45.4% vs market 41.4%, home ice.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1134,7 +1225,8 @@
    "side": "over",
    "source": "TheSpread / Paul Elliot",
    "url": "https://www.thespread.com/nhl-articles/flyers-vs-blackhawks-prediction-picks-12-27-2026/",
-   "note": "Lean over 6 if Knight starts (flip to under if Commesso)."
+   "note": "Lean over 6 if Knight starts (flip to under if Commesso).",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1146,7 +1238,8 @@
    "line": 15.5,
    "source": "Dimers / Damien Souness (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac",
-   "note": "Model gives Thunder 55.6% to cover; top edge of the day"
+   "note": "Model gives Thunder 55.6% to cover; top edge of the day",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1158,7 +1251,8 @@
    "line": 16.5,
    "source": "Dimers / Dimers Data (model)",
    "url": "https://www.dimers.com/nba/news/oklahoma-city-thunder-vs-houston-rockets-prediction-12-27-2026-ac",
-   "note": "Best value bet; model projects Rockets 117-102, Thunder 56.6% to cover +16.5"
+   "note": "Best value bet; model projects Rockets 117-102, Thunder 56.6% to cover +16.5",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1172,7 +1266,8 @@
    "side": "under",
    "source": "Dimers / Mac Douglass (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-12-27-2026-ac",
-   "note": "Top prop: model 46.8% vs 38% implied, 8.8% edge"
+   "note": "Top prop: model 46.8% vs 38% implied, 8.8% edge",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1186,7 +1281,8 @@
    "side": "over",
    "source": "Dimers / Mac Douglass (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-12-27-2026-ac",
-   "note": "Model finds value"
+   "note": "Model finds value",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1200,7 +1296,8 @@
    "side": "under",
    "source": "Dimers / Mac Douglass (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-12-27-2026-ac",
-   "note": "Model finds value"
+   "note": "Model finds value",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1214,7 +1311,8 @@
    "side": "over",
    "source": "Dimers / Mac Douglass (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-12-27-2026-ac",
-   "note": "Model finds value"
+   "note": "Model finds value",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1226,7 +1324,8 @@
    "line": 16.5,
    "source": "TheSpread / Alex Becker",
    "url": "https://www.thespread.com/nba-articles/thunder-vs-rockets-prediction-picks-12-27-2026/",
-   "note": "Strong: line moved from -7.5; his model makes Houston ~12-pt favorite even with OKC injuries"
+   "note": "Strong: line moved from -7.5; his model makes Houston ~12-pt favorite even with OKC injuries",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1238,7 +1337,8 @@
    "side": "over",
    "source": "TheSpread / Alex Becker",
    "url": "https://www.thespread.com/nba-articles/thunder-vs-rockets-prediction-picks-12-27-2026/",
-   "note": "Lean: Houston #1 offense (121.8 per 100); model total 221.9"
+   "note": "Lean: Houston #1 offense (121.8 per 100); model total 221.9",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1252,7 +1352,8 @@
    "side": "over",
    "source": "Covers / Tom Oldfield",
    "url": "https://www.covers.com/picks/nba",
-   "note": "Yes on double-double (-110): consistent scoring and rebounding vs banged-up OKC frontcourt"
+   "note": "Yes on double-double (-110): consistent scoring and rebounding vs banged-up OKC frontcourt",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1266,7 +1367,8 @@
    "side": "over",
    "source": "Covers / Tom Oldfield",
    "url": "https://www.covers.com/picks/nba",
-   "note": "Over in 4 of 5; more volume with SGA out; playable to 22.5"
+   "note": "Over in 4 of 5; more volume with SGA out; playable to 22.5",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1280,7 +1382,8 @@
    "side": "over",
    "source": "CBS Sports / Megan Shoup",
    "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27/",
-   "note": "90%+ of Titans rush attempts since Week 12; Raiders allow 2nd-most RB rush yards"
+   "note": "90%+ of Titans rush attempts since Week 12; Raiders allow 2nd-most RB rush yards",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1292,7 +1395,8 @@
    "line": -2.5,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
-   "note": "Carnell Tate out; Mendoza hot and Bowers a matchup problem"
+   "note": "Carnell Tate out; Mendoza hot and Bowers a matchup problem",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1304,7 +1408,8 @@
    "line": 3,
    "source": "SportsbookReview / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nfl/picks-against-the-spread-ats-predictions-week-16-2026/",
-   "note": "3-star pick (no written reasoning)"
+   "note": "3-star pick (no written reasoning)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1316,7 +1421,8 @@
    "line": -2.5,
    "source": "RotoWire / Nick Whalen",
    "url": "https://www.rotowire.com/football/article/nfl-staff-picks-week-16-winners-predictions-153132",
-   "note": "Whalen's best bet of the week"
+   "note": "Whalen's best bet of the week",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1330,7 +1436,8 @@
    "side": "under",
    "source": "Dimers / Jason Bevilacqua",
    "url": "https://www.dimers.com/nfl/news/nfl-player-props-12-27-2026-ac",
-   "note": "Top-5 model prop of the day"
+   "note": "Top-5 model prop of the day",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1341,7 +1448,8 @@
    "team": "Tennessee Titans",
    "source": "NFL.com / Jeremy Bergman",
    "url": "https://nfl.com/news/nfl-picks-week-16-2026-nfl-season",
-   "note": "Score pick: Titans 31-27"
+   "note": "Score pick: Titans 31-27",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1353,7 +1461,8 @@
    "line": -3,
    "source": "FOX Sports / Will Hill",
    "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
-   "note": "LV improving with rookie QB Mendoza"
+   "note": "LV improving with rookie QB Mendoza",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1365,7 +1474,8 @@
    "side": "over",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/titans-vs-raiders-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
-   "note": "'No-brainer'; both Ds bottom of league in EPA/success rate"
+   "note": "'No-brainer'; both Ds bottom of league in EPA/success rate",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1379,7 +1489,8 @@
    "side": "over",
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/nfl/nfl-week-16-sunday-player-props-best-bets-for-dec-27/",
-   "note": "Cleared in 12 of 14; frequent checkdown"
+   "note": "Cleared in 12 of 14; frequent checkdown",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1393,7 +1504,8 @@
    "side": "over",
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/nfl/nfl-week-16-sunday-player-props-best-bets-for-dec-27/",
-   "note": "Avg 84.1 yds vs weak TEN defense"
+   "note": "Avg 84.1 yds vs weak TEN defense",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1407,7 +1519,8 @@
    "side": "over",
    "source": "CBS Sports / R.J. White",
    "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27/",
-   "note": "Mahomes struggling: multiple INTs in each of previous two games; 49ers forcing takeaways"
+   "note": "Mahomes struggling: multiple INTs in each of previous two games; 49ers forcing takeaways",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1419,7 +1532,8 @@
    "line": -3,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
-   "note": "SF 11-3 ATS; Mahomes 109 yds last week; KC short rest, lost 3 of 4"
+   "note": "SF 11-3 ATS; Mahomes 109 yds last week; KC short rest, lost 3 of 4",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1431,7 +1545,8 @@
    "line": 3,
    "source": "SportsbookReview / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nfl/picks-against-the-spread-ats-predictions-week-16-2026/",
-   "note": "3-star pick (no written reasoning)"
+   "note": "3-star pick (no written reasoning)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1443,7 +1558,8 @@
    "line": -3,
    "source": "RotoWire / Nick Whalen",
    "url": "https://www.rotowire.com/football/article/nfl-staff-picks-week-16-winners-predictions-153132",
-   "note": "Staff ATS pick; unanimous among RotoWire staff"
+   "note": "Staff ATS pick; unanimous among RotoWire staff",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1454,7 +1570,8 @@
    "team": "Kansas City Chiefs",
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/49ers-vs-chiefs-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
-   "note": "Chiefs +145: best home team by net yards/play; 49ers may ease off with 2-game lead for No. 1 seed"
+   "note": "Chiefs +145: best home team by net yards/play; 49ers may ease off with 2-game lead for No. 1 seed",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1465,7 +1582,8 @@
    "team": "San Francisco 49ers",
    "source": "NFL.com / Jeremy Bergman",
    "url": "https://nfl.com/news/nfl-picks-week-16-2026-nfl-season",
-   "note": "Score pick: 49ers 30-20"
+   "note": "Score pick: 49ers 30-20",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -1479,7 +1597,8 @@
    "side": "under",
    "source": "FOX Sports / Will Hill",
    "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
-   "note": "Mahomes reportedly playing through knee/hamstring injuries"
+   "note": "Mahomes reportedly playing through knee/hamstring injuries",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -1493,7 +1612,8 @@
    "side": "over",
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/nfl/nfl-week-16-sunday-player-props-best-bets-for-dec-27/",
-   "note": "Avg 59 yds, over in 9 of 14; KC front seven banged up"
+   "note": "Avg 59 yds, over in 9 of 14; KC front seven banged up",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1504,7 +1624,8 @@
    "team": "St. Louis Blues",
    "source": "TheSpread / Paul Elliot",
    "url": "https://www.thespread.com/nhl-articles/rangers-vs-blues-prediction-picks-12-27-2026/",
-   "note": "Lean Blues -130 if Hofer starts; goalie edge over Korpisalo."
+   "note": "Lean Blues -130 if Hofer starts; goalie edge over Korpisalo.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1516,7 +1637,8 @@
    "side": "under",
    "source": "TheSpread / Paul Elliot",
    "url": "https://www.thespread.com/nhl-articles/rangers-vs-blues-prediction-picks-12-27-2026/",
-   "note": "Lean under 6.5 (-122); Rangers 25th in offense; flips if Binnington starts."
+   "note": "Lean under 6.5 (-122); Rangers 25th in offense; flips if Binnington starts.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1527,7 +1649,8 @@
    "team": "St. Louis Blues",
    "source": "Sports Gambling Podcast / Jeff Fox",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/26/best-bet-for-sunday-dec-27th-nhl-predictions/",
-   "note": "Blues ML -117; four straight wins, 12-6-2 at home vs Rangers 6-10-2 road."
+   "note": "Blues ML -117; four straight wins, 12-6-2 at home vs Rangers 6-10-2 road.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1539,7 +1662,8 @@
    "line": -11.5,
    "source": "BettingPros / Frank Ammirante",
    "url": "https://www.bettingpros.com/articles/nba-picks-predictions-sunday-12-27-2026/",
-   "note": "Knicks better than 15-16 record; Nets weak, expects 12+ point win"
+   "note": "Knicks better than 15-16 record; Nets weak, expects 12+ point win",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1553,7 +1677,8 @@
    "side": "over",
    "source": "BettingPros / Frank Ammirante",
    "url": "https://www.bettingpros.com/articles/nba-picks-predictions-sunday-12-27-2026/",
-   "note": "Averages 13.4 rpg, over in 5 of last 7; blowout adds rebound chances"
+   "note": "Averages 13.4 rpg, over in 5 of last 7; blowout adds rebound chances",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1565,7 +1690,8 @@
    "line": 7.5,
    "source": "Dimers / Damien Souness (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac",
-   "note": "Model 53.2% cover probability"
+   "note": "Model 53.2% cover probability",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1577,7 +1703,8 @@
    "line": 11.5,
    "source": "Dimers / Damien Souness (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac",
-   "note": "Model 54.6% cover probability"
+   "note": "Model 54.6% cover probability",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1588,7 +1715,8 @@
    "team": "Utah Jazz",
    "source": "Dimers / Damien Souness (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac",
-   "note": "Model 60.6% win probability"
+   "note": "Model 60.6% win probability",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1600,7 +1728,8 @@
    "line": 11.5,
    "source": "Sports Gambling Podcast / Jeff Fox",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/26/nba-picks-preview-predictions-for-sunday-dec-27th/",
-   "note": "Nets won 3 of 4, Knicks lost 4 straight; his line NY -7"
+   "note": "Nets won 3 of 4, Knicks lost 4 straight; his line NY -7",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1614,7 +1743,8 @@
    "side": "under",
    "source": "Covers (prop projections)",
    "url": "https://www.covers.com/picks/nba",
-   "note": "Projection 15.44 points"
+   "note": "Projection 15.44 points",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1628,7 +1758,8 @@
    "side": "under",
    "source": "Covers (prop projections)",
    "url": "https://www.covers.com/picks/nba",
-   "note": "Projection 21.54 points"
+   "note": "Projection 21.54 points",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1642,7 +1773,8 @@
    "side": "over",
    "source": "Pickswise / Filip Tomic",
    "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-27-picks-predictions/",
-   "note": "2+ made threes (+130): 41.4% from deep in Dec; Washington allows most threes to centers"
+   "note": "2+ made threes (+130): 41.4% from deep in Dec; Washington allows most threes to centers",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1654,7 +1786,8 @@
    "line": 11.5,
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/27/knicks-vs-nets-prediction-expert-picks-odds-stats-and-best-bets-sunday-december-27-2026/",
-   "note": "Nets 4-1 ATS as 11.5+ underdogs, 19-11 ATS overall"
+   "note": "Nets 4-1 ATS as 11.5+ underdogs, 19-11 ATS overall",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1666,7 +1799,8 @@
    "side": "over",
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/27/knicks-vs-nets-prediction-expert-picks-odds-stats-and-best-bets-sunday-december-27-2026/",
-   "note": "Teams combine for 218.5 ppg"
+   "note": "Teams combine for 218.5 ppg",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1678,7 +1812,8 @@
    "line": 9.5,
    "source": "Squawka / Anthony Colwell",
    "url": "https://www.squawka.com/ca/news/nba/nba-picks-today-27-december-2026/",
-   "note": "Projects Heat 113-107"
+   "note": "Projects Heat 113-107",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1690,7 +1825,8 @@
    "line": -1.5,
    "source": "Squawka / Anthony Colwell",
    "url": "https://www.squawka.com/ca/news/nba/nba-picks-today-27-december-2026/",
-   "note": "Projects Jazz 118-114"
+   "note": "Projects Jazz 118-114",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1702,7 +1838,8 @@
    "line": 11.5,
    "source": "Squawka / Anthony Colwell",
    "url": "https://www.squawka.com/ca/news/nba/nba-picks-today-27-december-2026/",
-   "note": "Projects Knicks 111-103"
+   "note": "Projects Knicks 111-103",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1714,7 +1851,8 @@
    "side": "over",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html",
-   "note": "Both meetings this season hit 232+; 14 of 17 Cavs home games over 220"
+   "note": "Both meetings this season hit 232+; 14 of 17 Cavs home games over 220",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1726,7 +1864,8 @@
    "line": 9.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html",
-   "note": "Hornets won 3 straight and beat Miami earlier; Heat lost two big"
+   "note": "Hornets won 3 straight and beat Miami earlier; Heat lost two big",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1740,7 +1879,8 @@
    "side": "over",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html",
-   "note": "13.4 rpg season, 14.2 over last five"
+   "note": "13.4 rpg season, 14.2 over last five",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1754,7 +1894,8 @@
    "side": "over",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html",
-   "note": "22.8 ppg over last five; Wagner and Banchero out"
+   "note": "22.8 ppg over last five; Wagner and Banchero out",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1766,7 +1907,8 @@
    "side": "under",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html",
-   "note": "Jazz road games avg 228.6, Kings home 224; Utah on back-to-back"
+   "note": "Jazz road games avg 228.6, Kings home 224; Utah on back-to-back",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1780,7 +1922,8 @@
    "side": "over",
    "source": "Dimers / Nick Slade",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-27-2026-ac",
-   "note": "Anytime goal +300; model shows value vs implied odds."
+   "note": "Anytime goal +300; model shows value vs implied odds.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1794,7 +1937,8 @@
    "side": "over",
    "source": "Dimers / Nick Slade",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-27-2026-ac",
-   "note": "Anytime goal +1100; model shows value vs implied odds."
+   "note": "Anytime goal +1100; model shows value vs implied odds.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1805,7 +1949,8 @@
    "team": "Edmonton Oilers",
    "source": "Sportsgambler / Kevin Thompson",
    "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/edmonton-oilers-vs-columbus-blue-jackets-prediction-odds-2026-12-27/",
-   "note": "Oilers 3-way (regulation) ML -100; won 9 of last 10, CBJ lost 6 of 10 at home."
+   "note": "Oilers 3-way (regulation) ML -100; won 9 of last 10, CBJ lost 6 of 10 at home.",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1816,7 +1961,8 @@
    "team": "Detroit Pistons",
    "source": "Dimers / Damien Souness (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac",
-   "note": "Model 63.8% win probability, 5.8% edge"
+   "note": "Model 63.8% win probability, 5.8% edge",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1828,7 +1974,8 @@
    "line": 5.5,
    "source": "Dimers / Damien Souness (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac",
-   "note": "Model 54% cover probability"
+   "note": "Model 54% cover probability",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1840,7 +1987,8 @@
    "line": 3.5,
    "source": "Sports Gambling Podcast / Jeff Fox",
    "url": "https://www.sportsgamblingpodcast.com/2026/12/26/nba-picks-preview-predictions-for-sunday-dec-27th/",
-   "note": "Detroit without Cunningham and likely Duren; his line has Portland -5"
+   "note": "Detroit without Cunningham and likely Duren; his line has Portland -5",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1854,7 +2002,8 @@
    "side": "over",
    "source": "Covers / Zak Hanshew",
    "url": "https://www.covers.com/picks/nba",
-   "note": "Yes on double-double (+233, half unit): lead rebounder/playmaker with Jalen Johnson out"
+   "note": "Yes on double-double (+233, half unit): lead rebounder/playmaker with Jalen Johnson out",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1868,7 +2017,8 @@
    "side": "over",
    "source": "Covers / Zak Hanshew",
    "url": "https://www.covers.com/picks/nba",
-   "note": "Spurs 3PA jump to 47.7 without Wembanyama; his attempts nearly doubled to 11.7"
+   "note": "Spurs 3PA jump to 47.7 without Wembanyama; his attempts nearly doubled to 11.7",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1894,7 +2044,8 @@
    "side": "under",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html",
-   "note": "Only 5 of 14 Pistons home games over 220; both teams played Saturday"
+   "note": "Only 5 of 14 Pistons home games over 220; both teams played Saturday",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -1906,7 +2057,8 @@
    "line": 6.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html",
-   "note": "Hawks 10-5 on road; Wembanyama doubtful"
+   "note": "Hawks 10-5 on road; Wembanyama doubtful",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -1918,7 +2070,8 @@
    "side": "under",
    "source": "Dimers / Dimers Data",
    "url": "https://www.dimers.com/nhl/news/boston-bruins-vs-new-jersey-devils-prediction-12-27-2026-ac",
-   "note": "Best value under 6.5 (+115); model 50.5% vs 46.5% implied."
+   "note": "Best value under 6.5 (+115); model 50.5% vs 46.5% implied.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1929,7 +2082,8 @@
    "team": "New York Islanders",
    "source": "Covers / Jason Wilson",
    "url": "https://www.covers.com/picks/nhl",
-   "note": "Isles +168 value (not below +140); Sens more vulnerable lately, Sorokin day-to-day."
+   "note": "Isles +168 value (not below +140); Sens more vulnerable lately, Sorokin day-to-day.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1941,7 +2095,8 @@
    "side": "under",
    "source": "Covers / Jason Wilson",
    "url": "https://www.covers.com/picks/nhl",
-   "note": "Under 5.5; Fowler starts for MTL, Dallas missing Robertson and Rantanen."
+   "note": "Under 5.5; Fowler starts for MTL, Dallas missing Robertson and Rantanen.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1953,7 +2108,8 @@
    "line": 1.5,
    "source": "Last Word on Sports / Lori Bennett",
    "url": "https://lastwordonsports.com/hockey/2026/12/27/nhl-predictions-dal-mtl-sun/",
-   "note": "Puck line pick Habs +1.5 (no bet); predicts Dallas 3-2 in OT."
+   "note": "Puck line pick Habs +1.5 (no bet); predicts Dallas 3-2 in OT.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -1965,7 +2121,8 @@
    "line": -1.5,
    "source": "Squawka / Anthony Colwell",
    "url": "https://www.squawka.com/ca/news/nhl/bruins-vs-devils-prediction-team-news-27-december/",
-   "note": "Devils -1.5 (+130); 17 of 27 wins by 2+, Swayman ill so DiPietro projected."
+   "note": "Devils -1.5 (+130); 17 of 27 wins by 2+, Swayman ill so DiPietro projected.",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1977,7 +2134,8 @@
    "line": 9.5,
    "source": "Dimers / Damien Souness (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac",
-   "note": "Model 54.5% cover probability"
+   "note": "Model 54.5% cover probability",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1991,7 +2149,8 @@
    "side": "over",
    "source": "Covers / Chris Walder",
    "url": "https://www.covers.com/picks/nba",
-   "note": "13+ rebounds in 3 of last 4 vs Indiana"
+   "note": "13+ rebounds in 3 of last 4 vs Indiana",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2017,7 +2176,8 @@
    "line": 9.5,
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/27/nuggets-vs-pacers-predictions-best-bets-and-odds-sunday-december-27-2026/",
-   "note": "Pacers 18-12 ATS; Nuggets covered 2 of 7 as 9.5+ favorites"
+   "note": "Pacers 18-12 ATS; Nuggets covered 2 of 7 as 9.5+ favorites",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2029,7 +2189,8 @@
    "side": "under",
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/27/nuggets-vs-pacers-predictions-best-bets-and-odds-sunday-december-27-2026/",
-   "note": "Combined scoring average 230, below the line"
+   "note": "Combined scoring average 230, below the line",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2040,7 +2201,8 @@
    "team": "Denver Nuggets",
    "source": "Bleacher Nation / Data Skrive",
    "url": "https://www.bleachernation.com/picks/2026/12/27/nuggets-vs-pacers-predictions-best-bets-and-odds-sunday-december-27-2026/",
-   "note": "Nuggets 13-9 as favorites; Pacers 6-12 as ML underdogs"
+   "note": "Nuggets 13-9 as favorites; Pacers 6-12 as ML underdogs",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2052,7 +2214,8 @@
    "line": 9.5,
    "source": "Predictem / Eric King",
    "url": "https://www.predictem.com/nba/pacers-at-nuggets-nba-odds-prediction-pick-for-dec-27/",
-   "note": "Net ratings nearly equal; Denver 3-8 ATS at home despite Pacers back-to-back"
+   "note": "Net ratings nearly equal; Denver 3-8 ATS at home despite Pacers back-to-back",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2064,7 +2227,8 @@
    "line": 9.5,
    "source": "Squawka / Anthony Colwell",
    "url": "https://www.squawka.com/ca/news/nba/nba-picks-today-27-december-2026/",
-   "note": "Projects Nuggets 120-113"
+   "note": "Projects Nuggets 120-113",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2076,7 +2240,8 @@
    "side": "over",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html",
-   "note": "Nuggets home games avg 233.5, Pacers road 232.3"
+   "note": "Nuggets home games avg 233.5, Pacers road 232.3",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2090,7 +2255,8 @@
    "side": "over",
    "source": "Dimers / Nick Slade",
    "url": "https://www.dimers.com/nhl/news/nhl-player-props-12-27-2026-ac",
-   "note": "Anytime goal +900; best prop of day, model 23.2% vs 10% implied."
+   "note": "Anytime goal +900; best prop of day, model 23.2% vs 10% implied.",
+   "result": "win"
   },
   {
    "league": "NHL",
@@ -2102,7 +2268,8 @@
    "side": "under",
    "source": "Sportsgambler / Kevin Thompson",
    "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/colorado-avalanche-vs-anaheim-ducks-prediction-odds-2026-12-27/",
-   "note": "Under 6.5 (+114); 6.5 not cleared in last 6 meetings."
+   "note": "Under 6.5 (+114); 6.5 not cleared in last 6 meetings.",
+   "result": "loss"
   },
   {
    "league": "NHL",
@@ -2114,7 +2281,8 @@
    "line": -1.5,
    "source": "Last Word on Sports / Ken Culbertson",
    "url": "https://lastwordonsports.com/hockey/2026/12/27/nhl-predictions-col-ana-sun/",
-   "note": "Avs -1.5 (+140); model projects 4-2, ~52% to win by 2+."
+   "note": "Avs -1.5 (+140); model projects 4-2, ~52% to win by 2+.",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2125,7 +2293,8 @@
    "team": "Jacksonville Jaguars",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/jaguars-vs-cowboys-prediction-picks-odds-dec-27-2026",
-   "note": "Top pick (-210); Lawrence return should lift offense vs a bottom-tier Dallas defense"
+   "note": "Top pick (-210); Lawrence return should lift offense vs a bottom-tier Dallas defense",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2139,7 +2308,8 @@
    "side": "over",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/jaguars-vs-cowboys-prediction-picks-odds-dec-27-2026",
-   "note": "Leads WRs in red-zone targets since Week 10; good matchup vs Dallas secondary"
+   "note": "Leads WRs in red-zone targets since Week 10; good matchup vs Dallas secondary",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2153,7 +2323,8 @@
    "side": "over",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/jaguars-vs-cowboys-prediction-picks-odds-dec-27-2026",
-   "note": "Weeks removed from concussion; projected for about four catches"
+   "note": "Weeks removed from concussion; projected for about four catches",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2165,7 +2336,8 @@
    "line": -3.5,
    "source": "Sports Illustrated / Iain MacMillan",
    "url": "https://www.si.com/betting/jaguars-vs-cowboys-prediction-odds-spread-injuries-trends-for-sunday-night-football-in-nfl-week-16-2026",
-   "note": "Jags defense 1st in opponent EPA/play; Dallas struggles vs elite defenses"
+   "note": "Jags defense 1st in opponent EPA/play; Dallas struggles vs elite defenses",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2177,7 +2349,8 @@
    "line": -3.5,
    "source": "Dimers / Mac Douglass",
    "url": "https://www.dimers.com/nfl/news/jacksonville-jaguars-vs-dallas-cowboys-prediction-week-16-2026-ac",
-   "note": "Best value play per model (50.0% vs 48.1% implied); projects JAX 29-25"
+   "note": "Best value play per model (50.0% vs 48.1% implied); projects JAX 29-25",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2189,7 +2362,8 @@
    "side": "under",
    "source": "Dimers / Mac Douglass",
    "url": "https://www.dimers.com/nfl/news/jacksonville-jaguars-vs-dallas-cowboys-prediction-week-16-2026-ac",
-   "note": "Model gives Under 55.5 a 51.3% probability"
+   "note": "Model gives Under 55.5 a 51.3% probability",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2201,7 +2375,8 @@
    "line": -3.5,
    "source": "CBS Sports / Mike Tierney",
    "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27/",
-   "note": "Dallas eliminated and 2-8 ATS last 10; Jags 6-2 ATS last 8"
+   "note": "Dallas eliminated and 2-8 ATS last 10; Jags 6-2 ATS last 8",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2213,7 +2388,8 @@
    "line": -3.5,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
-   "note": "JAX 1st in defensive EPA vs Dallas last; assumes Lawrence clears"
+   "note": "JAX 1st in defensive EPA vs Dallas last; assumes Lawrence clears",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2225,7 +2401,8 @@
    "line": -3.5,
    "source": "SportsbookReview / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nfl/picks-against-the-spread-ats-predictions-week-16-2026/",
-   "note": "4-star pick (no written reasoning)"
+   "note": "4-star pick (no written reasoning)",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2237,7 +2414,8 @@
    "line": 3.5,
    "source": "RotoWire / Nick Whalen",
    "url": "https://www.rotowire.com/football/article/nfl-staff-picks-week-16-winners-predictions-153132",
-   "note": "Staff ATS pick, contrarian vs other staffers"
+   "note": "Staff ATS pick, contrarian vs other staffers",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2248,7 +2426,8 @@
    "team": "Jacksonville Jaguars",
    "source": "NFL.com / Jeremy Bergman",
    "url": "https://nfl.com/news/nfl-picks-week-16-2026-nfl-season",
-   "note": "Score pick: Jaguars 41-27"
+   "note": "Score pick: Jaguars 41-27",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2260,7 +2439,8 @@
    "line": -3.5,
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/jaguars-vs-cowboys-prediction-picks-odds-early-leans-week-16-2026",
-   "note": "DAL defense worst in NFL; line could move to -6 if Lawrence cleared"
+   "note": "DAL defense worst in NFL; line could move to -6 if Lawrence cleared",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2272,7 +2452,8 @@
    "side": "under",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/jaguars-vs-cowboys-prediction-picks-odds-early-leans-week-16-2026",
-   "note": "JAX top-3 D by EPA/DVOA, run-heavy; wait on Lawrence status"
+   "note": "JAX top-3 D by EPA/DVOA, run-heavy; wait on Lawrence status",
+   "result": "push"
   },
   {
    "league": "NFL",
@@ -2284,7 +2465,8 @@
    "line": -3.5,
    "source": "ClutchPoints / Garrett Kerman",
    "url": "https://clutchpoints.com/betting/jaguars-vs-cowboys-prediction-odds-pick-for-week-16-sunday-night-football",
-   "note": "DAL 31st in pts allowed, last vs run; JAX 28-21"
+   "note": "DAL 31st in pts allowed, last vs run; JAX 28-21",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2296,7 +2478,8 @@
    "side": "under",
    "source": "ClutchPoints / Garrett Kerman",
    "url": "https://clutchpoints.com/betting/jaguars-vs-cowboys-prediction-odds-pick-for-week-16-sunday-night-football",
-   "note": "JAX allows 16.6 ppg; only 3 of 14 JAX games topped 54"
+   "note": "JAX allows 16.6 ppg; only 3 of 14 JAX games topped 54",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2308,7 +2491,8 @@
    "side": "over",
    "source": "FOX Sports / Will Hill",
    "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
-   "note": "Dallas strong offense, weak defense"
+   "note": "Dallas strong offense, weak defense",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2320,7 +2504,8 @@
    "side": "over",
    "source": "The Ringer / Anthony Dabbundo",
    "url": "https://www.theringer.com/2026/12/24/nfl/nfl-best-bets-week-16",
-   "note": "Expects high scoring in Arlington"
+   "note": "Expects high scoring in Arlington",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2334,7 +2519,8 @@
    "side": "over",
    "source": "SportsbookReview / LJ Blut",
    "url": "https://www.sportsbookreview.com/picks/nfl/touchdown-picks-week-16-2026/",
-   "note": "-115 at FanDuel"
+   "note": "-115 at FanDuel",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2348,7 +2534,8 @@
    "side": "over",
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/nfl/nfl-week-16-sunday-player-props-best-bets-for-dec-27/",
-   "note": "Avg 97.3 yds, DAL main target"
+   "note": "Avg 97.3 yds, DAL main target",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -2362,7 +2549,8 @@
    "side": "under",
    "source": "Predictem / Joe Jensen",
    "url": "https://www.predictem.com/nfl/nfl-week-16-sunday-player-props-best-bets-for-dec-27/",
-   "note": "Under in 9 of 14; balanced DAL offense"
+   "note": "Under in 9 of 14; balanced DAL offense",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2373,7 +2561,8 @@
    "team": "Minnesota Timberwolves",
    "source": "Dimers / Damien Souness (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac",
-   "note": "Model 59% win probability, 5.1% edge"
+   "note": "Model 59% win probability, 5.1% edge",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2387,7 +2576,8 @@
    "side": "over",
    "source": "Dimers / Mac Douglass (model)",
    "url": "https://www.dimers.com/nba/news/nba-player-props-12-27-2026-ac",
-   "note": "Model finds value"
+   "note": "Model finds value",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2401,7 +2591,8 @@
    "side": "under",
    "source": "Covers (prop projections)",
    "url": "https://www.covers.com/picks/nba",
-   "note": "Projection 8.31; four-star EV rating"
+   "note": "Projection 8.31; four-star EV rating",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2413,7 +2604,8 @@
    "line": 1.5,
    "source": "Pickswise / Filip Tomic",
    "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-27-picks-predictions/",
-   "note": "Warriors 10-4 at home; Wolves lost 4 of 5 and play Denver next night"
+   "note": "Warriors 10-4 at home; Wolves lost 4 of 5 and play Denver next night",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2425,7 +2617,8 @@
    "line": -1.5,
    "source": "Predictem / Dave",
    "url": "https://www.predictem.com/nba/timberwolves-at-warriors-nba-picks-and-prediction-dec-27/",
-   "note": "Wolves +6.7 net rating vs GSW -0.7; Warriors lost 3 straight"
+   "note": "Wolves +6.7 net rating vs GSW -0.7; Warriors lost 3 straight",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2437,7 +2630,8 @@
    "side": "over",
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html",
-   "note": "Wolves road games avg 226.6, Warriors home 225.4"
+   "note": "Wolves road games avg 226.6, Warriors home 225.4",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2448,7 +2642,8 @@
    "team": "Los Angeles Lakers",
    "source": "Dimers / Damien Souness (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac",
-   "note": "Model 59.3% win probability"
+   "note": "Model 59.3% win probability",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2460,7 +2655,8 @@
    "line": 8.5,
    "source": "Dimers / Damien Souness (model)",
    "url": "https://www.dimers.com/nba/news/nba-best-bets-12-27-2026-ac",
-   "note": "Model 54.3% cover probability"
+   "note": "Model 54.3% cover probability",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2474,7 +2670,8 @@
    "side": "over",
    "source": "Covers / Shawn Krest",
    "url": "https://www.covers.com/picks/nba",
-   "note": "Averaging 29.5 ppg with ~6 more shots per game when Doncic is out"
+   "note": "Averaging 29.5 ppg with ~6 more shots per game when Doncic is out",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2488,7 +2685,8 @@
    "side": "over",
    "source": "Covers / Shawn Krest",
    "url": "https://www.covers.com/picks/nba",
-   "note": "Line ~3 below season average; exceeded it in first 3 games back on minutes limit"
+   "note": "Line ~3 below season average; exceeded it in first 3 games back on minutes limit",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2500,7 +2698,8 @@
    "line": -2.5,
    "source": "Pickswise / Filip Tomic",
    "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-december-27-picks-predictions/",
-   "note": "Lakers won 9 of last 10 vs Memphis; Grizzlies on back-to-back and shorthanded"
+   "note": "Lakers won 9 of last 10 vs Memphis; Grizzlies on back-to-back and shorthanded",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2512,7 +2711,8 @@
    "line": 2.5,
    "source": "Predictem / Dave",
    "url": "https://www.predictem.com/nba/grizzlies-at-lakers-odds-prediction-pick-for-sunday-nba/",
-   "note": "Memphis defense (111.1 DRtg) and Doncic doubtful favor the dog"
+   "note": "Memphis defense (111.1 DRtg) and Doncic doubtful favor the dog",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2524,7 +2724,8 @@
    "line": 8.5,
    "source": "Predictem / Eric King",
    "url": "https://www.predictem.com/nba/76ers-at-clippers-nba-prediction-odds-for-sunday-dec-27/",
-   "note": "Net rating gap smaller than records; Sixers 3-6 ATS as road favorites"
+   "note": "Net rating gap smaller than records; Sixers 3-6 ATS as road favorites",
+   "result": "win"
   },
   {
    "league": "NBA",
@@ -2536,7 +2737,8 @@
    "line": -8.5,
    "source": "Squawka / Anthony Colwell",
    "url": "https://www.squawka.com/ca/news/nba/nba-picks-today-27-december-2026/",
-   "note": "Projects 76ers 115-105"
+   "note": "Projects 76ers 115-105",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2548,7 +2750,8 @@
    "line": 2.5,
    "source": "Squawka / Anthony Colwell",
    "url": "https://www.squawka.com/ca/news/nba/nba-picks-today-27-december-2026/",
-   "note": "Projects Grizzlies 114-110 outright"
+   "note": "Projects Grizzlies 114-110 outright",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2560,7 +2763,8 @@
    "line": -8.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html",
-   "note": "Clippers lost by 22 Saturday, allow 117.2 at home"
+   "note": "Clippers lost by 22 Saturday, allow 117.2 at home",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -2572,7 +2776,8 @@
    "line": 2.5,
    "source": "Sports Mole / Adepoju Marvellous",
    "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--sunday-27-december_611863.html",
-   "note": "Grizzlies 13-3 on road; Doncic doubtful"
+   "note": "Grizzlies 13-3 on road; Doncic doubtful",
+   "result": "loss"
   },
   {
    "league": "NCAAF",

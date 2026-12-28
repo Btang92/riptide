@@ -1,0 +1,179 @@
+{
+ "at": "2026-12-28T16:07:05Z",
+ "date": "2026-12-28",
+ "method": "Started from the priced Kalshi game legs at 30-85¢ with edge ≥ about -2.5 and no flags (one leg per game), then checked each against today's 134 expert picks, tracked top-trader money and the injury news we read. A leg was kept only when at least two of the three agreed and none clearly disagreed. Dropped because experts and top traders split: Army-Virginia Tech (most experts on Army, but about $4k of top-trader money on Virginia Tech's moneyline after a line flip), Pelicans +6.5 (experts on New Orleans, money on Toronto -4.5/-5.5), Leeds-Hull (money on Leeds, Squawka and Sportsgambler on Hull), Oilers ML (Dimers on Edmonton, $2k against) and Celtics-Cavaliers (experts split, money against Boston). Also dropped where experts split or the line had moved: Nuggets-Timberwolves, Oklahoma State-Clemson, Houston-Oregon, the Giants-Lions total, Brighton-Tottenham Under 2.5 (Goal.com picks both teams to score) and Golden Knights-Wild Over 6.5 (market total now 6, Vegas goalie unconfirmed). No other leg qualified, so the ladder is 5 legs, short of the usual 8.",
+ "honest": "Every leg costs slightly more than its fair price after Kalshi's fee, so expected return is slightly negative and gets worse with every leg you add.",
+ "ladder": [
+  {
+   "id": "KXNFLSPREAD-26DEC28NYGDET-DET6:yes",
+   "league": "NFL",
+   "game": "New York Giants @ Detroit Lions",
+   "start": "2026-12-29T01:15:00.000Z",
+   "mk": "SPREAD",
+   "label": "Detroit Lions −5.5",
+   "ask": 56,
+   "cost": 57.7248,
+   "fair": 56.5,
+   "sharp": {
+    "for": 18182,
+    "against": 8022,
+    "who": [
+     "Limousin",
+     "yummyosprey8472",
+     "lightotunnel35",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Detroit leads the NFL with 52 sacks against a Giants line that has allowed 41, and New York starts J.J. McCarthy at QB with CBs Adebo and Banks out and Newsome on IR, so rookies start at corner. Nine published picks take Detroit -5 to -6 (Covers' Logan, Osborne and Vasile, Pickswise, Predictem, TheRX, SportsGambler, SGP's Sean Green), and tracked top traders have about $18k on this line against $8k. Caveats: Amon-Ra St. Brown (broken rib) is a game-time decision, Penei Sewell (MCL) is likely out, and SportsbookReview, RotoWire and SGP's Ryan Kramer take the Giants.",
+   "sources": [
+    {
+     "name": "Covers / Jason Logan (Lions -5.5)",
+     "url": "https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-early-leans-week-16-2026"
+    },
+    {
+     "name": "Pickswise / Chris Farley (Lions -5.5)",
+     "url": "https://www.pickswise.com/nfl/games/detroit-lions-new-york-giants-nfl-2026-12-28-2015/picks/"
+    },
+    {
+     "name": "Predictem / Joe Jensen (Lions -6)",
+     "url": "https://www.predictem.com/nfl/giants-at-lions-prediction-odds-mnf-week-16-pick/"
+    },
+    {
+     "name": "SportsGambler / Jason Young (Lions -5.5)",
+     "url": "https://www.sportsgambler.com/betting-tips/nfl/new-york-giants-vs-detroit-lions-prediction-odds-2026-12-28/"
+    },
+    {
+     "name": "Covers props page (Giants injuries)",
+     "url": "https://www.covers.com/nfl/giants-vs-lions-props-best-bets-week-16-2026"
+    },
+    {
+     "name": "Heavy (St. Brown status)",
+     "url": "https://heavy.com/sports/nfl/detroit-lions/amon-ra-st-brown-injury-update-2/"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFSPREAD-26DEC29ECUSCAR-SCAR8:yes",
+   "league": "College football",
+   "game": "East Carolina Pirates @ South Carolina Gamecocks",
+   "start": "2026-12-29T19:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "South Carolina Gamecocks −7.5",
+   "ask": 65,
+   "cost": 66.5925,
+   "fair": 65.5,
+   "sharp": null,
+   "why": "East Carolina lost QB Katin Houser to Illinois, fired its OC and lost its DC to Georgia Tech, so head coach Blake Harrell is calling plays. Covers' Rob Paul (-12), VSiN's Steve Makinen (-14.5), ESPN's Mark Zinno (-15.5), Covers' Chris Vasile and ESPN's Adam Rittenberg (33-21) all take South Carolina, and Kalshi's -7.5 is well below the -12 to -15.5 market line. Caveats: edge Dylan Stewart opted out, WR Nyck Harbor and LT Jacarrius Peak are out, and VSiN's Adam Burke doubts LaNorris Sellers plays the whole game.",
+   "sources": [
+    {
+     "name": "Covers / Rob Paul (South Carolina -12)",
+     "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-28-to-jan-2-2026"
+    },
+    {
+     "name": "VSiN / Steve Makinen (South Carolina -14.5)",
+     "url": "https://vsin.com/college-football/steve-makinen-college-football-post-christmas-bowl-playoff-games-best-bets-predictions-and-picks/"
+    },
+    {
+     "name": "ESPN / Mark Zinno (South Carolina -15.5)",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make"
+    },
+    {
+     "name": "VSiN / Adam Burke (ECU and South Carolina news)",
+     "url": "https://vsin.com/college-football/east-carolina-vs-south-carolina-prediction-birmingham-bowl-december-29-2026/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC28LAVAN-LA:yes",
+   "league": "NHL",
+   "game": "Los Angeles Kings @ Vancouver Canucks",
+   "start": "2026-12-29T02:30:00.000Z",
+   "mk": "ML",
+   "label": "Los Angeles Kings",
+   "ask": 69,
+   "cost": 70.4973,
+   "fair": 68,
+   "sharp": null,
+   "why": "Vancouver is last in the NHL at 8-30-2 with a -64 goal differential and has lost 8 of 10, and is without Demko, Pettersson, Chytil and Reinhardt. The Puckcast model gives the Kings 66.4% and projects 3.5-2.3, with Forsberg (.910) projected against Merilainen (.881). Caveats: neither goalie is confirmed, LA is missing Kuemper and Mikey Anderson and has lost 5 of its last 8, and no tracked top-trader money is on this game.",
+   "sources": [
+    {
+     "name": "Puckcast model (Kings)",
+     "url": "https://puckcast.ai/matchup/2026020625"
+    },
+    {
+     "name": "Edge Halla (Canucks injuries)",
+     "url": "https://www.edgehalla.com/nhl/teams/vancouver-canucks/injuries"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-26DEC28GSWPHX-PHX:yes",
+   "league": "NBA",
+   "game": "Golden State Warriors @ Phoenix Suns",
+   "start": "2026-12-29T02:00:00.000Z",
+   "mk": "ML",
+   "label": "Phoenix Suns",
+   "ask": 76,
+   "cost": 77.2768,
+   "fair": 76.1,
+   "sharp": {
+    "for": 1550,
+    "against": 1174,
+    "who": [
+     "LightParadox",
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Golden State is on the second night of a back-to-back without Steph Curry (knee hyperextension, MRI today), Draymond Green, Al Horford, De'Anthony Melton, Moses Moody, Jimmy Butler and Kristaps Porzingis, and is 4-9 without Curry. Covers' Jon Metler (moneyline), Predictem's Eric King and Sports Mole (Suns -9.5) back Phoenix, and tracked top traders lean Phoenix ($1.6k vs $1.2k). Caveats: Phoenix is without Dillon Brooks and Mark Williams, and Dimers and SGP's Jeff Fox take Golden State to cover, not win.",
+   "sources": [
+    {
+     "name": "Covers / Jon Metler (Suns ML)",
+     "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-28-2026"
+    },
+    {
+     "name": "Predictem / Eric King (Suns -9.5)",
+     "url": "https://www.predictem.com/nba/warriors-at-suns-nba-prediction-pick-dec-28-2026/"
+    },
+    {
+     "name": "Sports Mole (Suns -9.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--monday-28-december_611943.html"
+    },
+    {
+     "name": "NBA.com (Curry out)",
+     "url": "https://www.nba.com/news/warriors-stephen-curry-to-get-mri-on-right-knee-will-miss-game-vs-suns"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFSPREAD-26DEC28DUKEARIZ-DUKE2:no",
+   "league": "College football",
+   "game": "Duke Blue Devils @ Arizona Wildcats",
+   "start": "2026-12-28T22:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Arizona Wildcats +1.5",
+   "ask": 80,
+   "cost": 81.12,
+   "fair": 79,
+   "sharp": null,
+   "why": "This wins unless Duke wins by 2 or more. Duke QB Walker Eget is out after hand surgery, so redshirt freshman Dan Mahan makes his first start, and Duke is missing LB Mergott, EDGE Tyshon Reed, CB Kyon Loud and S Smith-Young; Noah Fifita plays his final game for Arizona. Six published picks take Arizona (Covers' Rob Paul and Chris Vasile, VSiN's Zachary Cohen, ESPN's Mark Zinno, CBS's Hummer and Crawford), and top traders hold about $1.9k on Arizona's moneyline against $1.1k. Caveats: Pickswise's Napier Montgomery takes Duke's moneyline and VSiN's Steve Makinen takes Duke +5.5.",
+   "sources": [
+    {
+     "name": "Covers / Rob Paul (Arizona -5.5)",
+     "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-28-to-jan-2-2026"
+    },
+    {
+     "name": "Covers / Chris Vasile (Arizona ML)",
+     "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-season-2026"
+    },
+    {
+     "name": "VSiN / Zachary Cohen (Arizona -5.5)",
+     "url": "https://vsin.com/college-football/duke-vs-arizona-prediction-holiday-bowl-december-28-2026/"
+    },
+    {
+     "name": "News Tribune / AP (Duke QB out)",
+     "url": "https://www.newstribune.com/news/2026/dec/28/arizona-seeks-holiday-bowl-redemption-against-duke/"
+    }
+   ]
+  }
+ ]
+}
