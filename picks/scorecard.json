@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:54:41.000Z",
+ "updated": "2026-12-29T15:59:42.000Z",
  "graded_files": [
   "2026-10-31",
   "2026-11-01",
@@ -55,7 +55,9 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27"
  ],
  "sources": {
   "Action Network (via Yahoo) / Alex Kolodziej": {
@@ -159,8 +161,8 @@
    "p": 0
   },
   "Covers / Chris Hatfield": {
-   "w": 10,
-   "l": 14,
+   "w": 11,
+   "l": 15,
    "p": 0
   },
   "Covers / Colby Marchio": {
@@ -194,23 +196,23 @@
    "p": 0
   },
   "Covers / Jason Logan": {
-   "w": 64,
-   "l": 73,
+   "w": 68,
+   "l": 74,
    "p": 1
   },
   "Covers / Joe Osborne": {
-   "w": 19,
+   "w": 20,
    "l": 22,
    "p": 1
   },
   "Covers / Jon Metler": {
-   "w": 107,
-   "l": 69,
+   "w": 109,
+   "l": 72,
    "p": 0
   },
   "Covers / Josh Inglis": {
    "w": 18,
-   "l": 26,
+   "l": 27,
    "p": 0
   },
   "Covers / Neil Parker": {
@@ -225,11 +227,11 @@
   },
   "Covers / Quinn Allen": {
    "w": 41,
-   "l": 40,
+   "l": 43,
    "p": 0
   },
   "Covers / Rob Paul": {
-   "w": 66,
+   "w": 68,
    "l": 78,
    "p": 0
   },
@@ -245,7 +247,7 @@
   },
   "Covers / Todd Cordell": {
    "w": 12,
-   "l": 13,
+   "l": 14,
    "p": 0
   },
   "Dimers": {
@@ -254,8 +256,8 @@
    "p": 0
   },
   "Dimers (model)": {
-   "w": 130,
-   "l": 129,
+   "w": 131,
+   "l": 137,
    "p": 1
   },
   "Dimers / Best Bets": {
@@ -289,13 +291,13 @@
    "p": 0
   },
   "Dimers / Jason Bevilacqua": {
-   "w": 34,
-   "l": 49,
+   "w": 35,
+   "l": 51,
    "p": 0
   },
   "Dimers / Mac Douglass": {
-   "w": 38,
-   "l": 44,
+   "w": 41,
+   "l": 47,
    "p": 0
   },
   "Dimers / Mac Douglass (model)": {
@@ -374,7 +376,7 @@
    "p": 0
   },
   "Pickswise / Chris Farley": {
-   "w": 21,
+   "w": 23,
    "l": 9,
    "p": 0
   },
@@ -414,8 +416,8 @@
    "p": 0
   },
   "Pickswise / Napier Montgomery": {
-   "w": 14,
-   "l": 18,
+   "w": 15,
+   "l": 20,
    "p": 0
   },
   "Pickswise / Nate Duffett": {
@@ -504,8 +506,8 @@
    "p": 0
   },
   "TheSpread / Alex Becker": {
-   "w": 32,
-   "l": 20,
+   "w": 33,
+   "l": 21,
    "p": 1
   },
   "TheSpread / Anthony Rome": {
@@ -514,8 +516,8 @@
    "p": 1
   },
   "TheSpread / Paul Elliot": {
-   "w": 31,
-   "l": 22,
+   "w": 32,
+   "l": 23,
    "p": 2
   },
   "VSiN / Adam Burke": {
@@ -524,7 +526,7 @@
    "p": 0
   },
   "VSiN / Zachary Cohen": {
-   "w": 38,
+   "w": 40,
    "l": 44,
    "p": 0
   },
@@ -564,7 +566,7 @@
    "p": 0
   },
   "Predictem / Joe Jensen": {
-   "w": 70,
+   "w": 71,
    "l": 86,
    "p": 0
   },
@@ -624,7 +626,7 @@
    "p": 1
   },
   "Covers / Chris Vasile": {
-   "w": 68,
+   "w": 71,
    "l": 77,
    "p": 0
   },
@@ -644,8 +646,8 @@
    "p": 0
   },
   "Sports Illustrated / Peter Dewey": {
-   "w": 57,
-   "l": 62,
+   "w": 59,
+   "l": 68,
    "p": 1
   },
   "CBS Sports / Ross Kelly (SportsLine model)": {
@@ -665,7 +667,7 @@
   },
   "SportsbookReview / Gary Pearson": {
    "w": 6,
-   "l": 6,
+   "l": 7,
    "p": 0
   },
   "Action Network / Matt Moore": {
@@ -694,8 +696,8 @@
    "p": 0
   },
   "VSiN / Steve Makinen": {
-   "w": 36,
-   "l": 36,
+   "w": 37,
+   "l": 37,
    "p": 0
   },
   "Covers / Zak Hanshew": {
@@ -853,7 +855,7 @@
    "l": 1,
    "p": 0
   },
-  "SI (MMA Knockout) / Drew Beaupr\u00e9": {
+  "SI (MMA Knockout) / Drew Beaupré": {
    "w": 2,
    "l": 1,
    "p": 0
@@ -954,8 +956,8 @@
    "p": 0
   },
   "Sports Mole / Adepoju Marvellous": {
-   "w": 109,
-   "l": 138,
+   "w": 111,
+   "l": 140,
    "p": 1
   },
   "Action Network (via Yahoo) / Matt Moore": {
@@ -1360,7 +1362,7 @@
   },
   "Action Network / Greg Liodice": {
    "w": 3,
-   "l": 1,
+   "l": 2,
    "p": 0
   },
   "Sports Betting Dime / Eric Rosales": {
@@ -1898,7 +1900,7 @@
    "l": 2,
    "p": 0
   },
-  "SoccerNews / Janko Glavonji\u0107": {
+  "SoccerNews / Janko Glavonjić": {
    "w": 2,
    "l": 1,
    "p": 0
@@ -2019,7 +2021,7 @@
    "p": 0
   },
   "NFL.com / Jeremy Bergman": {
-   "w": 5,
+   "w": 6,
    "l": 6,
    "p": 0
   },
@@ -2314,7 +2316,7 @@
    "p": 0
   },
   "ESPN / Mark Zinno": {
-   "w": 3,
+   "w": 5,
    "l": 3,
    "p": 0
   },
@@ -2399,7 +2401,7 @@
    "p": 0
   },
   "BettingPros / Frank Ammirante": {
-   "w": 8,
+   "w": 10,
    "l": 4,
    "p": 0
   },
@@ -2904,8 +2906,8 @@
    "p": 0
   },
   "FanDuel Research / Austan Kas": {
-   "w": 22,
-   "l": 17,
+   "w": 24,
+   "l": 21,
    "p": 0
   },
   "iHeart Sports (computer model)": {
@@ -3505,7 +3507,7 @@
   },
   "Sports Gambling Podcast / Ryan Kramer": {
    "w": 12,
-   "l": 6,
+   "l": 7,
    "p": 0
   },
   "Sports Gambling Podcast / Colby Dant": {
@@ -3514,7 +3516,7 @@
    "p": 0
   },
   "Sports Gambling Podcast / Sean Green": {
-   "w": 6,
+   "w": 7,
    "l": 11,
    "p": 0
   },
@@ -3549,8 +3551,8 @@
    "p": 0
   },
   "Squawka / Tom Dutton": {
-   "w": 7,
-   "l": 6,
+   "w": 8,
+   "l": 7,
    "p": 0
   },
   "Football Whispers / Byron David": {
@@ -3574,7 +3576,7 @@
    "p": 0
   },
   "Sports Gambling Podcast / Jeff Fox": {
-   "w": 8,
+   "w": 10,
    "l": 10,
    "p": 0
   },
@@ -3679,8 +3681,8 @@
    "p": 0
   },
   "Predictem / Eric King": {
-   "w": 7,
-   "l": 11,
+   "w": 8,
+   "l": 12,
    "p": 0
   },
   "Yahoo Sports / Matt Moore (Action Network)": {
@@ -3689,8 +3691,8 @@
    "p": 0
   },
   "Predictem / Dave": {
-   "w": 7,
-   "l": 9,
+   "w": 8,
+   "l": 10,
    "p": 0
   },
   "Covers (computer pick)": {
@@ -3990,7 +3992,7 @@
   },
   "RotoWire / Nick Whalen": {
    "w": 11,
-   "l": 13,
+   "l": 14,
    "p": 1
   },
   "Goal / Grant McQuillan": {
@@ -4337,11 +4339,41 @@
    "w": 0,
    "l": 1,
    "p": 0
+  },
+  "CBS Sports / Chris Hummer": {
+   "w": 1,
+   "l": 1,
+   "p": 0
+  },
+  "CBS Sports / Brad Crawford": {
+   "w": 2,
+   "l": 0,
+   "p": 0
+  },
+  "CBS Sports / Alex Selesnick (PropStarz)": {
+   "w": 1,
+   "l": 0,
+   "p": 0
+  },
+  "TheRX / Tyler McKenna": {
+   "w": 1,
+   "l": 1,
+   "p": 0
+  },
+  "SportsGambler / Jason Young": {
+   "w": 2,
+   "l": 0,
+   "p": 0
+  },
+  "Puckcast (model)": {
+   "w": 1,
+   "l": 0,
+   "p": 0
   }
  },
  "Bet of the Day": {
   "1": {
-   "w": 29,
+   "w": 30,
    "l": 22
   },
   "2": {
@@ -4386,8 +4418,7 @@
   }
  },
  "partial_files": {
-  "2026-12-26": "Dec 26-27 games graded (duplicates of Dec 25 picks counted once); Dec 28 bowls (Army-VT, Duke-Arizona) pending",
-  "2026-12-27": "Dec 27 games (NFL Week 16 Sunday incl. SNF, NBA, NHL, EPL) graded Dec 28; duplicates of Dec 26 picks counted once; Dec 28 games (bowls, MNF) pending"
+  "2026-12-28": "Dec 28 games (Army-VT, Duke-Arizona, MNF Giants @ Lions, NBA, NHL) graded Dec 29 (36-40 new; duplicates of Dec 27 picks counted once); Dec 29-30 carry-overs (bowls, EPL) pending"
  },
  "botd_graded": [
   "2026-11-11",
@@ -4503,7 +4534,8 @@
   "2026-12-24": "all lengths settled (tallied Dec 26): leg 1 Wyoming @ Tulane Under 45.5 lost (34-26, 60 total), so every length lost; leg 2 Packers @ Bears Over 48.5 lost (40), leg 3 won, leg 4 SDSU @ UNLV Under 49.5 lost (72), leg 5 Celtics -5.5 won (131-85), leg 6 Bills +1.5 won (24-20), leg 7 Timberwolves -1.5 lost (107-114)",
   "2026-12-25": "all lengths settled: leg 3 Virginia +2.5 lost (14-20 to Northwestern), so length 3 lost (tallied Dec 27); legs 5 Under 42.5 (17-10) and 7 Under 2.5 (1-1) won, leg 6 Illinois @ UNC Under 47.5 lost (35-14, 49); lengths 1-2 won, 3-7 lost",
   "2026-12-26": "all lengths settled; leg 1 JMU -4.5 won (length 1 tallied Dec 27); leg 2 Chargers -4.5 lost (22-20 win by 2), so lengths 2-10 lost; legs 5 Bucs -2.5 (26-9) and 6 Jaguars -3.5 (30-24) won, leg 10 Arsenal ML lost (1-1)",
-  "2026-12-27": "all lengths settled; leg 1 Bucs -3.5 won (26-9); leg 2 Pacers +9.5 lost (102-125), so lengths 2-7 lost; leg 3 Heat ML lost (123-129 to Charlotte), legs 4 Cavaliers and 5 Knicks won, leg 6 Avalanche-Ducks Under 6.5 lost (7); leg 7 Lions ML (MNF Dec 28) result pending but cannot change the tally"
+  "2026-12-27": "all lengths settled; leg 1 Bucs -3.5 won (26-9); leg 2 Pacers +9.5 lost (102-125), so lengths 2-7 lost; leg 3 Heat ML lost (123-129 to Charlotte), legs 4 Cavaliers and 5 Knicks won, leg 6 Avalanche-Ducks Under 6.5 lost (7); leg 7 Lions ML won (17-10, MNF Dec 28); no tally change",
+  "2026-12-28": "length 1 won (Lions -5.5, 17-10), tallied Dec 29; legs 3 Kings ML (3-2 at Vancouver), 4 Suns ML (110-107) and 5 Arizona +1.5 (24-14) won; leg 2 East Carolina @ South Carolina (SC -7.5) plays Dec 29, so lengths 2-5 not tallied yet"
  },
  "corrections": {
   "2026-11-19": "leg 2 Carolina ML re-graded win->loss (Montreal won 2-1 in OT per ESPN); length-2 tally moved from win to loss",

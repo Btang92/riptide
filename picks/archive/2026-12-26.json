@@ -2033,7 +2033,8 @@
    "line": 1.5,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/steve-makinen-college-football-post-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
-   "note": "Virginia Tech plans to play many young players"
+   "note": "Virginia Tech plans to play many young players",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2045,7 +2046,8 @@
    "line": -2,
    "source": "Pickswise / Napier Montgomery",
    "url": "https://www.pickswise.com/college-football/news/college-football-bowl-best-bets-for-monday-december-28-inc-army-vs-virginia-tech-duke-vs-arizona/",
-   "note": "Army flat spot after Army-Navy win; VT still favored despite 4-game skid"
+   "note": "Army flat spot after Army-Navy win; VT still favored despite 4-game skid",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2057,7 +2059,8 @@
    "side": "over",
    "source": "ESPN / Mark Zinno",
    "url": "https://abc7chicago.com/post/college-football-betting-bet-make-every-bowl-game/20191042/",
-   "note": "VT allowed ~39 ppg in 4-game skid and fired DC; Army over in all 3 totals in 50s"
+   "note": "VT allowed ~39 ppg in 4-game skid and fired DC; Army over in all 3 totals in 50s",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2069,7 +2072,8 @@
    "line": 5.5,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/steve-makinen-college-football-post-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
-   "note": "RB Nate Sheppard playing for Duke"
+   "note": "RB Nate Sheppard playing for Duke",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2080,7 +2084,8 @@
    "team": "Duke Blue Devils",
    "source": "Pickswise / Napier Montgomery",
    "url": "https://www.pickswise.com/college-football/news/college-football-bowl-best-bets-for-monday-december-28-inc-army-vs-virginia-tech-duke-vs-arizona/",
-   "note": "Duke ML +175; strong scoring defense, upset chance"
+   "note": "Duke ML +175; strong scoring defense, upset chance",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2092,7 +2097,8 @@
    "side": "under",
    "source": "Pickswise / Napier Montgomery",
    "url": "https://www.pickswise.com/college-football/news/college-football-bowl-best-bets-for-monday-december-28-inc-army-vs-virginia-tech-duke-vs-arizona/",
-   "note": "Duke run-heavy, defense-first; 8 of 12 Duke games under"
+   "note": "Duke run-heavy, defense-first; 8 of 12 Duke games under",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2104,7 +2110,8 @@
    "line": -4.5,
    "source": "ESPN / Mark Zinno",
    "url": "https://abc7chicago.com/post/college-football-betting-bet-make-every-bowl-game/20191042/",
-   "note": "Duke lost last 3, offense struggling; Arizona competed with CFP-caliber teams"
+   "note": "Duke lost last 3, offense struggling; Arizona competed with CFP-caliber teams",
+   "result": "win"
   },
   {
    "league": "NHL",

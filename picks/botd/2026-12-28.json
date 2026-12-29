@@ -50,7 +50,8 @@
      "name": "Heavy (St. Brown status)",
      "url": "https://heavy.com/sports/nfl/detroit-lions/amon-ra-st-brown-injury-update-2/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNCAAFSPREAD-26DEC29ECUSCAR-SCAR8:yes",
@@ -104,7 +105,8 @@
      "name": "Edge Halla (Canucks injuries)",
      "url": "https://www.edgehalla.com/nhl/teams/vancouver-canucks/injuries"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNBAGAME-26DEC28GSWPHX-PHX:yes",
@@ -142,7 +144,8 @@
      "name": "NBA.com (Curry out)",
      "url": "https://www.nba.com/news/warriors-stephen-curry-to-get-mri-on-right-knee-will-miss-game-vs-suns"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNCAAFSPREAD-26DEC28DUKEARIZ-DUKE2:no",
@@ -173,7 +176,8 @@
      "name": "News Tribune / AP (Duke QB out)",
      "url": "https://www.newstribune.com/news/2026/dec/28/arizona-seeks-holiday-bowl-redemption-against-duke/"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "at": "2026-12-27T16:00:49.650Z",
  "date": "2026-12-27",
- "method": "Started from 44 priced Kalshi game legs at 30-85\u00a2 with edge \u2265 about -2.5 and no flags (one leg per game), then checked each against the day's 232 expert picks, tracked top-trader money and the injury news we read. A leg was kept only when at least two of the three agreed and none clearly disagreed. Dropped because experts and top traders split: Saints -7.5 (money on New Orleans, four experts on Arizona), Jaguars -3.5 (most experts on Jacksonville, about $19k of top-trader money on Dallas +3.5), Rockets -17.5 and the Thunder-Rockets Under (money on Houston, Dimers and TheSpread on Oklahoma City +16.5), Panthers -2.5, Browns-Ravens, Lakers, Chargers -4.5 and Raiders -2.5. Also dropped where expert picks split: Army-Virginia Tech, Duke-Arizona total, and the SNF and Arsenal totals. No other leg qualified, so the ladder is 7 legs, short of the usual 8.",
+ "method": "Started from 44 priced Kalshi game legs at 30-85¢ with edge ≥ about -2.5 and no flags (one leg per game), then checked each against the day's 232 expert picks, tracked top-trader money and the injury news we read. A leg was kept only when at least two of the three agreed and none clearly disagreed. Dropped because experts and top traders split: Saints -7.5 (money on New Orleans, four experts on Arizona), Jaguars -3.5 (most experts on Jacksonville, about $19k of top-trader money on Dallas +3.5), Rockets -17.5 and the Thunder-Rockets Under (money on Houston, Dimers and TheSpread on Oklahoma City +16.5), Panthers -2.5, Browns-Ravens, Lakers, Chargers -4.5 and Raiders -2.5. Also dropped where expert picks split: Army-Virginia Tech, Duke-Arizona total, and the SNF and Arsenal totals. No other leg qualified, so the ladder is 7 legs, short of the usual 8.",
  "honest": "Every leg costs slightly more than its fair price after Kalshi's fee, so expected return is slightly negative and gets worse with every leg you add.",
  "ladder": [
   {
@@ -10,7 +10,7 @@
    "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
    "start": "2026-12-27T18:00:00.000Z",
    "mk": "SPREAD",
-   "label": "Tampa Bay Buccaneers \u22123.5",
+   "label": "Tampa Bay Buccaneers −3.5",
    "ask": 48,
    "cost": 49.7472,
    "fair": 48.1,
@@ -253,7 +253,8 @@
      "name": "theScore (St. Brown availability)",
      "url": "https://thescore.com/nfl/news/3692547/lions-st-brown-says-availability-dependent-on-pain-tolerance-amid-broken-rib"
     }
-   ]
+   ],
+   "result": "win"
   }
  ]
 }

@@ -2789,7 +2789,8 @@
    "line": 2.5,
    "source": "Covers / Chris Hatfield",
    "url": "https://www.covers.com/ncaaf/army-vs-virginia-tech-prediction-picks-odds-dec-28-2026",
-   "note": "Army +2.5 (-117); ball control, VT lost last four."
+   "note": "Army +2.5 (-117); ball control, VT lost last four.",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2801,7 +2802,8 @@
    "side": "under",
    "source": "Covers / Chris Hatfield",
    "url": "https://www.covers.com/ncaaf/army-vs-virginia-tech-prediction-picks-odds-dec-28-2026",
-   "note": "Under 49.5; wind/weather and Army runs on 82% of snaps."
+   "note": "Under 49.5; wind/weather and Army runs on 82% of snaps.",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2812,7 +2814,8 @@
    "team": "Army Black Knights",
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/college-football/army-v-virginia-tech-prediction-military-bowl-december-28-2026/",
-   "note": "Army ML +110 (2u); doubts VT can handle Army offense."
+   "note": "Army ML +110 (2u); doubts VT can handle Army offense.",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2823,7 +2826,8 @@
    "team": "Virginia Tech Hokies",
    "source": "CBS Sports / Chris Hummer",
    "url": "https://cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo",
-   "note": "Predicts VT 27-20 (ATS picks feature, line shown -2.5)."
+   "note": "Predicts VT 27-20 (ATS picks feature, line shown -2.5).",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2834,7 +2838,8 @@
    "team": "Army Black Knights",
    "source": "CBS Sports / Brad Crawford",
    "url": "https://cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo",
-   "note": "Predicts Army 24-17; VT winless in November with 6+ opt-outs."
+   "note": "Predicts Army 24-17; VT winless in November with 6+ opt-outs.",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2846,7 +2851,8 @@
    "line": 1.5,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/steve-makinen-college-football-post-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
-   "note": "Virginia Tech plans to play many young players"
+   "note": "Virginia Tech plans to play many young players",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2858,7 +2864,8 @@
    "line": -2,
    "source": "Pickswise / Napier Montgomery",
    "url": "https://www.pickswise.com/college-football/news/college-football-bowl-best-bets-for-monday-december-28-inc-army-vs-virginia-tech-duke-vs-arizona/",
-   "note": "Army flat spot after Army-Navy win; VT still favored despite 4-game skid"
+   "note": "Army flat spot after Army-Navy win; VT still favored despite 4-game skid",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2870,7 +2877,8 @@
    "side": "over",
    "source": "ESPN / Mark Zinno",
    "url": "https://abc7chicago.com/post/college-football-betting-bet-make-every-bowl-game/20191042/",
-   "note": "VT allowed ~39 ppg in 4-game skid and fired DC; Army over in all 3 totals in 50s"
+   "note": "VT allowed ~39 ppg in 4-game skid and fired DC; Army over in all 3 totals in 50s",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2882,7 +2890,8 @@
    "line": -5.5,
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/college-football/duke-vs-arizona-prediction-holiday-bowl-december-28-2026/",
-   "note": "Arizona -5.5 (-112) (page lists -6.5 elsewhere); Duke pass D and passing game weak."
+   "note": "Arizona -5.5 (-112) (page lists -6.5 elsewhere); Duke pass D and passing game weak.",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2893,7 +2902,8 @@
    "team": "Duke Blue Devils",
    "source": "Pickswise / Napier Montgomery",
    "url": "https://www.pickswise.com/college-football/games/arizona-duke-college-football-2026-12-28-1700/picks/",
-   "note": "Duke +178 (to +165); top-12 scoring D, Sheppard vs 75th-ranked run D."
+   "note": "Duke +178 (to +165); top-12 scoring D, Sheppard vs 75th-ranked run D.",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2904,7 +2914,8 @@
    "team": "Arizona Wildcats",
    "source": "CBS Sports / Chris Hummer",
    "url": "https://cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo",
-   "note": "Predicts Arizona 31-27 (line shown Arizona -6.5)."
+   "note": "Predicts Arizona 31-27 (line shown Arizona -6.5).",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2915,7 +2926,8 @@
    "team": "Arizona Wildcats",
    "source": "CBS Sports / Brad Crawford",
    "url": "https://cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo",
-   "note": "Predicts Arizona 34-27 (line shown Arizona -6.5)."
+   "note": "Predicts Arizona 34-27 (line shown Arizona -6.5).",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2927,7 +2939,8 @@
    "line": 5.5,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/steve-makinen-college-football-post-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
-   "note": "RB Nate Sheppard playing for Duke"
+   "note": "RB Nate Sheppard playing for Duke",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -2939,7 +2952,8 @@
    "side": "under",
    "source": "Pickswise / Napier Montgomery",
    "url": "https://www.pickswise.com/college-football/news/college-football-bowl-best-bets-for-monday-december-28-inc-army-vs-virginia-tech-duke-vs-arizona/",
-   "note": "Duke run-heavy, defense-first; 8 of 12 Duke games under"
+   "note": "Duke run-heavy, defense-first; 8 of 12 Duke games under",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -2951,7 +2965,8 @@
    "line": -4.5,
    "source": "ESPN / Mark Zinno",
    "url": "https://abc7chicago.com/post/college-football-betting-bet-make-every-bowl-game/20191042/",
-   "note": "Duke lost last 3, offense struggling; Arizona competed with CFP-caliber teams"
+   "note": "Duke lost last 3, offense struggling; Arizona competed with CFP-caliber teams",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2963,7 +2978,8 @@
    "line": -5.5,
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-early-leans-week-16-2026",
-   "note": "Detroit pass rush (league-high 52 sacks) vs weak Giants protection; Gibbs dominated NYG last year"
+   "note": "Detroit pass rush (league-high 52 sacks) vs weak Giants protection; Gibbs dominated NYG last year",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2975,7 +2991,8 @@
    "side": "under",
    "source": "Covers / Jason Logan",
    "url": "https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-early-leans-week-16-2026",
-   "note": "Lean: both teams run-heavy, Giants play slow; may wait in case St. Brown news moves total"
+   "note": "Lean: both teams run-heavy, Giants play slow; may wait in case St. Brown news moves total",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -2989,7 +3006,8 @@
    "side": "over",
    "source": "Covers / Josh Inglis",
    "url": "https://www.covers.com/sport/football/nfl/matchup/380148/picks",
-   "note": "59% of backfield opportunities and short-yardage/red-zone work; +125"
+   "note": "59% of backfield opportunities and short-yardage/red-zone work; +125",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -3001,7 +3019,8 @@
    "line": -5.5,
    "source": "Covers / Joe Osborne",
    "url": "https://www.covers.com/sport/football/nfl/matchup/380148/picks",
-   "note": "Giants record overstates them; Lions 2nd in sack rate vs Giants 26th in sack rate allowed"
+   "note": "Giants record overstates them; Lions 2nd in sack rate vs Giants 26th in sack rate allowed",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -3015,7 +3034,8 @@
    "side": "over",
    "source": "Covers / Jon Metler",
    "url": "https://www.covers.com/sport/football/nfl/matchup/380148/picks",
-   "note": "Value at +115; becomes WR1 if Amon-Ra St. Brown sits"
+   "note": "Value at +115; becomes WR1 if Amon-Ra St. Brown sits",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -3029,7 +3049,8 @@
    "side": "over",
    "source": "CBS Sports / Alex Selesnick (PropStarz)",
    "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27/",
-   "note": "Detroit allows big TE production; Likely is McCarthy's safety valve"
+   "note": "Detroit allows big TE production; Likely is McCarthy's safety valve",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -3041,7 +3062,8 @@
    "line": -5.5,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/nfl/picks-against-the-spread-week-16-2026",
-   "note": "Lions clinch playoff berth with win; Gibbs rolling; McCarthy may be chased"
+   "note": "Lions clinch playoff berth with win; Gibbs rolling; McCarthy may be chased",
+   "result": "win"
   },
   {
    "league": "NFL",
@@ -3053,7 +3075,8 @@
    "line": 6.5,
    "source": "SportsbookReview / Gary Pearson",
    "url": "https://www.sportsbookreview.com/picks/nfl/picks-against-the-spread-ats-predictions-week-16-2026/",
-   "note": "3-star pick (no written reasoning)"
+   "note": "3-star pick (no written reasoning)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -3065,7 +3088,8 @@
    "line": 5.5,
    "source": "RotoWire / Nick Whalen",
    "url": "https://www.rotowire.com/football/article/nfl-staff-picks-week-16-winners-predictions-153132",
-   "note": "Staff ATS pick (BetMGM line)"
+   "note": "Staff ATS pick (BetMGM line)",
+   "result": "loss"
   },
   {
    "league": "NFL",
@@ -3076,7 +3100,8 @@
    "team": "Detroit Lions",
    "source": "NFL.com / Jeremy Bergman",
    "url": "https://nfl.com/news/nfl-picks-week-16-2026-nfl-season",
-   "note": "Score pick: Lions 31-17"
+   "note": "Score pick: Lions 31-17",
+   "result": "win"
   }
  ]
 }
