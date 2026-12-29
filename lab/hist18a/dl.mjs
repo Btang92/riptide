@@ -1,5 +1,6 @@
 // Dec 23 eve. Kalshi /historical/ KXBTC15M rounds Jun 9 – Sep 19 2026 (never used by the lab's BTC model tests):
 // per round: strike (floor_strike), result, and 1-minute YES bid/ask candle closes 1:00–5:00. Cache: lab/data/hist18a.json {mk:{t:{k,r}}, cd:{t:[[s,bid$,ask$],...]}}
+// Dec 29: candle rows also carry [.., volume, open_interest] (indexes 3, 4) for the per-round activity test.
 // Usage (repo root): node lab/hist18a/dl.mjs [from=2026-06-09] [to=2026-09-19] [rps=6] [endSec=300]   (Dec 27 eve: endSec 840 keeps candles to 14:00 for exit tests)
 import fs from 'fs';import {et} from '../replay/lib.mjs';
 const FROM=Date.parse((process.argv[2]||'2026-06-09')+'T00:00:00Z'),TO=Date.parse((process.argv[3]||'2026-09-19')+'T23:59:59Z'),RPS=+(process.argv[4]||6),END=+(process.argv[5]||300),B='https://api.elections.kalshi.com/trade-api/v2',CF='lab/data/hist18a.json';
@@ -12,5 +13,5 @@ async function pool(items,fn,n=6){let i=0,done=0;await Promise.all(Array.from({l
 await pool(opens.filter(t=>!(t in C.mk)),async t=>{const d=await get(`/historical/markets/${ticker(t)}`);const m=d&&d.market;C.mk[t]=m&&m.result?{r:m.result==='yes'?1:m.result==='no'?0:null,k:m.floor_strike}:null;});
 console.log('markets',Object.values(C.mk).filter(Boolean).length,'of',opens.length);
 await pool(opens.filter(t=>C.mk[t]&&!(t in C.cd)),async t=>{const d=await get(`/historical/markets/${ticker(t)}/candlesticks?start_ts=${t/1e3}&end_ts=${t/1e3+END}&period_interval=1`);
- C.cd[t]=(d&&d.candlesticks||[]).map(c=>[c.end_period_ts-t/1e3,c.yes_bid?.close!=null?+c.yes_bid.close:null,c.yes_ask?.close!=null?+c.yes_ask.close:null]);});
+ C.cd[t]=(d&&d.candlesticks||[]).map(c=>[c.end_period_ts-t/1e3,c.yes_bid?.close!=null?+c.yes_bid.close:null,c.yes_ask?.close!=null?+c.yes_ask.close:null,c.volume!=null?+c.volume:c.volume_fp!=null?+c.volume_fp:null,c.open_interest!=null?+c.open_interest:c.open_interest_fp!=null?+c.open_interest_fp:null]);});
 console.log('candles',Object.keys(C.cd).length);
