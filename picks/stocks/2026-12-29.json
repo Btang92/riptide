@@ -1,0 +1,30 @@
+{
+ "at": "2026-12-29T12:52:00Z",
+ "date": "2026-12-29",
+ "note": "Quiet holiday-week pre-market: futures slightly lower (S&P about -0.1%, Nasdaq about -0.3% around 5:45-7:45 AM ET) on Cuba strike jitters and the China chip export bill taking effect Jan 1. Chipmakers are only slightly lower (Intel -1.1%, AMD and Broadcom -0.6%, Nvidia about flat at $141.6), so none hit the 3% bar. Only one mover over $10 had real news. Gaps and prices come from articles written 4:51-6:48 AM ET, not a live feed - recheck them before trading. No list of today's analyst upgrades/downgrades could be read.",
+ "picks": [
+  {
+   "sym": "IONQ",
+   "gap": 5.6,
+   "price": 31.21,
+   "catalyst": "Joining the S&P MidCap 400 index (effective before the open Jan 4, 2027)",
+   "why": "IonQ, a quantum-computing company, is being added to a major stock index, which means index funds must buy its shares by Jan 4 - that forced buying often lifts a stock for a few days, though the jump can fade once the early excitement is priced in.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Benzinga (Why IonQ Shares Are Trading Higher By Over 5%; Here Are 20 Stocks Moving Premarket, Dec 29 4:51 AM ET)", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64470807/why-ionq-shares-are-trading-higher-by-over-5-here-are-20-stocks-moving-premarket" },
+    { "name": "Reuters via duke.fm (US stock futures slip as AI trade and Cuba jitters persist, Dec 29)", "url": "https://duke.fm/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/" }
+   ]
+  }
+ ],
+ "avoid": [
+  { "sym": "AGLT", "why": "Up ~6.5% to about $16.89 with no news given, after falling 11% Monday - no real catalyst" },
+  { "sym": "IOND", "why": "Down ~11% to about $52.45 with no reason given - unknown news is risky" },
+  { "sym": "XRX", "why": "Up ~17.5% to about $2.08 on speculation, not company news; under $10" },
+  { "sym": "DAIC", "why": "Down ~19% to $0.13 after a Chapter 7 bankruptcy filing and expected Nasdaq delisting" },
+  { "sym": "SRTM", "why": "Down ~19% to $0.87 after announcing a 1-for-20 reverse stock split" },
+  { "sym": "RIME", "why": "Down ~18% to $0.055 after filing an at-the-market stock offering (dilution); penny stock" },
+  { "sym": "SNTI", "why": "Up ~51% to $1.78 with no news; penny stock" },
+  { "sym": "TDTH", "why": "Down ~11% to $6.43 after a near-100% swing Monday; under $10 and wildly volatile" },
+  { "sym": "SLND", "why": "Up ~16% to $0.49 on an exchange listing-compliance plan; penny stock" }
+ ]
+}
