@@ -1,0 +1,66 @@
+{
+ "at": "2026-12-30T12:53:00Z",
+ "date": "2026-12-30",
+ "note": "Futures slightly higher (S&P about +0.15%, Nasdaq-100 +0.3% to +0.5%) ahead of the Fed's December minutes this afternoon; market closed Friday for New Year's Day. The day's theme is cybersecurity: after Alphabet disclosed a hacker stole code from two Gemini AI models, security stocks are up 3-4.5% premarket. Defense stocks are lower as Cuba tensions ease. No notable earnings today. Gaps come from articles written 5:46-7:24 AM ET (sources differ by a few tenths); only Rubrik had a stated price - check live prices before trading. Fortinet (+3.2% to +3.8%) and Palo Alto (+3.4% to +3.7%) are in the same move.",
+ "picks": [
+  {
+   "sym": "RBRK", "gap": 4.5, "price": 156.13,
+   "catalyst": "New 52-week high, leading the cybersecurity rally after the Alphabet hack disclosure",
+   "why": "Rubrik, a data-security company, is breaking above its old high of about $150.64 as investors pile into security stocks after Google's parent said a hacker stole AI code - stocks making new highs on a hot theme often keep running, but if it falls back under $150 the move is failing.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Benzinga (Rubrik Stock Breaks Another 52-Week High, Dec 30 6:49 AM ET)", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64498882/rubrik-stock-breaks-another-52-week-high-whats-going-on" },
+    { "name": "Investing.com via Yahoo Finance (Cybersecurity stocks rise premarket as AI-driven attacks escalate, Dec 30)", "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-rise-premarket-ai-122451428.html" }
+   ]
+  },
+  {
+   "sym": "OKTA", "gap": 4.3, "price": null,
+   "catalyst": "Leads cybersecurity gains after Alphabet said a hacker used an employee login to steal Gemini AI code",
+   "why": "Okta sells login and identity security, and the Google hack reportedly came through a stolen employee credential - exactly the problem Okta sells a fix for, so it is the biggest gainer in the group; it's a sector move, not Okta's own news, so it can fade.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Investing.com (Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide, Dec 30)", "url": "https://ca.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5031837" },
+    { "name": "Investing.com via Yahoo Finance (Cybersecurity stocks rise premarket, Dec 30)", "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-rise-premarket-ai-122451428.html" }
+   ]
+  },
+  {
+   "sym": "CRWD", "gap": 3.6, "price": null,
+   "catalyst": "Cybersecurity rally after the Alphabet hack; Wells Fargo named it a top 2027 pick",
+   "why": "CrowdStrike is the biggest, most-traded name in security software, so when hacks are in the news traders buy it first; it's rising with the whole group rather than on its own earnings.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Reuters via Freedom 96.9 (Wall St futures subdued as AI jitters persist; Fed minutes on tap, Dec 30)", "url": "https://www.freedom969.com/business/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap" },
+    { "name": "Investing.com via Yahoo Finance (Cybersecurity stocks rise premarket, Dec 30)", "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-rise-premarket-ai-122451428.html" }
+   ]
+  },
+  {
+   "sym": "ZS", "gap": 3.7, "price": null,
+   "catalyst": "Cybersecurity rally after the Alphabet hack disclosure",
+   "why": "Zscaler, a cloud-security company, is up with the rest of the security group on fears of more AI-era hacks; same theme as Okta and CrowdStrike, so watch whether the whole group holds its gains after the open.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Investing.com (Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide, Dec 30)", "url": "https://ca.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5031837" }
+   ]
+  },
+  {
+   "sym": "NOC", "gap": -3.5, "price": null,
+   "catalyst": "Defense sell-off as Cuba tensions ease",
+   "why": "Northrop Grumman is falling because calmer news about Cuba means less war worry, not because anything is wrong with its business - sector sell-offs like this sometimes bounce during the day, but wait for the drop to stop before buying.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Investing.com (Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide, Dec 30)", "url": "https://ca.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5031837" }
+   ]
+  }
+ ],
+ "avoid": [
+  { "sym": "ROP", "why": "Down ~6.1% premarket with no company-specific reason given (only lumped in with defense names) - unknown news is risky" },
+  { "sym": "CRAC", "why": "Blank-check (SPAC) shell up ~15.5% to $11.95 with no news, after falling 26% Tuesday" },
+  { "sym": "CYPH", "why": "Up ~7.9% to $17.32 with no reason given" },
+  { "sym": "SGLY", "why": "Up ~32% to $8.21 on a Nasdaq listing-compliance fix, not business news; under $10" },
+  { "sym": "OMSW", "why": "1-for-40 reverse split effective Dec 31; penny stock" },
+  { "sym": "AVXL", "why": "Down ~17% to $0.59 after a bigger-than-expected loss; penny stock" },
+  { "sym": "DAIC", "why": "Down ~20% to $0.13; bankruptcy/delisting story from earlier this week" },
+  { "sym": "LNKS", "why": "Down ~38% to $0.63 after a 64% jump Monday; penny stock, no news" },
+  { "sym": "JWEL", "why": "Up ~6.6% to $1.62 on a tiny $2M stake sale; under $10" }
+ ]
+}
