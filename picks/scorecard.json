@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:59:42.000Z",
+ "updated": "2026-12-30T16:30:00.000Z",
  "graded_files": [
   "2026-10-31",
   "2026-11-01",
@@ -57,7 +57,8 @@
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "sources": {
   "Action Network (via Yahoo) / Alex Kolodziej": {
@@ -146,7 +147,7 @@
    "p": 0
   },
   "CBS Sports / Daniel Kohn (SportsLine model)": {
-   "w": 10,
+   "w": 11,
    "l": 7,
    "p": 0
   },
@@ -226,13 +227,13 @@
    "p": 0
   },
   "Covers / Quinn Allen": {
-   "w": 41,
+   "w": 43,
    "l": 43,
    "p": 0
   },
   "Covers / Rob Paul": {
-   "w": 68,
-   "l": 78,
+   "w": 69,
+   "l": 80,
    "p": 0
   },
   "Covers / Robert Criscola": {
@@ -271,8 +272,8 @@
    "p": 0
   },
   "Dimers / Dave Garofolo": {
-   "w": 51,
-   "l": 60,
+   "w": 53,
+   "l": 63,
    "p": 1
   },
   "Dimers / Dave Garofolo (model)": {
@@ -281,7 +282,7 @@
    "p": 0
   },
   "Dimers / Dimers Data": {
-   "w": 76,
+   "w": 78,
    "l": 63,
    "p": 0
   },
@@ -306,8 +307,8 @@
    "p": 0
   },
   "Dimers / Ryan Leaver": {
-   "w": 48,
-   "l": 45,
+   "w": 51,
+   "l": 51,
    "p": 0
   },
   "Dimers / Ryan Leaver (model)": {
@@ -331,7 +332,7 @@
    "p": 0
   },
   "FanDuel Research / numberFire model (Data Skrive)": {
-   "w": 1,
+   "w": 10,
    "l": 1,
    "p": 0
   },
@@ -381,13 +382,13 @@
    "p": 0
   },
   "Pickswise / Connor Grootenhuis": {
-   "w": 4,
+   "w": 5,
    "l": 11,
    "p": 0
   },
   "Pickswise / Filip Tomic": {
-   "w": 21,
-   "l": 22,
+   "w": 23,
+   "l": 23,
    "p": 0
   },
   "Pickswise / Joe Williams": {
@@ -411,8 +412,8 @@
    "p": 1
   },
   "Pickswise / Mark Lammey": {
-   "w": 10,
-   "l": 12,
+   "w": 12,
+   "l": 13,
    "p": 0
   },
   "Pickswise / Napier Montgomery": {
@@ -522,12 +523,12 @@
   },
   "VSiN / Adam Burke": {
    "w": 33,
-   "l": 38,
+   "l": 39,
    "p": 0
   },
   "VSiN / Zachary Cohen": {
    "w": 40,
-   "l": 44,
+   "l": 46,
    "p": 0
   },
   "WagerTalk / Kyle Kargel": {
@@ -626,7 +627,7 @@
    "p": 1
   },
   "Covers / Chris Vasile": {
-   "w": 71,
+   "w": 74,
    "l": 77,
    "p": 0
   },
@@ -646,12 +647,12 @@
    "p": 0
   },
   "Sports Illustrated / Peter Dewey": {
-   "w": 59,
-   "l": 68,
+   "w": 60,
+   "l": 73,
    "p": 1
   },
   "CBS Sports / Ross Kelly (SportsLine model)": {
-   "w": 2,
+   "w": 3,
    "l": 6,
    "p": 0
   },
@@ -696,8 +697,8 @@
    "p": 0
   },
   "VSiN / Steve Makinen": {
-   "w": 37,
-   "l": 37,
+   "w": 38,
+   "l": 39,
    "p": 0
   },
   "Covers / Zak Hanshew": {
@@ -756,8 +757,8 @@
    "p": 0
   },
   "Dimers / model": {
-   "w": 18,
-   "l": 20,
+   "w": 22,
+   "l": 30,
    "p": 0
   },
   "CBS Sports / Ross Kelly": {
@@ -1756,8 +1757,8 @@
    "p": 0
   },
   "BettingPros / Phil Wood": {
-   "w": 14,
-   "l": 16,
+   "w": 15,
+   "l": 17,
    "p": 0
   },
   "Bettors Insider / Mitchell Lebrun": {
@@ -2316,8 +2317,8 @@
    "p": 0
   },
   "ESPN / Mark Zinno": {
-   "w": 5,
-   "l": 3,
+   "w": 7,
+   "l": 4,
    "p": 0
   },
   "SportsBettingDime / Ryan Potts": {
@@ -2536,8 +2537,8 @@
    "p": 0
   },
   "Stats Insider (model)": {
-   "w": 5,
-   "l": 9,
+   "w": 6,
+   "l": 10,
    "p": 0
   },
   "101 Great Goals / Ben Miller": {
@@ -2801,8 +2802,8 @@
    "p": 0
   },
   "Sportsgambler / Jack Davies": {
-   "w": 7,
-   "l": 9,
+   "w": 9,
+   "l": 10,
    "p": 0
   },
   "Sports Mole / Oliver Thomas": {
@@ -2906,8 +2907,8 @@
    "p": 0
   },
   "FanDuel Research / Austan Kas": {
-   "w": 24,
-   "l": 21,
+   "w": 28,
+   "l": 26,
    "p": 0
   },
   "iHeart Sports (computer model)": {
@@ -3546,8 +3547,8 @@
    "p": 0
   },
   "Squawka / Richard Parry": {
-   "w": 13,
-   "l": 11,
+   "w": 14,
+   "l": 16,
    "p": 0
   },
   "Squawka / Tom Dutton": {
@@ -3652,7 +3653,7 @@
   },
   "Bleacher Report / Adam Kramer": {
    "w": 1,
-   "l": 3,
+   "l": 4,
    "p": 0
   },
   "Bleacher Report / Lyle Fitzsimmons": {
@@ -3681,8 +3682,8 @@
    "p": 0
   },
   "Predictem / Eric King": {
-   "w": 8,
-   "l": 12,
+   "w": 9,
+   "l": 15,
    "p": 0
   },
   "Yahoo Sports / Matt Moore (Action Network)": {
@@ -3691,8 +3692,8 @@
    "p": 0
   },
   "Predictem / Dave": {
-   "w": 8,
-   "l": 10,
+   "w": 9,
+   "l": 12,
    "p": 0
   },
   "Covers (computer pick)": {
@@ -3726,9 +3727,9 @@
    "p": 0
   },
   "The Football Faithful / James Michigan": {
-   "w": 4,
-   "l": 0,
-   "p": 0
+   "w": 5,
+   "l": 4,
+   "p": 1
   },
   "MightyTips / Kate Richardson": {
    "w": 1,
@@ -3946,7 +3947,7 @@
    "p": 0
   },
   "Bleacher Report / David Kenyon": {
-   "w": 5,
+   "w": 8,
    "l": 1,
    "p": 0
   },
@@ -4046,8 +4047,8 @@
    "p": 0
   },
   "Oddspedia / Chris Roberts": {
-   "w": 25,
-   "l": 13,
+   "w": 27,
+   "l": 17,
    "p": 0
   },
   "CappersPicks / Nicolas Basran": {
@@ -4056,7 +4057,7 @@
    "p": 0
   },
   "Goal / Lewis Mitchell": {
-   "w": 0,
+   "w": 1,
    "l": 1,
    "p": 0
   },
@@ -4076,8 +4077,8 @@
    "p": 0
   },
   "ESPN / Adam Rittenberg": {
-   "w": 4,
-   "l": 1,
+   "w": 6,
+   "l": 2,
    "p": 0
   },
   "Predictem / Loot Levinson": {
@@ -4369,6 +4370,16 @@
    "w": 1,
    "l": 0,
    "p": 0
+  },
+  "Sportsgambler tipsters": {
+   "w": 1,
+   "l": 2,
+   "p": 0
+  },
+  "Yardbarker (Ball Exclusives)": {
+   "w": 1,
+   "l": 0,
+   "p": 0
   }
  },
  "Bet of the Day": {
@@ -4377,36 +4388,36 @@
    "l": 22
   },
   "2": {
-   "w": 13,
+   "w": 14,
    "l": 38
   },
   "3": {
-   "w": 4,
-   "l": 47
-  },
-  "4": {
-   "w": 2,
+   "w": 5,
    "l": 48
   },
-  "5": {
-   "w": 1,
+  "4": {
+   "w": 3,
    "l": 49
+  },
+  "5": {
+   "w": 2,
+   "l": 50
   },
   "6": {
    "w": 1,
-   "l": 46
+   "l": 47
   },
   "7": {
    "w": 1,
-   "l": 43
+   "l": 44
   },
   "8": {
    "w": 0,
-   "l": 37
+   "l": 38
   },
   "9": {
    "w": 0,
-   "l": 26
+   "l": 27
   },
   "10": {
    "w": 0,
@@ -4418,7 +4429,7 @@
   }
  },
  "partial_files": {
-  "2026-12-28": "Dec 28 games (Army-VT, Duke-Arizona, MNF Giants @ Lions, NBA, NHL) graded Dec 29 (36-40 new; duplicates of Dec 27 picks counted once); Dec 29-30 carry-overs (bowls, EPL) pending"
+  "2026-12-29": "Dec 29 games (ECU-SC, OkSt-Clemson, Houston-Oregon bowls, 3 EPL, 9 NBA, 7 NHL) graded Dec 30 (44-46-1 new; Dec 28 carry-overs counted once); Dec 30 carry-overs (Louisville-Auburn, Penn State-Kentucky, Miami-Utah, 7 EPL) pending"
  },
  "botd_graded": [
   "2026-11-11",
@@ -4467,7 +4478,8 @@
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "ungradable": {
   "2026-11-12": "Van Jefferson anytime TD (no box-score line; likely inactive)",
@@ -4535,7 +4547,8 @@
   "2026-12-25": "all lengths settled: leg 3 Virginia +2.5 lost (14-20 to Northwestern), so length 3 lost (tallied Dec 27); legs 5 Under 42.5 (17-10) and 7 Under 2.5 (1-1) won, leg 6 Illinois @ UNC Under 47.5 lost (35-14, 49); lengths 1-2 won, 3-7 lost",
   "2026-12-26": "all lengths settled; leg 1 JMU -4.5 won (length 1 tallied Dec 27); leg 2 Chargers -4.5 lost (22-20 win by 2), so lengths 2-10 lost; legs 5 Bucs -2.5 (26-9) and 6 Jaguars -3.5 (30-24) won, leg 10 Arsenal ML lost (1-1)",
   "2026-12-27": "all lengths settled; leg 1 Bucs -3.5 won (26-9); leg 2 Pacers +9.5 lost (102-125), so lengths 2-7 lost; leg 3 Heat ML lost (123-129 to Charlotte), legs 4 Cavaliers and 5 Knicks won, leg 6 Avalanche-Ducks Under 6.5 lost (7); leg 7 Lions ML won (17-10, MNF Dec 28); no tally change",
-  "2026-12-28": "length 1 won (Lions -5.5, 17-10), tallied Dec 29; legs 3 Kings ML (3-2 at Vancouver), 4 Suns ML (110-107) and 5 Arizona +1.5 (24-14) won; leg 2 East Carolina @ South Carolina (SC -7.5) plays Dec 29, so lengths 2-5 not tallied yet"
+  "2026-12-28": "all lengths settled: leg 2 South Carolina -7.5 won (35-27, by 8), so lengths 2-5 won (tallied Dec 30); length 1 tallied Dec 29",
+  "2026-12-29": "leg 3 Leeds @ Hull Under 2.5 lost (Leeds 5-0), so lengths 3-9 tallied loss Dec 30; legs 5 Nets +7.5 (118-132), 7 OkSt-Clemson Under 51.5 (65), 8 ECU-SC Under 49.5 (62) and 9 Kings +10.5 (85-128) also lost; legs 1 Newcastle ML and 2 PSU-UK Under 44.5 play Dec 30, so lengths 1-2 pending"
  },
  "corrections": {
   "2026-11-19": "leg 2 Carolina ML re-graded win->loss (Montreal won 2-1 in OT per ESPN); length-2 tally moved from win to loss",

@@ -1,0 +1,194 @@
+{
+ "at": "2026-12-30T16:40:00.000Z",
+ "date": "2026-12-30",
+ "method": "Started from the priced Kalshi game legs at 30-85¢ with edge ≥ about -2.5 and no flags (one leg per game), then checked each against today's 211 expert picks, tracked top-trader money and the injury news we read. A leg was kept only when at least two of the three agreed and none clearly disagreed. Dropped because experts and top traders split: Arsenal, Chelsea and Man United MLs (experts on all three; top traders have $4.6k, $2.7k and $3.5k against), Knicks-Jazz (experts on New York; about $9.8k on Utah +5.5 and $6.8k on Utah +6.5), 76ers-Suns (experts split; money on both sides), Wizards-Raptors Under 220.5 (three experts under, top-trader money slightly more against), Celtics-Bulls (SI and Sports Mole on Boston -11.5, Dimers on Chicago, $1.8k on Bulls +13.5) and Maple Leafs-Kings (experts on LA, money on Toronto +1.5). Brentford ML had the backing ($10.5k of top-trader money, three experts) but costs too much over fair (edge -3.0). Also dropped where experts split: Liverpool-Villa, Capitals-Islanders, Florida-Nebraska, SMU-UCLA, USC-Ole Miss, Baylor-Missouri and Miami-Utah. No Dec 31 NBA/NHL afternoon picks were published yet, so those games aren't in the ladder.",
+ "honest": "Every leg costs slightly more than its fair price after Kalshi's fee, so expected return is slightly negative and gets worse with every leg you add.",
+ "ladder": [
+  {
+   "id": "KXEPLGAME-26DEC30NEWNFO-NEW:yes",
+   "league": "Premier League",
+   "game": "Nottingham Forest @ Newcastle United",
+   "start": "2026-12-30T19:30:00.000Z",
+   "mk": "ML",
+   "label": "Newcastle United",
+   "ask": 47,
+   "cost": 48.7437,
+   "fair": 47.6,
+   "sharp": {
+    "for": 4709,
+    "against": 963,
+    "who": [
+     "Belisarius2",
+     "plonker2026",
+     "GoalLineGhost",
+     "Flaznorp"
+    ]
+   },
+   "why": "Four outlets back Newcastle: FootballPredictions.com, SportyTrader, Squawka (predicts 1-0) and SoccerNews. Newcastle are unbeaten in six meetings with Forest, and Forest are winless in seven away games and without Chris Wood (hamstring). Tracked top traders have about $4.7k on Newcastle against $1.0k.",
+   "sources": [
+    {
+     "name": "FootballPredictions.com / Bojan Jovanovic (Newcastle)",
+     "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/newcastle-vs-nottingham-forest-prediction-30-12-2026/"
+    },
+    {
+     "name": "SportyTrader / Steve Ashfield (Newcastle)",
+     "url": "https://www.sportytrader.com/en/betting-tips/newcastle-nottingham-forest-396832/"
+    },
+    {
+     "name": "Squawka / Richard Parry (Newcastle)",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFTOTAL-26DEC30PSUUK-45:no",
+   "league": "College football",
+   "game": "Penn State Nittany Lions @ Kentucky Wildcats",
+   "start": "2026-12-30T20:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 44.5",
+   "ask": 52,
+   "cost": 53.7472,
+   "fair": 51.5,
+   "sharp": {
+    "for": 2355,
+    "against": 334,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Oddspedia's best bet is Under 44.5 and ESPN's Mark Zinno has Under 46.5: Penn State is missing offensive linemen including Cooper Cousins, plus its No. 2 receiver, and both teams lean on the run. Top traders have about $2.4k on the under against $0.3k.",
+   "sources": [
+    {
+     "name": "Oddspedia / Chris Roberts (Under 44.5)",
+     "url": "https://oddspedia.com/insights/college-football/music-city-bowl-odds"
+    },
+    {
+     "name": "ESPN / Mark Zinno (Under 46.5)",
+     "url": "https://abc7.com/post/college-football-betting-bet-make-every-bowl-game/20191042/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLTOTAL-26DEC30SEAVAN-7:yes",
+   "league": "NHL",
+   "game": "Seattle Kraken @ Vancouver Canucks",
+   "start": "2026-12-31T02:30:00.000Z",
+   "mk": "TOTAL",
+   "label": "Over 6.5",
+   "ask": 50,
+   "cost": 51.75,
+   "fair": 49.8,
+   "sharp": {
+    "for": 1505,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Bleacher Nation's computer projects 6.9 goals and Pickswise's Mark Lammey has Over 6 with high confidence. Seattle is on a back-to-back with Daccord (.874) projected, and Vancouver is without Elias Pettersson and Thatcher Demko. Top traders have about $1.5k on the over and nothing against.",
+   "sources": [
+    {
+     "name": "Bleacher Nation / Data Skrive (Over 6.5)",
+     "url": "https://www.bleachernation.com/picks/2026/12/30/kraken-vs-canucks-nhl-best-bets-odds-prediction-and-pick-dec-30/"
+    },
+    {
+     "name": "Pickswise / Mark Lammey (Over 6)",
+     "url": "https://www.pickswise.com/nhl/games/vancouver-canucks-seattle-kraken-nhl-2026-12-30-2130/picks/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBASPREAD-26DEC30HOUGSW-HOU6:yes",
+   "league": "NBA",
+   "game": "Houston Rockets @ Golden State Warriors",
+   "start": "2026-12-31T03:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Houston Rockets −5.5",
+   "ask": 58,
+   "cost": 59.7052,
+   "fair": 57.5,
+   "sharp": {
+    "for": 1783,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Sports Mole (Rockets -6.5) and SI's Ryan Gilbert both take Houston. Golden State is without Stephen Curry (knee), Jimmy Butler (ACL), Draymond Green and Kristaps Porzingis, and Sports Mole notes the Warriors are 4-10 without Curry. Top traders have about $1.8k on Houston -5.5 and nothing against.",
+   "sources": [
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Rockets -6.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/golden-state-warriors/preview/golden-state-warriors-vs-houston-rockets-player-props-injury-report-and-prediction--nba_612075.html"
+    },
+    {
+     "name": "Sports Illustrated / Ryan Gilbert (Rockets)",
+     "url": "https://www.si.com/betting/rockets-vs-warriors-prediction-odds-and-best-nba-prop-bets-for-wednesday-dec-30-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNBATOTAL-26DEC30NOPDET-221:no",
+   "league": "NBA",
+   "game": "New Orleans Pelicans @ Detroit Pistons",
+   "start": "2026-12-31T00:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 220.5",
+   "ask": 53,
+   "cost": 54.7437,
+   "fair": 52.5,
+   "sharp": {
+    "for": 434,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Sports Mole picks Under 219.5: Detroit is without Cade Cunningham (knee) and John Collins, Jalen Duren is limited, and the Pistons rarely go over 220 at home. Top traders have about $0.4k on Under 220.5 and nothing against.",
+   "sources": [
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Under 219.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--30-december-2026_612071.html"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-26DEC30EDMBOS-EDM:yes",
+   "league": "NHL",
+   "game": "Edmonton Oilers @ Boston Bruins",
+   "start": "2026-12-31T00:30:00.000Z",
+   "mk": "ML",
+   "label": "Edmonton Oilers",
+   "ask": 56,
+   "cost": 57.7248,
+   "fair": 55.3,
+   "sharp": null,
+   "why": "SI's Ryan Gilbert takes Edmonton: the Oilers are 21-5 as favourites (11-0 on the road), while the Bruins are 8-11 as underdogs and were outshot 34-16 in their last game. No tracked top-trader money on this game.",
+   "sources": [
+    {
+     "name": "Sports Illustrated / Ryan Gilbert (Oilers)",
+     "url": "https://www.si.com/betting/nhl-best-bets-today-predictions-for-capitals-islanders-oilers-bruins-maple-leafs-kings"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLTOTAL-26DEC31BALCIN-52:yes",
+   "league": "NFL",
+   "game": "Baltimore Ravens @ Cincinnati Bengals",
+   "start": "2027-01-01T01:15:00.000Z",
+   "mk": "TOTAL",
+   "label": "Over 51.5",
+   "ask": 52,
+   "cost": 53.7472,
+   "fair": 51.2,
+   "sharp": null,
+   "why": "Covers' Jason Logan leans Over 52: Cincinnati scored 41 against Indianapolis and Baltimore's secondary is thin (Nate Wiggins concussion; Kyle Hamilton and Marlon Humphrey missed practice). Top traders have about $1.2k on Over 50.5 and nothing on the under. Caveat: Lamar Jackson is out, so Jacoby Brissett starts.",
+   "sources": [
+    {
+     "name": "Covers / Jason Logan (Over 52)",
+     "url": "https://www.covers.com/nfl/ravens-vs-bengals-prediction-picks-odds-early-leans-week-17-2026"
+    }
+   ]
+  }
+ ]
+}

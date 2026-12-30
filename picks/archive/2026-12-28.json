@@ -665,7 +665,8 @@
    "line": -12,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-28-to-jan-2-2026",
-   "note": "Big talent edge; ECU fired OC, lost DC, ranks 122nd in offensive success rate"
+   "note": "Big talent edge; ECU fired OC, lost DC, ranks 122nd in offensive success rate",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -677,7 +678,8 @@
    "line": -2.5,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-28-to-jan-2-2026",
-   "note": "Clemson D 13th in success rate, 4-1 ATS since Week 9; Mestemaker opted out"
+   "note": "Clemson D 13th in success rate, 4-1 ATS since Week 9; Mestemaker opted out",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -689,7 +691,8 @@
    "line": -4,
    "source": "Covers / Rob Paul",
    "url": "https://www.covers.com/ncaaf/against-the-spread-picks-for-bowl-games-dec-28-to-jan-2-2026",
-   "note": "Houston defense ranks 130th in EPA/play; Oregon should move the ball easily"
+   "note": "Houston defense ranks 130th in EPA/play; Oregon should move the ball easily",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -701,7 +704,8 @@
    "line": null,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-season-2026",
-   "note": "SC -456: clear talent edge and stronger defensive front vs struggling ECU offense"
+   "note": "SC -456: clear talent edge and stronger defensive front vs struggling ECU offense",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -713,7 +717,8 @@
    "line": null,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-season-2026",
-   "note": "OSU -122: scores in bunches, Clemson offense can't keep pace (pick predates Mestemaker opt-out; Vehrs to start)"
+   "note": "OSU -122: scores in bunches, Clemson offense can't keep pace (pick predates Mestemaker opt-out; Vehrs to start)",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -725,7 +730,8 @@
    "line": null,
    "source": "Covers / Chris Vasile",
    "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-season-2026",
-   "note": "Oregon -170: stronger defense and depth; Houston QB shoulder status uncertain"
+   "note": "Oregon -170: stronger defense and depth; Houston QB shoulder status uncertain",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -737,7 +743,8 @@
    "side": "under",
    "source": "VSiN / Adam Burke",
    "url": "https://vsin.com/college-football/east-carolina-vs-south-carolina-prediction-birmingham-bowl-december-29-2026/",
-   "note": "Sellers unlikely to play full game; ECU scored 21.3 PPG vs 113th-ranked schedule; Harrell strong defensive mind"
+   "note": "Sellers unlikely to play full game; ECU scored 21.3 PPG vs 113th-ranked schedule; Harrell strong defensive mind",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -749,7 +756,8 @@
    "line": 3.5,
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/college-football/houston-vs-oregon-prediction-valero-alamo-bowl-december-29-2026/",
-   "note": "Houston more consistent, nation-best 56.1% 3rd-down rate; Oregon run game 100th; Fritz 5-1 SU/ATS in bowls (odds table shows +3)"
+   "note": "Houston more consistent, nation-best 56.1% 3rd-down rate; Oregon run game 100th; Fritz 5-1 SU/ATS in bowls (odds table shows +3)",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -761,7 +769,8 @@
    "line": null,
    "source": "VSiN / Zachary Cohen",
    "url": "https://vsin.com/college-football/houston-vs-oregon-prediction-valero-alamo-bowl-december-29-2026/",
-   "note": "Houston ML +148 (0.5u); Houston offense may be best unit on the field and all five potential opt-outs expected to play"
+   "note": "Houston ML +148 (0.5u); Houston offense may be best unit on the field and all five potential opt-outs expected to play",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -773,7 +782,8 @@
    "line": -15.5,
    "source": "ESPN / Mark Zinno",
    "url": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make",
-   "note": "Most top SC players including Sellers playing; ECU defensive stats inflated by weak schedule"
+   "note": "Most top SC players including Sellers playing; ECU defensive stats inflated by weak schedule",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -785,7 +795,8 @@
    "line": 2.5,
    "source": "ESPN / Mark Zinno",
    "url": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make",
-   "note": "Vehrs knows Morris's system and can run; Clemson D ranking built on weak offenses, Clemson O struggling"
+   "note": "Vehrs knows Morris's system and can run; Clemson D ranking built on weak offenses, Clemson O struggling",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -797,7 +808,8 @@
    "line": -3,
    "source": "ESPN / Mark Zinno",
    "url": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make",
-   "note": "Weigman's throwing-shoulder health uncertain; Oregon better defense; Houston allowed 31 PPG in final four"
+   "note": "Weigman's throwing-shoulder health uncertain; Oregon better defense; Houston allowed 31 PPG in final four",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -809,7 +821,8 @@
    "line": -14.5,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/steve-makinen-college-football-post-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
-   "note": "Line ~5 pts below his ratings; Sellers returning; ECU projected ~14 pts; favorites 9-4 ATS in series"
+   "note": "Line ~5 pts below his ratings; Sellers returning; ECU projected ~14 pts; favorites 9-4 ATS in series",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -821,7 +834,8 @@
    "line": -2.5,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/steve-makinen-college-football-post-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
-   "note": "Mestemaker opt-out worth ~5 pts, freshman Vehrs starts; favorites 8-2 ATS last 10 of this bowl"
+   "note": "Mestemaker opt-out worth ~5 pts, freshman Vehrs starts; favorites 8-2 ATS last 10 of this bowl",
+   "result": "loss"
   },
   {
    "league": "NCAAF",
@@ -833,7 +847,8 @@
    "line": -3.5,
    "source": "VSiN / Steve Makinen",
    "url": "https://vsin.com/college-football/steve-makinen-college-football-post-christmas-bowl-playoff-games-best-bets-predictions-and-picks/",
-   "note": "Oregon better team, Raiola playing; Houston 0-6 ATS final six, struggled without Weigman"
+   "note": "Oregon better team, Raiola playing; Houston 0-6 ATS final six, struggled without Weigman",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -845,7 +860,8 @@
    "line": null,
    "source": "ESPN / Adam Rittenberg",
    "url": "https://abc7chicago.com/post/2026-27-cfp-bowl-game-picks-predicted-score-every/20127900/",
-   "note": "Predicts SC 33-21, pulling away in the third quarter"
+   "note": "Predicts SC 33-21, pulling away in the third quarter",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -857,7 +873,8 @@
    "line": null,
    "source": "ESPN / Adam Rittenberg",
    "url": "https://abc7chicago.com/post/2026-27-cfp-bowl-game-picks-predicted-score-every/20127900/",
-   "note": "Predicts OSU 27-21; enough offense even if Mestemaker sits"
+   "note": "Predicts OSU 27-21; enough offense even if Mestemaker sits",
+   "result": "win"
   },
   {
    "league": "NCAAF",
@@ -869,7 +886,8 @@
    "line": null,
    "source": "ESPN / Adam Rittenberg",
    "url": "https://abc7chicago.com/post/2026-27-cfp-bowl-game-picks-predicted-score-every/20127900/",
-   "note": "Predicts Houston 31-28; questions Oregon motivation, Houston crowd edge"
+   "note": "Predicts Houston 31-28; questions Oregon motivation, Houston crowd edge",
+   "result": "loss"
   },
   {
    "league": "NBA",
@@ -1595,7 +1613,8 @@
    "line": null,
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-everton-vs-manchester-city-29-12-26-premier-league/",
-   "note": "Top pick Man City (-163): 37 pts vs Everton's 18, +13 GD vs -7; Everton form LDLLL"
+   "note": "Top pick Man City (-163): 37 pts vs Everton's 18, +13 GD vs -7; Everton form LDLLL",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1607,7 +1626,8 @@
    "side": "under",
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-everton-vs-manchester-city-29-12-26-premier-league/",
-   "note": "Under 2.5 (+130): expects tight, low-scoring game, predicted 0-1 City"
+   "note": "Under 2.5 (+130): expects tight, low-scoring game, predicted 0-1 City",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1621,7 +1641,8 @@
    "stat": "anytime goal",
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-everton-vs-manchester-city-29-12-26-premier-league/",
-   "note": "Haaland anytime scorer, five-star rating: 16 goals in 18 apps"
+   "note": "Haaland anytime scorer, five-star rating: 16 goals in 18 apps",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1633,7 +1654,8 @@
    "line": null,
    "source": "Goal / Lewis Mitchell",
    "url": "https://www.goal.com/en-za/betting/tips/tottenham-vs-brighton-predictions-29-12-2026/A%3Ablt6b86a8ef3b0cf260",
-   "note": "Draw 3.25 the value play: both 2025 meetings 2-2, predicted 1-1"
+   "note": "Draw 3.25 the value play: both 2025 meetings 2-2, predicted 1-1",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1645,7 +1667,8 @@
    "side": "under",
    "source": "Sportsgambler tipsters",
    "url": "https://www.sportsgambler.com/betting-tips/football/tottenham-vs-brighton-prediction-lineups-odds-2026-12-29/",
-   "note": "Main pick Under 2.5 (-102): under in 9 of Spurs' last 10; ~60% vs 50.5% implied"
+   "note": "Main pick Under 2.5 (-102): under in 9 of Spurs' last 10; ~60% vs 50.5% implied",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1659,7 +1682,8 @@
    "stat": "shots on target",
    "source": "Sportsgambler tipsters",
    "url": "https://www.sportsgambler.com/betting-tips/football/tottenham-vs-brighton-prediction-lineups-odds-2026-12-29/",
-   "note": "Maddison 1+ shot on target in 5 straight home PL games"
+   "note": "Maddison 1+ shot on target in 5 straight home PL games",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1673,7 +1697,8 @@
    "stat": "anytime goal",
    "source": "Sportsgambler tipsters",
    "url": "https://www.sportsgambler.com/betting-tips/football/tottenham-vs-brighton-prediction-lineups-odds-2026-12-29/",
-   "note": "Gross anytime scorer +340: two goals in last five PL games"
+   "note": "Gross anytime scorer +340: two goals in last five PL games",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1685,7 +1710,8 @@
    "line": null,
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-hull-city-vs-leeds-29-12-26-premier-league/",
-   "note": "Top pick Hull (listed +375, 39%): home advantage, points close (25 vs 27)"
+   "note": "Top pick Hull (listed +375, 39%): home advantage, points close (25 vs 27)",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1697,7 +1723,8 @@
    "side": "under",
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-hull-city-vs-leeds-29-12-26-premier-league/",
-   "note": "Under 2.5 (-138): both draw often, predicted 1-0 Hull"
+   "note": "Under 2.5 (-138): both draw often, predicted 1-0 Hull",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1711,7 +1738,8 @@
    "stat": "anytime goal",
    "source": "Squawka / Richard Parry",
    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-hull-city-vs-leeds-29-12-26-premier-league/",
-   "note": "Belloumi anytime scorer, five stars: 4 goals, McBurnie out"
+   "note": "Belloumi anytime scorer, five stars: 4 goals, McBurnie out",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1723,7 +1751,8 @@
    "line": 0.75,
    "source": "Sportsgambler / Jack Davies",
    "url": "https://www.sportsgambler.com/betting-tips/football/hull-vs-leeds-prediction-lineups-odds-2026-12-29/",
-   "note": "Hull +0.75 AH (-133): expects Hull win or draw, 60-65% vs 57.1% implied"
+   "note": "Hull +0.75 AH (-133): expects Hull win or draw, 60-65% vs 57.1% implied",
+   "result": "loss"
   },
   {
    "league": "EPL",
@@ -1737,7 +1766,8 @@
    "stat": "shots on target",
    "source": "Sportsgambler / Jack Davies",
    "url": "https://www.sportsgambler.com/betting-tips/football/hull-vs-leeds-prediction-lineups-odds-2026-12-29/",
-   "note": "Top pick: Belloumi shot on target in 4 straight PL games"
+   "note": "Top pick: Belloumi shot on target in 4 straight PL games",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1751,7 +1781,8 @@
    "stat": "anytime goal",
    "source": "Sportsgambler / Jack Davies",
    "url": "https://www.sportsgambler.com/betting-tips/football/hull-vs-leeds-prediction-lineups-odds-2026-12-29/",
-   "note": "Calvert-Lewin anytime scorer (-100): 4 goals in last 5 league games"
+   "note": "Calvert-Lewin anytime scorer (-100): 4 goals in last 5 league games",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1763,7 +1794,8 @@
    "line": null,
    "source": "The Football Faithful / James Michigan",
    "url": "https://thefootballfaithful.com/hull-city-vs-leeds-united-prediction-odds-29-12-2026/",
-   "note": "Main pick Leeds 1.75, predicted 0-1: better defense (14 conceded vs 17)"
+   "note": "Main pick Leeds 1.75, predicted 0-1: better defense (14 conceded vs 17)",
+   "result": "win"
   },
   {
    "league": "EPL",
@@ -1775,7 +1807,8 @@
    "side": "under",
    "source": "The Football Faithful / James Michigan",
    "url": "https://thefootballfaithful.com/hull-city-vs-leeds-united-prediction-odds-29-12-2026/",
-   "note": "Under 2.5 (1.80): Hull absences limit attack, one goal decides it"
+   "note": "Under 2.5 (1.80): Hull absences limit attack, one goal decides it",
+   "result": "loss"
   }
  ]
 }
