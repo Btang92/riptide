@@ -1,0 +1,60 @@
+{
+ "at": "2026-12-31T12:53:00Z",
+ "date": "2026-12-31",
+ "note": "Last trading day of 2026 (normal hours; market closed Friday Jan 1). Futures lower: S&P 500 and Nasdaq-100 about -0.4%, Dow about -0.5%. Theme #1 is copper: on Wednesday Trump proclaimed a 15% tariff on refined copper imports starting Jan 1, 2027 (rising to 30% in 2028), and US copper producers are jumping. Theme #2: the cybersecurity rally from Tuesday/Wednesday is extending for a third day (Palo Alto +2.6%, CrowdStrike +3.1%, Okta +3.1%, Cloudflare +2.9% - just under or around the 3% bar). Canadian copper miners Hudbay (+12%), Ero Copper (+9.8%) and Teck (~+6%) are in the same move but no US price was given. Gaps come from articles written 4:27-7:30 AM ET and differ by source (FCX quoted anywhere from +11% to +14%) - check live prices before trading. Holiday-thin volume can make moves fade after the open.",
+ "picks": [
+  {
+   "sym": "FCX", "gap": 13.7, "price": 56.90,
+   "catalyst": "Trump 15% tariff on refined copper imports (starts Jan 1); Freeport is the biggest US copper producer",
+   "why": "A new tariff makes imported copper more expensive, which helps Freeport because it makes about 70% of America's refined copper at home - it's heading for its best day in over 20 months, but a gap this big can give back some of it, so wait for the first pullback to hold.",
+   "quality": "strong",
+   "sources": [
+    { "name": "Benzinga (Freeport-McMoRan Soars - What Makes It a Potential Winner From Trump's Tariffs?, Dec 31 6:54 AM ET)", "url": "https://www.benzinga.com/markets/commodities/26/12/64524958/freeport-mcmoran-soars-what-makes-it-a-potential-winner-from-trumps-tariffs" },
+    { "name": "Reuters via WTBX (Copper miners rise as Trump announces tariffs on refined copper imports, Dec 31)", "url": "https://wtbx.com/2026/12/31/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports/" },
+    { "name": "Stocktwits via Yahoo Finance (FCX Stock Tracks Best Session In Over 20 Months After Trump's Copper Tariff, Dec 31)", "url": "https://finance.yahoo.com/markets/commodities/articles/fcx-stock-tracks-best-session-113931230.html" }
+   ]
+  },
+  {
+   "sym": "SCCO", "gap": 8.9, "price": 152.00,
+   "catalyst": "Copper tariff rally - same news as Freeport",
+   "why": "Southern Copper is jumping with the whole copper group after the new tariff pushed copper prices up as much as 9% overnight; it's moving about four times its normal daily amount, so expect big swings both ways.",
+   "quality": "strong",
+   "sources": [
+    { "name": "GuruFocus (Why Is Southern Copper (SCCO) Stock Up in Premarket Trading Today?, Dec 31 7:30 AM ET)", "url": "https://gurufocus.com/news/9276698/why-is-southern-copper-scco-stock-up-in-premarket-trading-today-trumps-copper-tariff" },
+    { "name": "Investing.com via Yahoo Finance (Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session, Dec 31)", "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-copper-miners-cybersecurity-123023558.html" }
+   ]
+  },
+  {
+   "sym": "RBRK", "gap": 5.6, "price": null,
+   "catalyst": "Third day of the cybersecurity rally after Google and Anthropic hacking incidents",
+   "why": "Rubrik, a data-security company, is up again after a 10% jump Wednesday as more companies disclose AI-era break-in attempts; it's the strongest stock in the group, but after two big days it can also be the first to fade if the theme cools.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Investing.com via Yahoo Finance (Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm, Dec 31)", "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html" },
+    { "name": "Investing.com via Yahoo Finance (Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session, Dec 31)", "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-copper-miners-cybersecurity-123023558.html" }
+   ]
+  },
+  {
+   "sym": "CAI", "gap": 5.1, "price": 17.41,
+   "catalyst": "Being added to the S&P SmallCap 600 index (before the open Jan 5), replacing NCR Atleos",
+   "why": "When a stock joins an S&P index, funds that copy that index have to buy it, so Caris Life Sciences is rising on that expected buying - it's a real but modest catalyst, so the move may be smaller than the copper names.",
+   "quality": "ok",
+   "sources": [
+    { "name": "Benzinga (Why Caris Life Sciences Shares Are Trading Higher By 5%; Here Are 20 Stocks Moving Premarket, Dec 31 4:27 AM ET)", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64523727/why-caris-life-sciences-shares-are-trading-higher-by-5-here-are-20-stocks-moving-premarket" },
+    { "name": "Investing.com via Yahoo Finance (Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session, Dec 31)", "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-copper-miners-cybersecurity-123023558.html" }
+   ]
+  }
+ ],
+ "avoid": [
+  { "sym": "JLHL", "why": "Up ~16% to $22.20 with no news after a 77% jump Wednesday - chasing a no-news spike" },
+  { "sym": "IRLA", "why": "Up ~12.6% to $65.50 with no reason given after falling 17% Wednesday" },
+  { "sym": "JEM", "why": "1-for-20 reverse split; under $10" },
+  { "sym": "POAS", "why": "Up ~48% to $1.52 with no news; penny stock" },
+  { "sym": "VIVK", "why": "Up ~43% to $0.80; penny stock" },
+  { "sym": "VEEA", "why": "Up ~32% to $3.00 on a completed share exchange; under $10" },
+  { "sym": "NAMI", "why": "Up ~31% to $0.61 on an AI-platform story; penny stock" },
+  { "sym": "MNTK", "why": "Down ~30% to $0.47; penny stock" },
+  { "sym": "AGRZ", "why": "Down ~22% to $0.46 after a net-loss filing; penny stock" },
+  { "sym": "RIME", "why": "Down ~15% to $0.046 after refinancing convertible debt (dilution risk); penny stock" }
+ ]
+}
