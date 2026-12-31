@@ -1,261 +1,263 @@
 {
- "at": "2026-12-29T15:58:21.000Z",
- "date": "2026-12-29",
- "method": "Started from the priced Kalshi game legs at 30-85¢ with edge ≥ about -2.5 and no flags (one leg per game), then checked each against today's 192 expert picks, tracked top-trader money and the injury news we read. A leg was kept only when at least two of the three agreed and none clearly disagreed. Dropped because experts and top traders split: Spurs ML (Dimers and numberFire on San Antonio, about $9.7k of top-trader money on Memphis), Magic-Hornets (experts on Charlotte, $1.8k on Orlando ML), Flyers-Kraken Under 6.5 (Dimers under, $1.8k on the over), Houston-Oregon Under (Oddspedia under, money on the over) and South Carolina's spread (most experts lay 12-15.5, money on ECU +13.5). Also dropped where experts split: Brighton (Football Faithful on Brighton, Goal on the draw), Man City-Everton, Rockets-Lakers, Heat-Mavericks, Clemson-Oklahoma State and Miami-Utah sides, Liverpool-Villa and Chelsea-Ipswich. No Dec 30 NBA/NHL picks were published yet, so those games aren't in the ladder.",
- "honest": "Every leg costs slightly more than its fair price after Kalshi's fee, so expected return is slightly negative and gets worse with every leg you add.",
- "ladder": [
-  {
-   "id": "KXEPLGAME-26DEC30NEWNFO-NEW:yes",
-   "league": "Premier League",
-   "game": "Nottingham Forest @ Newcastle United",
-   "start": "2026-12-30T19:30:00.000Z",
-   "mk": "ML",
-   "label": "Newcastle United",
-   "ask": 46,
-   "cost": 47.7388,
-   "fair": 45.4,
-   "sharp": {
-    "for": 3970,
-    "against": 853,
-    "who": [
-     "Belisarius2",
-     "GoalLineGhost",
-     "Flaznorp"
-    ]
-   },
-   "why": "Squawka's Richard Parry (top pick, predicts 1-0) and SoccerNews' Tom Dunstan both take Newcastle, who are unbeaten in six meetings with Forest; Forest are winless in seven away games and Chris Wood is out or doubtful. Tracked top traders have about $4.0k on Newcastle against $0.9k. Caveat: Squawka and SoccerNews disagree on whether Wissa is available.",
-   "sources": [
+  "at": "2026-12-29T15:58:21.000Z",
+  "date": "2026-12-29",
+  "method": "Started from the priced Kalshi game legs at 30-85¢ with edge ≥ about -2.5 and no flags (one leg per game), then checked each against today's 192 expert picks, tracked top-trader money and the injury news we read. A leg was kept only when at least two of the three agreed and none clearly disagreed. Dropped because experts and top traders split: Spurs ML (Dimers and numberFire on San Antonio, about $9.7k of top-trader money on Memphis), Magic-Hornets (experts on Charlotte, $1.8k on Orlando ML), Flyers-Kraken Under 6.5 (Dimers under, $1.8k on the over), Houston-Oregon Under (Oddspedia under, money on the over) and South Carolina's spread (most experts lay 12-15.5, money on ECU +13.5). Also dropped where experts split: Brighton (Football Faithful on Brighton, Goal on the draw), Man City-Everton, Rockets-Lakers, Heat-Mavericks, Clemson-Oklahoma State and Miami-Utah sides, Liverpool-Villa and Chelsea-Ipswich. No Dec 30 NBA/NHL picks were published yet, so those games aren't in the ladder.",
+  "honest": "Every leg costs slightly more than its fair price after Kalshi's fee, so expected return is slightly negative and gets worse with every leg you add.",
+  "ladder": [
     {
-     "name": "Squawka / Richard Parry (Newcastle)",
-     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/"
+      "id": "KXEPLGAME-26DEC30NEWNFO-NEW:yes",
+      "league": "Premier League",
+      "game": "Nottingham Forest @ Newcastle United",
+      "start": "2026-12-30T19:30:00.000Z",
+      "mk": "ML",
+      "label": "Newcastle United",
+      "ask": 46,
+      "cost": 47.7388,
+      "fair": 45.4,
+      "sharp": {
+        "for": 3970,
+        "against": 853,
+        "who": [
+          "Belisarius2",
+          "GoalLineGhost",
+          "Flaznorp"
+        ]
+      },
+      "why": "Squawka's Richard Parry (top pick, predicts 1-0) and SoccerNews' Tom Dunstan both take Newcastle, who are unbeaten in six meetings with Forest; Forest are winless in seven away games and Chris Wood is out or doubtful. Tracked top traders have about $4.0k on Newcastle against $0.9k. Caveat: Squawka and SoccerNews disagree on whether Wissa is available.",
+      "sources": [
+        {
+          "name": "Squawka / Richard Parry (Newcastle)",
+          "url": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/"
+        },
+        {
+          "name": "SoccerNews / Tom Dunstan (Newcastle)",
+          "url": "https://www.soccernews.com/prediction-newcastle-united-vs-nottingham-forest/410771/"
+        }
+      ],
+      "result": "loss"
     },
     {
-     "name": "SoccerNews / Tom Dunstan (Newcastle)",
-     "url": "https://www.soccernews.com/prediction-newcastle-united-vs-nottingham-forest/410771/"
+      "id": "KXNCAAFTOTAL-26DEC30PSUUK-45:no",
+      "league": "College football",
+      "game": "Penn State Nittany Lions @ Kentucky Wildcats",
+      "start": "2026-12-30T20:00:00.000Z",
+      "mk": "TOTAL",
+      "label": "Under 44.5",
+      "ask": 50,
+      "cost": 51.75,
+      "fair": 50.8,
+      "sharp": null,
+      "why": "Oddspedia's Chris Roberts makes Under 44.5 his best bet and ESPN's Mark Zinno takes Under 46.5. Penn State is missing C Brock Riker, OT Anthony Donkoh, RG Cooper Cousins, TE Andrew Rappleyea and others, and both teams lean on the run. Small top-trader money ($343) is on Under 46.5.",
+      "sources": [
+        {
+          "name": "Oddspedia / Chris Roberts (Under 44.5)",
+          "url": "https://oddspedia.com/insights/college-football/music-city-bowl-odds"
+        },
+        {
+          "name": "ESPN / Mark Zinno (Under 46.5)",
+          "url": "https://abc7.com/post/college-football-betting-bet-make-every-bowl-game/20191042/"
+        },
+        {
+          "name": "Sports Illustrated (Penn State opt-outs)",
+          "url": "https://www.si.com/college/pennstate/football/penn-state-music-city-bowl-roster-update-opt-outs-replacements-and-changes"
+        }
+      ],
+      "result": "loss"
+    },
+    {
+      "id": "KXEPLTOTAL-26DEC29HULLEE-3:no",
+      "league": "Premier League",
+      "game": "Leeds United @ Hull City",
+      "start": "2026-12-29T19:30:00.000Z",
+      "mk": "TOTAL",
+      "label": "Under 2.5",
+      "ask": 54,
+      "cost": 55.7388,
+      "fair": 53.7,
+      "sharp": null,
+      "why": "Squawka's Richard Parry (predicts 1-0 Hull) and The Football Faithful's James Michigan (predicts 0-1 Leeds) both take Under 2.5; Michigan says Hull's absences limit their attack and Parry notes both sides draw often. Sportsgambler's Hull +0.75 pick also expects a tight game. No tracked top-trader money either way.",
+      "sources": [
+        {
+          "name": "Squawka / Richard Parry (Under 2.5)",
+          "url": "https://www.squawka.com/ca/news/premier-league/match-preview-hull-city-vs-leeds-29-12-26-premier-league/"
+        },
+        {
+          "name": "The Football Faithful / James Michigan (Under 2.5)",
+          "url": "https://thefootballfaithful.com/hull-city-vs-leeds-united-prediction-odds-29-12-2026/"
+        }
+      ],
+      "result": "loss"
+    },
+    {
+      "id": "KXNCAAFTOTAL-26DEC30LOUAUB-50:no",
+      "league": "College football",
+      "game": "Louisville Cardinals @ Auburn Tigers",
+      "start": "2026-12-30T16:30:00.000Z",
+      "mk": "TOTAL",
+      "label": "Under 49.5",
+      "ask": 50,
+      "cost": 51.75,
+      "fair": 50.4,
+      "sharp": null,
+      "why": "Louisville is without QB Lincoln Kienholz (leg), RB Isaac Brown, WR Tre Richardson and pass rusher Clev Lubin, so a backup QB starts. Oddspedia's Chris Roberts takes Under 50.5, expecting Auburn to control the pace. Caveat: the spread has jumped from Auburn -7.5 to -10.5/-13.5 since most picks were made, and the total sits at 49.5.",
+      "sources": [
+        {
+          "name": "Oddspedia / Chris Roberts (Under 50.5)",
+          "url": "https://oddspedia.com/insights/college-football/gator-bowl-odds"
+        },
+        {
+          "name": "TheGameHaus (Louisville absences)",
+          "url": "https://thegamehaus.com/college-football/2026-taxslayer-gator-bowl-preview/2026/12/17/"
+        },
+        {
+          "name": "FanDuel Research (line move)",
+          "url": "https://fanduel.com/research/auburn-vs-louisville-gator-bowl-college-football-odds-picks-best-bets-for-12-30-2026"
+        }
+      ]
+    },
+    {
+      "id": "KXNBASPREAD-26DEC29BKNPOR-POR8:no",
+      "league": "NBA",
+      "game": "Brooklyn Nets @ Portland Trail Blazers",
+      "start": "2026-12-30T03:00:00.000Z",
+      "mk": "SPREAD",
+      "label": "Brooklyn Nets +7.5",
+      "ask": 47,
+      "cost": 48.7437,
+      "fair": 46.5,
+      "sharp": {
+        "for": 168,
+        "against": 120,
+        "who": [
+          "Venusian",
+          "HomeRunHazard"
+        ]
+      },
+      "why": "Three published picks take Brooklyn with the points: Dimers +6.5, Predictem's Eric King +6.5 (projects 112-109) and SI's Peter Dewey +8.5 (Nets 12-4 ATS as road underdogs). Portland is 2-8 in its last 10 with Damian Lillard and Donovan Clingan questionable. Top traders have about $2.8k on Nets +6.5 against $1.5k.",
+      "sources": [
+        {
+          "name": "Dimers / Ryan Leaver (Nets +6.5)",
+          "url": "https://www.dimers.com/nba/news/nba-best-bets-12-29-2026-ac"
+        },
+        {
+          "name": "Predictem / Eric King (Nets +6.5)",
+          "url": "https://www.predictem.com/nba/nets-at-trail-blazers-nba-odds-prediction-dec-29/"
+        },
+        {
+          "name": "Sports Illustrated / Peter Dewey (Nets +8.5)",
+          "url": "https://www.si.com/betting/nba-best-bets-today-predictions-prop-bets-for-victor-wembanyama-heat-mavericks-nets-blazers"
+        }
+      ],
+      "result": "loss"
+    },
+    {
+      "id": "KXEPLTOTAL-26DEC30FULARS-3:no",
+      "league": "Premier League",
+      "game": "Arsenal @ Fulham",
+      "start": "2026-12-30T19:30:00.000Z",
+      "mk": "TOTAL",
+      "label": "Under 2.5",
+      "ask": 47,
+      "cost": 48.7437,
+      "fair": 46.3,
+      "sharp": null,
+      "why": "Squawka's Richard Parry (predicts 0-1 Arsenal) and Stats Insider's model both take Under 2.5. Fulham are 18th and lost their last three league games 0-4, 0-3 and 0-2, and Arsenal are without Saka. Caveat: Fulham have not kept a clean sheet in 10 games.",
+      "sources": [
+        {
+          "name": "Squawka / Richard Parry (Under 2.5)",
+          "url": "https://www.squawka.com/ca/news/premier-league/match-preview-fulham-vs-arsenal-30-12-26-premier-league/"
+        },
+        {
+          "name": "Stats Insider model (Under 2.5)",
+          "url": "https://www.statsinsider.com.au/news/fulham-vs-arsenal-prediction-and-tips-31-december-2026"
+        },
+        {
+          "name": "SoccerNews (Fulham form)",
+          "url": "https://www.soccernews.com/prediction-fulham-vs-arsenal/410781/"
+        }
+      ]
+    },
+    {
+      "id": "KXNCAAFTOTAL-26DEC29OKSTCLEM-52:no",
+      "league": "College football",
+      "game": "Oklahoma State Cowboys @ Clemson Tigers",
+      "start": "2026-12-29T22:30:00.000Z",
+      "mk": "TOTAL",
+      "label": "Under 51.5",
+      "ask": 55,
+      "cost": 56.7325,
+      "fair": 54.5,
+      "sharp": {
+        "for": 575,
+        "against": 0,
+        "who": [
+          "HomeRunHazard"
+        ]
+      },
+      "why": "Oklahoma State QB Drew Mestemaker (3,926 yards, 34 TD) opted out, so freshman Broderick Vehrs starts against a Clemson defense allowing about 19.4 points per game. Oddspedia's Chris Roberts takes Under 51.5 (predicts 24-20 Clemson), and top traders have about $575 on this Under.",
+      "sources": [
+        {
+          "name": "Oddspedia / Chris Roberts (Under 51.5)",
+          "url": "https://oddspedia.com/insights/college-football/pop-tarts-bowl-odds"
+        }
+      ],
+      "result": "loss"
+    },
+    {
+      "id": "KXNCAAFTOTAL-26DEC29ECUSCAR-50:no",
+      "league": "College football",
+      "game": "East Carolina Pirates @ South Carolina Gamecocks",
+      "start": "2026-12-29T19:00:00.000Z",
+      "mk": "TOTAL",
+      "label": "Under 49.5",
+      "ask": 58,
+      "cost": 59.7052,
+      "fair": 58,
+      "sharp": null,
+      "why": "VSiN's Adam Burke takes Under 47 (expects Sellers not to play the whole game; ECU scored 21.3 per game against the 113th-ranked schedule) and Oddspedia's Chris Roberts takes Under 46.5. ECU fired its offensive coordinator before the bowl. This leg uses the higher 49.5 line; caveat: about $0.9k of top-trader money is on Over 47.5.",
+      "sources": [
+        {
+          "name": "VSiN / Adam Burke (Under 47)",
+          "url": "https://vsin.com/college-football/east-carolina-vs-south-carolina-prediction-birmingham-bowl-december-29-2026/"
+        },
+        {
+          "name": "Oddspedia / Chris Roberts (Under 46.5)",
+          "url": "https://oddspedia.com/insights/college-football/birmingham-bowl-odds"
+        }
+      ],
+      "result": "loss"
+    },
+    {
+      "id": "KXNBASPREAD-26DEC29PHISAC-PHI11:no",
+      "league": "NBA",
+      "game": "Philadelphia 76ers @ Sacramento Kings",
+      "start": "2026-12-30T03:00:00.000Z",
+      "mk": "SPREAD",
+      "label": "Sacramento Kings +10.5",
+      "ask": 54,
+      "cost": 55.7388,
+      "fair": 53.5,
+      "sharp": null,
+      "why": "Philadelphia is on a back-to-back with LeBron James (back) and Joel Embiid (ankle) questionable. Three published picks take Sacramento: Dimers +8, Predictem +8.5 and FanDuel's Austan Kas +9.5. Top traders have about $3.6k on Kings +8.5; this leg gives 10.5. Caveat: some top-trader money ($4.1k) is on Philadelphia to win outright, and Keegan Murray is out for Sacramento.",
+      "sources": [
+        {
+          "name": "Dimers / Ryan Leaver (Kings +8)",
+          "url": "https://www.dimers.com/nba/news/nba-best-bets-12-29-2026-ac"
+        },
+        {
+          "name": "Predictem (Kings +8.5)",
+          "url": "https://www.predictem.com/nba/76ers-at-kings-nba-prediction-odds-pick-dec-29-2026/"
+        },
+        {
+          "name": "FanDuel Research / Austan Kas (Kings +9.5)",
+          "url": "https://www.fanduel.com/research/nba-picks-predictions-today-tuesday-dec-29"
+        },
+        {
+          "name": "Sports Illustrated (LeBron status)",
+          "url": "https://www.si.com/betting/lebron-james-injury-update-betting-impact-for-76ers-vs-kings-dec-29"
+        }
+      ],
+      "result": "loss"
     }
-   ]
-  },
-  {
-   "id": "KXNCAAFTOTAL-26DEC30PSUUK-45:no",
-   "league": "College football",
-   "game": "Penn State Nittany Lions @ Kentucky Wildcats",
-   "start": "2026-12-30T20:00:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 44.5",
-   "ask": 50,
-   "cost": 51.75,
-   "fair": 50.8,
-   "sharp": null,
-   "why": "Oddspedia's Chris Roberts makes Under 44.5 his best bet and ESPN's Mark Zinno takes Under 46.5. Penn State is missing C Brock Riker, OT Anthony Donkoh, RG Cooper Cousins, TE Andrew Rappleyea and others, and both teams lean on the run. Small top-trader money ($343) is on Under 46.5.",
-   "sources": [
-    {
-     "name": "Oddspedia / Chris Roberts (Under 44.5)",
-     "url": "https://oddspedia.com/insights/college-football/music-city-bowl-odds"
-    },
-    {
-     "name": "ESPN / Mark Zinno (Under 46.5)",
-     "url": "https://abc7.com/post/college-football-betting-bet-make-every-bowl-game/20191042/"
-    },
-    {
-     "name": "Sports Illustrated (Penn State opt-outs)",
-     "url": "https://www.si.com/college/pennstate/football/penn-state-music-city-bowl-roster-update-opt-outs-replacements-and-changes"
-    }
-   ]
-  },
-  {
-   "id": "KXEPLTOTAL-26DEC29HULLEE-3:no",
-   "league": "Premier League",
-   "game": "Leeds United @ Hull City",
-   "start": "2026-12-29T19:30:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 2.5",
-   "ask": 54,
-   "cost": 55.7388,
-   "fair": 53.7,
-   "sharp": null,
-   "why": "Squawka's Richard Parry (predicts 1-0 Hull) and The Football Faithful's James Michigan (predicts 0-1 Leeds) both take Under 2.5; Michigan says Hull's absences limit their attack and Parry notes both sides draw often. Sportsgambler's Hull +0.75 pick also expects a tight game. No tracked top-trader money either way.",
-   "sources": [
-    {
-     "name": "Squawka / Richard Parry (Under 2.5)",
-     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-hull-city-vs-leeds-29-12-26-premier-league/"
-    },
-    {
-     "name": "The Football Faithful / James Michigan (Under 2.5)",
-     "url": "https://thefootballfaithful.com/hull-city-vs-leeds-united-prediction-odds-29-12-2026/"
-    }
-   ],
-   "result": "loss"
-  },
-  {
-   "id": "KXNCAAFTOTAL-26DEC30LOUAUB-50:no",
-   "league": "College football",
-   "game": "Louisville Cardinals @ Auburn Tigers",
-   "start": "2026-12-30T16:30:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 49.5",
-   "ask": 50,
-   "cost": 51.75,
-   "fair": 50.4,
-   "sharp": null,
-   "why": "Louisville is without QB Lincoln Kienholz (leg), RB Isaac Brown, WR Tre Richardson and pass rusher Clev Lubin, so a backup QB starts. Oddspedia's Chris Roberts takes Under 50.5, expecting Auburn to control the pace. Caveat: the spread has jumped from Auburn -7.5 to -10.5/-13.5 since most picks were made, and the total sits at 49.5.",
-   "sources": [
-    {
-     "name": "Oddspedia / Chris Roberts (Under 50.5)",
-     "url": "https://oddspedia.com/insights/college-football/gator-bowl-odds"
-    },
-    {
-     "name": "TheGameHaus (Louisville absences)",
-     "url": "https://thegamehaus.com/college-football/2026-taxslayer-gator-bowl-preview/2026/12/17/"
-    },
-    {
-     "name": "FanDuel Research (line move)",
-     "url": "https://fanduel.com/research/auburn-vs-louisville-gator-bowl-college-football-odds-picks-best-bets-for-12-30-2026"
-    }
-   ]
-  },
-  {
-   "id": "KXNBASPREAD-26DEC29BKNPOR-POR8:no",
-   "league": "NBA",
-   "game": "Brooklyn Nets @ Portland Trail Blazers",
-   "start": "2026-12-30T03:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Brooklyn Nets +7.5",
-   "ask": 47,
-   "cost": 48.7437,
-   "fair": 46.5,
-   "sharp": {
-    "for": 168,
-    "against": 120,
-    "who": [
-     "Venusian",
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Three published picks take Brooklyn with the points: Dimers +6.5, Predictem's Eric King +6.5 (projects 112-109) and SI's Peter Dewey +8.5 (Nets 12-4 ATS as road underdogs). Portland is 2-8 in its last 10 with Damian Lillard and Donovan Clingan questionable. Top traders have about $2.8k on Nets +6.5 against $1.5k.",
-   "sources": [
-    {
-     "name": "Dimers / Ryan Leaver (Nets +6.5)",
-     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-29-2026-ac"
-    },
-    {
-     "name": "Predictem / Eric King (Nets +6.5)",
-     "url": "https://www.predictem.com/nba/nets-at-trail-blazers-nba-odds-prediction-dec-29/"
-    },
-    {
-     "name": "Sports Illustrated / Peter Dewey (Nets +8.5)",
-     "url": "https://www.si.com/betting/nba-best-bets-today-predictions-prop-bets-for-victor-wembanyama-heat-mavericks-nets-blazers"
-    }
-   ],
-   "result": "loss"
-  },
-  {
-   "id": "KXEPLTOTAL-26DEC30FULARS-3:no",
-   "league": "Premier League",
-   "game": "Arsenal @ Fulham",
-   "start": "2026-12-30T19:30:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 2.5",
-   "ask": 47,
-   "cost": 48.7437,
-   "fair": 46.3,
-   "sharp": null,
-   "why": "Squawka's Richard Parry (predicts 0-1 Arsenal) and Stats Insider's model both take Under 2.5. Fulham are 18th and lost their last three league games 0-4, 0-3 and 0-2, and Arsenal are without Saka. Caveat: Fulham have not kept a clean sheet in 10 games.",
-   "sources": [
-    {
-     "name": "Squawka / Richard Parry (Under 2.5)",
-     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-fulham-vs-arsenal-30-12-26-premier-league/"
-    },
-    {
-     "name": "Stats Insider model (Under 2.5)",
-     "url": "https://www.statsinsider.com.au/news/fulham-vs-arsenal-prediction-and-tips-31-december-2026"
-    },
-    {
-     "name": "SoccerNews (Fulham form)",
-     "url": "https://www.soccernews.com/prediction-fulham-vs-arsenal/410781/"
-    }
-   ]
-  },
-  {
-   "id": "KXNCAAFTOTAL-26DEC29OKSTCLEM-52:no",
-   "league": "College football",
-   "game": "Oklahoma State Cowboys @ Clemson Tigers",
-   "start": "2026-12-29T22:30:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 51.5",
-   "ask": 55,
-   "cost": 56.7325,
-   "fair": 54.5,
-   "sharp": {
-    "for": 575,
-    "against": 0,
-    "who": [
-     "HomeRunHazard"
-    ]
-   },
-   "why": "Oklahoma State QB Drew Mestemaker (3,926 yards, 34 TD) opted out, so freshman Broderick Vehrs starts against a Clemson defense allowing about 19.4 points per game. Oddspedia's Chris Roberts takes Under 51.5 (predicts 24-20 Clemson), and top traders have about $575 on this Under.",
-   "sources": [
-    {
-     "name": "Oddspedia / Chris Roberts (Under 51.5)",
-     "url": "https://oddspedia.com/insights/college-football/pop-tarts-bowl-odds"
-    }
-   ],
-   "result": "loss"
-  },
-  {
-   "id": "KXNCAAFTOTAL-26DEC29ECUSCAR-50:no",
-   "league": "College football",
-   "game": "East Carolina Pirates @ South Carolina Gamecocks",
-   "start": "2026-12-29T19:00:00.000Z",
-   "mk": "TOTAL",
-   "label": "Under 49.5",
-   "ask": 58,
-   "cost": 59.7052,
-   "fair": 58,
-   "sharp": null,
-   "why": "VSiN's Adam Burke takes Under 47 (expects Sellers not to play the whole game; ECU scored 21.3 per game against the 113th-ranked schedule) and Oddspedia's Chris Roberts takes Under 46.5. ECU fired its offensive coordinator before the bowl. This leg uses the higher 49.5 line; caveat: about $0.9k of top-trader money is on Over 47.5.",
-   "sources": [
-    {
-     "name": "VSiN / Adam Burke (Under 47)",
-     "url": "https://vsin.com/college-football/east-carolina-vs-south-carolina-prediction-birmingham-bowl-december-29-2026/"
-    },
-    {
-     "name": "Oddspedia / Chris Roberts (Under 46.5)",
-     "url": "https://oddspedia.com/insights/college-football/birmingham-bowl-odds"
-    }
-   ],
-   "result": "loss"
-  },
-  {
-   "id": "KXNBASPREAD-26DEC29PHISAC-PHI11:no",
-   "league": "NBA",
-   "game": "Philadelphia 76ers @ Sacramento Kings",
-   "start": "2026-12-30T03:00:00.000Z",
-   "mk": "SPREAD",
-   "label": "Sacramento Kings +10.5",
-   "ask": 54,
-   "cost": 55.7388,
-   "fair": 53.5,
-   "sharp": null,
-   "why": "Philadelphia is on a back-to-back with LeBron James (back) and Joel Embiid (ankle) questionable. Three published picks take Sacramento: Dimers +8, Predictem +8.5 and FanDuel's Austan Kas +9.5. Top traders have about $3.6k on Kings +8.5; this leg gives 10.5. Caveat: some top-trader money ($4.1k) is on Philadelphia to win outright, and Keegan Murray is out for Sacramento.",
-   "sources": [
-    {
-     "name": "Dimers / Ryan Leaver (Kings +8)",
-     "url": "https://www.dimers.com/nba/news/nba-best-bets-12-29-2026-ac"
-    },
-    {
-     "name": "Predictem (Kings +8.5)",
-     "url": "https://www.predictem.com/nba/76ers-at-kings-nba-prediction-odds-pick-dec-29-2026/"
-    },
-    {
-     "name": "FanDuel Research / Austan Kas (Kings +9.5)",
-     "url": "https://www.fanduel.com/research/nba-picks-predictions-today-tuesday-dec-29"
-    },
-    {
-     "name": "Sports Illustrated (LeBron status)",
-     "url": "https://www.si.com/betting/lebron-james-injury-update-betting-impact-for-76ers-vs-kings-dec-29"
-    }
-   ],
-   "result": "loss"
-  }
- ]
+  ]
 }

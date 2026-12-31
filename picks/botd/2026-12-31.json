@@ -1,0 +1,241 @@
+{
+  "at": "2026-12-31T15:57:30.193Z",
+  "date": "2026-12-31",
+  "method": "Started from the priced Kalshi game legs at 30-85¢ with edge ≥ about -2.5 and no flags (one leg per game), then checked each against today's 196 expert picks, tracked top-trader money and the injury news we read. A leg was kept only when at least two of the three agreed and none clearly disagreed. Dropped because experts and top traders split: Avalanche ML in the Winter Classic ($21.7k of top-trader money on Colorado, but CBS and Yahoo/Action pick Utah), Magic-Pacers (four Magic picks; $2.6k on Indiana ML), Nuggets-Timberwolves (experts on Denver; $6.5k on Minnesota +4.5), Knicks-Suns (experts on New York; $2.3k on Phoenix ML), Rangers-Stars (experts on New York; $1.1k on Dallas), Florida-Nebraska (experts mostly Florida; money on Nebraska), and Leeds ML ($1.5k of top-trader money against despite three expert picks; edge -2.7). Also dropped where experts split: Thunder ML (Action on Miami +2.5), Bucks-Hawks, Spurs-Hornets, SMU-UCLA, USC-Ole Miss, Baylor-Missouri, Texas-Wake Forest and the Ravens-Bengals spread and total. No Jan 1 NBA or NHL picks were published yet, so those games aren't in the ladder.",
+  "honest": "Every leg costs slightly more than its fair price after Kalshi's fee, so expected return is slightly negative and gets worse with every leg you add.",
+  "ladder": [
+    {
+      "id": "KXNBASPREAD-26DEC31BKNSAC-BKN6:yes",
+      "league": "NBA",
+      "game": "Brooklyn Nets @ Sacramento Kings",
+      "start": "2026-12-31T23:00:00.000Z",
+      "mk": "SPREAD",
+      "label": "Brooklyn Nets −5.5",
+      "ask": 48,
+      "cost": 49.7472,
+      "fair": 47.5,
+      "sharp": {
+        "for": 2295,
+        "against": 317,
+        "who": [
+          "HomeRunHazard"
+        ]
+      },
+      "why": "Four outlets back Brooklyn: Sports Mole, Dimers' model (65% to win), Covers (Nets ML) and SI's Peter Dewey (Nets -4.5). Sacramento just fired its head coach after a 43-point loss to Philadelphia and is 2-16 at home; Brooklyn is 12-5 ATS on the road. Tracked top traders have about $2.3k on Nets -5.5 against $0.3k.",
+      "sources": [
+        {
+          "name": "Sports Mole / Adepoju Marvellous (Nets)",
+          "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--31-december_612162.html"
+        },
+        {
+          "name": "Dimers / Ryan Leaver (Nets ML)",
+          "url": "https://www.dimers.com/nba/news/nba-best-bets-12-31-2026-ac"
+        },
+        {
+          "name": "Covers / Geoff Clark (Nets ML)",
+          "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-31-2026"
+        },
+        {
+          "name": "Sports Illustrated / Peter Dewey (Nets -4.5)",
+          "url": "https://www.si.com/betting/nba-best-bets-today-predictions-prop-bets-for-luka-doncic-sga-kat-nuggets-vs-timberwolves-2026"
+        }
+      ]
+    },
+    {
+      "id": "KXNBATOTAL-26DEC31MIAOKC-229:no",
+      "league": "NBA",
+      "game": "Miami Heat @ Oklahoma City Thunder",
+      "start": "2027-01-01T01:00:00.000Z",
+      "mk": "TOTAL",
+      "label": "Under 228.5",
+      "ask": 54,
+      "cost": 55.7388,
+      "fair": 53.5,
+      "sharp": {
+        "for": 5006,
+        "against": 2394,
+        "who": [
+          "JoeyAroyyOO",
+          "ic4cream"
+        ]
+      },
+      "why": "Covers' Quinn Allen takes Under 228.5, noting OKC has allowed about 107.6 points a game over its last five; OKC is also without Chet Holmgren, Jalen Williams, Cason Wallace and Ajay Mitchell. No outlet we read took the Over. Top traders have about $5.0k on the Under against $2.4k.",
+      "sources": [
+        {
+          "name": "Covers / Quinn Allen (Under 228.5)",
+          "url": "https://www.covers.com/nba/heat-vs-thunder-prediction-picks-dec-31-2026"
+        }
+      ]
+    },
+    {
+      "id": "KXNBASPREAD-26DEC31LALNOP-LAL15:no",
+      "league": "NBA",
+      "game": "Los Angeles Lakers @ New Orleans Pelicans",
+      "start": "2027-01-01T01:00:00.000Z",
+      "mk": "SPREAD",
+      "label": "New Orleans Pelicans +14.5",
+      "ask": 61,
+      "cost": 62.6653,
+      "fair": 60.5,
+      "sharp": {
+        "for": 1915,
+        "against": 136,
+        "who": [
+          "HomeRunHazard"
+        ]
+      },
+      "why": "Sports Mole (Pelicans +12.5) and Dimers' model (Pelicans +11.5, 57.6% to cover) both take New Orleans with the points; Sports Mole notes the Lakers' road margin averages only 5.7 and both earlier meetings were single-digit games. Here New Orleans gets 14.5. Top traders have about $1.9k on Pelicans +14.5 against $0.1k.",
+      "sources": [
+        {
+          "name": "Sports Mole / Adepoju Marvellous (Pelicans +12.5)",
+          "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--31-december_612162.html"
+        },
+        {
+          "name": "Dimers / Ryan Leaver (Pelicans +11.5)",
+          "url": "https://www.dimers.com/nba/news/nba-best-bets-12-31-2026-ac"
+        }
+      ]
+    },
+    {
+      "id": "KXNHLSPREAD-26DEC31MTLTB-MTL2:no",
+      "league": "NHL",
+      "game": "Montreal Canadiens @ Tampa Bay Lightning",
+      "start": "2026-12-31T19:00:00.000Z",
+      "mk": "SPREAD",
+      "label": "Tampa Bay Lightning +1.5",
+      "ask": 72,
+      "cost": 73.4112,
+      "fair": 71.4,
+      "sharp": {
+        "for": 4464,
+        "against": 0,
+        "who": [
+          "HomeRunHazard"
+        ]
+      },
+      "why": "TheSpread's Paul Elliot leans Tampa Bay to win outright (model 52.2%, home ice, fewer expected goals against), though Kucherov is suspended; Montreal is missing Slafkovsky. Taking Tampa Bay +1.5 only needs them not to lose by two. Top traders have about $4.5k on this side and nothing against.",
+      "sources": [
+        {
+          "name": "TheSpread / Paul Elliot (Lightning ML)",
+          "url": "https://www.thespread.com/nhl-articles/canadiens-vs-lightning-prediction-picks-12-31-2026/"
+        }
+      ]
+    },
+    {
+      "id": "KXNCAAFSPREAD-27JAN01BYUUGA-UGA8:yes",
+      "league": "College football",
+      "game": "BYU Cougars @ Georgia Bulldogs",
+      "start": "2027-01-01T21:00:00.000Z",
+      "mk": "SPREAD",
+      "label": "Georgia Bulldogs −7.5",
+      "ask": 73,
+      "cost": 74.3797,
+      "fair": 72.5,
+      "sharp": null,
+      "why": "Covers, Sports Betting Dime and Bleacher Report all take Georgia at -17 or -17.5; this leg only needs Georgia by 8+. BYU QB Bear Bachmeier has 3 TD and 6 INT on the road versus 17 and 3 at home, and Georgia has won six straight by 17 or more (SBD). No outlet we read picked BYU.",
+      "sources": [
+        {
+          "name": "Covers / Rob Paul (Georgia -17)",
+          "url": "https://www.covers.com/ncaaf/byu-vs-georgia-prediction-picks-odds-early-leans-cfp-quarterfinal-2026"
+        },
+        {
+          "name": "Sports Betting Dime / Ryan Potts (Georgia -17)",
+          "url": "https://www.sportsbettingdime.com/news/college-football/college-football-playoff-picks-against-spread-all-4-cfp-quarterfinals/"
+        },
+        {
+          "name": "Bleacher Report / Adam Kramer (Georgia -17.5)",
+          "url": "https://bleacherreport.com/articles/25549789-expert-college-football-betting-locks-2026-playoff-quarterfinal-games"
+        }
+      ]
+    },
+    {
+      "id": "KXNHLSPREAD-26DEC31WSHCBJ-CBJ2:no",
+      "league": "NHL",
+      "game": "Washington Capitals @ Columbus Blue Jackets",
+      "start": "2026-12-31T19:00:00.000Z",
+      "mk": "SPREAD",
+      "label": "Washington Capitals +1.5",
+      "ask": 72,
+      "cost": 73.4112,
+      "fair": 71.5,
+      "sharp": {
+        "for": 416,
+        "against": 0,
+        "who": [
+          "HomeRunHazard"
+        ]
+      },
+      "why": "The iHeart/FOX Sports Radio computer model projects a 4-3 Washington win and picks Capitals +1.5; Washington has won seven straight on the road and is 4th in goals for. Top traders have about $0.4k on Capitals +1.5 and nothing against.",
+      "sources": [
+        {
+          "name": "iHeart Sports / FOX Sports Radio affiliate model (Capitals ML, +1.5)",
+          "url": "https://wncoam.iheart.com/content/2026-12-31-capitals-vs-blue-jackets-prediction-picks-dec-31/"
+        }
+      ]
+    },
+    {
+      "id": "KXNCAAFGAME-27JAN01IOWAND-ND:yes",
+      "league": "College football",
+      "game": "Iowa Hawkeyes @ Notre Dame Fighting Irish",
+      "start": "2027-01-01T17:00:00.000Z",
+      "mk": "ML",
+      "label": "Notre Dame Fighting Irish",
+      "ask": 78,
+      "cost": 79.2012,
+      "fair": 77,
+      "sharp": null,
+      "why": "VSiN's Adam Burke (Notre Dame -10, projects about 27-14), Sports Betting Dime (-10.5; ND +18 turnover margin, 6.79 yards per play for vs 4.36 against) and numberFire (74.4% to win) all have Notre Dame winning. The two Iowa +9.5 picks expect a close game, not an Iowa win; the 34-day layoff is the main risk.",
+      "sources": [
+        {
+          "name": "VSiN / Adam Burke (Notre Dame -10)",
+          "url": "https://vsin.com/college-football/iowa-vs-notre-dame-cfp-prediction-cotton-bowl-january-1-2027/"
+        },
+        {
+          "name": "Sports Betting Dime / Ryan Potts (Notre Dame -10.5)",
+          "url": "https://www.sportsbettingdime.com/news/college-football/college-football-playoff-picks-against-spread-all-4-cfp-quarterfinals/"
+        },
+        {
+          "name": "FanDuel Research / numberFire (Notre Dame ML)",
+          "url": "https://fanduel.com/research/notre-dame-vs-iowa-cotton-bowl-college-football-odds-picks-best-bets-1-1-2027"
+        }
+      ]
+    },
+    {
+      "id": "KXNFLGAME-26DEC31BALCIN-CIN:yes",
+      "league": "NFL",
+      "game": "Baltimore Ravens @ Cincinnati Bengals",
+      "start": "2027-01-01T01:15:00.000Z",
+      "mk": "ML",
+      "label": "Cincinnati Bengals",
+      "ask": 84,
+      "cost": 84.9408,
+      "fair": 83.5,
+      "sharp": {
+        "for": 82,
+        "against": 0,
+        "who": [
+          "HomeRunHazard"
+        ]
+      },
+      "why": "SI reports Lamar Jackson is out with Jacoby Brissett starting, and Baltimore has also ruled out S Kyle Hamilton, CB Marlon Humphrey, T Ronnie Stanley and CB Chidobe Awuzie. numberFire gives Cincinnati 69.7% and Covers, SBD and SI all lay the points with the Bengals, who clinch the AFC North with a win. The Ravens +8.5/+10.5 picks are against the spread, not an outright upset.",
+      "sources": [
+        {
+          "name": "Sports Illustrated / Peter Dewey (Bengals -7)",
+          "url": "https://www.si.com/betting/ravens-vs-bengals-prediction-odds-spread-injuries-trends-for-thursday-night-football-in-nfl-week-17-2026"
+        },
+        {
+          "name": "FanDuel Research / numberFire (Bengals ML)",
+          "url": "https://fanduel.com/research/bengals-vs-ravens-predictions-odds-picks-best-bets-for-nfl-week-17-thursday-night-football-2026"
+        },
+        {
+          "name": "Covers / Jason Logan (Bengals -8.5)",
+          "url": "https://www.covers.com/nfl/ravens-vs-bengals-prediction-picks-odds-early-leans-week-17-2026"
+        },
+        {
+          "name": "TeamRankings injury report",
+          "url": "https://www.teamrankings.com/nfl/matchup/ravens-bengals-week-17-2026/injuries"
+        }
+      ]
+    }
+  ]
+}
