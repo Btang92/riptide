@@ -39,7 +39,8 @@
           "name": "Sports Illustrated / Peter Dewey (Nets -4.5)",
           "url": "https://www.si.com/betting/nba-best-bets-today-predictions-prop-bets-for-luka-doncic-sga-kat-nuggets-vs-timberwolves-2026"
         }
-      ]
+      ],
+      "result": "win"
     },
     {
       "id": "KXNBATOTAL-26DEC31MIAOKC-229:no",
@@ -65,7 +66,8 @@
           "name": "Covers / Quinn Allen (Under 228.5)",
           "url": "https://www.covers.com/nba/heat-vs-thunder-prediction-picks-dec-31-2026"
         }
-      ]
+      ],
+      "result": "win"
     },
     {
       "id": "KXNBASPREAD-26DEC31LALNOP-LAL15:no",
@@ -94,7 +96,8 @@
           "name": "Dimers / Ryan Leaver (Pelicans +11.5)",
           "url": "https://www.dimers.com/nba/news/nba-best-bets-12-31-2026-ac"
         }
-      ]
+      ],
+      "result": "win"
     },
     {
       "id": "KXNHLSPREAD-26DEC31MTLTB-MTL2:no",
@@ -119,7 +122,8 @@
           "name": "TheSpread / Paul Elliot (Lightning ML)",
           "url": "https://www.thespread.com/nhl-articles/canadiens-vs-lightning-prediction-picks-12-31-2026/"
         }
-      ]
+      ],
+      "result": "loss"
     },
     {
       "id": "KXNCAAFSPREAD-27JAN01BYUUGA-UGA8:yes",
@@ -171,7 +175,8 @@
           "name": "iHeart Sports / FOX Sports Radio affiliate model (Capitals ML, +1.5)",
           "url": "https://wncoam.iheart.com/content/2026-12-31-capitals-vs-blue-jackets-prediction-picks-dec-31/"
         }
-      ]
+      ],
+      "result": "win"
     },
     {
       "id": "KXNCAAFGAME-27JAN01IOWAND-ND:yes",
@@ -235,7 +240,8 @@
           "name": "TeamRankings injury report",
           "url": "https://www.teamrankings.com/nfl/matchup/ravens-bengals-week-17-2026/injuries"
         }
-      ]
+      ],
+      "result": "win"
     }
   ]
 }

@@ -2428,7 +2428,8 @@
       "side": "over",
       "source": "ESPN / Mark Zinno",
       "url": "https://abc7.com/post/college-football-betting-bet-make-every-bowl-game/20191042/",
-      "note": "Florida has won every game it scored 21+, doubts Nebraska holds it under that; Colandrea extends plays with his legs"
+      "note": "Florida has won every game it scored 21+, doubts Nebraska holds it under that; Colandrea extends plays with his legs",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2440,7 +2441,8 @@
       "line": 2.5,
       "source": "Covers / Rob Paul",
       "url": "https://www.covers.com/ncaaf/against-the-spread-picks-bowl-season-2026",
-      "note": "Florida likely hit harder by opt-outs; Nebraska defense top 15 in havoc and success rate; Florida 3-5 ATS down the stretch"
+      "note": "Florida likely hit harder by opt-outs; Nebraska defense top 15 in havoc and success rate; Florida 3-5 ATS down the stretch",
+      "result": "win"
     },
     {
       "league": "NCAAF",
@@ -2452,7 +2454,8 @@
       "line": -2.5,
       "source": "Sports Illustrated / Ryan Gilbert",
       "url": "https://www.si.com/betting/florida-vs-nebraska-prediction-odds-and-key-players-for-college-football-reliaquest-bowl-2026",
-      "note": "Florida the better, deeper team to absorb opt-outs; 4-1 on the road vs Nebraska 2-3"
+      "note": "Florida the better, deeper team to absorb opt-outs; 4-1 on the road vs Nebraska 2-3",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2464,7 +2467,8 @@
       "line": -2.5,
       "source": "SB Nation (via Yahoo) / Charles Post",
       "url": "https://sports.yahoo.com/betting/articles/picking-every-single-bowl-game-130000494.html",
-      "note": "Doubts Nebraska reaches eight wins under Rhule; expects Florida to win comfortably"
+      "note": "Doubts Nebraska reaches eight wins under Rhule; expects Florida to win comfortably",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2475,7 +2479,8 @@
       "team": "Nebraska Cornhuskers",
       "source": "The Big Lead (via Yahoo) / Matt De Lima",
       "url": "https://sports.yahoo.com/betting/articles/college-football-bowl-prediction-market-124700413.html",
-      "note": "Predicts Nebraska 24-20; Huskers 6th in 3rd/4th-down defense, Florida RB Jadan Baugh opted out"
+      "note": "Predicts Nebraska 24-20; Huskers 6th in 3rd/4th-down defense, Florida RB Jadan Baugh opted out",
+      "result": "win"
     },
     {
       "league": "NCAAF",
@@ -2486,7 +2491,8 @@
       "team": "Nebraska Cornhuskers",
       "source": "ClutchPoints (via Yahoo) / Bryan Logan",
       "url": "https://sports.yahoo.com/college-football/articles/picks-predictions-odds-every-2026-200939474.html",
-      "note": "Predicts Nebraska 24-21; Huskers defense 3rd in opponent third-down rate and 8th vs the run"
+      "note": "Predicts Nebraska 24-21; Huskers defense 3rd in opponent third-down rate and 8th vs the run",
+      "result": "win"
     },
     {
       "league": "NCAAF",
@@ -2498,7 +2504,8 @@
       "line": 4.5,
       "source": "ESPN / Mark Zinno",
       "url": "https://abc7.com/post/college-football-betting-bet-make-every-bowl-game/20191042/",
-      "note": "SMU's pace and QB Kevin Jennings; UCLA offense less trustworthy after Ty Dieffenbach injury"
+      "note": "SMU's pace and QB Kevin Jennings; UCLA offense less trustworthy after Ty Dieffenbach injury",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2509,7 +2516,8 @@
       "team": "SMU Mustangs",
       "source": "ESPN / Mark Zinno",
       "url": "https://abc7.com/post/college-football-betting-bet-make-every-bowl-game/20191042/",
-      "note": "Sprinkle on SMU moneyline; picks SMU to win outright"
+      "note": "Sprinkle on SMU moneyline; picks SMU to win outright",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2521,7 +2529,8 @@
       "line": -4.5,
       "source": "Covers / Rob Paul",
       "url": "https://www.covers.com/ncaaf/against-the-spread-picks-bowl-season-2026",
-      "note": "SMU missing at least six starters and maybe QB Jennings; UCLA top-10 defense in havoc and EPA/play"
+      "note": "SMU missing at least six starters and maybe QB Jennings; UCLA top-10 defense in havoc and EPA/play",
+      "result": "win"
     },
     {
       "league": "NCAAF",
@@ -2533,7 +2542,8 @@
       "line": 7.5,
       "source": "Dimers / model",
       "url": "https://www.dimers.com/cfb/predictions/2026_18_ucla_smu",
-      "note": "Model gives SMU +7.5 a 52% cover probability; projects UCLA 28-21"
+      "note": "Model gives SMU +7.5 a 52% cover probability; projects UCLA 28-21",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2545,7 +2555,8 @@
       "side": "over",
       "source": "Dimers / model",
       "url": "https://www.dimers.com/cfb/predictions/2026_18_ucla_smu",
-      "note": "Model gives Over 48.5 a 53.3% probability"
+      "note": "Model gives Over 48.5 a 53.3% probability",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2557,7 +2568,8 @@
       "line": -5.5,
       "source": "SB Nation (via Yahoo) / Charles Post",
       "url": "https://sports.yahoo.com/betting/articles/picking-every-single-bowl-game-130000494.html",
-      "note": "UCLA snaps three-game skid to reach a school-record 11 wins"
+      "note": "UCLA snaps three-game skid to reach a school-record 11 wins",
+      "result": "win"
     },
     {
       "league": "NCAAF",
@@ -2568,7 +2580,8 @@
       "team": "UCLA Bruins",
       "source": "The Big Lead (via Yahoo) / Matt De Lima",
       "url": "https://sports.yahoo.com/betting/articles/college-football-bowl-prediction-market-124700413.html",
-      "note": "Predicts UCLA 27-13; UCLA leads FBS with 33 takeaways, SMU QB Jennings' ankles uncertain"
+      "note": "Predicts UCLA 27-13; UCLA leads FBS with 33 takeaways, SMU QB Jennings' ankles uncertain",
+      "result": "win"
     },
     {
       "league": "NCAAF",
@@ -2579,7 +2592,8 @@
       "team": "SMU Mustangs",
       "source": "ClutchPoints (via Yahoo) / Bryan Logan",
       "url": "https://sports.yahoo.com/college-football/articles/picks-predictions-odds-every-2026-200939474.html",
-      "note": "Predicts SMU 26-20; UCLA on three-game skid, Dieffenbach hip injury"
+      "note": "Predicts SMU 26-20; UCLA on three-game skid, Dieffenbach hip injury",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2591,7 +2605,8 @@
       "side": "over",
       "source": "ESPN / Mark Zinno",
       "url": "https://abc7.com/post/college-football-betting-bet-make-every-bowl-game/20191042/",
-      "note": "Bet at opener 58.5 (now ~66.5); both QBs Chambliss and Maiava expected to play, Ole Miss 80th in total defense"
+      "note": "Bet at opener 58.5 (now ~66.5); both QBs Chambliss and Maiava expected to play, Ole Miss 80th in total defense",
+      "result": "win"
     },
     {
       "league": "NCAAF",
@@ -2603,7 +2618,8 @@
       "line": -1,
       "source": "Covers / Rob Paul",
       "url": "https://www.covers.com/ncaaf/against-the-spread-picks-bowl-season-2026",
-      "note": "Ole Miss lost OC John David Baker plus key injuries; USC offense top 10 in success rate vs Ole Miss D 87th in EPA/play"
+      "note": "Ole Miss lost OC John David Baker plus key injuries; USC offense top 10 in success rate vs Ole Miss D 87th in EPA/play",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2615,7 +2631,8 @@
       "line": 1.5,
       "source": "SB Nation (via Yahoo) / Charles Post",
       "url": "https://sports.yahoo.com/betting/articles/picking-every-single-bowl-game-130000494.html",
-      "note": "Sees a coin-flip game, takes the points with USC"
+      "note": "Sees a coin-flip game, takes the points with USC",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2626,7 +2643,8 @@
       "team": "Ole Miss Rebels",
       "source": "The Big Lead (via Yahoo) / Matt De Lima",
       "url": "https://sports.yahoo.com/betting/articles/college-football-bowl-prediction-market-124700413.html",
-      "note": "Predicts Ole Miss 38-34; USC defense thinned by transfers, Ole Miss 9th in 3rd/4th-down conversions"
+      "note": "Predicts Ole Miss 38-34; USC defense thinned by transfers, Ole Miss 9th in 3rd/4th-down conversions",
+      "result": "win"
     },
     {
       "league": "NCAAF",
@@ -2637,7 +2655,8 @@
       "team": "USC Trojans",
       "source": "ClutchPoints (via Yahoo) / Bryan Logan",
       "url": "https://sports.yahoo.com/college-football/articles/picks-predictions-odds-every-2026-200939474.html",
-      "note": "Predicts USC 34-30; balanced USC attack (421 ypg), Ole Miss 86th vs the run"
+      "note": "Predicts USC 34-30; balanced USC attack (421 ypg), Ole Miss 86th vs the run",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2649,7 +2668,8 @@
       "line": -3.5,
       "source": "ESPN / Mark Zinno",
       "url": "https://abc7.com/post/college-football-betting-bet-make-every-bowl-game/20191042/",
-      "note": "Conditional on RB Jamal Roberts (wrist) playing; Baylor has interim coach and lost QB DJ Lagway to portal"
+      "note": "Conditional on RB Jamal Roberts (wrist) playing; Baylor has interim coach and lost QB DJ Lagway to portal",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2661,7 +2681,8 @@
       "line": -2.5,
       "source": "Covers / Rob Paul",
       "url": "https://www.covers.com/ncaaf/against-the-spread-picks-bowl-season-2026",
-      "note": "Baylor lost its OC and best defender; Mizzou backup QB Zollers has a strong OL and a top-20 havoc defense"
+      "note": "Baylor lost its OC and best defender; Mizzou backup QB Zollers has a strong OL and a top-20 havoc defense",
+      "result": "win"
     },
     {
       "league": "NCAAF",
@@ -2673,7 +2694,8 @@
       "line": -3.5,
       "source": "SB Nation (via Yahoo) / Charles Post",
       "url": "https://sports.yahoo.com/betting/articles/picking-every-single-bowl-game-130000494.html",
-      "note": "Expects Missouri to win a tight game in first meeting since 2011"
+      "note": "Expects Missouri to win a tight game in first meeting since 2011",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2684,7 +2706,8 @@
       "team": "Baylor Bears",
       "source": "The Big Lead (via Yahoo) / Matt De Lima",
       "url": "https://sports.yahoo.com/betting/articles/college-football-bowl-prediction-market-124700413.html",
-      "note": "Predicts Baylor 20-17; backup QB Nate Bennett has better sample than Zollers, Mizzou LT Cayden Green opted out"
+      "note": "Predicts Baylor 20-17; backup QB Nate Bennett has better sample than Zollers, Mizzou LT Cayden Green opted out",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2695,7 +2718,8 @@
       "team": "Missouri Tigers",
       "source": "ClutchPoints (via Yahoo) / Bryan Logan",
       "url": "https://sports.yahoo.com/college-football/articles/picks-predictions-odds-every-2026-200939474.html",
-      "note": "Predicts Missouri 24-21; Baylor missing key parts amid coaching transition"
+      "note": "Predicts Missouri 24-21; Baylor missing key parts amid coaching transition",
+      "result": "win"
     },
     {
       "league": "NFL",
@@ -2707,7 +2731,8 @@
       "line": -8.5,
       "source": "Covers / Jason Logan",
       "url": "https://www.covers.com/nfl/ravens-vs-bengals-prediction-picks-odds-early-leans-week-17-2026",
-      "note": "Bengals ATS or nothing; strong home margin, Ravens D allows ~26 ppg and may be flat"
+      "note": "Bengals ATS or nothing; strong home margin, Ravens D allows ~26 ppg and may be flat",
+      "result": "loss"
     },
     {
       "league": "NFL",
@@ -2719,7 +2744,8 @@
       "side": "over",
       "source": "Covers / Jason Logan",
       "url": "https://www.covers.com/nfl/ravens-vs-bengals-prediction-picks-odds-early-leans-week-17-2026",
-      "note": "Leans Over; Cincy scored 41 vs Indy and Baltimore secondary is thin (Wiggins, Hamilton, Hawkins hurting)"
+      "note": "Leans Over; Cincy scored 41 vs Indy and Baltimore secondary is thin (Wiggins, Hamilton, Hawkins hurting)",
+      "result": "win"
     },
     {
       "league": "NFL",
@@ -2731,7 +2757,8 @@
       "line": -7,
       "source": "Sports Illustrated / Peter Dewey",
       "url": "https://www.si.com/betting/ravens-vs-bengals-prediction-odds-spread-injuries-trends-for-thursday-night-football-in-nfl-week-17-2026",
-      "note": "Lamar Jackson out, Brissett starts; Burrow 6th in EPA/play, Bengals 4-2 ATS at home with rest edge"
+      "note": "Lamar Jackson out, Brissett starts; Burrow 6th in EPA/play, Bengals 4-2 ATS at home with rest edge",
+      "result": "push"
     },
     {
       "league": "NFL",
@@ -2743,7 +2770,8 @@
       "line": 10.5,
       "source": "Sports Illustrated / Iain MacMillan",
       "url": "https://www.si.com/betting/ravens-bengals-odds-make-massive-move-to-critical-spread-number-01mb3p9hpr37",
-      "note": "Took Ravens +8.5 earlier and still would at +10.5; Bengals 29th in net yards/play last 3 weeks, Ravens 4th"
+      "note": "Took Ravens +8.5 earlier and still would at +10.5; Bengals 29th in net yards/play last 3 weeks, Ravens 4th",
+      "result": "win"
     }
   ]
 }

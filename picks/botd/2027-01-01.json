@@ -1,0 +1,197 @@
+{
+ "at": "2027-01-01T16:40:00Z",
+ "date": "2027-01-01",
+ "method": "Started from the priced Kalshi game legs at 30-85¢ with edge ≥ about -2.5 and no flags (one leg per game), then checked each against today's 167 expert picks, tracked top-trader money and the injury news in the previews we read. A leg was kept only when at least two of the three agreed and none clearly disagreed. Dropped because experts and top traders split: Texas-Wake Forest (most experts on Texas -3.5; $9.8k of top-trader money on Wake Forest), Panthers-Predators (three Nashville picks; $1.9k on Florida), Wild-Penguins (experts on Minnesota; $2.4k on Pittsburgh), Mavericks-Rockets (experts on Dallas +14.5; $6.5k on Houston -14.5), Celtics-Jazz, and the Chiefs spread (experts on Kansas City -7; top traders on the Chargers +5.5/+7.5). Also dropped where experts split: Iowa-Notre Dame, BYU-Georgia, Spurs-Wizards, Clippers-Raptors, 76ers-Bucks, Oklahoma-Wisconsin, Ohio-North Dakota State and Iowa State-LSU. No expert picks were published yet for the Jan 2 Premier League matches or most Jan 2 NBA/NHL games, so those aren't in the ladder. Legs 5-7 rest mostly on computer picks and are the weakest.",
+ "honest": "Every leg costs slightly more than its fair price after Kalshi's fee, so the expected return is slightly negative and gets worse with each leg you add.",
+ "ladder": [
+  {
+   "id": "KXNBASPREAD-27JAN01ORLDET-DET7:no",
+   "league": "NBA",
+   "game": "Orlando Magic @ Detroit Pistons",
+   "start": "2027-01-02T00:30:00.000Z",
+   "mk": "SPREAD",
+   "label": "Orlando Magic +6.5",
+   "ask": 47,
+   "cost": 48.7437,
+   "fair": 46.5,
+   "sharp": {
+    "for": 757,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Three outlets back Orlando with the points: Sports Mole and TheLines at +7.5 (the Magic are 13-6 on the road and already won in Detroit) and Dimers' model at +6.5 (54.8% to cover). Detroit is without Cade Cunningham (knee); Orlando is also missing Banchero and Franz Wagner. Tracked top traders have about $0.8k on Magic +6.5 and nothing against.",
+   "sources": [
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Magic +7.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--friday-1-january_612275.html"
+    },
+    {
+     "name": "TheLines / Nick Crain (Magic +7.5)",
+     "url": "https://www.thelines.com/nba/picks/nba-picks-against-the-spread-01-01-back-the-celtics-and-spurs/"
+    },
+    {
+     "name": "Dimers / Mac Douglass (model) (Magic +6.5)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-01-01-2027-ac"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLTOTAL-27JAN02KCLAC-45:no",
+   "league": "NFL",
+   "game": "Kansas City Chiefs @ Los Angeles Chargers",
+   "start": "2027-01-03T01:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 44.5",
+   "ask": 52,
+   "cost": 53.7472,
+   "fair": 52.5,
+   "sharp": {
+    "for": 0,
+    "against": 60,
+    "who": []
+   },
+   "why": "Covers, Pickswise and Squawka all take the Under (at 42.5-43.5; this leg is the more generous 44.5). Kansas City's defense allows about 16.5 points a game, the Chiefs have scored 20 or fewer in five straight, and the first meeting totaled 28 points; the 3-12 Chargers score about 18 a game.",
+   "sources": [
+    {
+     "name": "Covers / Neil Parker (Under 43.5)",
+     "url": "https://www.covers.com/nfl/chiefs-vs-chargers-prediction-picks-odds-early-leans-week-17-2027"
+    },
+    {
+     "name": "Pickswise / Ricky Dimon (Under 43.5)",
+     "url": "https://www.pickswise.com/nfl/games/los-angeles-chargers-kansas-city-chiefs-nfl-2027-01-02-1300/picks/"
+    },
+    {
+     "name": "Squawka / Tom Dutton (Under 42.5)",
+     "url": "https://www.squawka.com/us/nfl/nfl-news/chiefs-vs-chargers-prediction-picks-week-17/"
+    }
+   ]
+  },
+  {
+   "id": "KXEPLTOTAL-27JAN01LEEEVE-3:no",
+   "league": "Premier League",
+   "game": "Everton @ Leeds United",
+   "start": "2027-01-01T20:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 2.5",
+   "ask": 55,
+   "cost": 56.7325,
+   "fair": 56,
+   "sharp": null,
+   "why": "Goal and Squawka both pick Under 2.5 goals. Everton average 0.78 away goals and have failed to score in three away games, while Leeds have conceded only four goals at home; Squawka predicts 1-0 and Racing Post's best bet is Leeds to win with under 3.5 goals.",
+   "sources": [
+    {
+     "name": "Goal / Lewis Mitchell (Under 2.5)",
+     "url": "https://www.goal.com/en-za/betting/tips/leeds-united-vs-everton-predictions-01-01-2027/A%3Abltd542dd2032ebf9b7"
+    },
+    {
+     "name": "Squawka / Richard Parry (Under 2.5)",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-leeds-vs-everton-01-01-27-premier-league/"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLTOTAL-27JAN02WASJAC-45:no",
+   "league": "NFL",
+   "game": "Washington Commanders @ Jacksonville Jaguars",
+   "start": "2027-01-02T21:30:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 44.5",
+   "ask": 54,
+   "cost": 55.7388,
+   "fair": 54.5,
+   "sharp": null,
+   "why": "Sports Gambling Podcast (Under 45.5, a Week 17 best bet) and Squawka (Under 44.5) both expect a low-scoring game: Jacksonville's last four and Washington's last three games went under, and the Jaguars allow 17.1 points a game (4th in the NFL).",
+   "sources": [
+    {
+     "name": "Sports Gambling Podcast / Justin Mark (Under 45.5)",
+     "url": "https://www.sportsgamblingpodcast.com/2026/12/29/2026-nfl-week-17-picks-bets-and-a-parlay-that-pays/"
+    },
+    {
+     "name": "Squawka / Tom Dutton (Under 44.5)",
+     "url": "https://www.squawka.com/us/nfl/nfl-news/commanders-vs-jaguars-prediction-picks-week-17/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLTOTAL-27JAN01BOSCHI-7:no",
+   "league": "NHL",
+   "game": "Boston Bruins @ Chicago Blackhawks",
+   "start": "2027-01-01T20:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 6.5",
+   "ask": 54,
+   "cost": 55.7388,
+   "fair": 53.4,
+   "sharp": {
+    "for": 797,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Dimers' model lists Under 6.5 as its best bet and Bleacher Nation's computer pick agrees; the two teams' games have gone over 6.5 in only 19 of 40. Tracked top traders have about $0.8k on the Under and nothing on the Over. Both picks are model-based.",
+   "sources": [
+    {
+     "name": "Dimers / Dimers Data (Under 6.5)",
+     "url": "https://www.dimers.com/nhl/news/boston-bruins-vs-chicago-blackhawks-prediction-01-01-2027-ac"
+    },
+    {
+     "name": "Bleacher Nation / Data Skrive (Under 6.5)",
+     "url": "https://www.bleachernation.com/picks/2027/01/01/bruins-vs-blackhawks-prediction-picks-live-odds-and-moneyline-friday-january-1-2027/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-27JAN01PHISJ-SJ:yes",
+   "league": "NHL",
+   "game": "Philadelphia Flyers @ San Jose Sharks",
+   "start": "2027-01-01T21:00:00.000Z",
+   "mk": "ML",
+   "label": "San Jose Sharks",
+   "ask": 53,
+   "cost": 54.7437,
+   "fair": 52.1,
+   "sharp": {
+    "for": 6662,
+    "against": 1248,
+    "who": [
+     "chubbytoro"
+    ]
+   },
+   "why": "Bleacher Nation's computer pick has San Jose winning, noting Philadelphia scores only 2.66 goals a game (29th). Tracked top traders have about $6.7k on the Sharks against $1.2k. Model pick only, and the price is a touch worse than fair (edge -2.6).",
+   "sources": [
+    {
+     "name": "Bleacher Nation / Data Skrive (Sharks ML)",
+     "url": "https://www.bleachernation.com/picks/2027/01/01/flyers-vs-sharks-prediction-odds-picks-best-bets-friday-january-1-2027/"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLTOTAL-27JAN01NJANA-7:yes",
+   "league": "NHL",
+   "game": "New Jersey Devils @ Anaheim Ducks",
+   "start": "2027-01-01T21:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Over 6.5",
+   "ask": 55,
+   "cost": 56.7325,
+   "fair": 54.9,
+   "sharp": {
+    "for": 550,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Bleacher Nation's computer pick takes Over 6.5, noting New Jersey games have gone over 6.5 twenty times and Anaheim's 25 times; tracked top traders have about $0.6k on the Over and nothing on the Under. Weakest leg: one model pick plus a little money.",
+   "sources": [
+    {
+     "name": "Bleacher Nation / Data Skrive (Over 6.5)",
+     "url": "https://www.bleachernation.com/picks/2027/01/01/devils-vs-ducks-prediction-live-odds-stats-history-and-picks-friday-january-1-2027/"
+    }
+   ]
+  }
+ ]
+}
