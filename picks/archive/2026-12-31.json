@@ -2184,7 +2184,8 @@
       "line": 9.5,
       "source": "Covers / Rob Paul",
       "url": "https://www.covers.com/ncaaf/iowa-vs-notre-dame-prediction-picks-odds-early-leans-cfp-quarterfinal-2026",
-      "note": "Iowa OL and front seven keep it close; playable at +8.5 or better"
+      "note": "Iowa OL and front seven keep it close; playable at +8.5 or better",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2196,7 +2197,8 @@
       "side": "under",
       "source": "Covers / Rob Paul",
       "url": "https://www.covers.com/ncaaf/iowa-vs-notre-dame-prediction-picks-odds-early-leans-cfp-quarterfinal-2026",
-      "note": "Both defenses elite, neither offense fast; Iowa struggles to reach 17"
+      "note": "Both defenses elite, neither offense fast; Iowa struggles to reach 17",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2208,7 +2210,8 @@
       "line": -10,
       "source": "VSiN / Adam Burke",
       "url": "https://vsin.com/college-football/iowa-vs-notre-dame-cfp-prediction-cotton-bowl-january-1-2027/",
-      "note": "ND offense more balanced/efficient; Iowa 35% success rate vs Tennessee; projects ~27-14"
+      "note": "ND offense more balanced/efficient; Iowa 35% success rate vs Tennessee; projects ~27-14",
+      "result": "win"
     },
     {
       "league": "NCAAF",
@@ -2220,7 +2223,8 @@
       "line": 9.5,
       "source": "Bleacher Report / Adam Kramer",
       "url": "https://bleacherreport.com/articles/25549789-expert-college-football-betting-locks-2026-playoff-quarterfinal-games",
-      "note": "Iowa pressure and balance keep it close; ND's 34-day layoff"
+      "note": "Iowa pressure and balance keep it close; ND's 34-day layoff",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2232,7 +2236,8 @@
       "line": -10.5,
       "source": "Sports Betting Dime / Ryan Potts",
       "url": "https://www.sportsbettingdime.com/news/college-football/college-football-playoff-picks-against-spread-all-4-cfp-quarterfinals/",
-      "note": "ND 6.79 YPP for/4.36 against, +18 turnover margin; win by ~two scores"
+      "note": "ND 6.79 YPP for/4.36 against, +18 turnover margin; win by ~two scores",
+      "result": "win"
     },
     {
       "league": "NCAAF",
@@ -2243,7 +2248,8 @@
       "team": "Notre Dame Fighting Irish",
       "source": "FanDuel Research / numberFire (Data Skrive)",
       "url": "https://fanduel.com/research/notre-dame-vs-iowa-cotton-bowl-college-football-odds-picks-best-bets-1-1-2027",
-      "note": "numberFire gives Notre Dame 74.4% win probability"
+      "note": "numberFire gives Notre Dame 74.4% win probability",
+      "result": "win"
     },
     {
       "league": "EPL",
@@ -2254,7 +2260,8 @@
       "team": "Leeds United",
       "source": "Racing Post / James Milton",
       "url": "https://www.racingpost.com/sport/football-tips/premier-league/leeds-vs-everton-predictions-team-news-odds-betting-tips-bet-builder-aNahk5a24uQd/",
-      "note": "Best bet Leeds win & under 3.5 (7-5); Leeds conceded 4 in 8 home games, Everton winless in 8"
+      "note": "Best bet Leeds win & under 3.5 (7-5); Leeds conceded 4 in 8 home games, Everton winless in 8",
+      "result": "win"
     },
     {
       "league": "EPL",
@@ -2268,7 +2275,8 @@
       "side": "over",
       "source": "Racing Post / James Milton",
       "url": "https://www.racingpost.com/sport/football-tips/premier-league/leeds-vs-everton-predictions-team-news-odds-betting-tips-bet-builder-aNahk5a24uQd/",
-      "note": "To be carded 9-4; league-high 12 bookings last season, 5 yellows already"
+      "note": "To be carded 9-4; league-high 12 bookings last season, 5 yellows already",
+      "result": "win"
     },
     {
       "league": "EPL",
@@ -2282,7 +2290,8 @@
       "side": "over",
       "source": "Racing Post / James Milton",
       "url": "https://www.racingpost.com/sport/football-tips/premier-league/leeds-vs-everton-predictions-team-news-odds-betting-tips-bet-builder-aNahk5a24uQd/",
-      "note": "Bet Builder leg 1+ shots; set-piece threat, 0.8 shots/90"
+      "note": "Bet Builder leg 1+ shots; set-piece threat, 0.8 shots/90",
+      "result": "loss"
     },
     {
       "league": "EPL",
@@ -2296,7 +2305,8 @@
       "side": "over",
       "source": "Racing Post / James Milton",
       "url": "https://www.racingpost.com/sport/football-tips/premier-league/leeds-vs-everton-predictions-team-news-odds-betting-tips-bet-builder-aNahk5a24uQd/",
-      "note": "Bet Builder leg 1+ shots; aerial target, shot in 3 of 4 league starts"
+      "note": "Bet Builder leg 1+ shots; aerial target, shot in 3 of 4 league starts",
+      "result": "loss"
     },
     {
       "league": "EPL",
@@ -2307,7 +2317,8 @@
       "team": "Leeds United",
       "source": "Squawka / Richard Parry",
       "url": "https://www.squawka.com/ca/news/premier-league/match-preview-leeds-vs-everton-01-01-27-premier-league/",
-      "note": "Top pick Leeds -118 (53%); Leeds 4th, +13 GD vs Everton 13th; predicts 1-0"
+      "note": "Top pick Leeds -118 (53%); Leeds 4th, +13 GD vs Everton 13th; predicts 1-0",
+      "result": "win"
     },
     {
       "league": "EPL",
@@ -2319,7 +2330,8 @@
       "side": "under",
       "source": "Squawka / Richard Parry",
       "url": "https://www.squawka.com/ca/news/premier-league/match-preview-leeds-vs-everton-01-01-27-premier-league/",
-      "note": "Under 2.5 -125 (57%)"
+      "note": "Under 2.5 -125 (57%)",
+      "result": "loss"
     },
     {
       "league": "EPL",
@@ -2333,7 +2345,8 @@
       "side": "over",
       "source": "Squawka / Richard Parry",
       "url": "https://www.squawka.com/ca/news/premier-league/match-preview-leeds-vs-everton-01-01-27-premier-league/",
-      "note": "Anytime scorer -138; 11 goals, 22 SOT this season"
+      "note": "Anytime scorer -138; 11 goals, 22 SOT this season",
+      "result": "win"
     },
     {
       "league": "EPL",
@@ -2344,7 +2357,8 @@
       "team": "Leeds United",
       "source": "Sports Mole / Matt Law",
       "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
-      "note": "Score prediction Leeds 2-1"
+      "note": "Score prediction Leeds 2-1",
+      "result": "win"
     },
     {
       "league": "NCAAF",
@@ -2356,7 +2370,8 @@
       "line": -17,
       "source": "Covers / Rob Paul",
       "url": "https://www.covers.com/ncaaf/byu-vs-georgia-prediction-picks-odds-early-leans-cfp-quarterfinal-2026",
-      "note": "Georgia offense and defense both near top; playable up to -18.5"
+      "note": "Georgia offense and defense both near top; playable up to -18.5",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2368,7 +2383,8 @@
       "side": "over",
       "source": "Covers / Rob Paul",
       "url": "https://www.covers.com/ncaaf/byu-vs-georgia-prediction-picks-odds-early-leans-cfp-quarterfinal-2026",
-      "note": "Georgia 9-4 to the Over; only at 49.5 or better"
+      "note": "Georgia 9-4 to the Over; only at 49.5 or better",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2380,7 +2396,8 @@
       "side": "over",
       "source": "VSiN / Adam Burke",
       "url": "https://vsin.com/college-football/byu-vs-georgia-cfp-prediction-peach-bowl-january-1-2027/",
-      "note": "Georgia slow start after layoff or BYU backdoor makes Over better than side"
+      "note": "Georgia slow start after layoff or BYU backdoor makes Over better than side",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2392,7 +2409,8 @@
       "line": -17.5,
       "source": "Bleacher Report / Adam Kramer",
       "url": "https://bleacherreport.com/articles/25549789-expert-college-football-betting-locks-2026-playoff-quarterfinal-games",
-      "note": "Bachmeier 3 TD/6 INT on road vs 17/3 at home; UGA 6-0 ATS since Auburn loss; Atlanta crowd"
+      "note": "Bachmeier 3 TD/6 INT on road vs 17/3 at home; UGA 6-0 ATS since Auburn loss; Atlanta crowd",
+      "result": "loss"
     },
     {
       "league": "NCAAF",
@@ -2404,7 +2422,8 @@
       "line": -17,
       "source": "Sports Betting Dime / Ryan Potts",
       "url": "https://www.sportsbettingdime.com/news/college-football/college-football-playoff-picks-against-spread-all-4-cfp-quarterfinals/",
-      "note": "Georgia won six straight by 17+, allows 94.4 rush ypg, +11 turnovers"
+      "note": "Georgia won six straight by 17+, allows 94.4 rush ypg, +11 turnovers",
+      "result": "loss"
     },
     {
       "league": "NCAAF",

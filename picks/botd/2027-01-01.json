@@ -35,7 +35,8 @@
      "name": "Dimers / Mac Douglass (model) (Magic +6.5)",
      "url": "https://www.dimers.com/nba/news/nba-best-bets-01-01-2027-ac"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLTOTAL-27JAN02KCLAC-45:no",
@@ -89,7 +90,8 @@
      "name": "Squawka / Richard Parry (Under 2.5)",
      "url": "https://www.squawka.com/ca/news/premier-league/match-preview-leeds-vs-everton-01-01-27-premier-league/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNFLTOTAL-27JAN02WASJAC-45:no",
@@ -141,7 +143,8 @@
      "name": "Bleacher Nation / Data Skrive (Under 6.5)",
      "url": "https://www.bleachernation.com/picks/2027/01/01/bruins-vs-blackhawks-prediction-picks-live-odds-and-moneyline-friday-january-1-2027/"
     }
-   ]
+   ],
+   "result": "win"
   },
   {
    "id": "KXNHLGAME-27JAN01PHISJ-SJ:yes",
@@ -166,7 +169,8 @@
      "name": "Bleacher Nation / Data Skrive (Sharks ML)",
      "url": "https://www.bleachernation.com/picks/2027/01/01/flyers-vs-sharks-prediction-odds-picks-best-bets-friday-january-1-2027/"
     }
-   ]
+   ],
+   "result": "loss"
   },
   {
    "id": "KXNHLTOTAL-27JAN01NJANA-7:yes",
@@ -191,7 +195,8 @@
      "name": "Bleacher Nation / Data Skrive (Over 6.5)",
      "url": "https://www.bleachernation.com/picks/2027/01/01/devils-vs-ducks-prediction-live-odds-stats-history-and-picks-friday-january-1-2027/"
     }
-   ]
+   ],
+   "result": "loss"
   }
  ]
 }

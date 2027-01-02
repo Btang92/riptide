@@ -1,0 +1,302 @@
+{
+ "at": "2027-01-02T16:02:13.363Z",
+ "date": "2027-01-02",
+ "method": "Started from the priced Kalshi game legs at 30-85¢ with edge ≥ about -2.5 and no flags (one leg per game), then checked each against today's 189 expert picks, tracked top-trader money and the injury news in the previews we read. A leg was kept only when at least two of the three agreed and none clearly disagreed. Dropped because experts and top traders split: Timberwolves-Pacers (Covers, Sports Mole and Dimers on Minnesota; $3.3k of top-trader money on Indiana), Vikings-Jets (SI and Covers on the Jets; $2.9k on Minnesota -4.5), Giants-Cowboys (SI on Dallas -3.5; $1.4k on the Giants +3.5), Texas-Wake Forest Over 43.5 ($3.9k on the Over; Covers and ClutchPoints on the Under), and the Chiefs-Chargers spread (experts on Kansas City -7; traders split). Also dropped where experts split: Oklahoma-Wisconsin, the Rose Bowl side, Memphis-Louisiana Tech (ESPN's Rittenberg and Covers' stale Vasile pick on La Tech), Iowa State-LSU, Heat-Pelicans, Canadiens-Panthers and Steelers-Titans. The North Dakota State moneyline priced worse than -2.5 after the fee, so the ladder uses NDSU -2.5 instead. Legs 2, 4 and 5 rest on a single published pick plus trader money and are the weakest.",
+ "honest": "Every leg costs slightly more than its fair price after Kalshi's fee, so the expected return is slightly negative and gets worse with each leg you add.",
+ "ladder": [
+  {
+   "id": "KXNBASPREAD-27JAN02CLECHA-CLE3:no",
+   "league": "NBA",
+   "game": "Cleveland Cavaliers @ Charlotte Hornets",
+   "start": "2027-01-02T18:00:00.000Z",
+   "mk": "SPREAD",
+   "label": "Charlotte Hornets +2.5",
+   "ask": 53,
+   "cost": 54.7437,
+   "fair": 52.5,
+   "sharp": {
+    "for": 2705,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "Three outlets back Charlotte: TheSpread's Alex Becker makes the Hornets moneyline his top pick and also takes +2.5 (Cleveland's edge is nearly cancelled by home court), Sports Gambling Podcast's Jeff Fox takes +2.5 (Cavs struggling, Hornets turned it around) and Sports Mole takes +3.5 (Charlotte won 4 of 5 and beat Cleveland in November). Cleveland's Jarrett Allen is questionable; Charlotte is without Coby White and Kon Knueppel. Tracked top traders have about $2.7k on Charlotte +2.5 and nothing against.",
+   "sources": [
+    {
+     "name": "TheSpread / Alex Becker (Hornets ML and +2.5)",
+     "url": "https://www.thespread.com/nba-articles/cavaliers-vs-hornets-prediction-picks-01-02-2027/"
+    },
+    {
+     "name": "Sports Gambling Podcast / Jeff Fox (Hornets +2.5)",
+     "url": "https://www.sportsgamblingpodcast.com/2027/01/01/nba-picks-preview-predictions-for-saturday-jan-2nd/"
+    },
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Hornets +3.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--2-january-2027_612345.html"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-27JAN02EDMDET-EDM:yes",
+   "league": "NHL",
+   "game": "Edmonton Oilers @ Detroit Red Wings",
+   "start": "2027-01-02T20:30:00.000Z",
+   "mk": "ML",
+   "label": "Edmonton Oilers",
+   "ask": 56,
+   "cost": 57.7248,
+   "fair": 55.9,
+   "sharp": {
+    "for": 1088,
+    "against": 0,
+    "who": [
+     "HomeRunHazard"
+    ]
+   },
+   "why": "RG.org's Sergey Demidov takes Edmonton -1.5, pointing out the Oilers have the most road wins in the NHL and Detroit has a losing record at home. Tracked top traders have about $1.1k on the Oilers to win and nothing against. Only one published pick, so this leg leans on the trader money.",
+   "sources": [
+    {
+     "name": "RG.org / Sergey Demidov (Oilers -1.5)",
+     "url": "https://rg.org/en-ca/news/gambling-industry/best-bets-today-flames-jets-maple-leafs-sharks-january-2-2027"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-27JAN02NYKDEN-DEN:yes",
+   "league": "NBA",
+   "game": "New York Knicks @ Denver Nuggets",
+   "start": "2027-01-02T22:00:00.000Z",
+   "mk": "ML",
+   "label": "Denver Nuggets",
+   "ask": 61,
+   "cost": 62.6653,
+   "fair": 60.7,
+   "sharp": {
+    "for": 2553,
+    "against": 176,
+    "who": [
+     "HomeRunHazard",
+     "VeryLucky888"
+    ]
+   },
+   "why": "New York is on its third game in four days and OG Anunoby (toe) is listed out by Sports Mole and questionable by 925 Sports; Sports Mole takes Denver -4.5 and Dimers' model gives the Nuggets a 65.8% win chance. Denver is missing Rui Hachimura and Derrick Jones Jr. Tracked top traders have about $2.6k on Denver and $0.2k against.",
+   "sources": [
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Nuggets -4.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--2-january-2027_612345.html"
+    },
+    {
+     "name": "Dimers / Ryan Leaver (model) (Nuggets ML)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-01-02-2027-ac"
+    }
+   ]
+  },
+  {
+   "id": "KXNHLGAME-27JAN02OTTWSH-WSH:yes",
+   "league": "NHL",
+   "game": "Ottawa Senators @ Washington Capitals",
+   "start": "2027-01-03T00:00:00.000Z",
+   "mk": "ML",
+   "label": "Washington Capitals",
+   "ask": 57,
+   "cost": 58.7157,
+   "fair": 56.4,
+   "sharp": {
+    "for": 1404,
+    "against": 0,
+    "who": [
+     "chubbytoro"
+    ]
+   },
+   "why": "Covers' Chris Faria takes Washington (-122, playable to 57%): the Capitals are 2nd in goals per game, Ottawa's 5-on-5 shot share and expected goals have slipped since Dec 1 and Linus Ullmark's numbers are declining. Tracked top traders have about $1.4k on Washington and nothing against.",
+   "sources": [
+    {
+     "name": "Covers / Chris Faria (Capitals ML)",
+     "url": "https://www.covers.com/sport/hockey/nhl/matchup/382938/picks"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-27JAN02BOSPOR-POR:yes",
+   "league": "NBA",
+   "game": "Boston Celtics @ Portland Trail Blazers",
+   "start": "2027-01-03T03:00:00.000Z",
+   "mk": "ML",
+   "label": "Portland Trail Blazers",
+   "ask": 50,
+   "cost": 51.75,
+   "fair": 49.3,
+   "sharp": {
+    "for": 6843,
+    "against": 0,
+    "who": [
+     "HomeRunHazard",
+     "VeryLucky888"
+    ]
+   },
+   "why": "Boston is on its second straight road night with Jayson Tatum described as in doubt and Paul George questionable, per Sports Mole, which takes Portland +1.5 at home (Ja Morant is questionable with an illness). Tracked top traders have about $6.8k on Portland to win and nothing against — the biggest one-sided position on today's slate.",
+   "sources": [
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Trail Blazers +1.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--2-january-2027_612345.html"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLTOTAL-27JAN03LARTB-43:no",
+   "league": "NFL",
+   "game": "Los Angeles Rams @ Tampa Bay Buccaneers",
+   "start": "2027-01-03T18:00:00.000Z",
+   "mk": "TOTAL",
+   "label": "Under 42.5",
+   "ask": 58,
+   "cost": 59.7052,
+   "fair": 57.5,
+   "sharp": null,
+   "why": "Three outlets take the Under at a lower number than this 42.5: SI's Iain MacMillan (40.5; the Rams are without Puka Nacua and Davante Adams and both defenses rank highly in EPA), FOX's Will Hill (40.5; six of the Rams' last eight went under) and Covers' Jason Logan (41; both offenses are methodical and both defenses limit big plays). No tracked top-trader money either way.",
+   "sources": [
+    {
+     "name": "Sports Illustrated / Iain MacMillan (Under 40.5)",
+     "url": "https://www.si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+    },
+    {
+     "name": "FOX Sports / Will Hill (Under 40.5)",
+     "url": "https://www.foxsports.com/stories/nfl/2026-nfl-week-17-picks-best-bets-every-game-wills-wagers"
+    },
+    {
+     "name": "Covers / Jason Logan (Under 41)",
+     "url": "https://www.covers.com/nfl/predictions-to-bet-now-bet-later-week-17-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLGAME-27JAN02WASJAC-JAC:yes",
+   "league": "NFL",
+   "game": "Washington Commanders @ Jacksonville Jaguars",
+   "start": "2027-01-02T21:30:00.000Z",
+   "mk": "ML",
+   "label": "Jacksonville Jaguars",
+   "ask": 74,
+   "cost": 75.3468,
+   "fair": 73,
+   "sharp": {
+    "for": 3683,
+    "against": 86,
+    "who": [
+     "VeryLucky888"
+    ]
+   },
+   "why": "Jacksonville is playing for the AFC No. 2 seed and Washington is without Terry McLaurin (out for the year), with Stefon Diggs and Treylon Burks missing practice. Squawka's Tom Dutton takes the Jaguars moneyline (they allow the 2nd-fewest third-down conversions and joint-fewest rushing yards). SI and VSiN take Washington +7/+7.5, which still has Jacksonville winning. Tracked top traders have about $3.7k on Jacksonville and $0.1k against.",
+   "sources": [
+    {
+     "name": "Squawka / Tom Dutton (Jaguars ML)",
+     "url": "https://www.squawka.com/us/nfl/nfl-news/commanders-vs-jaguars-prediction-picks-week-17/"
+    },
+    {
+     "name": "4for4 / Oli Fell (McLaurin out, Diggs/Burks missed practice)",
+     "url": "https://www.4for4.com/2026/w17/nfl-week-17-best-bets-rebet-oli-fells-top-player-props"
+    },
+    {
+     "name": "Covers (Jaguars playing for No. 2 seed)",
+     "url": "https://www.covers.com/nfl/moneyline-picks-week-17-2026"
+    }
+   ]
+  },
+  {
+   "id": "KXNCAAFSPREAD-27JAN02OHIONDSU-NDSU3:yes",
+   "league": "College football",
+   "game": "Ohio Bobcats @ North Dakota State Bison",
+   "start": "2027-01-02T21:30:00.000Z",
+   "mk": "SPREAD",
+   "label": "North Dakota State Bison −2.5",
+   "ask": 74,
+   "cost": 75.3468,
+   "fair": 74,
+   "sharp": null,
+   "why": "Every spread pick but one lays 9.5-10.5 with North Dakota State (VSiN, Covers, RotoBaller, Sports Gambling Podcast), and Covers' Rob Paul and Chris Vasile take the Bison moneyline; even ESPN's Mark Zinno, who takes Ohio +10.5, only argues the number is too high. Ohio starts freshman QB Levi Davis after Nick Poulos was hurt, and its 100-tackle linebacker is out. Tracked top traders have about $5.4k on the NDSU moneyline and $12.3k on NDSU -9.5 (none on this -2.5 leg itself).",
+   "sources": [
+    {
+     "name": "VSiN / Adam Burke (NDSU -9.5)",
+     "url": "https://vsin.com/college-football/ohio-vs-north-dakota-state-prediction-arizona-bowl-january-2-2027/"
+    },
+    {
+     "name": "Covers / Colby Marchio (NDSU -10)",
+     "url": "https://www.covers.com/ncaaf/ohio-vs-north-dakota-state-prediction-picks-odds-jan-2-2027"
+    },
+    {
+     "name": "Covers / Rob Paul, Chris Vasile (NDSU ML)",
+     "url": "https://www.covers.com/ncaaf/moneyline-picks-for-bowl-games-dec-29-to-jan-2-2026"
+    },
+    {
+     "name": "Sports Gambling Podcast (NDSU -10.5)",
+     "url": "https://www.sportsgamblingpodcast.com/2026/12/29/ohio-vs-north-dakota-state-prediction-bowl-games-2026/"
+    }
+   ]
+  },
+  {
+   "id": "KXNBAGAME-27JAN02DALATL-ATL:yes",
+   "league": "NBA",
+   "game": "Dallas Mavericks @ Atlanta Hawks",
+   "start": "2027-01-03T00:30:00.000Z",
+   "mk": "ML",
+   "label": "Atlanta Hawks",
+   "ask": 69,
+   "cost": 70.4973,
+   "fair": 68,
+   "sharp": {
+    "for": 519,
+    "against": 0,
+    "who": [
+     "HomeRunHazard",
+     "VeryLucky888"
+    ]
+   },
+   "why": "Dallas is on a back-to-back with Cooper Flagg questionable (right arm); Sports Mole takes Atlanta -6.5 and Dimers' model gives the Hawks a 73.1% win chance. Atlanta is without Jalen Johnson. Tracked top traders have about $0.5k on Atlanta and nothing against.",
+   "sources": [
+    {
+     "name": "Sports Mole / Adepoju Marvellous (Hawks -6.5)",
+     "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--2-january-2027_612345.html"
+    },
+    {
+     "name": "Dimers / Ryan Leaver (model) (Hawks ML)",
+     "url": "https://www.dimers.com/nba/news/nba-best-bets-01-02-2027-ac"
+    }
+   ]
+  },
+  {
+   "id": "KXNFLGAME-27JAN03DETCHI-CHI:yes",
+   "league": "NFL",
+   "game": "Detroit Lions @ Chicago Bears",
+   "start": "2027-01-03T21:25:00.000Z",
+   "mk": "ML",
+   "label": "Chicago Bears",
+   "ask": 69,
+   "cost": 70.4973,
+   "fair": 68.3,
+   "sharp": {
+    "for": 5486,
+    "against": 389,
+    "who": [
+     "HomeRunHazard",
+     "VeryLucky888"
+    ]
+   },
+   "why": "Covers' Dustin Saracini takes Chicago -4.5 (the Bears are 7-1 at home allowing 14.6 points a game there, with a rest edge) and Trevor Knapp takes the Bears moneyline (league-low third-down rate allowed; Detroit on a short week). Amon-Ra St. Brown is playing through a broken rib and Brian Branch is in the concussion protocol. Tracked top traders have about $5.5k on Chicago and $0.4k against.",
+   "sources": [
+    {
+     "name": "Covers / Dustin Saracini (Bears -4.5)",
+     "url": "https://www.covers.com/nfl/lions-vs-bears-prediction-picks-odds-early-leans-week-17-2027"
+    },
+    {
+     "name": "Covers / Trevor Knapp (Bears ML)",
+     "url": "https://www.covers.com/nfl/moneyline-picks-week-17-2026"
+    },
+    {
+     "name": "Bleacher Report (St. Brown rib, Branch concussion)",
+     "url": "https://bleacherreport.com/articles/25550810-bleacher-reports-expert-week-17-2026-nfl-picks"
+    }
+   ]
+  }
+ ]
+}
